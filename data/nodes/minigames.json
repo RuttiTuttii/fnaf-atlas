@@ -867,11 +867,25 @@
   "cluster": "g-mm",
   "order": 0,
   "year": "2017",
-  "title": "Midnight Motorist: как попасть в тайную ночь и что там",
+  "title": "Midnight Motorist: вторая половина ночи, когда убили Чарли",
   "sub": "Pizzeria Simulator · ffps/frame_08, frame_09, frame_10",
-  "short": "На 4-м круге в нижнем борту открывается проём: держи S и въезжай. Дальше ночь, бар JR’s, дом в лесу и запертая дверь.",
-  "body": "Аркада из каталога FFPS (автомат «Midnight Motorist Arcade», ID 205). Обычная гонка в 4 круга заканчивается баннером GOAL. Тайный путь открывается одним условием: на 4-м круге в нижней границе дороги появляется чёрный проём `[turn down]`, в него надо въехать с зажатой **S**. Ни скорость, ни аварии, ни другие мини-игры не проверяются.\n\n### шаги по событиям\n1. **frame_04 (catalog mode) / frame_05 (blueprint mode)** (frame_04 [64]; frame_05 [651], [7]): Покупка автомата «Midnight Motorist Arcade» (ID 205, цена 170, Entertainment 4) и запуск плейтеста кликом по [coin slot 2]: [exit to] = 2 -> Frame.JumpToFrame(8) -> frame_08.\n2. **frame_08 (Midnight Driver Arcade)** ([1]-[8], [14]-[15], [30], [42], [44]): Отсчёт [GO] 1..5 с шагом 1000ms (спрайты 3, 2, 1, GO). На [GO] = 4 включается управление WASD, звук двигателя drive2 (vol 25), HUD ([LAP] = 'LAP 1', [mph], [mph 2]); на [GO] = 5 стартует музыка '240 Bits Per Mile draft 2' и разблокируется выход по Esc ([0]).\n3. **frame_08 (Midnight Driver Arcade)** ([9]-[13], [18]-[29], [31], [34]-[37], [49]): Езда по 4-полосной трассе: [scroll] ускоряется до 150 (+1/50ms) и до 200 (+1/200ms); при [mph] > 150 начисляются очки [mph 2] -> глобальный [bonus CS]; столкновение с [right car]/[left car] сбрасывает скорость до 5 и запускает вращение [car 2] anim 12; пересечение [lap 2] (x=18170) при [lap] < 4 переносит [scroll].X на 950 и увеличивает [lap] на +1.\n4. **frame_08 (Midnight Driver Arcade) [обычный финал]** ([32]-[33], [40]-[41], [43], [45]-[48]): На 4-м круге через 1000ms ставится [car].alt0 = 1 ([33]). Пересечение [lap 2] при [lap] >= 4 и [car].alt0 = 1 показывает [goal] ('GOAL'), блокирует управление ([car].alt0 = 2), скрывает HUD, и через 3000ms затемняет экран и вызывает Frame.JumpToFrame(1) -> frame_05 (blueprint mode, frameHandles['1'] = 5).\n5. **frame_08 (Midnight Driver Arcade) [тайный путь]** ([38]-[39]): При [lap] = 4 становится видимым чёрный проём [turn down] @ (14044, 1086) в нижней границе дороги ([38]). Касание [car] с [turn down] при зажатой клавише S (Key 83) вызывает Frame.NextFrame() -> frame_09 ([39]). Иных условий (скорость, очки, отсутствие аварий) нет.\n6. **frame_09 (car black)** ([0]-[1]): Остановка всех звуков ([0]), чёрный экран 1000ms, затем Frame.NextFrame() -> frame_10 ('Later that night') ([1]).\n7. **frame_10 (Later that night) [дорога, курган, JR's]** ([1]-[2], [4]-[29], [32]-[33]): Езда на фиолетовой машине [Active] ([in car?] = 0, шаг 50px/100ms). Проезд 10 триггеров [vol] снижает музыку 'Smashing Windshields v2' (90->0) и усиливает дождь 'rain2' (10->100) ([25]). В 3 зонах [get out] клавиша A высаживает [person] ([in car?] = 1, шаг 20px/100ms), клавиша D возвращает в машину: (1) скрытая поляна с курганом Backdrop 14 через проходимый Backdrop 12 (без событий), (2) парковка JR's с 1-разовым диалогом [person 2] ([32]-[33]), (3) дом в лесу Backdrop 11.\n8. **frame_10 (Later that night) [дом и цикл progression]** ([3], [30]-[31], [34], [36]-[57]): На триггере [enter] @ (4263, 8994) клавиша W телепортирует игрока в (16344, 10586) и ставит [in car?] = 2 (шаг 40px/100ms, крупный спрайт [person] anim 12, [48]). Вход через [hide rain] глушит уличный дождь и включает rain3 ([43]), барьер [block] запирает выход вниз ([45]). Опциональный [talk 2] запускает диалог человека в кресле ([49], [34]). Обязательный цикл у закрытой двери [open up] / [open up 2]: progression 0->3 (knock1, [50]-[51]) -> 4 ([52]-[53]) -> 5 (knock3, [54]-[55]) -> 6 ([56]-[57], убирает [block] на (16500, 11450)).\n9. **frame_10 (Later that night) [задний двор и флаг lo2]** ([42], [59]-[65]): Выход на улицу ([show rain] возвращает визуальный дождь и rain2), обход дома к разбитому окну Backdrop 22 и следам (11 человеческих Backdrop 21 + 2 трёхпалых Backdrop 28/29). Касание триггера [lats] @ (15763, 6579) при progression = 6 ([59]) записывает INI FNAF6 'lo2' = 1 и запускает финальную реплику ([60], progression = 8). Закрытие диалога ([61]) запускает затемнение и Frame.JumpToFrame(1) -> frame_05 ([65]).\n10. **frame_05 (blueprint mode) / frame_24 (completion ending) / frame_35 (credits)** (frame_05 [794]; frame_24 [24]): При lo1 = 1 (Fruity Maze), lo2 = 1 (Midnight Motorist) и lo3 = 1 (Security Puppet) в INI CERT записывается '6th' = 1, открывающий сертификат Lorekeeper и экран шести могил (img 01808) в frame_35 (credits).\n\n### все реплики сцены «Later that night»\n> Come on, you know you can't be here. Don't make this more difficult than it has to be.\n>\n> *Зелёный человек у входа в JR's ([person 2]), frame_10 (Later that night) [33] (trigger [32])*\n\n> Leave him alone tonight. He had a rough day.\n>\n> *Человек в сером в кресле у ТВ (Backdrop 26), frame_10 (Later that night) [34] (trigger [49])*\n\n> I told you not to close your door.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [51] (trigger [50], knock1)*\n\n> This is my house. He can't ignore me like that.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [53] (trigger [52])*\n\n> OPEN THE DOOR!\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [55] (trigger [54], knock3)*\n\n> I'll find a way in from outside...\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [57] (trigger [56])*\n\n> Ran off to that place again. He will be sorry when he gets back.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [60] (trigger [59], lo2=1)*\n\n### чего в игре нет\nНи ребёнка в шкафу, ни крови, ни строк «I think you've had enough» и «I'll be back»: поиск по всему текстовому дампу FFPS их не находит. Машина фиолетовая (`#584058`), водитель жёлто-оранжевый, его текст цвета `192,192,0`.",
+  "short": "Сцена в файлах называется «Later that night», а дождь в ней тот же, что в Security Puppet. Убийца едет домой, а сын сбежал. Тайный путь: на 4-м круге держи S и въезжай в проём.",
+  "body": "**Главное.** Тайная сцена в файлах игры называется «Later that night», то есть «позже той же ночью». Какой ночью, подсказывает звук: дождь `rain2` на улице и `rain3` в доме во всём FFPS есть только здесь и в Security Puppet, где Афтон убивает Чарли под дождём у пиццерии. Все три мини-игры (Fruity Maze, Midnight Motorist, Security Puppet) вместе открывают концовку Lorekeeper. Самое прямое прочтение такое: убийца Чарли едет домой и находит, что его сын сбежал. Подробно в карточке [[mm-q0]].\n\nАркада из каталога FFPS (автомат «Midnight Motorist Arcade», ID 205). Обычная гонка в 4 круга заканчивается баннером GOAL. Тайный путь открывается одним условием: на 4-м круге в нижней границе дороги появляется чёрный проём `[turn down]`, в него надо въехать с зажатой **S**. Ни скорость, ни аварии, ни другие мини-игры не проверяются.\n\n### шаги по событиям\n1. **frame_04 (catalog mode) / frame_05 (blueprint mode)** (frame_04 [64]; frame_05 [651], [7]): Покупка автомата «Midnight Motorist Arcade» (ID 205, цена 170, Entertainment 4) и запуск плейтеста кликом по [coin slot 2]: [exit to] = 2 -> Frame.JumpToFrame(8) -> frame_08.\n2. **frame_08 (Midnight Driver Arcade)** ([1]-[8], [14]-[15], [30], [42], [44]): Отсчёт [GO] 1..5 с шагом 1000ms (спрайты 3, 2, 1, GO). На [GO] = 4 включается управление WASD, звук двигателя drive2 (vol 25), HUD ([LAP] = 'LAP 1', [mph], [mph 2]); на [GO] = 5 стартует музыка '240 Bits Per Mile draft 2' и разблокируется выход по Esc ([0]).\n3. **frame_08 (Midnight Driver Arcade)** ([9]-[13], [18]-[29], [31], [34]-[37], [49]): Езда по 4-полосной трассе: [scroll] ускоряется до 150 (+1/50ms) и до 200 (+1/200ms); при [mph] > 150 начисляются очки [mph 2] -> глобальный [bonus CS]; столкновение с [right car]/[left car] сбрасывает скорость до 5 и запускает вращение [car 2] anim 12; пересечение [lap 2] (x=18170) при [lap] < 4 переносит [scroll].X на 950 и увеличивает [lap] на +1.\n4. **frame_08 (Midnight Driver Arcade) [обычный финал]** ([32]-[33], [40]-[41], [43], [45]-[48]): На 4-м круге через 1000ms ставится [car].alt0 = 1 ([33]). Пересечение [lap 2] при [lap] >= 4 и [car].alt0 = 1 показывает [goal] ('GOAL'), блокирует управление ([car].alt0 = 2), скрывает HUD, и через 3000ms затемняет экран и вызывает Frame.JumpToFrame(1) -> frame_05 (blueprint mode, frameHandles['1'] = 5).\n5. **frame_08 (Midnight Driver Arcade) [тайный путь]** ([38]-[39]): При [lap] = 4 становится видимым чёрный проём [turn down] @ (14044, 1086) в нижней границе дороги ([38]). Касание [car] с [turn down] при зажатой клавише S (Key 83) вызывает Frame.NextFrame() -> frame_09 ([39]). Иных условий (скорость, очки, отсутствие аварий) нет.\n6. **frame_09 (car black)** ([0]-[1]): Остановка всех звуков ([0]), чёрный экран 1000ms, затем Frame.NextFrame() -> frame_10 ('Later that night') ([1]).\n7. **frame_10 (Later that night) [дорога, курган, JR's]** ([1]-[2], [4]-[29], [32]-[33]): Езда на фиолетовой машине [Active] ([in car?] = 0, шаг 50px/100ms). Проезд 10 триггеров [vol] снижает музыку 'Smashing Windshields v2' (90->0) и усиливает дождь 'rain2' (10->100) ([25]). В 3 зонах [get out] клавиша A высаживает [person] ([in car?] = 1, шаг 20px/100ms), клавиша D возвращает в машину: (1) скрытая поляна с курганом Backdrop 14 через проходимый Backdrop 12 (без событий), (2) парковка JR's с 1-разовым диалогом [person 2] ([32]-[33]), (3) дом в лесу Backdrop 11.\n8. **frame_10 (Later that night) [дом и цикл progression]** ([3], [30]-[31], [34], [36]-[57]): На триггере [enter] @ (4263, 8994) клавиша W телепортирует игрока в (16344, 10586) и ставит [in car?] = 2 (шаг 40px/100ms, крупный спрайт [person] anim 12, [48]). Вход через [hide rain] глушит уличный дождь и включает rain3 ([43]), барьер [block] запирает выход вниз ([45]). Опциональный [talk 2] запускает диалог человека в кресле ([49], [34]). Обязательный цикл у закрытой двери [open up] / [open up 2]: progression 0->3 (knock1, [50]-[51]) -> 4 ([52]-[53]) -> 5 (knock3, [54]-[55]) -> 6 ([56]-[57], убирает [block] на (16500, 11450)).\n9. **frame_10 (Later that night) [задний двор и флаг lo2]** ([42], [59]-[65]): Выход на улицу ([show rain] возвращает визуальный дождь и rain2), обход дома к разбитому окну Backdrop 22 и следам (11 человеческих Backdrop 21 + 2 трёхпалых Backdrop 28/29). Касание триггера [lats] @ (15763, 6579) при progression = 6 ([59]) записывает INI FNAF6 'lo2' = 1 и запускает финальную реплику ([60], progression = 8). Закрытие диалога ([61]) запускает затемнение и Frame.JumpToFrame(1) -> frame_05 ([65]).\n10. **frame_05 (blueprint mode) / frame_24 (completion ending) / frame_35 (credits)** (frame_05 [794]; frame_24 [24]): При lo1 = 1 (Fruity Maze), lo2 = 1 (Midnight Motorist) и lo3 = 1 (Security Puppet) в INI CERT записывается '6th' = 1, открывающий сертификат Lorekeeper и экран шести могил (img 01808) в frame_35 (credits).\n\n### все реплики сцены «Later that night»\n> Come on, you know you can't be here. Don't make this more difficult than it has to be.\n>\n> *Зелёный человек у входа в JR's ([person 2]), frame_10 (Later that night) [33] (trigger [32])*\n\n> Leave him alone tonight. He had a rough day.\n>\n> *Человек в сером в кресле у ТВ (Backdrop 26), frame_10 (Later that night) [34] (trigger [49])*\n\n> I told you not to close your door.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [51] (trigger [50], knock1)*\n\n> This is my house. He can't ignore me like that.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [53] (trigger [52])*\n\n> OPEN THE DOOR!\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [55] (trigger [54], knock3)*\n\n> I'll find a way in from outside...\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [57] (trigger [56])*\n\n> Ran off to that place again. He will be sorry when he gets back.\n>\n> *Жёлто-оранжевый человек ([person]), frame_10 (Later that night) [60] (trigger [59], lo2=1)*\n\n### чего в игре нет\nНи ребёнка в шкафу, ни крови, ни строк «I think you've had enough» и «I'll be back»: поиск по всему текстовому дампу FFPS их не находит. Машина фиолетовая (`#584058`), водитель жёлто-оранжевый, его текст цвета `192,192,0`.",
   "ev": [
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_10.txt, заголовок кадра",
+    "q": "# frame frame_10: Later that night (19200x10800)",
+    "note": "внутреннее имя тайной сцены, которое дал ей автор",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_10.txt, frame_50.txt (строка 51), frame_51.txt (строка 149)",
+    "q": "Sound.PlayLoopingChannelSample(sound:rain2, ...) / (sound:rain3, ...)",
+    "note": "rain2 и rain3 во всём FFPS звучат только в Midnight Motorist и Security Puppet (поиск по всем кадрам), и в обеих сценах rain2 на улице, rain3 в помещении",
+    "g": "A"
+   },
    {
     "s": "g-ffps",
     "loc": "extract/ffps/frame_08.txt, события [38]-[39]",
@@ -900,7 +914,10 @@
    "mg-ffps-security-puppet",
    "william-afton",
    "michael-afton",
-   "crying-child"
+   "crying-child",
+   "mm-q0",
+   "ev-charlie-death",
+   "charlie-emily"
   ],
   "article": "a-midnight-motorist",
   "img": "mm-f10-purple-car-right",
@@ -917,6 +934,62 @@
    "mm-f10-green-guy-jrs",
    "mm-f10-mound",
    "mm-f10-unused-big-man"
+  ]
+ },
+ {
+  "id": "mm-q0",
+  "kind": "theory",
+  "zone": "z-games",
+  "cluster": "g-mm",
+  "order": 0.5,
+  "status": "likely",
+  "title": "Это та же ночь, когда Афтон убил Чарли",
+  "short": "«Later that night» плюс общий с Security Puppet дождь, которого больше нигде в FFPS нет. Убийца после убийства едет в JR's и домой.",
+  "body": "**Вердикт: вероятно, это самое сильное прочтение сцены.**\n\n* **имя.** Тайный кадр называется «Later that night». Это «позже той же ночью», значит, автор отсчитывает время от какого-то другого события.\n* **дождь.** Звуки `rain2` (улица) и `rain3` (помещение) во всём FFPS есть только в двух местах: в Midnight Motorist и в Security Puppet. Там Марионетка выходит под дождь и находит Чарли у задней двери пиццерии. В обеих сценах звуки разложены одинаково.\n* **тройка.** Fruity Maze, Midnight Motorist и Security Puppet дают флаги `lo1`, `lo2` и `lo3`. Вместе они открывают концовку Lorekeeper и могилы в титрах, то есть автор связал эти три сцены в одну историю.\n* **машина.** Фиолетовая машина в MM того же цвета, что машина, которая в Take Cake (FNAF2) подъезжает к ребёнку у дверей.\n\n**Что это даёт.** Водитель это убийца Чарли, то есть Уильям Афтон, сразу после убийства. В JR's его не пускают («you know you can't be here»). Дома ему говорят: «оставь его, у него был тяжёлый день». Младший сын заперся и сбежал «to that place again». Получается, ночь смерти Чарли и вселения её души в Марионетку совпадает с ночью, когда в семье Афтонов ломается что-то с младшим сыном. Отсюда прямая дорога к FNAF4 и укусу 83.\n\n**Против.** В самой сцене не сказано, от какой ночи считать «later». Прямой ссылки из кода MM на кадры Security Puppet тоже нет: связь держится на имени, звуке и тройке флагов. Если взять Take Cake из FNAF2 как ту же ночь, то дождя там нет ни в звуке, ни в событиях.",
+  "ev": [
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_10.txt, заголовок",
+    "q": "Later that night",
+    "note": "внутреннее имя кадра тайной сцены",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps: поиск sound:rain2|rain3 по всем frame_*.txt",
+    "note": "находит только frame_10 (MM), frame_50 и frame_51 (Security Puppet)",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_05.txt [794], frame_24.txt [24]",
+    "note": "6th = 1 только при lo1 = lo2 = lo3 = 1: три мини-игры одна история",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_10.txt [60]",
+    "q": "Ran off to that place again. He will be sorry when he gets back.",
+    "note": "сын сбежал этой же ночью",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "extract/ffps/frame_10.txt [33]",
+    "q": "Come on, you know you can't be here. Don't make this more difficult than it has to be.",
+    "note": "водителя знают и не пускают",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "mg-ffps-mm",
+   "mg-ffps-security-puppet",
+   "mg-fnaf2-take-cake",
+   "ev-charlie-death",
+   "charlie-emily",
+   "william-afton",
+   "crying-child",
+   "ev-bite83"
   ]
  },
  {
