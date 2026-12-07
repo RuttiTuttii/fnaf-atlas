@@ -1,0 +1,942 @@
+{
+  "books": [
+    {
+      "slug": "lally-s-game-1",
+      "title": "Lally’s Game",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три истории. «Frailty» (p5-59): медсестра Macy в больнице, пациентка Jessica исчезает из запертой палаты, оставив груду металла (p56-58). «Lally’s Game» (p60-121): Cade и Selena; в детстве у Cade был фиолетовый робот Lally из одноимённой арены, после обрушения арены и пропажи Lally Cade неделями видит его повсюду (p89-91, p120). «Under Construction» (p122-197): ремонтная бригада Pizzaplex, Gil подключает к ноутбуку эндоскелет и загружает «cleanup protocol», робот разбирает остальные аниматроники и отрывает Gil руки (p190-194).",
+      "game_links": [
+        "Сверка с играми не проводилась. Glitchtrap и Vanny в восьми книгах не упоминаются. Pizzaplex как место действия совпадает с Security Breach по локации (общее знание, не сверено)."
+      ]
+    },
+    {
+      "slug": "happs-2",
+      "title": "Happs (Tales from the Pizzaplex #2)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «Help Wanted» (p5-12): геймдизайнер Steve Snodgrass получает предложение от Brock Edwards из Fazbear Entertainment делать хоррор-игры по слухам об убийствах в их пиццериях (p9-11). «HAPPS» (фрагменты p65-112): дети Jace и Aiden и робот Happs, который повторяет припев; Jace погибает (p112), подробно не разбирал. «B-7» (ближе к концу, p142-176): Billy, превращённый в аниматроника, мать программирует его и велит скрывать природу; в финале B-7 понимает, что он не B-7 (p152, p176). Тизер (p184-205): группа Lucia и Adrian с Mimic-сюжетом.",
+      "game_links": [
+        "Fazbear Entertainment в книге заказывает игры по слухам о собственных убийствах (мета-комментарий к франшизе). Прямой сверки с играми не делалось."
+      ]
+    },
+    {
+      "slug": "somniphobia-3",
+      "title": "Somniphobia (Tales from the Pizzaplex #3)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три истории. «Somniphobia» (p5-45): соседи на распродаже вещей семьи Josh, который внезапно впал в кому без объяснения (p5); Sam и Moondrop Dream Sphere, которая заставляет переживать потерянное воспоминание о гибели отца (p14-27, p45-46). «Pressure» (p59-115): Luca, Nolan, Asher, Maddy и Earl играют в «Green-Eared Killer» в Fazbear Frights Haunted House; Springtrap по местной легенде это William Afton, который «умер внутри» костюма кролика (p63-69, p91). «Cleithrophobia» (p116-166): Kim и друзья в Mega Pizzaplex, заканчивается историей Grady (p166). Тизер (p169-190): Lucia, Hope, Nick и Joel с роботом, похожим на Mimic, Hope и Nick погибают.",
+      "game_links": [
+        "Springtrap и William Afton подаются как городская легенда внутри книги (p69), а не как канон. Схема «Afton в костюме кролика = Springtrap» согласуется с общим знанием серии, сверка не проводилась."
+      ]
+    },
+    {
+      "slug": "submechanophobia-4",
+      "title": "Submechanophobia (Tales from the Pizzaplex #4)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «Submechanophobia» (p5-64): ученики, фан-клуб Fazbear, Robbie Wilson и его друзья. «Animatronic Apocalypse» (p65-130): ролевая игра фан-клуба, в которой дети играют аниматроников; мальчик получает запрет на Mega Pizzaplex (p127). «Bobbiedots, Part 1» (p131-200): Abe работает в охране Pizzaplex, живёт в башне Fazplex, упоминается Roxanne Wolf (p131-138). Тизер (p200-231): Lucia, Hope, Wade и Joel в ресторане; Wade погибает, Joel в ловушке (p226-230), в руководстве описан Mimic Model 1 или 2 (p220).",
+      "game_links": [
+        "Animatronic Apocalypse здесь фан-игра внутри книги. Сверка с играми не проводилась."
+      ]
+    },
+    {
+      "slug": "the-bobbiedots-conclusion-4",
+      "title": "The Bobbiedots Conclusion (Tales from the Pizzaplex #4, продолжение)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «GGY» (p5-70): журналист Tony ищет анонимного рекордсмена GGY с невозможными очками на Fazcade; GGY, по версии книги, с модифицированным Play Pass проводил людей в Pizzaplex (p34, p41). «The Storyteller» (p71-126): совет Fazbear Entertainment (председатель Mr. Burrows) решает урезать креативный отдел; Edwin Murray, чью компанию выкупили, сидит в совете и спорит о ценности историй; в его прошлом Фиона умерла при родах, и «обещание оказалось ложью» (p71-74, p108). «Bobbiedots, Part 2» (p127-197): Abe в квартире Fazplex, голографические Bobbiedots gen1 и gen2 атакуют его и Sasha, наводнение и ток (p177-192); мать Abe переедет к нему под присмотр обновлённых gen1 (p196). Тизер (p198-221): Mimic-тизер с Lucia, Adrian, Jayce и Kelly.",
+      "game_links": [
+        "Edwin Murray в книге член совета Fazbear, а в Nexie он «пропал» (Nexie p154). Внутренняя хронология не сходится, если это одна линия. С играми не сверялось."
+      ]
+    },
+    {
+      "slug": "nexie-6",
+      "title": "Nexie (Tales from the Pizzaplex #6)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «Nexie» (p5-65): Astrid и её кукла-Buddytronic Nexie, над ними издеваются в школе (p5-30). «Drowning» (p66-121): Kara и дети, подробно не разбирал (p89, p118). «The Mimic» (p122-180): предыстория Mimic: Edwin Murray создаёт механизм, который учится копировать (p133-136), Дэвид погибает под фургоном (p147-148), Эдвин в ярости разбивает Mimic (p150-151); в современной линии команда Fazbear (Dominic, Harry, Glen) в фабрике, Harry и Glen убиты, Dominic погибает от костюма льва (p172-180). Тизер (p183-208): Lucia, Kelly и Jayce; Mimic в костюме кота, Jayce гибнет в вентиляции (p205-208).",
+      "game_links": [
+        "Mimic и линия Edwin Murray в играх по данным книги не прослеживаются. Сверка с играми не проводилась."
+      ]
+    },
+    {
+      "slug": "tiger-rock-7",
+      "title": "Tiger Rock (Tales from the Pizzaplex #7)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «Tiger Rock» (p5-54): Kai и Todd в Mega Pizzaplex, Freddy представляет Kai аниматроника Tiger Rock, который тянет его за руку и «учит» пиццерию (p5-20). «The Monty Within» (p55-105): игровая история, где ИИ Monty копирует ходы игрока Kane (p75). «Bleeding Heart» (p106-164): школьная история Danny и Daisy Zayland, подробно не разбирал. Тизер (p165-183): Lucia, Kelly и Jayce; Jayce погиб, чтобы поймать Mimic (p166), Kelly гибнет в костюме синей собаки (p183).",
+      "game_links": [
+        "Tiger Rock как аниматроник Pizzaplex. Сверка с играми не проводилась."
+      ]
+    },
+    {
+      "slug": "b7-2-8",
+      "title": "B7-2 (Tales from the Pizzaplex #8)",
+      "continuity": "tales-from-the-pizzaplex (ближе к играм)",
+      "summary": "Три части. «B7-2» (p5-60): Billy, у которого вырезан язык, после гибели в компакторе собран как аниматроник, общается через компьютер, ходит с костылём (p8-30). «Alone Together» (p61-107): Travis Hutchins, изгой в школе, связь с Mega Pizzaplex (p61). «Dittophobia» (p108-157): семилетний Rory каждую ночь около полуночи видит, как аниматроники выходят из шкафа и из-под кровати (p108-110); позже в газовом коридоре голос говорит ему, что он не вписывался в школу, на радио упоминается Wade, пишет магнитофон (p154-157). Тизер (p160-176): Lucia против Mimic в костюме шута, Mimic выключается переключателем на затылке костюма (p172-174).",
+      "game_links": [
+        "Аниматроники, сбор из деталей, Pizzaplex. Сверка с играми не проводилась."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "book": "lally-s-game-1",
+      "page": 58,
+      "quote": "Jessica’s gone. Just vanished.",
+      "claim": "Frailty: Jessica исчезает из запертой палаты, оставив груду металла. Связь с Lally и аниматрониками не объяснена.",
+      "entities": [
+        "jessica"
+      ],
+      "topics": [
+        "frailty",
+        "vanishing"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 71,
+      "quote": "Lally was there to be a playmate for the kids who didn’t have a friend",
+      "claim": "Lally задуман как компаньон для детей без друзей в одноимённой арене.",
+      "entities": [
+        "lally",
+        "cade"
+      ],
+      "topics": [
+        "lally",
+        "arena"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 89,
+      "quote": "It was assumed he’d been stolen.",
+      "claim": "После обрушения и закрытия арены Lally пропал, и его считали украденным. Кейд говорит, что это не так.",
+      "entities": [
+        "lally",
+        "cade"
+      ],
+      "topics": [
+        "lally",
+        "disappearance"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 89,
+      "quote": "For weeks after the Lally’s Game arena was closed, I kept seeing Lally. I saw him everywhere.",
+      "claim": "Кейд неделями после закрытия арены видит Lally повсюду. Галлюцинация или нет, в книге не решено.",
+      "entities": [
+        "cade",
+        "lally"
+      ],
+      "topics": [
+        "lally",
+        "hallucination"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 91,
+      "quote": "Lally isn’t an imaginary purple monster. He’s real.",
+      "claim": "Кейд настаивает, что Lally реален, а не воображаемый монстр.",
+      "entities": [
+        "cade",
+        "lally"
+      ],
+      "topics": [
+        "lally",
+        "reality"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 191,
+      "quote": "Protocol uploaded.",
+      "claim": "Gil загружает «cleanup protocol» в эндоскелет (Under Construction). Робот начинает разбирать остальные аниматроники.",
+      "entities": [
+        "gil",
+        "cleanup-protocol"
+      ],
+      "topics": [
+        "cleanup-protocol",
+        "animatronic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 192,
+      "quote": "Break off limbs and heads. Pile them up. Easy peasy. Got it.",
+      "claim": "Команда роботу: отрывать конечности и головы и складывать в кучу. Тот же паттерн «кучи частей», что в тизерах Mimic.",
+      "entities": [
+        "gil",
+        "cleanup-protocol",
+        "mimic"
+      ],
+      "topics": [
+        "cleanup-protocol",
+        "pile-of-parts"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "lally-s-game-1",
+      "page": 194,
+      "quote": "The robot had ripped off Gil’s arms.",
+      "claim": "Робот-чистильщик отрывает Gil руки: конец линии Under Construction.",
+      "entities": [
+        "gil",
+        "cleanup-protocol"
+      ],
+      "topics": [
+        "cleanup-protocol",
+        "death"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "happs-2",
+      "page": 10,
+      "quote": "Fazbear Entertainment wants to put out a line of video games based on the lies that have been spread about the company.",
+      "claim": "Fazbear Entertainment заказывает хоррор-игры по слухам о собственных убийствах, чтобы сменить репутацию. Мета-комментарий к франшизе.",
+      "entities": [
+        "fazbear-entertainment",
+        "brock-edwards",
+        "steve-snodgrass"
+      ],
+      "topics": [
+        "fazbear",
+        "horror-games",
+        "rebrand"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "happs-2",
+      "page": 112,
+      "quote": "since Jace had died",
+      "claim": "После гибели Jace (p112) звучит голос робота Happs, который повторяет припев. Подробно не разбирал.",
+      "entities": [
+        "jace",
+        "aiden",
+        "happs"
+      ],
+      "topics": [
+        "happs",
+        "death"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "happs-2",
+      "page": 152,
+      "quote": "The update regarding Billy’s secret robot identity had two parts.",
+      "claim": "Billy (будущий B-7) скрытый аниматроник: мать устанавливает ему программу, велит скрывать природу и копировать поведение людей.",
+      "entities": [
+        "billy-b7",
+        "happs"
+      ],
+      "topics": [
+        "b-7",
+        "animatronic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "happs-2",
+      "page": 160,
+      "quote": "the raw and bloody tissues that made up his “stump” to become inflamed with infection",
+      "claim": "B-7 в аниматронном теле сохраняет органические остатки, которые заражаются.",
+      "entities": [
+        "billy-b7"
+      ],
+      "topics": [
+        "b-7",
+        "body-horror"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "happs-2",
+      "page": 176,
+      "quote": "B-7 realized that he was not B-7.",
+      "claim": "В финале B-7 понимает, что он не B-7: идентичность героя разрушена.",
+      "entities": [
+        "billy-b7"
+      ],
+      "topics": [
+        "b-7",
+        "identity"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 5,
+      "quote": "And now he’s suddenly in a coma, in need of full-time care.",
+      "claim": "Josh внезапно впал в кому без объяснения: «медицинская загадка». Мотив сна и комы, тема книги.",
+      "entities": [
+        "josh"
+      ],
+      "topics": [
+        "coma",
+        "dream"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 27,
+      "quote": "experiencing the lost memory over and over again in his mind",
+      "claim": "Dream Sphere с Moondrop заставляет Sam переживать потерянное воспоминание (в контексте сцены: авария с отцом, p45-46).",
+      "entities": [
+        "sam",
+        "moondrop"
+      ],
+      "topics": [
+        "dream-sphere",
+        "memory"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 63,
+      "quote": "It’s called ‘Green-Eared Killer.’",
+      "claim": "В ролевой игре Springtrap это убийца в Fazbear Frights Haunted House. Springtrap здесь персонаж-легенда, а не реальный объект.",
+      "entities": [
+        "springtrap",
+        "fazbear-frights"
+      ],
+      "topics": [
+        "springtrap",
+        "legend"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 69,
+      "quote": "According to Fazbear lore, Springtrap was the alter ego—the evil persona—of William Afton",
+      "claim": "По Fazbear lore (слухам в книге) Springtrap это альтер-эго William Afton. Прямая связка Afton и Springtrap, но подана как слух.",
+      "entities": [
+        "william-afton",
+        "springtrap"
+      ],
+      "topics": [
+        "afton",
+        "springtrap",
+        "lore"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 69,
+      "quote": "The real Afton had apparently gotten trapped in a rabbit suit and had eventually died—sort of—inside of it.",
+      "claim": "Афтон по слухам застрял в костюме кролика и умер внутри него. Мотив трупа в костюме.",
+      "entities": [
+        "william-afton",
+        "springtrap"
+      ],
+      "topics": [
+        "afton",
+        "springtrap",
+        "costume"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "somniphobia-3",
+      "page": 69,
+      "quote": "In the most nightmarish rumors associated with Freddy’s, Afton’s corpse had come back to life somehow, and in doing so, he’d turned into Springtrap.",
+      "claim": "Слух: труп Афтона ожил и стал Springtrap. Это не подтверждено сюжетом книги, а передано как слух.",
+      "entities": [
+        "william-afton",
+        "springtrap"
+      ],
+      "topics": [
+        "afton",
+        "springtrap",
+        "rumor"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "submechanophobia-4",
+      "page": 66,
+      "quote": "The Fazbear Fan Club had created the Animatronic Apocalypse",
+      "claim": "Animatronic Apocalypse это ролевая игра фан-клуба Fazbear, в которую играют дети.",
+      "entities": [
+        "animatronic-apocalypse"
+      ],
+      "topics": [
+        "fan-game"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "submechanophobia-4",
+      "page": 220,
+      "quote": "The one we saw is either a Mimic Model 1 or 2.",
+      "claim": "Тизер: в старом руководстве Mimic описан как эндоскелет с выдвижными конечностями и сжимаемым торсом, чтобы влезать в костюмы.",
+      "entities": [
+        "mimic",
+        "endoskeleton"
+      ],
+      "topics": [
+        "mimic",
+        "endoskeleton",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 34,
+      "quote": "It seems like GGY’s scores should be impossible.",
+      "claim": "GGY это анонимный рекордсмен Fazcade с невозможными результатами. Личность не раскрыта.",
+      "entities": [
+        "ggy"
+      ],
+      "topics": [
+        "mystery",
+        "fazcade"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 41,
+      "quote": "like GGY had used the pass to get other people into the Pizzaplex",
+      "claim": "Модифицированный Play Pass GGY использовался, чтобы проводить людей в Pizzaplex.",
+      "entities": [
+        "ggy",
+        "pizzaplex"
+      ],
+      "topics": [
+        "mystery",
+        "play-pass"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 71,
+      "quote": "Edwin Murray gazed out the picture window that took up much of the outer wall of the red-painted conference room.",
+      "claim": "Эдвин Murray сидит в совете директоров Fazbear Entertainment. В Nexie (p154) сказано, что он пропал за несколько месяцев до событий. Хронология между книгами не сходится, если это одна линия.",
+      "entities": [
+        "edwin-murray",
+        "fazbear-entertainment",
+        "mr-burrows"
+      ],
+      "topics": [
+        "fazbear",
+        "corporate",
+        "timeline"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 73,
+      "quote": "given that Edwin had been placed onto the board via Fazbear Entertainment’s buyout of his engineering company decades before",
+      "claim": "Эдвин попал в совет через выкуп его инженерной компании Fazbear; по сути он номинальная фигура.",
+      "entities": [
+        "edwin-murray",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "fazbear",
+        "corporate"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 74,
+      "quote": "Story drives Fazbear Entertainment.",
+      "claim": "Эдвин в споре с Burrows утверждает, что истории важнее железа, и они двигают бренд Fazbear. Слова персонажа, но удобная мета-рамка.",
+      "entities": [
+        "edwin-murray",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "stories",
+        "corporate"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 106,
+      "quote": "And the tree was hardwired to all the Pizzaplex’s systems.",
+      "claim": "Тигриная голова у Эдвина подключена к дереву, а дерево к системам Pizzaplex. Намёк на связь Murray с системой Pizzaplex.",
+      "entities": [
+        "edwin-murray",
+        "pizzaplex"
+      ],
+      "topics": [
+        "pizzaplex",
+        "tiger-bed"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 108,
+      "quote": "Fiona had died in childbirth. Edwin had been left alone with a baby boy who never stopped crying.",
+      "claim": "Фиона умерла при родах, Эдвин остался один с сыном. Фраза «обещание оказалось ложью» стоит прямо перед этим: это крах надежд, а не намёк на то, что Фиона жива.",
+      "entities": [
+        "edwin-murray",
+        "fiona-murray",
+        "david-murray"
+      ],
+      "topics": [
+        "grief",
+        "backstory"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 177,
+      "quote": "The holographic Bobbiedots ran everything in the apartment.",
+      "claim": "Bobbiedots управляют квартирой Abe в башне Fazplex; gen1 и gen2 начинают атаковать его (p177-192).",
+      "entities": [
+        "bobbiedots",
+        "abe"
+      ],
+      "topics": [
+        "bobbiedots",
+        "pizzaplex"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "the-bobbiedots-conclusion-4",
+      "page": 201,
+      "quote": "This place is owned by Fazbear Entertainment.",
+      "claim": "Тизер: пиццерия (место Lucia и группы) принадлежит Fazbear, а в здании есть потайные двери.",
+      "entities": [
+        "fazbear-entertainment",
+        "mimic"
+      ],
+      "topics": [
+        "fazbear",
+        "teaser"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "nexie-6",
+      "page": 131,
+      "quote": "We’re happy to welcome you to the Fazbear family.",
+      "claim": "Эдвин продал свою компанию Fazbear Entertainment (сделка через Grant Starling), после чего делал аниматроников по заказу. Линия Murray связана с корпорацией.",
+      "entities": [
+        "edwin-murray",
+        "grant-starling",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "fazbear",
+        "corporate"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 133,
+      "quote": "Edwin wanted to create a thinking mind that would learn by mimicking what it observed.",
+      "claim": "Эдвин задумал «думающий разум», который учится копировать увиденное. Идея Mimic родилась из того, как кровать-тигр для Дэвида копировала его игрушку.",
+      "entities": [
+        "edwin-murray",
+        "david-murray",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "origin"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 135,
+      "quote": "He’d called the program Mimic1.",
+      "claim": "Программа называлась Mimic1, имя Mimic предложил Дэвид.",
+      "entities": [
+        "edwin-murray",
+        "david-murray",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "origin"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 136,
+      "quote": "He’s copying me, Daddy!",
+      "claim": "Первая демонстрация: Mimic повторяет движения Дэвида (игра в патти-кейк).",
+      "entities": [
+        "mimic",
+        "david-murray"
+      ],
+      "topics": [
+        "mimic",
+        "copying"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 147,
+      "quote": "Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway.",
+      "claim": "Дэвид погибает под белым фургоном на шоссе, выбежав за красным мячом. Это точка слома Эдвина.",
+      "entities": [
+        "david-murray",
+        "edwin-murray"
+      ],
+      "topics": [
+        "death",
+        "trauma"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 148,
+      "quote": "in the road near his son’s broken body, Edwin had lost his ability to process reality",
+      "claim": "После смерти сына Эдвин на две недели уходит в провал памяти, в котором видит Mimic как копию Дэвида.",
+      "entities": [
+        "edwin-murray",
+        "david-murray",
+        "mimic"
+      ],
+      "topics": [
+        "grief",
+        "mimic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 150,
+      "quote": "Howling like a wild animal, Edwin battered Mimic over and over and over with the metal rod.",
+      "claim": "Эдвин в ярости разбивает Mimic металлическим прутом после того, как тот повторяет жест Дэвида (знак мороженого). Mimic частично уцелел (p151).",
+      "entities": [
+        "edwin-murray",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "destruction"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 154,
+      "quote": "Edwin Murray left that place in quite a state when he disappeared a few months ago.",
+      "claim": "В современной линии Эдвин пропал за несколько месяцев до событий, здание вернулось Fazbear из-за нарушения контракта. Это расходится с ролью Эдвина в совете в Bobbiedots (p71).",
+      "entities": [
+        "edwin-murray",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "fazbear",
+        "timeline"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 172,
+      "quote": "Before Dominic could even think about moving, Harry was dead.",
+      "claim": "Harry убит существом в костюме шута, которое вынимает ему мозг (современная линия фабрики).",
+      "entities": [
+        "harry",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "costume",
+        "death"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 180,
+      "quote": "The lion was now yanking his trachea back down through his chest.",
+      "claim": "Dominic погибает от костюма льва: существо внутри тянет его трахею через грудь. Механизм похож на описанный для костюма шута (p172): существо внутри костюма.",
+      "entities": [
+        "dominic",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "costume",
+        "death"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 184,
+      "quote": "so they just programmed the Mimic to basically watch and learn.",
+      "claim": "Тизер: заметка инженера Fazbear. Mimic задуман как наблюдатель, который подходит к любому костюму и копирует чужие рутины, а не как программа со сценарием.",
+      "entities": [
+        "mimic",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "mimic",
+        "programming",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "nexie-6",
+      "page": 185,
+      "quote": "the original Mimic began mimicking not just the other animatronics but also people",
+      "claim": "Тизер: Lucia с трудом читает заметку инженера, где видит слова «deactivate remaining Mimic endos» и «original Mimic began mimicking not just the other animatronics but also people». Прочтение неуверенное.",
+      "entities": [
+        "mimic",
+        "fazbear-entertainment"
+      ],
+      "topics": [
+        "mimic",
+        "endoskeleton",
+        "teaser"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "nexie-6",
+      "page": 205,
+      "quote": "The Mimic, in a frayed yellow cat costume, stepped into view.",
+      "claim": "Тизер: Mimic переходит между костюмами, в данном случае в костюм жёлтого кота.",
+      "entities": [
+        "mimic",
+        "jayce"
+      ],
+      "topics": [
+        "mimic",
+        "costume",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "tiger-rock-7",
+      "page": 17,
+      "quote": "It is Tiger Rock himself,” Freddy said.",
+      "claim": "Tiger Rock аниматроник Pizzaplex, которого Freddy представляет Kai.",
+      "entities": [
+        "tiger-rock",
+        "freddy",
+        "kai"
+      ],
+      "topics": [
+        "tiger-rock",
+        "pizzaplex"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "tiger-rock-7",
+      "page": 75,
+      "quote": "was for the most part mimicking Orville’s (i.e., Kane’s) moves",
+      "claim": "В The Monty Within ИИ Monty копирует ходы игрока, а не играет своё. Мотив копирования, перекликается с Mimic.",
+      "entities": [
+        "monty",
+        "kane"
+      ],
+      "topics": [
+        "mimic-theme",
+        "copying"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "tiger-rock-7",
+      "page": 166,
+      "quote": "he’d given his life to trap the Mimic",
+      "claim": "Тизер: Jayce погиб, чтобы поймать Mimic.",
+      "entities": [
+        "jayce",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "tiger-rock-7",
+      "page": 183,
+      "quote": "She watched until the blue dog costume began to collapse",
+      "claim": "Тизер: Kelly гибнет в костюме синей собаки, который использует Mimic.",
+      "entities": [
+        "kelly",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "costume",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 8,
+      "quote": "The compactor, Billy thought.",
+      "claim": "Billy погибает в компакторе на свалке, потом возвращается аниматроником.",
+      "entities": [
+        "billy-b7"
+      ],
+      "topics": [
+        "b-7",
+        "death",
+        "rebirth"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 9,
+      "quote": "after he’d had his tongue removed",
+      "claim": "У Billy удалён язык, он общается через компьютер. Деталь аниматроника B-7.",
+      "entities": [
+        "billy-b7"
+      ],
+      "topics": [
+        "b-7",
+        "animatronic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 30,
+      "quote": "This animatronic creation, which he’d worked so hard to embrace, was crying out to him, begging Billy to reclaim it.",
+      "claim": "Аниматронное тело «зовёт» Billy вернуться. Он отказывается и хочет уйти от прошлого.",
+      "entities": [
+        "billy-b7"
+      ],
+      "topics": [
+        "b-7",
+        "identity"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 61,
+      "quote": "shoved his math book into his school locker.",
+      "claim": "Alone Together: Трэвис Хатчинс, изгой в школе, связанный с Mega Pizzaplex.",
+      "entities": [
+        "travis-hutchins"
+      ],
+      "topics": [
+        "pizzaplex",
+        "alone-together"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 108,
+      "quote": "Rory had turned seven just a few months ago",
+      "claim": "Rory, семи лет, каждую ночь около полуночи видит, как аниматроники приходят к его шкафу (Dittophobia).",
+      "entities": [
+        "rory"
+      ],
+      "topics": [
+        "dittophobia",
+        "animatronic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 110,
+      "quote": "creatures shot up from beneath Rory’s bed and blocked his escape",
+      "claim": "Аниматронные существа, включая медведя, выскакивают из-под кровати Rory.",
+      "entities": [
+        "rory"
+      ],
+      "topics": [
+        "dittophobia",
+        "animatronic"
+      ],
+      "strength": "прямо сказано"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 154,
+      "quote": "“You didn’t fit in at school, Rory,” the voice said.",
+      "claim": "В газовом коридоре голос говорит Rory, что он не вписывался в школу, и использует это против него.",
+      "entities": [
+        "rory"
+      ],
+      "topics": [
+        "dittophobia",
+        "voice"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 155,
+      "quote": "Wade had said Rory’s parents missed him.",
+      "claim": "Rory говорит с Wade по радио. Имя совпадает с персонажем тизера Submechanophobia, где Wade погибает (p226). Совпадение имени, связь линий не подтверждена.",
+      "entities": [
+        "rory",
+        "wade"
+      ],
+      "topics": [
+        "dittophobia",
+        "link"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 157,
+      "quote": "a tape recorder clicked",
+      "claim": "В газовом коридоре щёлкает магнитофон, похожий на магнитофон с записями из Nexie (p162).",
+      "entities": [
+        "rory"
+      ],
+      "topics": [
+        "tape",
+        "link"
+      ],
+      "strength": "намёк"
+    },
+    {
+      "book": "b7-2-8",
+      "page": 174,
+      "quote": "The creature was deactivated.",
+      "claim": "Тизер: Lucia выключает Mimic, переключив тумблер на затылке костюма шута.",
+      "entities": [
+        "lucia",
+        "mimic"
+      ],
+      "topics": [
+        "mimic",
+        "deactivation",
+        "teaser"
+      ],
+      "strength": "прямо сказано"
+    }
+  ]
+}

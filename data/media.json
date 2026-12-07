@@ -1,0 +1,252 @@
+{
+ "wk-michael-afton": {
+  "path": "media/official/michael-afton.webp",
+  "title": "Michael Afton (Eggs_Benedict_Silhouette.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Eggs_Benedict_Silhouette.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-phone-guy": {
+  "path": "media/official/phone-guy.webp",
+  "title": "Ralph (PhoneGuy_UCN.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:PhoneGuy_UCN.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-charlie-emily": {
+  "path": "media/official/charlie-emily.webp",
+  "title": "The Puppet (ThePuppetFullBody.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:ThePuppetFullBody.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-ev-founding": {
+  "path": "media/official/ev-founding.webp",
+  "title": "Fredbear's Family Diner (Fredbear's_family_diner_logo.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Fredbear's_family_diner_logo.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-ev-bite83": {
+  "path": "media/official/ev-bite83.webp",
+  "title": "Fredbear (Fredbear's_Jumpscare.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Fredbear's_Jumpscare.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-jeremy-fitzgerald": {
+  "path": "media/official/jeremy-fitzgerald.webp",
+  "title": "Jeremy Fitzgerald (Freddy_Fazbear_mask_FNaF_2.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Freddy_Fazbear_mask_FNaF_2.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-henry-emily": {
+  "path": "media/official/henry-emily.webp",
+  "title": "Henry Emily (HenryEmilyImage1.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:HenryEmilyImage1.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-glitchtrap": {
+  "path": "media/official/glitchtrap.webp",
+  "title": "Glitchtrap (GlitchtrapSWRender_(no_bg).png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:GlitchtrapSWRender_(no_bg).png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-mike-schmidt": {
+  "path": "media/official/mike-schmidt.webp",
+  "title": "Mike Schmidt (5NAF.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:5NAF.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": true
+ },
+ "wk-ev-fnaf3": {
+  "path": "media/official/ev-fnaf3.webp",
+  "title": "Fazbear's Fright: The Horror Attraction (FazbearsFrightComingSoon.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:FazbearsFrightComingSoon.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-ev-elizabeth": {
+  "path": "media/official/ev-elizabeth.webp",
+  "title": "Circus Baby (Circus_Baby_Full_Body.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Circus_Baby_Full_Body.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-william-afton": {
+  "path": "media/official/william-afton.webp",
+  "title": "William Afton (Purple_man.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Purple_man.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": true
+ },
+ "wk-remnant": {
+  "path": "media/official/remnant.webp",
+  "title": "Remnant (Alpine_ui_reward_remnant.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Alpine_ui_reward_remnant.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-golden-freddy": {
+  "path": "media/official/golden-freddy.webp",
+  "title": "Golden Freddy (YellowBear.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:YellowBear.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": true
+ },
+ "wk-vanessa": {
+  "path": "media/official/vanessa.webp",
+  "title": "Vanessa (SB_Files_Vanessa_official_fullbody_render.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:SB_Files_Vanessa_official_fullbody_render.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-ev-charlie-death": {
+  "path": "media/official/ev-charlie-death.webp",
+  "title": "Charlotte Emily (GreenBraceletKid.gif)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:GreenBraceletKid.gif",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": true
+ },
+ "wk-elizabeth-afton": {
+  "path": "media/official/elizabeth-afton.webp",
+  "title": "Elizabeth Afton (ElizabethAftonWalk.gif)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:ElizabethAftonWalk.gif",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": true
+ },
+ "wk-stitchwraith": {
+  "path": "media/official/stitchwraith.webp",
+  "title": "The Stitchwraith (StitchwraithSilhouette.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:StitchwraithSilhouette.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-gregory": {
+  "path": "media/official/gregory.webp",
+  "title": "Gregory (Gregory-No-Background.webp)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Gregory-No-Background.webp",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-crying-child": {
+  "path": "media/official/crying-child.webp",
+  "title": "Crying Child (The_Crying_Child.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:The_Crying_Child.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-ev-sb": {
+  "path": "media/official/ev-sb.webp",
+  "title": "Burntrap (AftonReborn.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:AftonReborn.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-mimic": {
+  "path": "media/official/mimic.webp",
+  "title": "The Mimic (Mimic_Render.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Mimic_Render.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-edwin-murray": {
+  "path": "media/official/edwin-murray.webp",
+  "title": "Edwin Murray (Edwin_Portrait.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:Edwin_Portrait.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-david-murray": {
+  "path": "media/official/david-murray.webp",
+  "title": "David Sean Murray (DavidMurraySOTM.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:DavidMurraySOTM.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ },
+ "wk-cassie": {
+  "path": "media/official/cassie.webp",
+  "title": "Cassie (CassieHW2_Render.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "src_url": "https://freddy-fazbears-pizza.fandom.com/wiki/File:CassieHW2_Render.png",
+  "license": "официальный материал игры, через FNAF Wiki",
+  "kind": "official",
+  "public": true,
+  "pixel": false
+ }
+}

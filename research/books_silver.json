@@ -1,0 +1,1124 @@
+{
+ "books": [
+  {
+   "slug": "the-silver-eyes",
+   "title": "Five Nights at Freddy's: The Silver Eyes (2015)",
+   "continuity": "отдельная континуальность (книжная, по словам Скотта; Silver Eyes Trilogy), не канон игр",
+   "summary": "Десять лет после убийств в Freddy Fazbear's в городе Хёрикейн, на мемориале Майкла, Чарли (Шарлотта, дочь Генри) и друзья возвращаются в заброшенный ресторан. Чарли вспоминает брата-близнеца Сэмми, которого забрал человек в жёлтом кроличьем костюме, и старый Fredbear's Family Diner. Ночной охранник Дэйв оказывается Уильямом Афтоном, партнёром Генри и убийцей пятерых детей. Духи детей живут в аниматрониках (серебряные глаза), а в старом жёлтом Фредди чувствуется Майкл. В финале Чарли активирует спринг-замки кроличьего костюма на Афтоне, и аниматроники утаскивают его тело.",
+   "game_links": "Совпадает с играми по сути: Афтон как партнёр основателя и убийца детей, человек в жёлтом кроличьем костюме, костюмы с двойной ролью и спринг-замки, Fredbear's Family Diner, духи детей в аниматрониках, жёлтый медведь как аналог Fredbear/Golden Freddy. Расходится: Афтон здесь Dave (Dave Miller); Майкл здесь друг-жертва, а не Майкл Афтон; Чарли дочь Генри с братом-близнецом Сэмми, в играх такого близнеца нет; Афтон погибает от спринг-замков в конце книги."
+  },
+  {
+   "slug": "the-twisted-ones",
+   "title": "Five Nights at Freddy's: The Twisted Ones (2016)",
+   "continuity": "отдельная континуальность (Silver Eyes Trilogy), не канон игр",
+   "summary": "Чарли учится в колледже, её мучают сны о Сэмми и о металлической стене. Мёртвые тела в спринг-замковых костюмах приводят её с Джоном и Джессикой к дому отца и закрытому подвалу с «искажёнными» аниматрониками Афтона (Afton Robotics, LLC). Дэйв/Афтон оказывается жив: он называет себя Спрингтрэпом и управляет аниматрониками как системой хореографии. Чарли находит запертую металлическую дверь в стене и слышит, что Спрингтрэп «не брал Сэмми, а взял её». Дом обрушивается, Чарли погибает в костюме Фредди, но в финале появляется «Чарли», которую Джон опознаёт как не Чарли.",
+   "game_links": "Первое использование имени Springtrap для Афтона в костюме (как в FNAF 3), с позеленевшим от плесени жёлтым костюмом; связь «человек сросся с костюмом». Расходится: в играх Афтон Springtrap умирает в Fazbear's Fright, здесь выживает; вместо хоррора с одной ночью здесь книжный детектив. Фраза «I took you» меняет смысл похищения Сэмми и подготавливает ответ в The Fourth Closet."
+  },
+  {
+   "slug": "the-fourth-closet",
+   "title": "Five Nights at Freddy's: The Fourth Closet (2018)",
+   "continuity": "отдельная континуальность (Silver Eyes Trilogy), не канон игр",
+   "summary": "Двойник Чарли (Not-Charlie) убивает тётю Джен и ранит Клея; друзья находят микрофильм, показывающий, что «Чарли» это аниматроник. Афтон жив, но изувечен осколками костюма; ему нужна «искра жизни» Чарли, которую Генри встроил в куклу Эллу. Elizabeth, дочь Афтона, жившая внутри Circus Baby, рассказывает, что настоящая Шарлотта Эмили умерла в детстве, а Генри построил три аниматронные «Чарли» с Эллой в качестве ядра. Четвёртая «Чарли» в закрытом шкафу получилась из ярости и стала Элизабет. Духи детей, пересобранные через рисунки Майкла, убивают Афтона в печи; финальная могила Шарлотты Эмили 1980-1983 рядом с Генри.",
+   "game_links": "Совпадает по мотивам: Elizabeth и Circus Baby (Sister Location), душа дочери Афтона внутри аниматроника, ревность к Baby, перенос духа в машину как аналог Remnant. Расходится: Elizabeth здесь ещё и название «четвёртой Чарли» из ярости Генри; Шарлотта Эмили умерла ребёнком (1980-1983) без связи с Puppet; Афтон погибает в печи, а не в Fazbear's Fright; иллюзионные диски и «искра жизни» это сюжетные детали книг без прямого аналога в играх."
+  }
+ ],
+ "evidence": [
+  {
+   "book": "the-silver-eyes",
+   "page": 6,
+   "quote": "It was ten years since he’d died, ten years since it happened",
+   "claim": "Майкл (друг детства Чарли) погиб десять лет назад, это повод для мемориала и поездки в Хёрикейн.",
+   "entities": [
+    "michael-child-victim",
+    "charlie-emily"
+   ],
+   "topics": [
+    "timeline",
+    "victims"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 13,
+   "quote": "a twisted skeleton with burning silver eyes",
+   "claim": "В детской памяти Чарли в мастерской отца висит металлический скелет с горящими серебряными глазами; позже в The Fourth Closet он оказывается Элизабет.",
+   "entities": [
+    "elizabeth-afton",
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "silver-eyes",
+    "workshop"
+   ],
+   "strength": "намёк"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 121,
+   "quote": "The animals weren’t always robots; the bear and the bunny were costumes, and sometimes people wore them",
+   "claim": "Жёлто-коричневые медведь и кролик в Fredbear's Family Diner были костюмами, которые могли носить люди и надевать на роботов (двойная роль, как у спринг-костюмов в играх).",
+   "entities": [
+    "fredbear",
+    "spring-bonnie",
+    "henry-emily"
+   ],
+   "topics": [
+    "spring-lock",
+    "costumes",
+    "fredbears-family-diner"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 122,
+   "quote": "I think he was my twin brother.",
+   "claim": "Чарли вспоминает, что у неё был брат-близнец (Сэмми), с которым она росла в первом ресторане.",
+   "entities": [
+    "charlie-emily",
+    "sammy-emily"
+   ],
+   "topics": [
+    "family",
+    "twins"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 137,
+   "quote": "the rabbit snatched the boy to his breast, yanking them apart, and fled.",
+   "claim": "Центральное воспоминание: человек в жёлтом кроличьем костюме выхватывает Сэмми из костюмерной и убегает; Чарли остаётся.",
+   "entities": [
+    "sammy-emily",
+    "charlie-emily",
+    "william-afton",
+    "spring-bonnie"
+   ],
+   "topics": [
+    "abduction",
+    "yellow-rabbit",
+    "costume-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 139,
+   "quote": "The one I saw the night Michael disappeared, the bear, I’m pretty sure he was yellow, too.",
+   "claim": "Медведь с ночи исчезновения Майкла тоже был жёлтым (золотой Фредбер), то есть первоисточник связывает два похищения через жёлтые костюмы.",
+   "entities": [
+    "fredbear",
+    "michael-child-victim",
+    "charlie-emily"
+   ],
+   "topics": [
+    "yellow-rabbit",
+    "fredbear"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 141,
+   "quote": "This is why we never put our hands in the animal costumes; it’s very easy to trigger these if you don’t know what you’re doing, and you could get hurt.",
+   "claim": "Генри объясняет детям опасность спринг-замков; сам механизм костюмов с двойной ролью создан им.",
+   "entities": [
+    "henry-emily",
+    "charlie-emily",
+    "sammy-emily"
+   ],
+   "topics": [
+    "spring-lock",
+    "costumes"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 297,
+   "quote": "William Afton was the one who made Freddy’s a business, as he had the previous restaurant.",
+   "claim": "Афтон партнёр Генри и деловой человек, который превратил в бизнес и Fredbear's Family Diner, и Freddy Fazbear's.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "fazbear-entertainment"
+   ],
+   "topics": [
+    "partnership",
+    "business"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 297,
+   "quote": "He had been present for each abduction, and he had mysteriously and briefly vanished at the same time as each child went missing.",
+   "claim": "Полиция связывает Афтона с каждым похищением по совпадению отсутствий, но улик нет.",
+   "entities": [
+    "william-afton",
+    "clay-burke"
+   ],
+   "topics": [
+    "murders",
+    "investigation"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 298,
+   "quote": "stacks of journals full of raving paranoia, passages about Henry that ranged from wild jealousy to near worship",
+   "claim": "В доме Афтона нашли дневники с паранойей, ревностью и почти обожанием Генри; рядом жёлтый кроличий костюм и механические детали.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "spring-bonnie"
+   ],
+   "topics": [
+    "obsession",
+    "evidence"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 299,
+   "quote": "The background check application was labeled “Dave Miller,” but it was unmistakably William Afton.",
+   "claim": "Охранник Дэйв это Уильям Афтон под псевдонимом Dave Miller; он вернулся в Хёрикейн, исхудавший и постаревший.",
+   "entities": [
+    "william-afton",
+    "clay-burke"
+   ],
+   "topics": [
+    "alias",
+    "dave"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 229,
+   "quote": "Carlton knew with chilling certainty that Dave wasn’t predicting. He was reminiscing.",
+   "claim": "Дэйв описывает смерть от спринг-замков как личный опыт; на его теле зеркальные шрамы от прошлой неудачной попытки.",
+   "entities": [
+    "william-afton",
+    "carlton-burke"
+   ],
+   "topics": [
+    "spring-lock",
+    "scars",
+    "afton-survival"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 292,
+   "quote": "“We both wanted to love,” he said in those melodious tones. “Your father loved. And now I have loved.”",
+   "claim": "Афтон в маске говорит чужим голосом и описывает убийства как свою форму любви, сравнивая с творчеством Генри.",
+   "entities": [
+    "william-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "motive",
+    "yellow-rabbit"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 292,
+   "quote": "When it gets dark, they will awaken; the children’s spirits will rise.",
+   "claim": "Афтон утверждает, что духи убитых детей оживают по ночам внутри аниматроников.",
+   "entities": [
+    "william-afton",
+    "remnant",
+    "michael-child-victim"
+   ],
+   "topics": [
+    "spirits",
+    "animatronics",
+    "haunting"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 293,
+   "quote": "They don’t remember,” Dave said. “They’ve forgotten. The dead do forget.",
+   "claim": "Духи не помнят убийцу и нападают на любых взрослых, а не на Афтона: он считает, что сам защищён.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "spirits",
+    "memory-loss"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 293,
+   "quote": "“Because I am one of them,” he said.",
+   "claim": "Афтон заявляет, что он один из детей; позже аниматроники сами утаскивают его тело в Pirate's Cove. Сам он называет это защитой от духов, текст не подтверждает, что это истина.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "afton-soul",
+    "spirits"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 317,
+   "quote": "It was the other one, the one she remembered, the yellow Freddy from the diner. The costume her father used to wear.",
+   "claim": "Золотой Фредди это старый костюм Генри из Fredbear's Family Diner; в нём ощущается дух Майкла.",
+   "entities": [
+    "fredbear",
+    "henry-emily",
+    "michael-child-victim",
+    "remnant"
+   ],
+   "topics": [
+    "fredbear",
+    "golden-freddy-analogue",
+    "spirits"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 317,
+   "quote": "Unlike the others, there seemed to be nothing inside of it; it stood of its own accord, by its own will.",
+   "claim": "Жёлтый Фредди стоит без носителя и без механики, по собственной воле, то есть чистое присутствие духа.",
+   "entities": [
+    "fredbear",
+    "michael-child-victim",
+    "remnant"
+   ],
+   "topics": [
+    "possession",
+    "spirits"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 318,
+   "quote": "Foxy wasn’t attacking Jason,” Marla gasped. “Foxy was trying to protect him.",
+   "claim": "Лисёнок Фокси и другие аниматроники защищали детей: духи убитых не обязательно агрессивны.",
+   "entities": [
+    "remnant",
+    "marla",
+    "jason"
+   ],
+   "topics": [
+    "spirits",
+    "protective"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 320,
+   "quote": "If you want to be one of them, then be one of them!” she shouted, and she tripped the spring locks.",
+   "claim": "Чарли убивает Афтона спринг-замками костюма кролика, то есть повтор его предыдущей неудачи уже со смертельным исходом.",
+   "entities": [
+    "charlie-emily",
+    "william-afton",
+    "spring-bonnie"
+   ],
+   "topics": [
+    "spring-lock",
+    "death-of-afton"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-silver-eyes",
+   "page": 328,
+   "quote": "beside it were two headstones, plain and small.",
+   "claim": "В финале Charlie находит два маленьких надгробия на краю кладбища; это связка к финалу The Fourth Closet.",
+   "entities": [
+    "charlie-emily",
+    "sammy-emily",
+    "henry-emily"
+   ],
+   "topics": [
+    "graves",
+    "ending"
+   ],
+   "strength": "намёк"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 12,
+   "quote": "Then Sammy was gone, and the world ended for the first time.",
+   "claim": "Повтор травмы похищения Сэмми: Чарли помнит, как фигура в дверях костюмерной забрала брата.",
+   "entities": [
+    "charlie-emily",
+    "sammy-emily"
+   ],
+   "topics": [
+    "abduction",
+    "costume-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 24,
+   "quote": "These suits, like the rabbit suit that Dave was wearing, they can be worn like costumes. Or they can move around on their own, as fully functional robots.",
+   "claim": "Повторяется принцип двойных костюмов (костюм и робот) из первых игр.",
+   "entities": [
+    "charlie-emily",
+    "clay-burke",
+    "william-afton"
+   ],
+   "topics": [
+    "spring-lock",
+    "costumes"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 25,
+   "quote": "we couldn’t find the body of that guard, Dave",
+   "claim": "Тела Дэйва нет на месте событий Silver Eyes, значит он выжил или был вынесен аниматрониками.",
+   "entities": [
+    "clay-burke",
+    "william-afton"
+   ],
+   "topics": [
+    "afton-survival"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 34,
+   "quote": "Sammy was playing with a truck when the shadow came.",
+   "claim": "Чарли повторно видит похищение: Сэмми играл с игрушечным грузовиком, пока в дверях костюмерной появилась тень.",
+   "entities": [
+    "sammy-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "abduction",
+    "costume-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 49,
+   "quote": "The spring locks might not have killed him right away, but this is where he died.",
+   "claim": "Чарли находит тело Дэйва в костюме в Freddy's: он умер там, но позже Спрингтрэп всё равно возвращается.",
+   "entities": [
+    "william-afton",
+    "charlie-emily",
+    "springtrap"
+   ],
+   "topics": [
+    "spring-lock",
+    "death-of-afton"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 76,
+   "quote": "They read: Afton Robotics, LLC. Charlie dropped the disc immediately. “Afton? William Afton? That’s my father’s old partner.",
+   "claim": "Диски-проекторы с иллюзиями сделаны Afton Robotics, а не Генри: Афтон создавал странных аниматроников.",
+   "entities": [
+    "william-afton",
+    "afton-robotics",
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "illusion-disc",
+    "afton-robotics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 79,
+   "quote": "But they weren’t his, Jessica. He didn’t build them. We think it was Dave … Afton … whatever his name is.",
+   "claim": "Аниматроники, найденные в доме Генри, построены Афтоном, а не Генри.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "afton-robotics",
+    "animatronics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 86,
+   "quote": "It was a strange variation, into which her father had never breathed life. But William Afton—Dave—did.",
+   "claim": "Афтон оживил аниматроников, то есть вложил в них духов, которых Генри не вкладывал.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "charlie-emily",
+    "remnant"
+   ],
+   "topics": [
+    "possession",
+    "animatronics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 87,
+   "quote": "The children murdered at Freddy Fazbear’s had lived on after death, their spirits lodged somehow inside the animatronic costumes that had killed them.",
+   "claim": "Духи убитых детей поселились в костюмах, которые их убили (общий механизм Remnant-подобной привязки к костюмам).",
+   "entities": [
+    "remnant",
+    "william-afton"
+   ],
+   "topics": [
+    "spirits",
+    "animatronics",
+    "haunting"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 117,
+   "quote": "We don’t think they were built by Henry; we think they were built by William Afton.” As soon as John said the name, the robots all began to shudder",
+   "claim": "Аниматроники реагируют на имя Афтона: они помнят создателя или управляются им.",
+   "entities": [
+    "william-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "animatronics",
+    "control"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 139,
+   "quote": "He wore what had once been a mascot suit of yellow fur, though what remained was now green with mold.",
+   "claim": "Афтон жив, одет в жёлтый кроличий костюм, позеленевший от плесени (прообраз цвета Спрингтрэпа из игр).",
+   "entities": [
+    "william-afton",
+    "springtrap"
+   ],
+   "topics": [
+    "springtrap",
+    "yellow-rabbit",
+    "spring-lock"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 140,
+   "quote": "You’ve made me one with my creation. My name is Springtrap!",
+   "claim": "Афтон называет себя Спрингтрэпом: слияние человека и костюма.",
+   "entities": [
+    "william-afton",
+    "springtrap"
+   ],
+   "topics": [
+    "springtrap",
+    "identity"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 140,
+   "quote": "Ever since Charlie remade me, set me free to my destiny, I’ve been master of all these creatures.",
+   "claim": "Спрингтрэп управляет аниматрониками через общую систему хореографии; освободила его Чарли.",
+   "entities": [
+    "springtrap",
+    "william-afton",
+    "charlie-emily"
+   ],
+   "topics": [
+    "control",
+    "animatronics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 140,
+   "quote": "I was imprisoned in that tomb beneath the stage, scarcely able to move, only able to see through the eyes of my creatures.",
+   "claim": "После смерти в костюме Афтон был заточён под сценой, видя чужими глазами через аниматроников.",
+   "entities": [
+    "springtrap",
+    "william-afton"
+   ],
+   "topics": [
+    "afton-survival",
+    "control"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 147,
+   "quote": "“I didn’t choose him.”",
+   "claim": "Спрингтрэп отрицает, что выбрал Сэмми.",
+   "entities": [
+    "springtrap",
+    "sammy-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "abduction",
+    "mystery"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 148,
+   "quote": "“I didn’t take him. I took you.”",
+   "claim": "Ключевая загадка: похищена была не Сэмми, а Чарли (то есть та, кого искали). Разрешается в The Fourth Closet.",
+   "entities": [
+    "springtrap",
+    "william-afton",
+    "charlie-emily",
+    "sammy-emily"
+   ],
+   "topics": [
+    "abduction",
+    "identity",
+    "mystery"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 150,
+   "quote": "This is the door. She’d been drawing it without knowing what it was.",
+   "claim": "Чарли находит закрытую металлическую дверь в стене, куда её тянет: это четвёртый шкаф.",
+   "entities": [
+    "charlie-emily",
+    "sammy-emily",
+    "henry-emily"
+   ],
+   "topics": [
+    "fourth-closet",
+    "sealed-room"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 154,
+   "quote": "A dark-haired woman knelt in the pool of blood, holding Charlie’s limp hand.",
+   "claim": "Тёмноволосая женщина у тела Чарли; Джон потом опознаёт её как тётю Джен.",
+   "entities": [
+    "aunt-jen",
+    "charlie-emily"
+   ],
+   "topics": [
+    "aunt-jen",
+    "ending"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-twisted-ones",
+   "page": 159,
+   "quote": "“That’s not Charlie.”",
+   "claim": "Финальный клиффхэнгер: женщина в красном платье не настоящая Чарли.",
+   "entities": [
+    "john",
+    "charlie-emily"
+   ],
+   "topics": [
+    "imposter",
+    "ending"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 82,
+   "quote": "“It’s the imposter, it’s the other Charlie,” Jessica breathed.",
+   "claim": "На микрофильме видно, что «Чарли» в кадре размыта; увеличение показывает аниматроника с клоунским лицом.",
+   "entities": [
+    "charlie-emily",
+    "circus-baby",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "imposter",
+    "illusion-disc"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 82,
+   "quote": "These things, these discs, send out signals that overwhelm your brain, causing you to not see what’s really in front of you.",
+   "claim": "Диски создают иллюзию (человеческий облик), камера иллюзию не берёт на большом расстоянии.",
+   "entities": [
+    "henry-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "illusion-disc",
+    "mind-control"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 83,
+   "quote": "Afton swapped her out with … this.",
+   "claim": "Афтон подменил настоящую Чарли аниматроником-двойником.",
+   "entities": [
+    "william-afton",
+    "charlie-emily",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "imposter",
+    "afton-robotics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 85,
+   "quote": "“Am I not enough?” she asked softly. “No, you’re not,” he said firmly, looking away.",
+   "claim": "Афтон отвергает свою аниматронную дочь; ему нужна Чарли (носитель «искры» Генри).",
+   "entities": [
+    "william-afton",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "afton-family",
+    "spark-of-life"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 102,
+   "quote": "I wanted so desperately to have been the one on that stage, but it was always her. All of his love went into her.",
+   "claim": "Элизабет завидует Circus Baby (аниматронику, в который Афтон вложил любовь).",
+   "entities": [
+    "elizabeth-afton",
+    "circus-baby",
+    "william-afton"
+   ],
+   "topics": [
+    "jealousy",
+    "afton-family"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 103,
+   "quote": "one is no more than a data tape, a record of my first capture, my first kill.",
+   "claim": "Аниматроник Бэби убила дочь Афтона (Элизабет); запись об этом хранится как «первое убийство», но чувства при этом принадлежат Элизабет, чья душа оказалась внутри.",
+   "entities": [
+    "elizabeth-afton",
+    "circus-baby"
+   ],
+   "topics": [
+    "death-of-elizabeth",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 103,
+   "quote": "He worked on her day and night, the clown baby with bright orange pigtails.",
+   "claim": "Circus Baby была любимым проектом Афтона, он вложил в неё внимание, которого не было у дочери.",
+   "entities": [
+    "circus-baby",
+    "william-afton",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "circus-baby",
+    "afton-family"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 106,
+   "quote": "When I called myself Springtrap I was ecstatic with power",
+   "claim": "Афтон жив; Спрингтрэп лишь образ, поддерживаемый иллюзией диска. Сейчас он пациент с имплантами.",
+   "entities": [
+    "william-afton",
+    "springtrap"
+   ],
+   "topics": [
+    "springtrap",
+    "afton-survival"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 108,
+   "quote": "Parts of that costume have become part of me.",
+   "claim": "Осколки спринг-замков и костюма остались внутри тела Афтона; он после десятков операций остаётся полуживым.",
+   "entities": [
+    "william-afton",
+    "springtrap"
+   ],
+   "topics": [
+    "spring-lock",
+    "afton-survival"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 111,
+   "quote": "to discover the secret of that last ingredient, what you might call the spark of life",
+   "claim": "Афтон ищет «искру жизни», чтобы переносить сознание, а не просто оживлять костюмы.",
+   "entities": [
+    "william-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "spark-of-life",
+    "experiment"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 116,
+   "quote": "“They’re still in there!” Jessica screamed. “The children—Michael!”",
+   "claim": "Расплавленная масса из эндоскелетов всё ещё содержит духов убитых детей.",
+   "entities": [
+    "remnant",
+    "michael-child-victim"
+   ],
+   "topics": [
+    "spirits",
+    "remnant"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 147,
+   "quote": "I have my Charlie here with me. You will never have to indulge me in her again.",
+   "claim": "Генри прекратил обман: у него осталась «Чарли»-аниматроник/кукла как напоминание о потере.",
+   "entities": [
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "grief",
+    "charlie-doll"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 148,
+   "quote": "My only lasting instruction for you concerns the fourth closet.",
+   "claim": "Генри велит Джен хранить четвёртый шкаф запечатанным и закопанным.",
+   "entities": [
+    "henry-emily",
+    "aunt-jen"
+   ],
+   "topics": [
+    "fourth-closet",
+    "sealed-room"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 148,
+   "quote": "My old faithful partner, who I can only hope now is in a grave of his own, took what I had begun, and made something of his own—something dreadful.",
+   "claim": "Афтон взял незаконченный проект Генри (четвёртую Чарли) и превратил в нечто чудовищное, которое Генри затем запечатал.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "fourth-closet",
+    "afton-robotics"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 148,
+   "quote": "I’m going to be with my daughter.",
+   "claim": "Генри уходит к дочери: самоубийство или смерть в доме (подтверждает надгробие рядом).",
+   "entities": [
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "death-of-henry",
+    "grief"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 150,
+   "quote": "I saw your blood that night. You bled. I don’t think Ella bleeds, do you?",
+   "claim": "Джон напоминает, что видел кровь Чарли, а кукла Элла не кровоточит: намёк, что «наша» Чарли может быть не человеком.",
+   "entities": [
+    "john",
+    "charlie-emily"
+   ],
+   "topics": [
+    "identity",
+    "ella"
+   ],
+   "strength": "намёк"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 192,
+   "quote": "“My anger is from a different father.”",
+   "claim": "Элизабет заявляет, что её гнев не от Генри, а от Афтона (отдельная линия «дочери Афтона»).",
+   "entities": [
+    "elizabeth-afton",
+    "william-afton"
+   ],
+   "topics": [
+    "afton-family",
+    "rage"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 192,
+   "quote": "He cried over that cheap store-bought rag doll for two months",
+   "claim": "Генри горевал над куклой Элла, как будто она дочь.",
+   "entities": [
+    "henry-emily",
+    "charlie-emily",
+    "ella"
+   ],
+   "topics": [
+    "grief",
+    "charlie-doll"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 194,
+   "quote": "he started putting it inside his Charlie, whatever new Charlie he built",
+   "claim": "Генри переносил Эллу как «ядро души» в каждую новую аниматронную Чарли.",
+   "entities": [
+    "henry-emily",
+    "charlie-emily",
+    "ella"
+   ],
+   "topics": [
+    "charlie-doll",
+    "spark-of-life"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 195,
+   "quote": "It was because your father left me turned on all the time.",
+   "claim": "Горящие серебряные глаза и подёргивания из Silver Eyes это четвёртая Чарли (Элизабет), оставленная включённой Генри.",
+   "entities": [
+    "elizabeth-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "silver-eyes",
+    "fourth-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 196,
+   "quote": "I was not Charlotte-drenched-in-grief. I was made alive with Henry’s fury.",
+   "claim": "Четвёртая аниматроник-Чарли была выкована в гневе Генри; Элизабет это то, что в ней проснулось.",
+   "entities": [
+    "elizabeth-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "fourth-closet",
+    "rage"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 196,
+   "quote": "I could not comprehend those memories until I had received a soul of my own—once I took it for myself.",
+   "claim": "Элизабет присвоила душу себе; тема «душа в аниматронике».",
+   "entities": [
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "possession",
+    "soul"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 197,
+   "quote": "you’re the sad little tears that fell unceremoniously into a doll that used to belong to Charlie",
+   "claim": "«Наша» Чарли это скорбь Генри, влитая в куклу Эллу, а не душа настоящей Чарли.",
+   "entities": [
+    "charlie-emily",
+    "henry-emily",
+    "ella",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "soul",
+    "charlie-doll",
+    "identity"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 198,
+   "quote": "the endoskeletons of the original Freddy’s animatronics, welded and melted together, immobile and featureless",
+   "claim": "На столе лежат сплавленные эндоскелеты оригинальных аниматроников, внутри которых живы духи детей.",
+   "entities": [
+    "remnant",
+    "william-afton"
+   ],
+   "topics": [
+    "remnant",
+    "spirits",
+    "heat"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 199,
+   "quote": "They do everything willingly,” William said plainly. “The process only truly works if they freely release a portion of themselves.",
+   "claim": "Афтон считает, что перенос возможен лишь при добровольной отдаче части себя.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "remnant",
+    "mechanism"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 199,
+   "quote": "Usually this goes into something mechanical; something I made.",
+   "claim": "Афтон переносит «духовную сущность» (шприц) обычно в механизм; впервые пробует на человеке.",
+   "entities": [
+    "william-afton",
+    "carlton-burke"
+   ],
+   "topics": [
+    "experiment",
+    "remnant"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 202,
+   "quote": "Henry somehow got a piece of himself into you, and that’s something we haven’t seen before.",
+   "claim": "Афтон считает Чарли уникальной: Генри вложил в неё часть себя.",
+   "entities": [
+    "william-afton",
+    "charlie-emily",
+    "henry-emily"
+   ],
+   "topics": [
+    "spark-of-life",
+    "soul"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 211,
+   "quote": "“We’re all together now,” Michael said with a smile.",
+   "claim": "Пять детских призраков собираются вместе через рисунки Майкла.",
+   "entities": [
+    "michael-child-victim",
+    "remnant"
+   ],
+   "topics": [
+    "spirits",
+    "remnant"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 213,
+   "quote": "the amalgamation of metal and cords pulled William Afton backward into the massive furnace",
+   "claim": "Слитые духи детей тащат Афтона в печь; он погибает.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "death-of-afton",
+    "remnant",
+    "fire"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "the-fourth-closet",
+   "page": 218,
+   "quote": "BELOVED DAUGHTER CHARLOTTE EMILY 1980–1983",
+   "claim": "Настоящая Шарлотта Эмили умерла ребёнком (1980-1983), финал в той же точке кладбища.",
+   "entities": [
+    "charlie-emily",
+    "henry-emily"
+   ],
+   "topics": [
+    "graves",
+    "death-of-charlie",
+    "ending"
+   ],
+   "strength": "прямо сказано"
+  }
+ ]
+}

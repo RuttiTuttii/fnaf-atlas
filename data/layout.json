@@ -1,0 +1,323 @@
+{
+ "start": "note-start",
+ "zones": [
+  {
+   "id": "z-start",
+   "x": 0,
+   "y": 0,
+   "title": "как читать",
+   "sub": "начни с жёлтых пометок, потом суд над мифами, потом хронология",
+   "layout": "clusters",
+   "per_row": 2,
+   "clusters": [
+    {
+     "id": "c-howto",
+     "title": "пометки",
+     "cols": 2,
+     "color": "#e8d98a"
+    },
+    {
+     "id": "c-myths",
+     "title": "суд над мифами",
+     "sub": "популярные мнения против фактов игр",
+     "cols": 2,
+     "color": "#d4473f"
+    }
+   ]
+  },
+  {
+   "id": "z-chars",
+   "after": {
+    "zone": "z-start",
+    "dir": "below",
+    "gap": 900
+   },
+   "title": "персонажи",
+   "sub": "семьи и роли, клик открывает досье",
+   "layout": "clusters",
+   "per_row": 4,
+   "clusters": [
+    {
+     "id": "c-afton",
+     "title": "семья Афтонов",
+     "cols": 3,
+     "color": "#d4473f"
+    },
+    {
+     "id": "c-emily",
+     "title": "семья Эмили",
+     "cols": 2,
+     "color": "#5a9bd8"
+    },
+    {
+     "id": "c-guards",
+     "title": "охранники и сотрудники",
+     "cols": 2,
+     "color": "#9a93a6"
+    },
+    {
+     "id": "c-murray",
+     "title": "Мюрреи и Мимик",
+     "cols": 2,
+     "color": "#5fb86a"
+    },
+    {
+     "id": "c-plex",
+     "title": "Пиццаплекс",
+     "cols": 2,
+     "color": "#3fb8b0"
+    },
+    {
+     "id": "c-souls",
+     "title": "души и сущности",
+     "cols": 3,
+     "color": "#a173d6"
+    },
+    {
+     "id": "c-books",
+     "title": "только в книгах",
+     "cols": 2,
+     "color": "#c08a4a"
+    }
+   ]
+  },
+  {
+   "id": "z-time",
+   "after": {
+    "zone": "z-chars",
+    "dir": "below",
+    "gap": 1000
+   },
+   "title": "хронология событий",
+   "sub": "внутриигровое время слева направо, линии по семьям; даты спорные помечены",
+   "layout": "grid2d",
+   "col_key": "era",
+   "row_key": "lane",
+   "col_w": 1500,
+   "min_row_h": 500,
+   "cols": [
+    {
+     "id": "e-origins",
+     "title": "истоки"
+    },
+    {
+     "id": "e-1979",
+     "title": "1979"
+    },
+    {
+     "id": "e-1982",
+     "title": "1982-83"
+    },
+    {
+     "id": "e-1985",
+     "title": "1985"
+    },
+    {
+     "id": "e-1987",
+     "title": "1987"
+    },
+    {
+     "id": "e-fnaf1",
+     "title": "~1993"
+    },
+    {
+     "id": "e-sl",
+     "title": "SL"
+    },
+    {
+     "id": "e-fnaf3",
+     "title": "+30 лет"
+    },
+    {
+     "id": "e-ffps",
+     "title": "FFPS"
+    },
+    {
+     "id": "e-ucn",
+     "title": "UCN"
+    },
+    {
+     "id": "e-hw",
+     "title": "HW"
+    },
+    {
+     "id": "e-sb",
+     "title": "Pizzaplex"
+    },
+    {
+     "id": "e-ruin",
+     "title": "Ruin"
+    }
+   ],
+   "rows": [
+    {
+     "id": "l-afton",
+     "title": "Афтоны",
+     "color": "#d4473f"
+    },
+    {
+     "id": "l-emily",
+     "title": "Эмили",
+     "color": "#5a9bd8"
+    },
+    {
+     "id": "l-company",
+     "title": "Fazbear Entertainment и здания",
+     "color": "#e0b54a"
+    },
+    {
+     "id": "l-victims",
+     "title": "жертвы и охранники",
+     "color": "#9a93a6"
+    },
+    {
+     "id": "l-murray",
+     "title": "Мюрреи и Мимик",
+     "color": "#5fb86a"
+    },
+    {
+     "id": "l-plex",
+     "title": "Пиццаплекс",
+     "color": "#3fb8b0"
+    }
+   ]
+  },
+  {
+   "id": "z-theories",
+   "after": {
+    "zone": "z-time",
+    "dir": "below",
+    "gap": 1000
+   },
+   "title": "архипелаг теорий",
+   "sub": "зелёная рамка подтверждено, красная опровергнуто, жёлтая открыто, фиолетовая смешано",
+   "layout": "clusters",
+   "per_row": 3,
+   "clusters": [
+    {
+     "id": "t-fnaf4",
+     "title": "FNAF4 и плачущий ребёнок",
+     "cols": 3,
+     "color": "#5a9bd8"
+    },
+    {
+     "id": "t-golden",
+     "title": "Golden Freddy и души",
+     "cols": 2,
+     "color": "#e0b54a"
+    },
+    {
+     "id": "t-afton",
+     "title": "Афтоны",
+     "cols": 3,
+     "color": "#d4473f"
+    },
+    {
+     "id": "t-guards",
+     "title": "охранники и Phone Guy",
+     "cols": 2,
+     "color": "#9a93a6"
+    },
+    {
+     "id": "t-traps",
+     "title": "Springtrap, Glitchtrap, Burntrap, Mimic",
+     "cols": 3,
+     "color": "#5fb86a"
+    },
+    {
+     "id": "t-meta",
+     "title": "вселенная и канон",
+     "cols": 3,
+     "color": "#a173d6"
+    }
+   ]
+  },
+  {
+   "id": "z-shelf",
+   "after": {
+    "zone": "z-theories",
+    "dir": "below",
+    "gap": 1000
+   },
+   "title": "полка источников",
+   "sub": "по году выхода в реальном мире",
+   "layout": "grid2d",
+   "col_key": "released",
+   "row_key": "shelf",
+   "col_w": 900,
+   "min_row_h": 300,
+   "cols": [
+    {
+     "id": "y2014",
+     "title": "2014"
+    },
+    {
+     "id": "y2015",
+     "title": "2015"
+    },
+    {
+     "id": "y2016",
+     "title": "2016"
+    },
+    {
+     "id": "y2017",
+     "title": "2017"
+    },
+    {
+     "id": "y2018",
+     "title": "2018"
+    },
+    {
+     "id": "y2019",
+     "title": "2019"
+    },
+    {
+     "id": "y2020",
+     "title": "2020"
+    },
+    {
+     "id": "y2021",
+     "title": "2021"
+    },
+    {
+     "id": "y2022",
+     "title": "2022"
+    },
+    {
+     "id": "y2023",
+     "title": "2023"
+    },
+    {
+     "id": "y2024",
+     "title": "2024"
+    },
+    {
+     "id": "y2025",
+     "title": "2025"
+    },
+    {
+     "id": "y2026",
+     "title": "2026"
+    }
+   ],
+   "rows": [
+    {
+     "id": "s-games",
+     "title": "игры"
+    },
+    {
+     "id": "s-books",
+     "title": "книги"
+    },
+    {
+     "id": "s-scott",
+     "title": "слова Скотта"
+    },
+    {
+     "id": "s-other",
+     "title": "фильмы и разборы"
+    }
+   ]
+  }
+ ]
+}

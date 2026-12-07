@@ -1,0 +1,631 @@
+[
+ {
+  "id": "src-g-fnaf1",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2014",
+  "shelf": "s-games",
+  "title": "Five Nights at Freddy's",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2014",
+  "links": [
+   "phone-guy",
+   "ev-mci",
+   "ev-bite87",
+   "myth-frontal-lobe"
+  ]
+ },
+ {
+  "id": "src-g-fnaf2",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2014",
+  "shelf": "s-games",
+  "title": "Five Nights at Freddy's 2",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2014",
+  "links": [
+   "charlie-emily",
+   "ev-charlie-death"
+  ]
+ },
+ {
+  "id": "src-g-fnaf3",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-games",
+  "title": "Five Nights at Freddy's 3",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2015",
+  "links": [
+   "william-afton",
+   "ev-founding",
+   "ev-mci",
+   "ev-springlock-death",
+   "ev-fnaf3"
+  ]
+ },
+ {
+  "id": "src-g-fnaf4",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-games",
+  "title": "Five Nights at Freddy's 4",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2015",
+  "links": []
+ },
+ {
+  "id": "src-g-world",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2016",
+  "shelf": "s-games",
+  "title": "FNaF World",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2016",
+  "links": []
+ },
+ {
+  "id": "src-g-sl",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2016",
+  "shelf": "s-games",
+  "title": "Sister Location",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2016",
+  "links": [
+   "michael-afton",
+   "elizabeth-afton",
+   "ev-elizabeth"
+  ]
+ },
+ {
+  "id": "src-g-ffps",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2017",
+  "shelf": "s-games",
+  "title": "Freddy Fazbear's Pizzeria Simulator",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2017",
+  "links": [
+   "henry-emily",
+   "ev-charlie-death",
+   "myth-sequels"
+  ]
+ },
+ {
+  "id": "src-g-ucn",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2018",
+  "shelf": "s-games",
+  "title": "Ultimate Custom Night",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2018",
+  "links": []
+ },
+ {
+  "id": "src-g-hw1",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2019",
+  "shelf": "s-games",
+  "title": "Help Wanted",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2019",
+  "links": []
+ },
+ {
+  "id": "src-g-sb",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2021",
+  "shelf": "s-games",
+  "title": "Security Breach",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2021",
+  "links": []
+ },
+ {
+  "id": "src-g-ruin",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2023",
+  "shelf": "s-games",
+  "title": "Security Breach: Ruin",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2023",
+  "links": []
+ },
+ {
+  "id": "src-g-hw2",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2023",
+  "shelf": "s-games",
+  "title": "Help Wanted 2",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2023",
+  "links": []
+ },
+ {
+  "id": "src-g-itp",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2024",
+  "shelf": "s-games",
+  "title": "Into the Pit",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2024",
+  "links": []
+ },
+ {
+  "id": "src-g-sotm",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2025",
+  "shelf": "s-games",
+  "title": "Secret of the Mimic",
+  "sub": "игра · оценка A",
+  "short": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "body": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B",
+  "year": "2025",
+  "links": [
+   "william-afton",
+   "edwin-murray",
+   "ev-murray-1979"
+  ]
+ },
+ {
+  "id": "src-g-fnaf4h",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-games",
+  "title": "FNAF4 Halloween Edition",
+  "sub": "игра · оценка A",
+  "short": "Скотт прямо назвал Halloween Edition неканоничной (Steam, 2015-10-20)",
+  "body": "Скотт прямо назвал Halloween Edition неканоничной (Steam, 2015-10-20)",
+  "year": "2015",
+  "links": []
+ },
+ {
+  "id": "src-b-se",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2016",
+  "shelf": "s-books",
+  "title": "The Silver Eyes",
+  "sub": "книга · оценка A",
+  "short": "трилогия Silver Eyes, отдельная континуальность. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "трилогия Silver Eyes, отдельная континуальность. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2016",
+  "links": [
+   "william-afton",
+   "henry-emily",
+   "charlie-emily",
+   "remnant",
+   "charlie-books"
+  ]
+ },
+ {
+  "id": "src-b-tto",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2017",
+  "shelf": "s-books",
+  "title": "The Twisted Ones",
+  "sub": "книга · оценка A",
+  "short": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2017",
+  "links": [
+   "springtrap"
+  ]
+ },
+ {
+  "id": "src-b-tfc",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2018",
+  "shelf": "s-books",
+  "title": "The Fourth Closet",
+  "sub": "книга · оценка A",
+  "short": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2018",
+  "links": [
+   "elizabeth-afton"
+  ]
+ },
+ {
+  "id": "src-b-logbook",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2017",
+  "shelf": "s-books",
+  "title": "Survival Logbook",
+  "sub": "книга · оценка A",
+  "short": "логбук к SL, вики считает его каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "логбук к SL, вики считает его каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2017",
+  "links": []
+ },
+ {
+  "id": "src-b-ff1",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2019",
+  "shelf": "s-books",
+  "title": "Fazbear Frights #1: Into the Pit",
+  "sub": "книга · оценка A",
+  "short": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2019",
+  "links": [
+   "ev-itp-1985"
+  ]
+ },
+ {
+  "id": "src-b-ff7",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2021",
+  "shelf": "s-books",
+  "title": "Fazbear Frights #7: The Cliffs",
+  "sub": "книга · оценка A",
+  "short": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2021",
+  "links": [
+   "remnant",
+   "stitchwraith"
+  ]
+ },
+ {
+  "id": "src-b-ff11",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2021",
+  "shelf": "s-books",
+  "title": "Fazbear Frights #11: Prankster",
+  "sub": "книга · оценка A",
+  "short": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2021",
+  "links": []
+ },
+ {
+  "id": "src-b-tftp1",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2022",
+  "shelf": "s-books",
+  "title": "Tales from the Pizzaplex #1: Lally's Game",
+  "sub": "книга · оценка A",
+  "short": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2022",
+  "links": []
+ },
+ {
+  "id": "src-b-tftp6",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2023",
+  "shelf": "s-books",
+  "title": "Tales from the Pizzaplex #6: Nexie",
+  "sub": "книга · оценка A",
+  "short": "Tales from the Pizzaplex, рассказ The Mimic. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "Tales from the Pizzaplex, рассказ The Mimic. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2023",
+  "links": [
+   "ev-mimic-tftp"
+  ]
+ },
+ {
+  "id": "src-b-ultimate",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2022",
+  "shelf": "s-books",
+  "title": "The Ultimate Guide",
+  "sub": "книга · оценка A",
+  "short": "официальный гайд. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "официальный гайд. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2022",
+  "links": [
+   "michael-afton",
+   "crying-child",
+   "golden-freddy",
+   "glitchtrap",
+   "stitchwraith",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "src-b-encyc",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2023",
+  "shelf": "s-books",
+  "title": "Character Encyclopedia",
+  "sub": "книга · оценка A",
+  "short": "официальный справочник. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "официальный справочник. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2023",
+  "links": [
+   "crying-child",
+   "vanessa",
+   "golden-freddy",
+   "glitchtrap",
+   "remnant",
+   "stitchwraith"
+  ]
+ },
+ {
+  "id": "src-b-twb",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2024",
+  "shelf": "s-books",
+  "title": "The Week Before (Interactive Novel #1)",
+  "sub": "книга · оценка A",
+  "short": "интерактивная новелла, у нас нет pdf. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "интерактивная новелла, у нас нет pdf. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2024",
+  "links": []
+ },
+ {
+  "id": "src-b-ticket",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2025",
+  "shelf": "s-books",
+  "title": "Ticket to Fun Ephemera Kit",
+  "sub": "книга · оценка A",
+  "short": "вики считает каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "body": "вики считает каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
+  "year": "2025",
+  "links": []
+ },
+ {
+  "id": "src-sc-2015-09-15",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-scott",
+  "title": "Скотт, Steam: «The story is complete»",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://store.steampowered.com/news/app/388090)",
+  "year": "2015",
+  "links": [
+   "myth-sequels"
+  ]
+ },
+ {
+  "id": "src-sc-2015-12-17",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-scott",
+  "title": "Скотт, Steam-форум: книга как альтернативная линия",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/)",
+  "year": "2015",
+  "links": [
+   "charlie-books",
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "src-sc-2017-09-04",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2017",
+  "shelf": "s-scott",
+  "title": "Скотт, Reddit: The retcon issue",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://web.archive.org/web/2019/https://old.reddit.com/r/fivenightsatfreddys/comments/6y0qb1/the_retcon_issue/)",
+  "year": "2017",
+  "links": [
+   "myth-sequels",
+   "myth-retcons"
+  ]
+ },
+ {
+  "id": "src-sc-2018-dawko",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2018",
+  "shelf": "s-scott",
+  "title": "Скотт, интервью Dawko 2018",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://www.youtube.com/watch?v=03E_hZdXqBE)",
+  "year": "2018",
+  "links": [
+   "myth-sequels",
+   "myth-retcons",
+   "myth-no-plan"
+  ]
+ },
+ {
+  "id": "src-sc-2020-01-29",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2020",
+  "shelf": "s-scott",
+  "title": "Скотт, Reddit: Just a note about the story",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/evttcv/just_a_note_about_the_story/)",
+  "year": "2020",
+  "links": [
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "src-sc-2021-06",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2021",
+  "shelf": "s-scott",
+  "title": "Скотт: уход 2021",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/nybyo1/my_response_and_maybe_last_post/)",
+  "year": "2021",
+  "links": []
+ },
+ {
+  "id": "src-sc-2024-dawko",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2024",
+  "shelf": "s-scott",
+  "title": "Скотт, интервью Dawko 2.0 (2024)",
+  "sub": "слова Скотта · оценка A",
+  "short": "прямая речь автора; интервью по автосубтитрам",
+  "body": "прямая речь автора; интервью по автосубтитрам\n\n[открыть источник](https://www.youtube.com/watch?v=lrgSbteWMC8)",
+  "year": "2024",
+  "links": [
+   "william-afton",
+   "mimic",
+   "ev-sb",
+   "myth-retcons",
+   "myth-no-plan"
+  ]
+ },
+ {
+  "id": "src-nt-2020",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2020",
+  "shelf": "s-other",
+  "title": "N-time: Как продолжения уничтожили FNAF?",
+  "sub": "видео-разбор · оценка C",
+  "short": "мнение автора, цитаты по автосубтитрам",
+  "body": "мнение автора, цитаты по автосубтитрам\n\n[открыть источник](https://www.youtube.com/watch?v=hkEkLM7HvW4)",
+  "year": "2020",
+  "links": [
+   "myth-frontal-lobe",
+   "myth-sequels"
+  ]
+ },
+ {
+  "id": "src-nt-2025",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2025",
+  "shelf": "s-other",
+  "title": "N-time: Мимик перевернул сюжет FNAF (опять)",
+  "sub": "видео-разбор · оценка C",
+  "short": "мнение автора, цитаты по автосубтитрам",
+  "body": "мнение автора, цитаты по автосубтитрам\n\n[открыть источник](https://www.youtube.com/watch?v=WosdSVW3bZU)",
+  "year": "2025",
+  "links": [
+   "myth-no-plan",
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "src-gt-2015-solved",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2015",
+  "shelf": "s-other",
+  "title": "Game Theory: FNAF Mysteries SOLVED",
+  "sub": "видео-разбор · оценка C",
+  "short": "MatPat и команда Game Theory: аргументы есть, но это интерпретация",
+  "body": "MatPat и команда Game Theory: аргументы есть, но это интерпретация\n\n[открыть источник](https://www.youtube.com/watch?v=GPugMe4ePEw)",
+  "year": "2015",
+  "links": []
+ },
+ {
+  "id": "src-gt-2024-twb",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2024",
+  "shelf": "s-other",
+  "title": "Game Theory: The Missing Key Is... Phone Guy?!",
+  "sub": "видео-разбор · оценка C",
+  "short": "MatPat и команда Game Theory: аргументы есть, но это интерпретация",
+  "body": "MatPat и команда Game Theory: аргументы есть, но это интерпретация\n\n[открыть источник](https://www.youtube.com/watch?v=UgnvIn4uWko)",
+  "year": "2024",
+  "links": []
+ },
+ {
+  "id": "src-gt-2025-mimic",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2025",
+  "shelf": "s-other",
+  "title": "Game Theory: Everything You Know About FNAF is a LIE",
+  "sub": "видео-разбор · оценка C",
+  "short": "MatPat и команда Game Theory: аргументы есть, но это интерпретация",
+  "body": "MatPat и команда Game Theory: аргументы есть, но это интерпретация\n\n[открыть источник](https://www.youtube.com/watch?v=pPk-4m0ewwI)",
+  "year": "2025",
+  "links": []
+ },
+ {
+  "id": "src-mv-2023",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2023",
+  "shelf": "s-other",
+  "title": "фильм Five Nights at Freddy's",
+  "sub": "фильм · оценка A",
+  "short": "своя континуальность по FNAF1-3 (Скотт 2018)",
+  "body": "своя континуальность по FNAF1-3 (Скотт 2018)",
+  "year": "2023",
+  "links": []
+ },
+ {
+  "id": "src-mv-2025",
+  "kind": "source",
+  "zone": "z-shelf",
+  "released": "y2025",
+  "shelf": "s-other",
+  "title": "фильм Five Nights at Freddy's 2",
+  "sub": "фильм · оценка A",
+  "short": "своя континуальность; Чарли гибнет, спасая мальчика; Springtrap в сцене после титров",
+  "body": "своя континуальность; Чарли гибнет, спасая мальчика; Springtrap в сцене после титров",
+  "year": "2025",
+  "links": []
+ }
+]

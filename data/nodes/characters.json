@@ -1,0 +1,784 @@
+[
+ {
+  "id": "william-afton",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-afton",
+  "title": "Уильям Афтон",
+  "sub": "Purple Guy, сооснователь Fazbear Entertainment, убийца детей",
+  "short": "Главный антагонист серии: убийства детей, Springtrap, Scraptrap, след в Glitchtrap и Burntrap.",
+  "body": "Сооснователь Fazbear Entertainment вместе с Генри. В пиксельных мини-играх это **Purple Guy**: он убивает детей (FNAF2 «Take Cake», FNAF3), разбирает старых аниматроников и гибнет в пружинном костюме Spring Bonnie, после чего возвращается как **Springtrap** (FNAF3). В FFPS его останки (Scraptrap) сгорают в ловушке Генри.\n\nВ ранних играх его имени нет. Полное имя **William Afton** первыми дали книги (Silver Eyes 2015, где он прячется под именем Dave Miller), позже его подтвердили гайды и поздние игры. Secret of the Mimic (2025) показывает его в 1979 году: жадный совладелец компании переманивает сотрудников Murray Co. и скупает её.\n\nЧто спорно: кто такие Glitchtrap и Burntrap (цифровой Афтон, Мимик или гибрид), см. [[tt-glitchtrap]] и [[tt-mimic-retcon]].",
+  "threads": [
+   "th-william"
+  ],
+  "aliases": [
+   "Purple Guy",
+   "Dave Miller",
+   "Springtrap",
+   "Scraptrap"
+  ],
+  "ev": [
+   {
+    "s": "g-fnaf3",
+    "loc": "мини-игра после 5-й ночи",
+    "note": "Purple Guy разбирает аниматроников, прячется в костюм Spring Bonnie, пружинные замки срабатывают. Это сцена смерти, из которой выходит Springtrap.",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "аудиологи «Staff Contacts», «Confidential»",
+    "q": "How would you like to manage one of the new franchise locations? - W.A.",
+    "note": "Афтон переманивает сотрудников Murray Co. и предлагает Эдвину место ведущего инженера после выкупа.",
+    "g": "B"
+   },
+   {
+    "s": "sc-2024-dawko",
+    "loc": "00:19-00:22",
+    "note": "Скотт: у SB был «very specific story», Burntrap «was never supposed to move». То есть роль Афтона в SB по замыслу была другой."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 137",
+    "q": "the rabbit snatched the boy to his breast, yanking them apart, and fled.",
+    "note": "Центральное воспоминание: человек в жёлтом кроличьем костюме выхватывает Сэмми из костюмерной и убегает; Чарли остаётся."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 297",
+    "q": "William Afton was the one who made Freddy’s a business, as he had the previous restaurant.",
+    "note": "Афтон партнёр Генри и деловой человек, который превратил в бизнес и Fredbear's Family Diner, и Freddy Fazbear's."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 297",
+    "q": "He had been present for each abduction, and he had mysteriously and briefly vanished at the same time as each child went missing.",
+    "note": "Полиция связывает Афтона с каждым похищением по совпадению отсутствий, но улик нет."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 298",
+    "q": "stacks of journals full of raving paranoia, passages about Henry that ranged from wild jealousy to near worship",
+    "note": "В доме Афтона нашли дневники с паранойей, ревностью и почти обожанием Генри; рядом жёлтый кроличий костюм и механические детали."
+   }
+  ],
+  "img": "wk-william-afton"
+ },
+ {
+  "id": "michael-afton",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-afton",
+  "title": "Майкл Афтон",
+  "sub": "старший сын, герой Sister Location",
+  "short": "Брат-хулиган из FNAF4, техник в Circus Baby's Entertainment, «труп», который ходит.",
+  "body": "Старший сын Уильяма. Почти общепринято, что это **старший брат** из мини-игр FNAF4 (в маске Фокси пугает младшего, в финале говорит «I'm sorry»). Прямое имя звучит в Sister Location: после титров Custom Night он обращается к отцу «Father, it's me, Michael».\n\nВ SL его выскабливает Scooper, Ennard надевает его тело как костюм, он фиолетовеет и разлагается, но остаётся жив. В FFPS по общей реконструкции он играет за управляющего и в финале говорит с отцом последний раз; в концовке Lorekeeper монолог Генри обращается к «my brave volunteer».\n\nСпорно: Майкл ли это в FNAF1/FNAF3 (Mike Schmidt), см. [[tt-mike-schmidt]]; насколько FNAF4 вообще про его вину, см. [[tt-fnaf4-michael-guilt]].",
+  "threads": [
+   "th-michael"
+  ],
+  "aliases": [
+   "Eggs Benedict",
+   "старший брат"
+  ],
+  "ev": [
+   {
+    "s": "dm-fnaf4",
+    "loc": "FNAF4, событие talk box, цвет 120,120,120",
+    "q": "Can you hear me? I don't know if you can hear me. ....I'm sorry.",
+    "note": "Реплики старшего брата в финале FNAF4 написаны его серым цветом (тот же цвет, что «It's hilarious.» и «On THREE!»)."
+   },
+   {
+    "s": "g-sl",
+    "loc": "катсцена после Custom Night",
+    "q": "Father, it's me, Michael.",
+    "note": "Имя Майкл и обращение к отцу. Голосовая реплика, текст по транскрипту.",
+    "g": "B"
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 70",
+    "q": "you call William Afton “father,” and state your name",
+    "note": "Финальная катсцена Sister Location: игрок называет Уильяма Афтона отцом и представляется Майклом. Гайд считает это почти подтверждением, что игрок Sister Location это Майкл Афтон."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 68",
+    "q": "I should be dead, but I'm not.",
+    "note": "Катсцена Golden Freddy custom night в Sister Location: Майкл говорит, что должен быть мёртв, но жив, и собирается найти отца."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 268",
+    "q": "instead entering the body of Michael Afton.",
+    "note": "Ennard (слитые аниматроники Sister Location) не носит плюшевый костюм, а залезает в тело Майкла Афтона; позже распадается на Scrap Baby и Molten Freddy."
+   }
+  ],
+  "img": "wk-michael-afton"
+ },
+ {
+  "id": "crying-child",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-afton",
+  "title": "Плачущий ребёнок",
+  "sub": "младший сын Афтона, жертва укуса 83",
+  "short": "Герой FNAF4. Его запирают, пугают, засовывают в пасть Фредбера на дне рождения.",
+  "body": "Безымянный в играх ребёнок из FNAF4. Брат с друзьями травит его, плюшевый Фредбер говорит с ним, в 1983 его голову ломает челюсть Фредбера. В финальной сцене он лежит, рядом голос: «I'm still here. I will put you back together».\n\nЧто известно точно: мини-игры FNAF4 показывают дни до вечеринки и сам укус; ночной геймплей это кошмары (Скотт назвал их кошмарами в тизерах, а в игре это спальня с фонарём). Что спорно: умер ли он, где находится во время ночей (сон, кома, больница), чей голос в финале, стал ли он Golden Freddy. Имена «Evan» и «Chris» это выводы фанатов из книг, а не реплики игр.",
+  "threads": [
+   "th-cc"
+  ],
+  "aliases": [
+   "Crying Child",
+   "CC",
+   "Evan (фанатское)"
+  ],
+  "ev": [
+   {
+    "s": "dm-fnaf4",
+    "loc": "FNAF4, frame ending, цвет 255,255,160",
+    "q": "You're broken. We are still your friends. Do you still believe that? I'm still here. I will put you back together.",
+    "note": "Все пять строк одного цвета, и это цвет девочки с косичками из 3-й ночи, а не плюшевого Фредбера (255,255,87)."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 45",
+    "q": "as a crying (but alive) child in a bedroom with plush toys",
+    "note": "FNAF4: игрок видит себя плачущим (живым) ребёнком в спальне с плюшевыми игрушками; Fredbear-плюш на кровати."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 212",
+    "q": "In them, we see the child locked in his room by his bullying big brother.",
+    "note": "FNAF4: ребёнка запирает в комнате старший брат-хулиган. Энциклопедия не называет брата Майклом."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 213",
+    "q": "His brother and his friends force the child’s head into Fredbear’s mouth, where the child’s head becomes stuck before the animatronic bites down.",
+    "note": "Укус: брат и друзья суют голову Crying Child в пасть Fredbear на дне рождения."
+   }
+  ],
+  "img": "wk-crying-child"
+ },
+ {
+  "id": "elizabeth-afton",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-afton",
+  "title": "Элизабет Афтон",
+  "sub": "дочь Уильяма, Circus Baby",
+  "short": "Девочка, которую схватила Circus Baby. Её душа становится Baby, потом Ennard и Scrap Baby.",
+  "body": "Дочь Уильяма. Катсцена Sister Location показывает девочку, которой отец запрещал подходить к Baby; Baby выманивает её мороженым и хватает клешнёй. Дальше голос Baby в SL это, по общему прочтению, Элизабет. В FFPS она возвращается как Scrap Baby и попадает в ловушку Генри.\n\nКнижная трилогия даёт ей другую судьбу (The Fourth Closet: Элизабет внутри одной из «Чарли»), но это отдельная континуальность.",
+  "threads": [
+   "th-elizabeth"
+  ],
+  "aliases": [
+   "Circus Baby",
+   "Baby",
+   "Scrap Baby"
+  ],
+  "ev": [
+   {
+    "s": "g-sl",
+    "loc": "катсцена Custom Night (Circus Baby's Pizza World)",
+    "note": "Девочка у Baby, мороженое, клешня. Сцена без имени, имя Elizabeth даёт сама игра в разговоре Michael/Baby не напрямую; общепринятое прочтение.",
+    "g": "B"
+   },
+   {
+    "s": "b-tfc",
+    "loc": "стр. 82",
+    "q": "“It’s the imposter, it’s the other Charlie,” Jessica breathed.",
+    "note": "На микрофильме видно, что «Чарли» в кадре размыта; увеличение показывает аниматроника с клоунским лицом."
+   },
+   {
+    "s": "b-tfc",
+    "loc": "стр. 83",
+    "q": "Afton swapped her out with … this.",
+    "note": "Афтон подменил настоящую Чарли аниматроником-двойником."
+   },
+   {
+    "s": "b-tfc",
+    "loc": "стр. 85",
+    "q": "“Am I not enough?” she asked softly. “No, you’re not,” he said firmly, looking away.",
+    "note": "Афтон отвергает свою аниматронную дочь; ему нужна Чарли (носитель «искры» Генри)."
+   },
+   {
+    "s": "b-tfc",
+    "loc": "стр. 102",
+    "q": "I wanted so desperately to have been the one on that stage, but it was always her. All of his love went into her.",
+    "note": "Элизабет завидует Circus Baby (аниматронику, в который Афтон вложил любовь)."
+   }
+  ],
+  "img": "wk-elizabeth-afton"
+ },
+ {
+  "id": "henry-emily",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-emily",
+  "title": "Генри Эмили",
+  "sub": "сооснователь, Cassette Man",
+  "short": "Партнёр Афтона, отец Чарли, автор ловушки FFPS и финального монолога.",
+  "body": "В играх имя не звучит: он **Cassette Man** в FFPS и голос монолога в концовке Completion. Монолог прощается с «old friend» (Афтоном), с дочерью (Puppet) и с «my brave volunteer» (обычно читается как Майкл), а затем сжигает здание вместе со всеми.\n\nИмя Henry Emily дали книги (Silver Eyes и дальше) и Character Encyclopedia связывает их напрямую.",
+  "threads": [
+   "th-henry"
+  ],
+  "aliases": [
+   "Cassette Man",
+   "Henry"
+  ],
+  "ev": [
+   {
+    "s": "g-ffps",
+    "loc": "концовка Completion, монолог",
+    "q": "I'm sorry that on that day, the day you were shut out and left to die, no one was there to lift you up into their arms the way you lifted others into yours.",
+    "note": "Обращение к дочери, которая стала Puppet. Голосовая реплика, текст по вики.",
+    "g": "B"
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 121",
+    "q": "The animals weren’t always robots; the bear and the bunny were costumes, and sometimes people wore them",
+    "note": "Жёлто-коричневые медведь и кролик в Fredbear's Family Diner были костюмами, которые могли носить люди и надевать на роботов (двойная роль, как у спринг-костюмов в играх)."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 141",
+    "q": "This is why we never put our hands in the animal costumes; it’s very easy to trigger these if you don’t know what you’re doing, and you could get hurt.",
+    "note": "Генри объясняет детям опасность спринг-замков; сам механизм костюмов с двойной ролью создан им."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 297",
+    "q": "William Afton was the one who made Freddy’s a business, as he had the previous restaurant.",
+    "note": "Афтон партнёр Генри и деловой человек, который превратил в бизнес и Fredbear's Family Diner, и Freddy Fazbear's."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 298",
+    "q": "stacks of journals full of raving paranoia, passages about Henry that ranged from wild jealousy to near worship",
+    "note": "В доме Афтона нашли дневники с паранойей, ревностью и почти обожанием Генри; рядом жёлтый кроличий костюм и механические детали."
+   }
+  ],
+  "img": "wk-henry-emily"
+ },
+ {
+  "id": "charlie-emily",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-emily",
+  "title": "Шарлотта «Чарли» Эмили",
+  "sub": "дочь Генри, Puppet",
+  "short": "Ребёнок, убитый у дверей пиццерии. Её дух в Марионетке «даёт жизнь» другим.",
+  "body": "Мини-игра FNAF2 «Take Cake to the Children»: ребёнок плачет под дождём у двери, подъезжает фиолетовая машина, ребёнка убивают. «Give Gifts, Give Life»: Марионетка надевает маски на тела детей. Монолог Генри в FFPS обращается к дочери, которая «вернулась» и защищает невинных.\n\nВ книгах Чарли главная героиня трилогии Silver Eyes, но там у неё другая судьба. Фильм 2 (2025) показывает её смерть иначе.",
+  "threads": [
+   "th-henry"
+  ],
+  "aliases": [
+   "Charlie",
+   "Puppet",
+   "Marionette"
+  ],
+  "ev": [
+   {
+    "s": "g-fnaf2",
+    "loc": "мини-игры Take Cake to the Children, Give Gifts Give Life",
+    "g": "A",
+    "note": "Пиксельные мини-игры без текста имени."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 6",
+    "q": "It was ten years since he’d died, ten years since it happened",
+    "note": "Майкл (друг детства Чарли) погиб десять лет назад, это повод для мемориала и поездки в Хёрикейн."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 122",
+    "q": "I think he was my twin brother.",
+    "note": "Чарли вспоминает, что у неё был брат-близнец (Сэмми), с которым она росла в первом ресторане."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 137",
+    "q": "the rabbit snatched the boy to his breast, yanking them apart, and fled.",
+    "note": "Центральное воспоминание: человек в жёлтом кроличьем костюме выхватывает Сэмми из костюмерной и убегает; Чарли остаётся."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 139",
+    "q": "The one I saw the night Michael disappeared, the bear, I’m pretty sure he was yellow, too.",
+    "note": "Медведь с ночи исчезновения Майкла тоже был жёлтым (золотой Фредбер), то есть первоисточник связывает два похищения через жёлтые костюмы."
+   }
+  ],
+  "img": "wk-charlie-emily"
+ },
+ {
+  "id": "phone-guy",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-guards",
+  "title": "Phone Guy",
+  "sub": "голос звонков FNAF1, FNAF2, FNAF3",
+  "short": "Сотрудник, который учит охранников выживать. Погибает в 4-ю ночь FNAF1.",
+  "body": "Голос телефонных звонков. В FNAF1 он упоминает Bite of '87 и «frontal lobe», в 4-ю ночь его звонок обрывается звуками аниматроника. В FNAF3 звучат его старые кассеты для сотрудников Fredbear's (про пружинные костюмы и безопасную комнату).\n\nИмя: интерактивная новелла The Week Before (2024) называет охранника последней недели **Ralph**, и фанаты читают это как имя Phone Guy. Прямой реплики «я Phone Guy» нет.",
+  "threads": [
+   "th-guards"
+  ],
+  "aliases": [
+   "Ralph (по The Week Before)"
+  ],
+  "ev": [
+   {
+    "s": "g-fnaf1",
+    "loc": "ночь 1, звонок",
+    "q": "It's amazing that the human body can live without the frontal lobe, you know?",
+    "note": "Про Bite of '87, а не про FNAF4.",
+    "g": "B"
+   },
+   {
+    "s": "w-the-week-before",
+    "loc": "страница книги",
+    "note": "Ralph на последней неделе ночным охранником, «Five nights (or is it six?)»."
+   }
+  ],
+  "img": "wk-phone-guy"
+ },
+ {
+  "id": "mike-schmidt",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-guards",
+  "title": "Майк Шмидт",
+  "sub": "охранник FNAF1",
+  "short": "Имя на чеке FNAF1. Майкл Афтон ли это, спорят до сих пор.",
+  "body": "Чек после 5-й ночи FNAF1 выписан на Mike Schmidt, $120. После 7-й ночи (custom night) приходит увольнение без имени. Связь с Майклом Афтоном держится на имени и на фразе SL «Father, it's me, Michael», прямого подтверждения нет.",
+  "threads": [
+   "th-guards",
+   "th-michael"
+  ],
+  "ev": [
+   {
+    "s": "dm-pinkslip",
+    "loc": "FNAF1 frame «the end», image 210",
+    "note": "чек Mike Schmidt $120; увольнение только за 7-ю ночь"
+   }
+  ],
+  "img": "wk-mike-schmidt"
+ },
+ {
+  "id": "jeremy-fitzgerald",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-guards",
+  "title": "Джереми Фицджеральд и Фриц Смит",
+  "sub": "охранники FNAF2",
+  "short": "Чеки 1987 года и увольнение «за первый день».",
+  "body": "Чеки FNAF2 после 5-й и 6-й ночей выписаны на Jeremy Fitzgerald, 11-12-1987 и 11-13-1987. Увольнение после 7-й ночи: «To: Fritz Smith... First day on the job! Really?!?!». Их имена потом стоят на надгробиях в титрах FFPS.",
+  "threads": [
+   "th-guards"
+  ],
+  "ev": [
+   {
+    "s": "dm-pinkslip",
+    "loc": "FNAF2 frame «the end 3», image 622",
+    "q": "PINK SLIP. To: Fritz Smith. Notice of Termination."
+   },
+   {
+    "s": "dm-graves",
+    "loc": "FFPS credits, image 1808",
+    "note": "надгробия Gabriel, Fritz, Susie, Jeremy"
+   }
+  ],
+  "img": "wk-jeremy-fitzgerald"
+ },
+ {
+  "id": "vanessa",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-plex",
+  "title": "Ванесса и Ванни",
+  "sub": "охранница Пиццаплекса и её «вторая сторона»",
+  "short": "Vanny это Ванесса под влиянием Glitchtrap.",
+  "body": "В Security Breach Ванесса охранница, Ванни это фигура в костюме кролика, которая служит Glitchtrap. Character Encyclopedia прямо описывает Ванни как сторону Ванессы под контролем Glitchtrap. В HW2 и тизере 2026 года (Ванни с «2» в маске) линия продолжается.",
+  "threads": [
+   "th-plex"
+  ],
+  "aliases": [
+   "Vanny",
+   "Tape Girl (спорно)"
+  ],
+  "ev": [
+   {
+    "s": "b-encyc",
+    "loc": "стр. 221",
+    "q": "Vanny is the side of her that’s in thrall to Glitchtrap.",
+    "note": "Vanny и Vanessa один человек: Vanny это часть, захваченная Glitchtrap."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 223",
+    "q": "Gregory learns children have been going missing at the Pizzaplex.",
+    "note": "Security Breach: в Pizzaplex пропадают дети, Грегори пытается выяснить причину."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 221",
+    "q": "Vanny is the side of her that’s in thrall to Glitchtrap.",
+    "note": "Vanny и Vanessa один человек: Vanny это часть, захваченная Glitchtrap."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 223",
+    "q": "Gregory learns children have been going missing at the Pizzaplex.",
+    "note": "Security Breach: в Pizzaplex пропадают дети, Грегори пытается выяснить причину."
+   }
+  ],
+  "img": "wk-vanessa"
+ },
+ {
+  "id": "gregory",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-plex",
+  "title": "Грегори",
+  "sub": "мальчик в Пиццаплексе, SB",
+  "short": "Герой Security Breach. В Ruin его голос подделывает Мимик.",
+  "body": "Ребёнок, запертый в Пиццаплексе, друг Глэмрок Фредди. Кто он, игра не говорит. Популярные версии: Crying Child, «Evan», робот/эндоскелет. В Ruin Кэсси слышит по рации «Грегори», а настоящий Грегори потом говорит, что это был не он: голос подделывал Мимик.",
+  "threads": [
+   "th-plex"
+  ],
+  "ev": [
+   {
+    "s": "w-gregory",
+    "loc": "страница персонажа"
+   }
+  ],
+  "img": "wk-gregory"
+ },
+ {
+  "id": "cassie",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-plex",
+  "title": "Кэсси",
+  "sub": "героиня Ruin",
+  "short": "Идёт за Грегори в разрушенный Пиццаплекс и выпускает Мимика.",
+  "body": "В Ruin Кэсси спускается в разрушенный Пиццаплекс, носит AR-маску Roxy, находит M.X.E.S. и выпускает то, что внутри. Её имя и «Cassidy» сравнивают, но прямой связи нет.",
+  "threads": [
+   "th-plex",
+   "th-mimic"
+  ],
+  "img": "wk-cassie"
+ },
+ {
+  "id": "edwin-murray",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-murray",
+  "title": "Эдвин Мюррей",
+  "sub": "инженер Murray Co., создатель Мимика",
+  "short": "Строит M1 для сына, потом M2. Конкурент и жертва Fazbear Entertainment.",
+  "body": "Secret of the Mimic (2025). Наследует Murray Co., женится на Фионе. Fazbear Entertainment отвергает их дизайны, Афтон переманивает людей и скупает фирму. Фиона погибает перед Fall Fest, сын Дэвид погибает позже. Эдвин строит M1 (эндоскелет-няню), потом M2 на его основе; в приступе горя бьёт M2, и тот перенимает его жестокость.\n\nРассказ «The Mimic» (Tales from the Pizzaplex #6) раньше дал похожую, но не совпадающую историю: там Дэвида сбивает белый фургон.",
+  "threads": [
+   "th-mimic"
+  ],
+  "aliases": [
+   "Mr. Helpful"
+  ],
+  "ev": [
+   {
+    "s": "g-sotm",
+    "loc": "аудиолог «The Incident»",
+    "q": "Stop. You're not him.",
+    "g": "B",
+    "note": "Эдвин срывается на M2, говорящем голосом Дэвида."
+   }
+  ],
+  "img": "wk-edwin-murray"
+ },
+ {
+  "id": "david-murray",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-murray",
+  "title": "Дэвид Мюррей",
+  "sub": "сын Эдвина",
+  "short": "Мальчик с белым тигром. Его смерть запускает историю Мимика.",
+  "body": "Сын Эдвина и Фионы. Белый тигр, сказка на ночь, M1 как няня. Запись хихиканья DAVID_00100 в файлах SotM использована для белого тигра (наш датамайн).",
+  "threads": [
+   "th-mimic"
+  ],
+  "ev": [
+   {
+    "s": "dm-sotm",
+    "loc": "события vo_white_tiger_child_giggles",
+    "note": "хихиканье белого тигра собрано из записи DAVID_00100"
+   }
+  ],
+  "img": "wk-david-murray"
+ },
+ {
+  "id": "mimic",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-murray",
+  "title": "Мимик (M1, M2, F10-N4)",
+  "sub": "эндоскелет, копирующий голоса и движения",
+  "short": "M1 стал F10-N4 в M.X.E.S., M2 это Мимик из Ruin и SotM.",
+  "body": "Эндоскелет, который учится копировать людей. M1 говорит голосом Фионы и уходит в хранилище M.X.E.S. как F10-N4; M2 перенимает жестокость Эдвина. В Ruin Кэсси выпускает его из M.X.E.S. под Пиццаплексом, и он говорит голосом Грегори. Скотт в 2024: «I don't think it's the last that we've seen of the mimic».",
+  "threads": [
+   "th-mimic"
+  ],
+  "aliases": [
+   "The Mimic",
+   "M2",
+   "F10-N4"
+  ],
+  "ev": [
+   {
+    "s": "dm-sotm",
+    "loc": "MIMIC_00600 (вырезанный субтитр)",
+    "q": "(M1) Hello, David. It is nice to meet you."
+   },
+   {
+    "s": "sc-2024-dawko",
+    "loc": "00:23:41",
+    "note": "Скотт про Мимика: «I don't think it's the last that we've seen of the mimic»."
+   }
+  ],
+  "img": "wk-mimic"
+ },
+ {
+  "id": "golden-freddy",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-souls",
+  "title": "Golden Freddy",
+  "sub": "жёлтый медведь-призрак",
+  "short": "Появляется во всех основных играх. Кто внутри, главный вечный спор.",
+  "body": "Призрачный жёлтый медведь из FNAF1 («IT'S ME»), FNAF2, UCN. Кандидаты на душу: ребёнок из Missing Children Incident (Cassidy по фанатской расшифровке Logbook), плачущий ребёнок, оба сразу. Ultimate Guide называет скрытую могилу в FFPS могилой Golden Freddy без имени.",
+  "threads": [
+   "th-cc"
+  ],
+  "aliases": [
+   "Fredbear (спорно)",
+   "Cassidy (фанатское)"
+  ],
+  "ev": [
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 271",
+    "q": "Though it holds some resemblance to the Fredbear animatronic, its true origins are unknown.",
+    "note": "Golden Freddy: гайд не знает его происхождения (связь с Fredbear лишь по сходству)."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 217",
+    "q": "The children (including Charlotte) vanish, the masks drop, and six balloons rise to indicate they've been released.",
+    "note": "Happiest Day (FNAF3): пять детей и Шарлотта освобождены; шесть шаров. Но Шарлотта остаётся как Puppet в Pizzeria Simulator."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 88 · интерпретация",
+    "q": "The hidden grave is also believed to be Golden Freddy's.",
+    "note": "Скрытая могила, по мнению фанатов, принадлежит Golden Freddy (ещё одна жертва/пятый ребёнок). Гайд отсылает к Survival Logbook."
+   }
+  ],
+  "img": "wk-golden-freddy"
+ },
+ {
+  "id": "springtrap",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-souls",
+  "title": "Springtrap",
+  "sub": "Афтон в костюме Spring Bonnie",
+  "short": "Единственный аниматроник FNAF3, внутри труп убийцы.",
+  "body": "Найден через 30 лет в Fazbear's Fright. Внутри видно тело. В FFPS это Scraptrap. В SB Burntrap с похожей головой и эндоскелетом в обгоревших руинах под Пиццаплексом.",
+  "threads": [
+   "th-william"
+  ],
+  "aliases": [
+   "Scraptrap",
+   "Burntrap (спорно)"
+  ],
+  "ev": [
+   {
+    "s": "b-tto",
+    "loc": "стр. 49",
+    "q": "The spring locks might not have killed him right away, but this is where he died.",
+    "note": "Чарли находит тело Дэйва в костюме в Freddy's: он умер там, но позже Спрингтрэп всё равно возвращается."
+   },
+   {
+    "s": "b-tto",
+    "loc": "стр. 139",
+    "q": "He wore what had once been a mascot suit of yellow fur, though what remained was now green with mold.",
+    "note": "Афтон жив, одет в жёлтый кроличий костюм, позеленевший от плесени (прообраз цвета Спрингтрэпа из игр)."
+   },
+   {
+    "s": "b-tto",
+    "loc": "стр. 140",
+    "q": "You’ve made me one with my creation. My name is Springtrap!",
+    "note": "Афтон называет себя Спрингтрэпом: слияние человека и костюма."
+   }
+  ]
+ },
+ {
+  "id": "glitchtrap",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-souls",
+  "title": "Glitchtrap",
+  "sub": "цифровой кролик из Help Wanted",
+  "short": "Вирус в коде VR-игры Fazbear Entertainment. Управляет Ванни.",
+  "body": "Появляется в Help Wanted как сущность в коде. Скотт: имена Glitchtrap и Burntrap попали в код как временные и стали каноничными. Студия в 2023 назвала концовку Princess Quest IV «the end of glitch trap».",
+  "threads": [
+   "th-william",
+   "th-plex"
+  ],
+  "ev": [
+   {
+    "s": "sw-2023-fuhnaff",
+    "loc": "около 00:54:53",
+    "q": "this is you know the end of glitch trap"
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 271",
+    "q": "starting out as green, glitching code with purple eyes, and slowly becoming more solid",
+    "note": "Glitchtrap: вирус в Freddy Fazbear Virtual Experience, цифровой перенос сознания."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 221",
+    "q": "Vanny is the side of her that’s in thrall to Glitchtrap.",
+    "note": "Vanny и Vanessa один человек: Vanny это часть, захваченная Glitchtrap."
+   }
+  ],
+  "img": "wk-glitchtrap"
+ },
+ {
+  "id": "remnant",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-souls",
+  "title": "Remnant и Agony",
+  "sub": "«остаток» души в металле",
+  "short": "Книжное объяснение одержимости: память и боль, впаянные в металл.",
+  "body": "Ultimate Guide и FFPS (кассеты) говорят о Remnant и о Scooper, который его извлекает. Fazbear Frights вводят Agony (теория доктора Таггарта) и Remnant как «metal is haunted». Это главная книжная механика душ.",
+  "threads": [
+   "th-henry"
+  ],
+  "ev": [
+   {
+    "s": "b-se",
+    "loc": "стр. 292",
+    "q": "When it gets dark, they will awaken; the children’s spirits will rise.",
+    "note": "Афтон утверждает, что духи убитых детей оживают по ночам внутри аниматроников."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 293",
+    "q": "They don’t remember,” Dave said. “They’ve forgotten. The dead do forget.",
+    "note": "Духи не помнят убийцу и нападают на любых взрослых, а не на Афтона: он считает, что сам защищён."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 317",
+    "q": "It was the other one, the one she remembered, the yellow Freddy from the diner. The costume her father used to wear.",
+    "note": "Золотой Фредди это старый костюм Генри из Fredbear's Family Diner; в нём ощущается дух Майкла."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 180",
+    "q": "believed the most powerful emotion was agony",
+    "note": "Stitchwraith создан доктором Тагартом, чтобы использовать энергию эмоций, самую сильную он считал агонию."
+   },
+   {
+    "s": "b-ff7",
+    "loc": "стр. 123",
+    "q": "“I am Agony.”",
+    "note": "Афтон в обличье свалки называет себя Agony: имя амальгамы из частей аниматроников; все части поют и танцуют."
+   }
+  ],
+  "img": "wk-remnant"
+ },
+ {
+  "id": "stitchwraith",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-books",
+  "title": "Stitchwraith, Джейк и Ларсон",
+  "sub": "сквозной сюжет эпилогов Fazbear Frights",
+  "short": "Эндоскелет в плаще с душой Джейка, детектив Ларсон, Элинор.",
+  "body": "Эпилоги книг 4-11 собирают отдельный роман: Stitchwraith бродит, Ларсон расследует, Агония Афтона собирается в амальгаму (книга 7), Элинор оказывается клоунской сущностью, Remnant определяют как «metal is haunted».",
+  "threads": [
+   "th-william"
+  ],
+  "ev": [
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 205",
+    "q": "They take this to mean that there are two souls inside him, tormenting each other",
+    "note": "Рассказ The Man in Room 1280: в мозге пациента два сигнала, медсёстры считают, что в нём две души. Гайд отождествляет его с Афтоном."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 226",
+    "q": "man described in the Story is William Afton.",
+    "note": "Meta-сюжет Stitchwraith Stingers: сожжённый человек из Room 1280 это Уильям Афтон."
+   },
+   {
+    "s": "b-encyc",
+    "loc": "стр. 180",
+    "q": "believed the most powerful emotion was agony",
+    "note": "Stitchwraith создан доктором Тагартом, чтобы использовать энергию эмоций, самую сильную он считал агонию."
+   },
+   {
+    "s": "b-ultimate",
+    "loc": "стр. 224",
+    "q": "seems aware that William Afton was responsible.",
+    "note": "В Stitchwraith Stingers детектив Ларсон знает, что убийства совершил Афтон."
+   },
+   {
+    "s": "b-ff7",
+    "loc": "стр. 117",
+    "q": "the Stitchwraith climbed out of the tight wad of trash.",
+    "note": "Эпилог книги: Stitchwraith выбирается из мусора на заброшенной фабрике, где собирается Афтон из хлама."
+   }
+  ],
+  "img": "wk-stitchwraith"
+ },
+ {
+  "id": "charlie-books",
+  "kind": "character",
+  "zone": "z-chars",
+  "cluster": "c-books",
+  "title": "Чарли из Silver Eyes",
+  "sub": "героиня трилогии",
+  "short": "Взрослая Чарли, Сэмми, Dave Miller. Отдельная континуальность.",
+  "body": "Трилогия Silver Eyes (2015-2017) с Чарли, её близнецом Сэмми и Афтоном под именем Dave Miller. Скотт в 2015 назвал книгу альтернативной линией. В The Fourth Closet настоящая Шарлотта умерла в детстве, а «Чарли» это аниматроник, собранный Генри.",
+  "threads": [
+   "th-henry"
+  ],
+  "ev": [
+   {
+    "s": "sc-2015-12-17",
+    "loc": "Steam-форум",
+    "q": "Sometimes a timeline gets so full that the only way to tell a real story is have the story set in a different timeline, an alternate universe..."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 122",
+    "q": "I think he was my twin brother.",
+    "note": "Чарли вспоминает, что у неё был брат-близнец (Сэмми), с которым она росла в первом ресторане."
+   },
+   {
+    "s": "b-se",
+    "loc": "стр. 137",
+    "q": "the rabbit snatched the boy to his breast, yanking them apart, and fled.",
+    "note": "Центральное воспоминание: человек в жёлтом кроличьем костюме выхватывает Сэмми из костюмерной и убегает; Чарли остаётся."
+   }
+  ]
+ }
+]

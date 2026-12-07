@@ -1,0 +1,1712 @@
+{
+ "g-fnaf1": {
+  "title": "Five Nights at Freddy's",
+  "type": "игра",
+  "year": 2014,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-fnaf2": {
+  "title": "Five Nights at Freddy's 2",
+  "type": "игра",
+  "year": 2014,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-fnaf3": {
+  "title": "Five Nights at Freddy's 3",
+  "type": "игра",
+  "year": 2015,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-fnaf4": {
+  "title": "Five Nights at Freddy's 4",
+  "type": "игра",
+  "year": 2015,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-world": {
+  "title": "FNaF World",
+  "type": "игра",
+  "year": 2016,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-sl": {
+  "title": "Sister Location",
+  "type": "игра",
+  "year": 2016,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-ffps": {
+  "title": "Freddy Fazbear's Pizzeria Simulator",
+  "type": "игра",
+  "year": 2017,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-ucn": {
+  "title": "Ultimate Custom Night",
+  "type": "игра",
+  "year": 2018,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-hw1": {
+  "title": "Help Wanted",
+  "type": "игра",
+  "year": 2019,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-sb": {
+  "title": "Security Breach",
+  "type": "игра",
+  "year": 2021,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-ruin": {
+  "title": "Security Breach: Ruin",
+  "type": "игра",
+  "year": 2023,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-hw2": {
+  "title": "Help Wanted 2",
+  "type": "игра",
+  "year": 2023,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-itp": {
+  "title": "Into the Pit",
+  "type": "игра",
+  "year": 2024,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-sotm": {
+  "title": "Secret of the Mimic",
+  "type": "игра",
+  "year": 2025,
+  "grade": "A",
+  "note": "файлы и текст игры; голосовые реплики сверены по вики-транскрипту, где помечено B"
+ },
+ "g-fnaf4h": {
+  "title": "FNAF4 Halloween Edition",
+  "type": "игра",
+  "year": 2015,
+  "grade": "A",
+  "note": "Скотт прямо назвал Halloween Edition неканоничной (Steam, 2015-10-20)"
+ },
+ "dm-fnaf4": {
+  "title": "датамайн FNAF4: цвета реплик, сундук",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/fnaf4_fnaf3_findings.md, события talk box, RGB точные"
+ },
+ "dm-pinkslip": {
+  "title": "датамайн: pink slip FNAF1 и FNAF2",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/pink_slip_findings.md"
+ },
+ "dm-graves": {
+  "title": "датамайн FFPS: могилы в титрах",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/ffps_graves_findings.md, image 1808"
+ },
+ "dm-sl": {
+  "title": "датамайн SL: код 1983, синий экран",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/sl_findings.md, rare_and_codes_findings.md"
+ },
+ "dm-sotm": {
+  "title": "датамайн SotM: вырезанные субтитры, тигр",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/sotm_findings.md"
+ },
+ "b-se": {
+  "title": "The Silver Eyes",
+  "type": "книга",
+  "year": 2016,
+  "grade": "A",
+  "note": "трилогия Silver Eyes, отдельная континуальность. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tto": {
+  "title": "The Twisted Ones",
+  "type": "книга",
+  "year": 2017,
+  "grade": "A",
+  "note": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tfc": {
+  "title": "The Fourth Closet",
+  "type": "книга",
+  "year": 2018,
+  "grade": "A",
+  "note": "трилогия Silver Eyes. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-logbook": {
+  "title": "Survival Logbook",
+  "type": "книга",
+  "year": 2017,
+  "grade": "A",
+  "note": "логбук к SL, вики считает его каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff1": {
+  "title": "Fazbear Frights #1: Into the Pit",
+  "type": "книга",
+  "year": 2019,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff2": {
+  "title": "Fazbear Frights #2: Fetch",
+  "type": "книга",
+  "year": 2020,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff3": {
+  "title": "Fazbear Frights #3: 1:35 AM",
+  "type": "книга",
+  "year": 2020,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff4": {
+  "title": "Fazbear Frights #4: Step Closer",
+  "type": "книга",
+  "year": 2020,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff5": {
+  "title": "Fazbear Frights #5: Bunny Call",
+  "type": "книга",
+  "year": 2020,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff6": {
+  "title": "Fazbear Frights #6: Blackbird",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff7": {
+  "title": "Fazbear Frights #7: The Cliffs",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff8": {
+  "title": "Fazbear Frights #8: Gumdrop Angel",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff9": {
+  "title": "Fazbear Frights #9: The Puppet Carver",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff10": {
+  "title": "Fazbear Frights #10: Friendly Face",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff11": {
+  "title": "Fazbear Frights #11: Prankster",
+  "type": "книга",
+  "year": 2021,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ff12": {
+  "title": "Fazbear Frights #12: Felix the Shark",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp1": {
+  "title": "Tales from the Pizzaplex #1: Lally's Game",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp2": {
+  "title": "Tales from the Pizzaplex #2: HAPPS",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp3": {
+  "title": "Tales from the Pizzaplex #3: Somniphobia",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp4": {
+  "title": "Tales from the Pizzaplex #4: Submechanophobia",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp5": {
+  "title": "Tales from the Pizzaplex #5: The Bobbiedots Conclusion",
+  "type": "книга",
+  "year": 2023,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp6": {
+  "title": "Tales from the Pizzaplex #6: Nexie",
+  "type": "книга",
+  "year": 2023,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex, рассказ The Mimic. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp7": {
+  "title": "Tales from the Pizzaplex #7: Tiger Rock",
+  "type": "книга",
+  "year": 2023,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-tftp8": {
+  "title": "Tales from the Pizzaplex #8: B7-2",
+  "type": "книга",
+  "year": 2023,
+  "grade": "A",
+  "note": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ultimate": {
+  "title": "The Ultimate Guide",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "официальный гайд. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-sbfiles": {
+  "title": "Security Breach Files",
+  "type": "книга",
+  "year": 2022,
+  "grade": "A",
+  "note": "официальный гайд. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-encyc": {
+  "title": "Character Encyclopedia",
+  "type": "книга",
+  "year": 2023,
+  "grade": "A",
+  "note": "официальный справочник. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-twb": {
+  "title": "The Week Before (Interactive Novel #1)",
+  "type": "книга",
+  "year": 2024,
+  "grade": "A",
+  "note": "интерактивная новелла, у нас нет pdf. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "b-ticket": {
+  "title": "Ticket to Fun Ephemera Kit",
+  "type": "книга",
+  "year": 2025,
+  "grade": "A",
+  "note": "вики считает каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически"
+ },
+ "sc-2015-08-24": {
+  "title": "Скотт, Steam: Halloween Content Update (про коробку)",
+  "type": "слова Скотта",
+  "year": 2015,
+  "grade": "A",
+  "url": "https://store.steampowered.com/news/app/388090",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2015-09-15": {
+  "title": "Скотт, Steam: «The story is complete»",
+  "type": "слова Скотта",
+  "year": 2015,
+  "grade": "A",
+  "url": "https://store.steampowered.com/news/app/388090",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2015-10-20": {
+  "title": "Скотт, Steam: Halloween Edition не канон",
+  "type": "слова Скотта",
+  "year": 2015,
+  "grade": "A",
+  "url": "https://store.steampowered.com/news/app/388090",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2015-12-17": {
+  "title": "Скотт, Steam-форум: книга как альтернативная линия",
+  "type": "слова Скотта",
+  "year": 2015,
+  "grade": "A",
+  "url": "https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2016-01-01": {
+  "title": "Скотт, Steam: FNaF World «last FNaF game»",
+  "type": "слова Скотта",
+  "year": 2016,
+  "grade": "A",
+  "url": "https://store.steampowered.com/news/app/388090",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2017-09-04": {
+  "title": "Скотт, Reddit: The retcon issue",
+  "type": "слова Скотта",
+  "year": 2017,
+  "grade": "A",
+  "url": "https://web.archive.org/web/2019/https://old.reddit.com/r/fivenightsatfreddys/comments/6y0qb1/the_retcon_issue/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2018-02-16": {
+  "title": "Скотт, Steam: Future of FNaF games",
+  "type": "слова Скотта",
+  "year": 2018,
+  "grade": "A",
+  "url": "https://store.steampowered.com/news/app/738060",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2018-dawko": {
+  "title": "Скотт, интервью Dawko 2018",
+  "type": "слова Скотта",
+  "year": 2018,
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=03E_hZdXqBE",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2018-11-12": {
+  "title": "Скотт, Steam: Upcoming Projects Mega-Thread",
+  "type": "слова Скотта",
+  "year": 2018,
+  "grade": "A",
+  "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2019-09-29": {
+  "title": "Скотт, Reddit: lore question about Help Wanted",
+  "type": "слова Скотта",
+  "year": 2019,
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2020-01-29": {
+  "title": "Скотт, Reddit: Just a note about the story",
+  "type": "слова Скотта",
+  "year": 2020,
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/evttcv/just_a_note_about_the_story/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2021-06": {
+  "title": "Скотт: уход 2021",
+  "type": "слова Скотта",
+  "year": 2021,
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/nybyo1/my_response_and_maybe_last_post/",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sc-2024-dawko": {
+  "title": "Скотт, интервью Dawko 2.0 (2024)",
+  "type": "слова Скотта",
+  "year": 2024,
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=lrgSbteWMC8",
+  "note": "прямая речь автора; интервью по автосубтитрам"
+ },
+ "sw-2025-dawko": {
+  "title": "Steel Wool, интервью Dawko 2025",
+  "type": "слова разработчиков",
+  "year": 2025,
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=5kh4D57hlLc",
+  "note": "автосубтитры, спикеры не подписаны"
+ },
+ "sw-2023-fuhnaff": {
+  "title": "Steel Wool, интервью FuhNaff 2023",
+  "type": "слова разработчиков",
+  "year": 2023,
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=YbEyTsel7g0",
+  "note": "автосубтитры; фраза про конец Glitchtrap, вики приписывает Jason Topolski"
+ },
+ "w-crying-child": {
+  "title": "FNAF Wiki: Crying Child",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-the-bite-of-83": {
+  "title": "FNAF Wiki: The Bite of '83",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Bite_of_%2783",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-the-bite-of-87": {
+  "title": "FNAF Wiki: The Bite of '87",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Bite_of_%2787",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-golden-freddy": {
+  "title": "FNAF Wiki: Golden Freddy",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-cassidy": {
+  "title": "FNAF Wiki: Cassidy",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Cassidy",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-william-afton": {
+  "title": "FNAF Wiki: William Afton",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-michael-afton": {
+  "title": "FNAF Wiki: Michael Afton",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-elizabeth-afton": {
+  "title": "FNAF Wiki: Elizabeth Afton",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-henry-emily": {
+  "title": "FNAF Wiki: Henry Emily",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-charlie-emily": {
+  "title": "FNAF Wiki: Charlie Emily",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Charlie_Emily",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-phone-guy": {
+  "title": "FNAF Wiki: Phone Guy",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phone_Guy",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-mike-schmidt": {
+  "title": "FNAF Wiki: Mike Schmidt",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-jeremy-fitzgerald": {
+  "title": "FNAF Wiki: Jeremy Fitzgerald",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Jeremy_Fitzgerald",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-fritz-smith": {
+  "title": "FNAF Wiki: Fritz Smith",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fritz_Smith",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-vanessa": {
+  "title": "FNAF Wiki: Vanessa",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-gregory": {
+  "title": "FNAF Wiki: Gregory",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-glitchtrap": {
+  "title": "FNAF Wiki: Glitchtrap",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-burntrap": {
+  "title": "FNAF Wiki: Burntrap",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-springtrap": {
+  "title": "FNAF Wiki: Springtrap",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Springtrap",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-the-mimic": {
+  "title": "FNAF Wiki: The Mimic",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-edwin-murray": {
+  "title": "FNAF Wiki: Edwin Murray",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Edwin_Murray",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-continuities": {
+  "title": "FNAF Wiki: Continuities",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-timeline-core-series": {
+  "title": "FNAF Wiki: Timeline (Core Series)",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-night-6-fnaf4": {
+  "title": "FNAF Wiki: Night 6 (FNaF4)",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Night_6_(FNaF4)",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-fredbear-plush": {
+  "title": "FNAF Wiki: Fredbear Plush",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fredbear_Plush",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-rwqfsfasxc": {
+  "title": "FNAF Wiki: RWQFSFASXC",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/RWQFSFASXC",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-lefty": {
+  "title": "FNAF Wiki: Lefty",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Lefty",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-scrap-baby": {
+  "title": "FNAF Wiki: Scrap Baby",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Scrap_Baby",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-ennard": {
+  "title": "FNAF Wiki: Ennard",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ennard",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-old-man-consequences": {
+  "title": "FNAF Wiki: Old Man Consequences",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-fruity-maze": {
+  "title": "FNAF Wiki: Fruity Maze",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-midnight-motorist": {
+  "title": "FNAF Wiki: Midnight Motorist",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-remnant": {
+  "title": "FNAF Wiki: Remnant",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Remnant",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-agony": {
+  "title": "FNAF Wiki: Agony",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Agony",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-stitchwraith": {
+  "title": "FNAF Wiki: Stitchwraith",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Stitchwraith",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-secret-of-the-mimic": {
+  "title": "FNAF Wiki: Secret of the Mimic",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Secret_of_the_Mimic",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-the-week-before": {
+  "title": "FNAF Wiki: The Week Before",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Week_Before",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-fazbear-entertainment": {
+  "title": "FNAF Wiki: Fazbear Entertainment",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Entertainment",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-silver-parrot-media": {
+  "title": "FNAF Wiki: Silver Parrot Media",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Silver_Parrot_Media",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-five-nights-at-freddys-2-film": {
+  "title": "FNAF Wiki: Five Nights at Freddy's 2 (Film)",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_2_(Film)",
+  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
+ },
+ "w-tcrf": {
+  "title": "The Cutting Room Floor: FNAF",
+  "type": "вики",
+  "year": 2024,
+  "grade": "B",
+  "url": "https://web.archive.org/web/2024/https://tcrf.net/Five_Nights_at_Freddy%27s",
+  "note": "вырезанный контент"
+ },
+ "nt-2020": {
+  "title": "N-time: Как продолжения уничтожили FNAF?",
+  "type": "видео-разбор",
+  "year": 2020,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=hkEkLM7HvW4",
+  "note": "мнение автора, цитаты по автосубтитрам"
+ },
+ "nt-2022": {
+  "title": "N-time: Как прочитать все книги FNAF",
+  "type": "видео-разбор",
+  "year": 2022,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=OZavUnu9fjU",
+  "note": "мнение автора, цитаты по автосубтитрам"
+ },
+ "nt-2024": {
+  "title": "N-time: Into the Pit сделал с ФНАФом нечто ужасное",
+  "type": "видео-разбор",
+  "year": 2024,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=gZnDt1RcRiA",
+  "note": "мнение автора, цитаты по автосубтитрам"
+ },
+ "nt-2025": {
+  "title": "N-time: Мимик перевернул сюжет FNAF (опять)",
+  "type": "видео-разбор",
+  "year": 2025,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=WosdSVW3bZU",
+  "note": "мнение автора, цитаты по автосубтитрам"
+ },
+ "nt-2026": {
+  "title": "N-time: Второй FNAF фильм ничего не раскрывал",
+  "type": "видео-разбор",
+  "year": 2026,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=CbcJA2VEX4A",
+  "note": "мнение автора, цитаты по автосубтитрам"
+ },
+ "gt-2015-solved": {
+  "title": "Game Theory: FNAF Mysteries SOLVED",
+  "type": "видео-разбор",
+  "year": 2015,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=GPugMe4ePEw",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2015-clue": {
+  "title": "Game Theory: The Clue that SOLVES FNAF",
+  "type": "видео-разбор",
+  "year": 2015,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=WvpO8To1qFg",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2017-bite": {
+  "title": "Game Theory: We were WRONG about the Bite",
+  "type": "видео-разбор",
+  "year": 2017,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=leTOy75OD5w",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2018-ucn": {
+  "title": "Game Theory: We Were Right ALL ALONG (UCN)",
+  "type": "видео-разбор",
+  "year": 2018,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=PV9jdolesMI",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2018-final": {
+  "title": "Game Theory: The FINAL Timeline",
+  "type": "видео-разбор",
+  "year": 2018,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=9t_h3yKntww",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2019-glitch": {
+  "title": "Game Theory: The Cult of Glitchtrap",
+  "type": "видео-разбор",
+  "year": 2019,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=fLVyv7U0cX0",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2020-puppet": {
+  "title": "Game Theory: The Faceless Puppet Master",
+  "type": "видео-разбор",
+  "year": 2020,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=A2hoDwuV6Io",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2021-reddit": {
+  "title": "Game Theory: Did Reddit Just SOLVE FNAF?",
+  "type": "видео-разбор",
+  "year": 2021,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=C-icyHEb7W4",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2022-sb": {
+  "title": "Game Theory: Security Breach",
+  "type": "видео-разбор",
+  "year": 2022,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=8ANfAt4hJ6Y",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2023-ruin": {
+  "title": "Game Theory: I SOLVED Ruin",
+  "type": "видео-разбор",
+  "year": 2023,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=kRsAOW2zE20",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2024-golden": {
+  "title": "Game Theory: We SOLVED Golden Freddy... Again",
+  "type": "видео-разбор",
+  "year": 2024,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=3Kh67eRsiao",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2024-twb": {
+  "title": "Game Theory: The Missing Key Is... Phone Guy?!",
+  "type": "видео-разбор",
+  "year": 2024,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2025-books": {
+  "title": "Game Theory: Are the FNAF Books Actually Canon?",
+  "type": "видео-разбор",
+  "year": 2025,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=MiwGYOqV5gA",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2025-mimic": {
+  "title": "Game Theory: Everything You Know About FNAF is a LIE",
+  "type": "видео-разбор",
+  "year": 2025,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=pPk-4m0ewwI",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "gt-2026-movie": {
+  "title": "Game Theory: FNAF 2 movie",
+  "type": "видео-разбор",
+  "year": 2026,
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs",
+  "note": "MatPat и команда Game Theory: аргументы есть, но это интерпретация"
+ },
+ "rw-forum-fnaf4": {
+  "title": "русская вики, форум: «Теория по FNaF 4: так сон или нет?»",
+  "type": "форум",
+  "year": 2025,
+  "grade": "D",
+  "url": "https://five-nights-at-freddys.fandom.com/ru/f/p/4400000000003918265",
+  "note": "фанатский пост"
+ },
+ "mailru-lobe": {
+  "title": "Ответы Mail.ru: «люди без лобной доли не видят сны»",
+  "type": "форум",
+  "year": 2025,
+  "grade": "D",
+  "url": "https://otvet.mail.ru/question/232052709",
+  "note": "ближайший найденный текст шутки, автор и дата неизвестны"
+ },
+ "ru-forum-gone": {
+  "title": "русская вики, форум: «О том как FNAF ушёл»",
+  "type": "форум",
+  "year": 2022,
+  "grade": "D",
+  "url": "https://five-nights-at-freddys.fandom.com/ru/f/p/4400000000003461696",
+  "note": "независимый пост, связь с N-time не доказана"
+ },
+ "nohole": {
+  "title": "«Нет дыр в сюжете, есть дыры в вашем понимании»",
+  "type": "цитата без источника",
+  "year": 2023,
+  "grade": "D",
+  "note": "приписывается Скотту, первоисточник не найден"
+ },
+ "sci-solms": {
+  "title": "Solms M. The Neuropsychology of Dreams (1997); Solms 2000, Behavioral and Brain Sciences 23(6)",
+  "type": "наука",
+  "year": 1997,
+  "grade": "A",
+  "url": "https://doi.org/10.1017/S0140525X00003976",
+  "note": "потеря сновидений при поражении вентромедиальной лобной области и у пациентов после лейкотомии"
+ },
+ "sci-yu": {
+  "title": "Yu C.K.-C. (2007) Cessation of dreaming and ventromesial frontal-region infarcts, Neuropsychoanalysis 9(1)",
+  "type": "наука",
+  "year": 2007,
+  "grade": "A",
+  "url": "https://doi.org/10.1080/15294145.2007.10773541",
+  "note": "клинические случаи"
+ },
+ "dm-fnaf4-count": {
+  "title": "датамайн FNAF4: счётчик «days until the party»",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "extract/fnaf4/frame_12.txt (кадр Cutscenes): [days left].SetCounterValue(5 - [scene].CounterValue), объект [days until text]"
+ },
+ "x-1": {
+  "title": "FNAF4, Ночь 6, финальный экран после укуса",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-2": {
+  "title": "Wiki: Crying Child, Night 6 summary",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-3": {
+  "title": "FNAF4, Ночи 1-5 (геймплей в спальне)",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-4": {
+  "title": "FNAF4, весь текст игры",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-5": {
+  "title": "Wiki: Michael Afton, комментарий в статье Mike Schmidt: \"the Crying Child died upon experiencing the Bite\"",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-6": {
+  "title": "Wiki: Eggs Benedict, раздел теорий",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Eggs_Benedict",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-7": {
+  "title": "FNAF4, Ночь 6",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-8": {
+  "title": "FNAF4, геймплей",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-9": {
+  "title": "Wiki: Mike Schmidt",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-10": {
+  "title": "Wiki: Mike Schmidt (HTML-комментарий)",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-11": {
+  "title": "FNAF4 Ночь 6",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-12": {
+  "title": "FNAF4",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-13": {
+  "title": "Wiki: Eggs Benedict, теории",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Eggs_Benedict",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-14": {
+  "title": "Wiki: Mike Schmidt, HTML-комментарий",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-15": {
+  "title": "Wiki: Eggs Benedict",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Eggs_Benedict",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-16": {
+  "title": "FNAF4 Ночь 5",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-17": {
+  "title": "FNAF2, Ночь 3 (дословную реплику не проверял)",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-18": {
+  "title": "FNAF4, Ночь 3 минигра (по вики)",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-19": {
+  "title": "Книга The Week Before (2024); пересказ Game Theory 2024-11-23",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-20": {
+  "title": "Game Theory 2017-04-29",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=leTOy75OD5w",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-21": {
+  "title": "Wiki: Crying Child, Night 4",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-22": {
+  "title": "FNAF4 Ночь 4",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-23": {
+  "title": "Survival Logbook; пересказ Game Theory 2024-07-13",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=3Kh67eRsiao",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-24": {
+  "title": "Wiki: Golden Freddy",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-25": {
+  "title": "Книга The Fourth Closet; wiki Golden Freddy",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-26": {
+  "title": "Книга The Week Before, Ночь 6; пересказ GT",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-27": {
+  "title": "Game Theory 2026-01-10",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-28": {
+  "title": "FNAF2 Custom Night; FNAF4",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-29": {
+  "title": "FNAF4",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-30": {
+  "title": "Wiki: Puppet",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Puppet",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-31": {
+  "title": "UCN, реплики Puppet",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-32": {
+  "title": "Wiki: Charlotte Emily",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Charlotte_Emily",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-33": {
+  "title": "Wiki: Lefty",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Lefty",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-34": {
+  "title": "Wiki: Lefty (disambiguation)",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Lefty",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-35": {
+  "title": "The Week Before; GT 2024-11-23",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-36": {
+  "title": "Wiki: Phone Guy",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phone_Guy",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-37": {
+  "title": "FNAF1 Ночи 1-5",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-38": {
+  "title": "The Week Before",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-39": {
+  "title": "FNAF1",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-40": {
+  "title": "The Week Before; GT 2024",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-41": {
+  "title": "Survival Logbook",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-42": {
+  "title": "FNAF2 film; GT 2026-01-10",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-43": {
+  "title": "FNAF2 Custom Night",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fritz_Smith",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-44": {
+  "title": "Wiki: Jeremy Fitzgerald, Speculation",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Jeremy_Fitzgerald",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-45": {
+  "title": "FNAF2",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-46": {
+  "title": "Wiki: William Afton",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-47": {
+  "title": "FFPS",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-48": {
+  "title": "SL; GT 2017",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=leTOy75OD5w",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-49": {
+  "title": "Wiki: William Afton/Dave Miller",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dave_Miller",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-50": {
+  "title": "—",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dave_Miller",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-51": {
+  "title": "FFPS финал; Silver Eyes",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-52": {
+  "title": "—",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-53": {
+  "title": "Security Breach, therapy tapes",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-54": {
+  "title": "Wiki: Glitchtrap",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-55": {
+  "title": "Wiki: The Mimic",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-56": {
+  "title": "Wiki: Burntrap",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-57": {
+  "title": "GT 2025-07-05",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=pPk-4m0ewwI",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-58": {
+  "title": "GT 2025-12-27",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=XXdgiFQeBYI",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-59": {
+  "title": "SL, финальные реплики",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Eggs_Benedict",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-60": {
+  "title": "Wiki: Michael Afton infobox",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-61": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-62": {
+  "title": "FFPS, cassette",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-63": {
+  "title": "Wiki: RWQFSFASXC",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/RWQFSFASXC",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-64": {
+  "title": "FNAF AR Special Delivery",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/RWQFSFASXC",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-65": {
+  "title": "—",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Shadow_Freddy",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-66": {
+  "title": "AR",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "A",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/RWQFSFASXC",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-67": {
+  "title": "—",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-68": {
+  "title": "Wiki: Stitchwraith",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Stitchwraith",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-69": {
+  "title": "Wiki: UCN",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ultimate_Custom_Night",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-70": {
+  "title": "Wiki: Vanny",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanny",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-71": {
+  "title": "Wiki: Gregory, Speculation",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-72": {
+  "title": "Wiki: Gregory",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-73": {
+  "title": "Wiki: Cassie",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Cassie",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-74": {
+  "title": "Wiki: Crying Child",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-75": {
+  "title": "Wiki; GT",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=C-icyHEb7W4",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-76": {
+  "title": "GT 2024-07-13",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=3Kh67eRsiao",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-77": {
+  "title": "GT; wiki Cassette Man",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=pPk-4m0ewwI",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-78": {
+  "title": "GT 2026-01-10",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-79": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Dave_Miller",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-80": {
+  "title": "GT 2024-11-23",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-81": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Entertainment",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-82": {
+  "title": "GT",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=737ahpytLWo",
+  "note": "прочитано агентом в сессии"
+ },
+ "x-83": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/FNaF_World",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-84": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-85": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-86": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-87": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ennard",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "x-88": {
+  "title": "Wiki",
+  "type": "из каталога теорий",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Help_Wanted_2",
+  "note": "по памяти агента, не открыто в сессии, сверять"
+ },
+ "mv-2023": {
+  "title": "фильм Five Nights at Freddy's",
+  "type": "фильм",
+  "year": 2023,
+  "grade": "A",
+  "note": "своя континуальность по FNAF1-3 (Скотт 2018)"
+ },
+ "mv-2025": {
+  "title": "фильм Five Nights at Freddy's 2",
+  "type": "фильм",
+  "year": 2025,
+  "grade": "A",
+  "note": "своя континуальность; Чарли гибнет, спасая мальчика; Springtrap в сцене после титров"
+ }
+}

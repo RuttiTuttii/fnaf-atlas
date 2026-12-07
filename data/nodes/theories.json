@@ -1,0 +1,1533 @@
+[
+ {
+  "id": "tt-fnaf4-dream",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "FNAF4: события в голове Crying Child (сон, кома, больница)",
+  "status": "mixed",
+  "short": "Ночи FNAF4 показывают страхи ребёнка перед укусом и/или его состояние на больничной койке; Nightmare-аниматроники это образы из его головы, а не реальные роботы.",
+  "body": "Ночи FNAF4 показывают страхи ребёнка перед укусом и/или его состояние на больничной койке; Nightmare-аниматроники это образы из его головы, а не реальные роботы.\n\n**кто популяризировал:**\n* Реддит r/fivenightsatfreddys и вики (точный пост не найден) (после 2015-07-23 (релиз FNAF4)) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_4)\n\n**что закрывает:** FNAF4 (частично),FNAF Survival Logbook (не проверено, что именно говорит)\n\nКонсенсус сообщества: Nightmares это страх ребёнка (вариант \"в голове\"), а вот кома против мгновенной смерти открыта. Оценки источников: A только сама игра; видео MatPat про FNAF4 по ID в этой сессии не найдено, поэтому конкретного эпизода не указываю.",
+  "ev": [
+   {
+    "s": "dm-fnaf4-count",
+    "loc": "frame_12 Cutscenes",
+    "q": "[days left].SetCounterValue(5 - [scene].CounterValue)",
+    "note": "счётчик дней до вечеринки: ночи 1-5 до укуса"
+   },
+   {
+    "s": "dm-fnaf4",
+    "loc": "frame ending",
+    "note": "финальный голос цветом девочки с косичками, не плюшевого Фредбера"
+   },
+   {
+    "s": "x-2",
+    "q": null,
+    "note": "Вики описывает: ребёнок после укуса \"presumably taken to the hospital\"; сцена Ночи 6 идёт уже после укуса",
+    "g": "B"
+   },
+   {
+    "s": "x-3",
+    "q": null,
+    "note": "Nightmare-аниматроники ведут себя как увеличенные версии игрушек из комнаты, а не как аниматроники из ресторана",
+    "g": "A"
+   },
+   {
+    "s": "x-4",
+    "note": "Игра ни разу прямо не называет сон, кому или больницу; слова \"dream\" в тексте нет (не найдено в проверенных материалах вики)",
+    "g": "B",
+    "con": true
+   },
+   {
+    "s": "x-5",
+    "note": "Вики-редакторы фиксируют только факт смерти от укуса и не пишут про кому",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child",
+   "ev-fnaf4-end",
+   "myth-frontal-lobe"
+  ],
+  "verdict": "**Смешано, и это честно.** Ночи 1-5 по счётчику мини-игр идут **до** укуса, значит это не «сон в коме», а кошмары живого ребёнка (или чья-то проекция, см. версию про вину Майкла). Ночи 6-8 после укуса: тут версия «он лежит без сознания, может в больнице» опирается на обстановку последней сцены, но прямой реплики нет. Слова «dream» и «hospital» в тексте FNAF4 не встречаются."
+ },
+ {
+  "id": "tt-fnaf4-michael-guilt",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "FNAF4 как кошмар/вина Майкла (старшего брата), а не Crying Child",
+  "status": "open",
+  "short": "Вариант: сон видит старший брат, который держал Crying Child у пасти Fredbear, а не сам укушенный.",
+  "body": "Вариант: сон видит старший брат, который держал Crying Child у пасти Fredbear, а не сам укушенный.\n\n**кто популяризировал:**\n* Фанаты после SL (2016-10-07) и Survival Logbook; конкретного автора не нашёл (2016-2020)\n\n**что закрывает:** \n\nСлабая теория, основа в одной реплике брата. Блоггер-источников со ссылкой не найдено.",
+  "ev": [
+   {
+    "s": "x-6",
+    "q": null,
+    "note": "Фрагменты Survival Logbook связывают книгу с Майклом и содержат отсылки к Nightmare Fredbear",
+    "g": "B"
+   },
+   {
+    "s": "x-7",
+    "q": null,
+    "note": "Брат шепчет \"I don't know if you can hear me... I'm sorry\" на экране Ночи 6",
+    "g": "A"
+   },
+   {
+    "s": "x-8",
+    "note": "Игрок в минигре и в Ночах 1-5 управляет ребёнком в спальне, не братом",
+    "g": "A",
+    "con": true
+   },
+   {
+    "s": "x-9",
+    "note": "Вики прямо исключает \"Майкл = Crying Child\" из статьи Mike Schmidt, но не про сон брата",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child",
+   "michael-afton"
+  ]
+ },
+ {
+  "id": "crying-child-died",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Crying Child умер после укуса",
+  "status": "mixed",
+  "short": "Укушенный ребёнок не выжил; его дух позже оказывается в аниматронике.",
+  "body": "Укушенный ребёнок не выжил; его дух позже оказывается в аниматронике.\n\n**кто популяризировал:**\n* Вики FNAF (позиция редакторов) (актуально на 2026) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child)\n\n**что закрывает:** FNAF4,FNAF Fazbear Frights: The Real Jake (параллель, не прямо)\n\nПринята как рабочая версия вики и большинства теоретиков. Смерть подтверждена косвенно.",
+  "ev": [
+   {
+    "s": "x-10",
+    "q": null,
+    "note": "Вики: \"The Crying Child died upon experiencing the Bite\" (комментарий редакторов)",
+    "g": "B"
+   },
+   {
+    "s": "x-11",
+    "q": null,
+    "note": "В Ночи 6 пустота и угасание плюшей в стиле смертного сна",
+    "g": "A"
+   },
+   {
+    "s": "x-12",
+    "note": "Игра не показывает смерть явно (экран \"flatline\" это вики-иллюстрация, в самой игре сверка не проводилась)",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "crying-child-is-michael",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Crying Child = Michael Afton (а не брат)",
+  "status": "debunked",
+  "short": "Укушенный ребёнок выжил и вырос в Майкла из SL.",
+  "body": "Укушенный ребёнок выжил и вырос в Майкла из SL.\n\n**кто популяризировал:**\n* Фанаты после выхода Survival Logbook (2017) (2017)\n\n**что закрывает:** The Freddy Files,FNAF4\n\nВики считает Майкла старшим братом. Фрагмент вики про Freddy Files обрезан, формулировка неполная.",
+  "ev": [
+   {
+    "s": "x-13",
+    "q": null,
+    "note": "Survival Logbook, по мнению части фанатов, принадлежал Майклу и содержит отсылки к Crying Child",
+    "g": "B"
+   },
+   {
+    "s": "x-14",
+    "q": null,
+    "note": "Вики-редакторы комментируют: теорию про Mike = Crying Child в Mike Schmidt не добавлять",
+    "g": "B"
+   },
+   {
+    "s": "x-15",
+    "note": "The Freddy Files называет Майкла старшим братом во всех трёх изданиях (по вики)",
+    "g": "B",
+    "con": true
+   },
+   {
+    "s": "x-16",
+    "note": "Ребёнок получает фатальную травму головы в FNAF4",
+    "g": "A",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "bite-83-vs-87",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Bite of 83 против Bite of 87 (два укуса, кто жертва)",
+  "status": "mixed",
+  "short": "В FNAF2 Phone Guy называет Bite of 87; FNAF4 показывает укус в Fredbear Family Diner. Вопрос: один это укус или два и когда.",
+  "body": "В FNAF2 Phone Guy называет Bite of 87; FNAF4 показывает укус в Fredbear Family Diner. Вопрос: один это укус или два и когда.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"We were WRONG about the Bite\" (2017); по транскрипту автор допускает, что дата уже не важна (2017-04-29) [ссылка](https://www.youtube.com/watch?v=leTOy75OD5w)\n* Game Theory / MatPat: \"The Clue that SOLVES FNAF\" (2015-12, ранняя версия) (2015-12-13) [ссылка](https://www.youtube.com/watch?v=WvpO8To1qFg)\n\n**что закрывает:** FNAF2,FNAF4,The Week Before\n\nКонсенсус 2018+: 83 это Crying Child в FNAF4, 87 это FNAF2 жертва (часто Jeremy или Fritz). В этой сессии подтверждение \"два укуса\" прямым текстом игры не получено.",
+  "ev": [
+   {
+    "s": "x-17",
+    "q": null,
+    "note": "Phone Guy в FNAF2 называет событие Bite of 87 (инцидент с потерей лобной доли у жертвы)",
+    "g": "A"
+   },
+   {
+    "s": "x-18",
+    "q": null,
+    "note": "В минигре Ночи 3 FNAF4 на экране ТВ мультфильм \"Fredbear & Friends\" датирован 1983",
+    "g": "B"
+   },
+   {
+    "s": "x-19",
+    "q": null,
+    "note": "Из книги The Week Before MatPat выводит, что укусил Фокси, а не Фредди",
+    "g": "C"
+   },
+   {
+    "s": "x-12",
+    "note": "Дата в FNAF4 это год рекламы на ТВ, а не год укуса; год укуса игра не называет",
+    "g": "B",
+    "con": true
+   },
+   {
+    "s": "x-20",
+    "note": "Блоггеры расходятся: часть считает 83 и 87 одним событием, часть двумя",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child",
+   "ev-bite83",
+   "ev-bite87",
+   "note-two-bites"
+  ]
+ },
+ {
+  "id": "fnaf4-box-spare-parts",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Что в коробке FNAF4 / в комнате запчастей",
+  "status": "open",
+  "short": "Интерпретация запроса неоднозначна: вики фиксирует в Ночи 4 мини-игры комнату запчастей с безголовым жёлтым костюмом; фанаты спорят, что внутри.",
+  "body": "Интерпретация запроса неоднозначна: вики фиксирует в Ночи 4 мини-игры комнату запчастей с безголовым жёлтым костюмом; фанаты спорят, что внутри.\n\n**кто популяризировал:**\n* Не установлено (термин \"коробка\" не нашёл в вики) (—)\n\n**что закрывает:** \n\nВопрос в запросе мог иметь в виду другое (например, ящик/подарок). Не нашёл однозначного \"box\" в FNAF4. Если нужен конкретный предмет, уточни.",
+  "ev": [
+   {
+    "s": "x-21",
+    "q": null,
+    "note": "Вики: Ночь 4 мини-игры, ребёнок заперт в комнате запчастей, на полках головы и безголовый жёлтый костюм с чем-то в горловине",
+    "g": "B"
+   },
+   {
+    "s": "x-22",
+    "note": "Что именно торчит из горловины, игра не говорит",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "golden-freddy-cassidy",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Golden Freddy = Cassidy (дух детей)",
+  "status": "open",
+  "short": "Cassidy имя духа в Golden Freddy, найдено в Survival Logbook; позже связана с Crying Child.",
+  "body": "Cassidy имя духа в Golden Freddy, найдено в Survival Logbook; позже связана с Crying Child.\n\n**кто популяризировал:**\n* Фанат на реддите через код в Survival Logbook (2020-2021 (точный пост не найден)) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy)\n* Game Theory / MatPat: \"We SOLVED Golden Freddy... Again!\" (канал dual process theory: Crying Child = Cassidy) (2024-07-13) [ссылка](https://www.youtube.com/watch?v=3Kh67eRsiao)\n\n**что закрывает:** \n\nИгровая канва: Scott не подтверждал. Видео GT 2024 меняет свою позицию относительно ранних, расхождения с каноном книг помечено.",
+  "ev": [
+   {
+    "s": "x-23",
+    "q": null,
+    "note": "Имя Cassidy найдено фанатами в Survival Logbook (word search)",
+    "g": "C"
+   },
+   {
+    "s": "x-24",
+    "q": null,
+    "note": "Вики: \"believed by some to be named Cassidy... discovered in the Survival Logbook\"",
+    "g": "B"
+   },
+   {
+    "s": "x-25",
+    "note": "Cassidy во Fourth Closet это жертва MCI, не связанная с Golden Freddy",
+    "g": "B",
+    "con": true
+   },
+   {
+    "s": "x-24",
+    "note": "Golden Freddy в книгах (Andrew, Michael Brooks) не связан с Bite Victim",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "golden-freddy-two-spirits",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "В Golden Freddy два духа",
+  "status": "open",
+  "short": "Один дух жертвы MCI и один Bite Victim.",
+  "body": "Один дух жертвы MCI и один Bite Victim.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Did Reddit Just SOLVE FNAF?\" (2021-02-20): \"high likelihood of two spirits\" (2021-02-20) [ссылка](https://www.youtube.com/watch?v=C-icyHEb7W4)\n* Game Theory / MatPat: The Week Before: два голоса (2024-11-23) (2024-11-23) [ссылка](https://www.youtube.com/watch?v=UgnvIn4uWko)\n\n**что закрывает:** The Week Before (частично)\n\nФильмы отдельный канон, против них сравнивать нельзя.",
+  "ev": [
+   {
+    "s": "x-26",
+    "q": null,
+    "note": "В The Week Before, Ralph слышит под шумом \"it's me\" другой голос полными предложениями (по Game Theory)",
+    "g": "C"
+   },
+   {
+    "s": "x-27",
+    "note": "FNAF2 фильм: GT утверждает, что в локации один дух, Puppet; ломает \"два духа\" только в киноверсии",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "golden-freddy-fredbear",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Golden Freddy = Fredbear",
+  "status": "mixed",
+  "short": "Golden Freddy в FNAF1/2 это Fredbear из Family Diner с духом внутри.",
+  "body": "Golden Freddy в FNAF1/2 это Fredbear из Family Diner с духом внутри.\n\n**кто популяризировал:**\n* Фанаты 2015 после FNAF4 (2015-07+)\n\n**что закрывает:** FNAF2,FNAF3,FNAF4\n\nПринято, что Golden Freddy костюм Fredbear с духом; без дословной цитаты.",
+  "ev": [
+   {
+    "s": "x-28",
+    "q": null,
+    "note": "Желтый медведь с цилиндром и бабочкой выглядит как Fredbear; в FNAF2 есть Withered Golden Freddy",
+    "g": "A"
+   },
+   {
+    "s": "x-29",
+    "note": "Golden Freddy FNAF1 имеет другой голос/механику; в FNAF4 отдельно Fredbear и Spring Bonnie",
+    "g": "A",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "puppet-charlie",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Puppet = Charlie (Charlotte Emily)",
+  "status": "confirmed",
+  "short": "Дух дочери Генри Эмили живёт в Марионетке.",
+  "body": "Дух дочери Генри Эмили живёт в Марионетке.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"The Faceless Puppet Master\" (2020-01-18) (2020-01-18) [ссылка](https://www.youtube.com/watch?v=A2hoDwuV6Io)\n\n**что закрывает:** FFPS (Security Puppet minigame),UCN\n\nВики пишет \"confirmed\". Цитаты UCN не извлекал.",
+  "ev": [
+   {
+    "s": "x-30",
+    "q": null,
+    "note": "Вики: Puppet закоротило под дождём, пока он держал Charlie, её дух вселился в Puppet; подтверждено в FFPS (Security Puppet) и UCN",
+    "g": "B"
+   },
+   {
+    "s": "x-31",
+    "q": null,
+    "note": "Puppet говорит в UCN",
+    "g": "A"
+   },
+   {
+    "s": "x-32",
+    "note": "В книгах Silver Eyes иные детали; фильмы переименовывают контекст",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy",
+   "charlie-emily",
+   "ev-charlie-death"
+  ]
+ },
+ {
+  "id": "lefty-is-puppet-trap",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Lefty = ловушка для Puppet (L.E.F.T.E.)",
+  "status": "confirmed",
+  "short": "Lefty это аниматроник-контейнер, созданный чтобы заманить и забрать Puppet.",
+  "body": "Lefty это аниматроник-контейнер, созданный чтобы заманить и забрать Puppet.\n\n**кто популяризировал:**\n* Wiki/фанаты после FFPS 2017-06-04 (2017) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Lefty)\n\n**что закрывает:** FFPS,UCN\n\nПринято сообществом.",
+  "ev": [
+   {
+    "s": "x-33",
+    "q": null,
+    "note": "Вики: aka \"Lure Encapsulate Fuse Transport and Extract (L.E.F.T.E.)\"; описан как оболочка для Puppet",
+    "g": "B"
+   },
+   {
+    "s": "x-34",
+    "note": "В вики статья Lefty отмечает: \"the animatronic that he is designed to encapsulate, The Puppet\"; формально это название роли, не прямое подтверждение",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "phone-guy-ralph",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Phone Guy = Ralph (сотрудник)",
+  "status": "confirmed",
+  "short": "Голос на телефоне в FNAF1 назван Ральфом в книге The Week Before.",
+  "body": "Голос на телефоне в FNAF1 назван Ральфом в книге The Week Before.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"The Missing Key Is... Phone Guy?!\" (2024-11-23): Ralph is Phone Guy (2024-11-23) [ссылка](https://www.youtube.com/watch?v=UgnvIn4uWko)\n\n**что закрывает:** The Week Before\n\nИмя Ralph подтверждено книгой; связь с SotM Ralph не доказана.",
+  "ev": [
+   {
+    "s": "x-35",
+    "q": null,
+    "note": "Книга The Week Before: игрок за Ральфа, охранника перед FNAF1; Ральф это Phone Guy (по Game Theory)",
+    "g": "C"
+   },
+   {
+    "s": "x-36",
+    "q": null,
+    "note": "Вики: Phone Guy в интервики Ralph; но связь с Ralph из Secret of the Mimic пока спекуляция",
+    "g": "B"
+   },
+   {
+    "s": "x-36",
+    "note": "Вики: Ralph из SotM = Phone Guy только спекуляция (мог переманить Уильям)",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "phone-guy-henry",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Phone Guy = Henry",
+  "status": "debunked",
+  "short": "Фанатская теория: голос в FNAF1/2 принадлежит соучредителю Henry.",
+  "body": "Фанатская теория: голос в FNAF1/2 принадлежит соучредителю Henry.\n\n**кто популяризировал:**\n* Реддит и блогеры до 2024 (2015-2022 (точный пост не найден))\n\n**что закрывает:** The Week Before\n\nHenry = Cassette Man из FFPS, отдельный человек.",
+  "ev": [
+   {
+    "s": "x-37",
+    "q": null,
+    "note": "Обе роли знают внутреннюю кухню Fazbear (инструктаж, тайны компании)",
+    "g": "A"
+   },
+   {
+    "s": "x-38",
+    "note": "The Week Before называет Phone Guy Ральфом, а не Henry",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "phone-guy-william",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Phone Guy = William Afton",
+  "status": "debunked",
+  "short": "Фанатская теория: голос принадлежит Уильяму, чтобы убивать охранников.",
+  "body": "Фанатская теория: голос принадлежит Уильяму, чтобы убивать охранников.\n\n**кто популяризировал:**\n* Фанаты 2014-2015 (2014)\n\n**что закрывает:** The Week Before",
+  "ev": [
+   {
+    "s": "x-39",
+    "q": null,
+    "note": "Phone Guy спокойно относится к убийствам",
+    "g": "A"
+   },
+   {
+    "s": "x-40",
+    "note": "Ральф погибает у ночи 4 по The Week Before",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "tt-mike-schmidt",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Mike Schmidt = Michael Afton",
+  "status": "mixed",
+  "short": "Охранник FNAF1 это псевдоним Майкла.",
+  "body": "Охранник FNAF1 это псевдоним Майкла.\n\n**кто популяризировал:**\n* Фанаты, вики-спекуляция (2017+) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Mike_Schmidt)\n* Game Theory / MatPat: обсуждает как \"longest belief\" (2026-01-10) [ссылка](https://www.youtube.com/watch?v=0i_fVDpQBJs)\n\n**что закрывает:** \n\nВ игровом каноне открыта.",
+  "ev": [
+   {
+    "s": "x-41",
+    "q": null,
+    "note": "Survival Logbook принадлежал \"Mike\"; ссылки на SL",
+    "g": "A"
+   },
+   {
+    "s": "x-9",
+    "q": null,
+    "note": "Оба с синими глазами (по вики)",
+    "g": "B"
+   },
+   {
+    "s": "x-42",
+    "note": "Фильм 2 показывает Mike Schmidt и Michael Afton раздельно; для кино это отдельный канон",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "phone-guy",
+   "mike-schmidt",
+   "michael-afton"
+  ]
+ },
+ {
+  "id": "jeremy-fritz-fates",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Jeremy Fitzgerald и Fritz Smith: судьбы",
+  "status": "open",
+  "short": "Jeremy жертва Bite of 87 и Fritz уволен.",
+  "body": "Jeremy жертва Bite of 87 и Fritz уволен.\n\n**кто популяризировал:**\n* Вики/реддит (2014+) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Jeremy_Fitzgerald)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-43",
+    "q": null,
+    "note": "Fritz получает сообщение \"GREAT!! (Now get out.) note: First day on the job? Really?!?!\"",
+    "g": "A"
+   },
+   {
+    "s": "x-44",
+    "q": null,
+    "note": "Вики: Jeremy мог пострадать от Bite of 87",
+    "g": "B"
+   },
+   {
+    "s": "x-45",
+    "note": "Игра не говорит прямо",
+    "g": "A",
+    "con": true
+   }
+  ],
+  "links": [
+   "phone-guy",
+   "jeremy-fitzgerald"
+  ]
+ },
+ {
+  "id": "purple-guy-william-afton",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Purple Guy = William Afton",
+  "status": "confirmed",
+  "short": "Фиолетовый убийца в Atari-минигрях это William.",
+  "body": "Фиолетовый убийца в Atari-минигрях это William.\n\n**кто популяризировал:**\n* Game Theory / MatPat: FNAF Mysteries SOLVED pt.1 (2015-04-26, до FFPS) (2015-04-26) [ссылка](https://www.youtube.com/watch?v=GPugMe4ePEw)\n\n**что закрывает:** FFPS,Silver Eyes,Freddy Files",
+  "ev": [
+   {
+    "s": "x-46",
+    "q": null,
+    "note": "Silver Eyes: Dave Miller = William Afton, \"Springtrap\"; Вики Springtrap = William Afton",
+    "g": "B"
+   },
+   {
+    "s": "x-47",
+    "q": null,
+    "note": "FFPS подтверждает Springtrap и Afton",
+    "g": "A"
+   },
+   {
+    "s": "x-48",
+    "note": "Michael тоже \"Purple Guy\" в SL, что вызвало спор \"второй Purple Guy\"",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "dave-miller-william",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Dave Miller = William Afton",
+  "status": "confirmed",
+  "short": "Псевдоним охранника в Silver Eyes.",
+  "body": "Псевдоним охранника в Silver Eyes.\n\n**кто популяризировал:**\n* Книга Silver Eyes (2015) (2015) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Dave_Miller)\n\n**что закрывает:** The Silver Eyes\n\nВ книжном каноне.",
+  "ev": [
+   {
+    "s": "x-49",
+    "q": null,
+    "note": "Вики: Afton alias Dave Miller, охранник заброшенного молла",
+    "g": "B"
+   },
+   {
+    "s": "x-50",
+    "note": "Книги и игры разный канон",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "springtrap-william",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Springtrap = William Afton",
+  "status": "confirmed",
+  "short": "Тело в Spring Bonnie это William.",
+  "body": "Тело в Spring Bonnie это William.\n\n**кто популяризировал:**\n* Game Theory / MatPat: FNAF Mysteries SOLVED pt.1 (2015-04-26) [ссылка](https://www.youtube.com/watch?v=GPugMe4ePEw)\n\n**что закрывает:** FFPS,Silver Eyes",
+  "ev": [
+   {
+    "s": "x-51",
+    "q": null,
+    "note": "FFPS: Scraptrap это William; книги",
+    "g": "A"
+   },
+   {
+    "s": "x-52",
+    "note": "Mimic/Glitchtrap запутывают",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "springtrap",
+   "ev-springlock-death"
+  ]
+ },
+ {
+  "id": "tt-glitchtrap",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Glitchtrap = William / Mimic / вирус",
+  "status": "open",
+  "short": "Три версии: цифровой William, Mimic, или Burntrap.",
+  "body": "Три версии: цифровой William, Mimic, или Burntrap.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"The Cult of Glitchtrap\" (2019-11-16) (2019-11-16) [ссылка](https://www.youtube.com/watch?v=fLVyv7U0cX0)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-53",
+    "q": null,
+    "note": "Therapy CDs в Security Breach связывают Glitchtrap с William",
+    "g": "A"
+   },
+   {
+    "s": "x-54",
+    "q": null,
+    "note": "Вики не объединяет Glitchtrap, Burntrap, William, Mimic до конкретных доказательств",
+    "g": "B"
+   },
+   {
+    "s": "x-55",
+    "note": "Вики: Mimic мог собирать данные для Glitchtrap (HW2 memory plushies)",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "springtrap",
+   "glitchtrap"
+  ]
+ },
+ {
+  "id": "burntrap-identity",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Burntrap = William или Mimic",
+  "status": "open",
+  "short": "Сожжённый Spring Bonnie из Curse of Dreadbear.",
+  "body": "Сожжённый Spring Bonnie из Curse of Dreadbear.\n\n**кто популяризировал:**\n* Фанаты после HW DLC 2019 (2019-2020) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-56",
+    "q": null,
+    "note": "Вики статья Burntrap",
+    "g": "B"
+   },
+   {
+    "s": "x-54",
+    "note": "Вики отделяет Burntrap от Mimic и William",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "springtrap"
+  ]
+ },
+ {
+  "id": "tt-mimic-retcon",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Mimic заменил Afton / ретконн (Secret of the Mimic 2025)",
+  "status": "mixed",
+  "short": "SotM даёт Mimic главную роль злодея; спор, переписан ли Afton.",
+  "body": "SotM даёт Mimic главную роль злодея; спор, переписан ли Afton.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Everything You Know About FNAF is a LIE!\" (2025-07-05) (2025-07-05) [ссылка](https://www.youtube.com/watch?v=pPk-4m0ewwI)\n* Game Theory / MatPat: \"COMPLETE Lore of Secret of the Mimic\" (2025-12-27) (2025-12-27) [ссылка](https://www.youtube.com/watch?v=XXdgiFQeBYI)\n\n**что закрывает:** Secret of the Mimic\n\nБлоггеры расходятся. Главный разбор в этой сессии только GT.",
+  "ev": [
+   {
+    "s": "x-57",
+    "q": null,
+    "note": "GT: SotM как самая ранняя запись таймлайна, переставляет персонажей",
+    "g": "C"
+   },
+   {
+    "s": "x-58",
+    "q": null,
+    "note": "M2 заменяет детали после повреждений (ноги), копирует ребёнка в Ruin (по GT)",
+    "g": "C"
+   },
+   {
+    "s": "x-58",
+    "note": "Автор GT оговаривает, что одна и та же \"Mimic\" серия включает M1 и M2, это не ретконн Afton",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "springtrap",
+   "mimic",
+   "myth-retcons"
+  ]
+ },
+ {
+  "id": "michael-eggs-benedict",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Michael Afton = Eggs Benedict (SL)",
+  "status": "confirmed",
+  "short": "Герой SL это Майкл, старший сын William.",
+  "body": "Герой SL это Майкл, старший сын William.\n\n**кто популяризировал:**\n* Вики/FFPS 2017 (2017) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Eggs_Benedict)\n\n**что закрывает:** Sister Location",
+  "ev": [
+   {
+    "s": "x-59",
+    "q": null,
+    "note": "Michael: \"Something is wrong with me. I should be dead. But I'm not.\"",
+    "g": "A"
+   },
+   {
+    "s": "x-15",
+    "q": null,
+    "note": "Вики: Eggs Benedict это прозвище Майкла от HandUnit",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "michael-purple-sl",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Michael в SL фиолетовый (мёртвый)",
+  "status": "confirmed",
+  "short": "Тело Майкла в финале SL это фиолетовый труп.",
+  "body": "Тело Майкла в финале SL это фиолетовый труп.\n\n**кто популяризировал:**\n* Wiki (2016) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton)\n\n**что закрывает:** Sister Location",
+  "ev": [
+   {
+    "s": "x-60",
+    "q": null,
+    "note": "Вики: цвет кожи фиолетовый (труп)",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton",
+   "ev-sl",
+   "michael-afton"
+  ]
+ },
+ {
+  "id": "elizabeth-is-baby",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Elizabeth Afton = Circus Baby",
+  "status": "confirmed",
+  "short": "Дух дочери William в Circus Baby.",
+  "body": "Дух дочери William в Circus Baby.\n\n**кто популяризировал:**\n* Вики (2016-2017) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton)\n\n**что закрывает:** Sister Location,FFPS",
+  "ev": [
+   {
+    "s": "x-61",
+    "q": null,
+    "note": "Вики: Elizabeth Afton, дочь William",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton",
+   "elizabeth-afton",
+   "ev-elizabeth"
+  ]
+ },
+ {
+  "id": "henry-cassette-man",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Henry = Cassette Man",
+  "status": "confirmed",
+  "short": "Голос кассеты в FFPS это Henry.",
+  "body": "Голос кассеты в FFPS это Henry.\n\n**кто популяризировал:**\n* Wiki (2017) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily)\n\n**что закрывает:** FFPS",
+  "ev": [
+   {
+    "s": "x-62",
+    "q": null,
+    "note": "Cassette Man: \"...the darkest pit of hell has opened to swallow you whole... Old Friend.\"",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "william-afton",
+   "henry-emily",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "shadow-freddy-bonnie-identity",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Shadow Freddy / Shadow Bonnie (RWQFSFASXC) = Crying Child / Henry",
+  "status": "open",
+  "short": "Тени это духи или проявления.",
+  "body": "Тени это духи или проявления.\n\n**кто популяризировал:**\n* Wiki/фанаты (2014+) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/RWQFSFASXC)\n\n**что закрывает:** \n\nRemnant связан с книгами.",
+  "ev": [
+   {
+    "s": "x-63",
+    "q": null,
+    "note": "Вики: RWQFSFASXC это официальное имя от Scott",
+    "g": "B"
+   },
+   {
+    "s": "x-64",
+    "q": null,
+    "note": "AR: \"Shadowy Remnant guarding it\"",
+    "g": "A"
+   },
+   {
+    "s": "x-65",
+    "note": "Связи с Crying Child/Henry в проверенных источниках не нашёл",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "remnant-agony-books",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Remnant и Agony (книги)",
+  "status": "open",
+  "short": "Remnant и Agony это субстанции из книжного канона.",
+  "body": "Remnant и Agony это субстанции из книжного канона.\n\n**кто популяризировал:**\n* Книги Fazbear Frights (2019+) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Frights)\n\n**что закрывает:** \n\nНе проверено глубоко.",
+  "ev": [
+   {
+    "s": "x-66",
+    "q": null,
+    "note": "Remnant в AR Special Delivery упоминается",
+    "g": "A"
+   },
+   {
+    "s": "x-67",
+    "note": "Нужна сверка с играми",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy",
+   "remnant"
+  ]
+ },
+ {
+  "id": "tt-stitchwraith",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Stitchwraith (Into the Pit)",
+  "status": "open",
+  "short": "Сшитый эндоскелет из частей.",
+  "body": "Сшитый эндоскелет из частей.\n\n**кто популяризировал:**\n* Wiki (2020+) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Stitchwraith)\n* Game Theory / MatPat: упоминает Stitchwraith как Andrew/Jake (2024-07-13) [ссылка](https://www.youtube.com/watch?v=3Kh67eRsiao)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-68",
+    "q": null,
+    "note": "Вики: Stitchwraith, эндоскелет, владелец Phineas Taggart",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "golden-freddy",
+   "stitchwraith"
+  ]
+ },
+ {
+  "id": "tt-ucn-hell",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "UCN = ад Afton",
+  "status": "mixed",
+  "short": "Ultimate Custom Night это наказание William.",
+  "body": "Ultimate Custom Night это наказание William.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"We Were Right ALL ALONG!\" (2018-07-22) (2018-07-22) [ссылка](https://www.youtube.com/watch?v=PV9jdolesMI)\n* Game Theory / MatPat: \"The FINAL Timeline\" (2018-07-29) (2018-07-29) [ссылка](https://www.youtube.com/watch?v=9t_h3yKntww)\n\n**что закрывает:** UCN,FFPS\n\nБольшинство за Afton.",
+  "ev": [
+   {
+    "s": "x-69",
+    "q": null,
+    "note": "Вики: \"implied through many of the characters' voice lines that the protagonist is William Afton being tortured in his own personal hell\"",
+    "g": "B"
+   },
+   {
+    "s": "x-69",
+    "q": null,
+    "note": "Fazbear Frights: The Man in Room 1280 подкрепляет",
+    "g": "B"
+   },
+   {
+    "s": "x-69",
+    "note": "Другие варианты: игрок это Henry или Michael",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "william-afton",
+   "ev-ucn"
+  ]
+ },
+ {
+  "id": "vanny-vanessa",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Vanny = Vanessa",
+  "status": "confirmed",
+  "short": "Охранница и косплеер-маньяк это одна.",
+  "body": "Охранница и косплеер-маньяк это одна.\n\n**кто популяризировал:**\n* Game Theory / MatPat: Security Breach (2022-01-01) (2022-01-01) [ссылка](https://www.youtube.com/watch?v=8ANfAt4hJ6Y)\n\n**что закрывает:** Security Breach (Ruin)",
+  "ev": [
+   {
+    "s": "x-70",
+    "q": null,
+    "note": "Вики: персонаж Vanessa/Vanny, Vanessa 23",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "springtrap",
+   "vanessa"
+  ]
+ },
+ {
+  "id": "gregory-crying-child-evan",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Gregory = Crying Child / Evan",
+  "status": "open",
+  "short": "Gregory это Evan Afton (или робот).",
+  "body": "Gregory это Evan Afton (или робот).\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Don't Trust Gregory\" (2022-01-01) (2022-01-01) [ссылка](https://www.youtube.com/watch?v=8ANfAt4hJ6Y)\n* Game Theory / MatPat: Evan name (2021-02-20) (2021-02-20) [ссылка](https://www.youtube.com/watch?v=C-icyHEb7W4)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-71",
+    "q": null,
+    "note": "Вики: теория, что Gregory робот-реконструкция Crying Child; сходный дизайн",
+    "g": "B"
+   },
+   {
+    "s": "x-72",
+    "note": "Вики: species Human, \"eats and breaths like real kids\"",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "springtrap",
+   "gregory",
+   "crying-child"
+  ]
+ },
+ {
+  "id": "cassie-ruin",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Cassie (Ruin) и Cassidy",
+  "status": "open",
+  "short": "Cassie это Cassidy или ребёнок MCI.",
+  "body": "Cassie это Cassidy или ребёнок MCI.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"I SOLVED Ruin!\" (2023-06-06) (2023-06-06) [ссылка](https://www.youtube.com/watch?v=kRsAOW2zE20)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-73",
+    "q": null,
+    "note": "Вики: Cassie brown-skinned",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "springtrap",
+   "cassie",
+   "ev-ruin"
+  ]
+ },
+ {
+  "id": "crying-child-evan-name",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Crying Child = Evan (откуда имя)",
+  "status": "open",
+  "short": "Имя из Survival Logbook и книги The Real Jake.",
+  "body": "Имя из Survival Logbook и книги The Real Jake.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Did Reddit Just SOLVE FNAF?\" (2021-02-20) (2021-02-20) [ссылка](https://www.youtube.com/watch?v=C-icyHEb7W4)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-74",
+    "q": null,
+    "note": "Вики: u/Wolfie1740Kingdom вывел \"Evan\" из книги; Real Jake брат Evan",
+    "g": "B"
+   },
+   {
+    "s": "x-75",
+    "note": "Автор поста сам сомневается; GT (2021): методика не выдерживает",
+    "g": "C",
+    "con": true
+   }
+  ],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "crying-child-cassidy-name",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Crying Child = Cassidy Afton",
+  "status": "open",
+  "short": "Bite Victim и мститель одно существо; детей шесть.",
+  "body": "Bite Victim и мститель одно существо; детей шесть.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"We SOLVED Golden Freddy... Again!\" (2024-07-13) (2024-07-13) [ссылка](https://www.youtube.com/watch?v=3Kh67eRsiao)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-76",
+    "q": null,
+    "note": "Channel dual process theory: Crying Child name Cassidy",
+    "g": "C"
+   },
+   {
+    "s": "x-24",
+    "note": "Cassidy во Fourth Closet это другая",
+    "g": "B",
+    "con": true
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "five-six-seven-children",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-golden",
+  "title": "Сколько детей (5/6/7)",
+  "status": "open",
+  "short": "Число жертв.",
+  "body": "Число жертв.\n\n**кто популяризировал:**\n* Game Theory / MatPat: упоминает семь/шесть (2024-07-13) [ссылка](https://www.youtube.com/watch?v=3Kh67eRsiao)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-76",
+    "q": null,
+    "note": "GT: пять MCI + Charlie + Crying Child = 7, dual process: 6",
+    "g": "C"
+   }
+  ],
+  "links": [
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "the-mimic-sotm-edwin",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Edwin Murray и Mimic (SotM)",
+  "status": "confirmed",
+  "short": "Edwin создал Mimic.",
+  "body": "Edwin создал Mimic.\n\n**кто популяризировал:**\n* Game Theory / MatPat: 2025-07-05 (2025-07-05) [ссылка](https://www.youtube.com/watch?v=pPk-4m0ewwI)\n\n**что закрывает:** Secret of the Mimic",
+  "ev": [
+   {
+    "s": "x-77",
+    "q": null,
+    "note": "Edwin зовёт Henry \"Hen\"",
+    "g": "C"
+   }
+  ],
+  "links": [
+   "springtrap",
+   "edwin-murray",
+   "ev-murray-1979"
+  ]
+ },
+ {
+  "id": "movies-separate-canon",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-meta",
+  "title": "Фильмы отдельный канон",
+  "status": "mixed",
+  "short": "Movie 2 разводит Mike Schmidt и Michael.",
+  "body": "Movie 2 разводит Mike Schmidt и Michael.\n\n**кто популяризировал:**\n* Game Theory / MatPat: Film Theory 2023-11-12 (2023-11-12) [ссылка](https://www.youtube.com/watch?v=okAAL53Rj_0)\n* Game Theory / MatPat: 2026-01-10 (2026-01-10) [ссылка](https://www.youtube.com/watch?v=0i_fVDpQBJs)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-78",
+    "q": null,
+    "note": "GT: Mike Schmidt и Michael Afton раздельные персонажи",
+    "g": "C"
+   }
+  ],
+  "links": [
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "books-separate-canon",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-meta",
+  "title": "Книги отдельный канон",
+  "status": "mixed",
+  "short": "Silver Eyes vs Frights.",
+  "body": "Silver Eyes vs Frights.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Are the FNAF Books Actually Canon?\" (2025-01-07) (2025-01-07) [ссылка](https://www.youtube.com/watch?v=MiwGYOqV5gA)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-79",
+    "q": null,
+    "note": "Вики разделяет эры",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "myth-books-fanfic",
+   "charlie-books"
+  ]
+ },
+ {
+  "id": "fnaf1-year",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Год FNAF1 (1993 vs 1994)",
+  "status": "open",
+  "short": "Из The Week Before.",
+  "body": "Из The Week Before.\n\n**кто популяризировал:**\n* Game Theory / MatPat: 2024-11-23 (2024-11-23) [ссылка](https://www.youtube.com/watch?v=UgnvIn4uWko)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-80",
+    "q": null,
+    "note": "GT: 1993 vs 1994 из дочери Ральфа",
+    "g": "C"
+   }
+  ],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "fazbear-cover-up",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-meta",
+  "title": "Fazbear Entertainment cover-up",
+  "status": "open",
+  "short": "Компания скрывала инциденты.",
+  "body": "Компания скрывала инциденты.\n\n**кто популяризировал:**\n* Game Theory / MatPat: \"Did Fazbear REALLY Steal Everything?\" (2025-08-16) (2025-08-16) [ссылка](https://www.youtube.com/watch?v=aTTvz7M2ico)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-81",
+    "q": null,
+    "note": "Вики Fazbear Entertainment",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "myth-books-fanfic",
+   "ev-hw"
+  ]
+ },
+ {
+  "id": "help-wanted-2",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Help Wanted 2 и Mimic memory",
+  "status": "open",
+  "short": "Memory plushies.",
+  "body": "Memory plushies.\n\n**кто популяризировал:**\n* Game Theory / MatPat: 2023-12-30 (2023-12-30) [ссылка](https://www.youtube.com/watch?v=cTT-fZaHy1Y)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-55",
+    "q": null,
+    "note": "Вики Mimic: M2 мог создать Glitchtrap и plushies",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "springtrap",
+   "ev-hw2"
+  ]
+ },
+ {
+  "id": "into-the-pit-oswald",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-traps",
+  "title": "Into the Pit / Oswald",
+  "status": "open",
+  "short": "Таймлайн.",
+  "body": "Таймлайн.\n\n**кто популяризировал:**\n* Game Theory / MatPat: 2024-09-14 (2024-09-14) [ссылка](https://www.youtube.com/watch?v=737ahpytLWo)\n\n**что закрывает:** ",
+  "ev": [
+   {
+    "s": "x-82",
+    "q": null,
+    "note": "GT: меняет таймлайн",
+    "g": "C"
+   }
+  ],
+  "links": [
+   "springtrap",
+   "ev-itp-1985"
+  ]
+ },
+ {
+  "id": "fnaf-world-story-clock",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-meta",
+  "title": "FNAF World: сюжет и Clock",
+  "status": "open",
+  "short": "Сюжет FNAF World, трофей Crying Child при поиске часов.",
+  "body": "Сюжет FNAF World, трофей Crying Child при поиске часов.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/FNaF_World)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-83",
+    "q": null,
+    "note": "См. вики-страницу FNaF_World",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "fruity-maze-susie",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Fruity Maze / Susie",
+  "status": "open",
+  "short": "Девочка в минигре и судьба.",
+  "body": "Девочка в минигре и судьба.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-84",
+    "q": null,
+    "note": "См. вики-страницу Fruity_Maze",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "midnight-motorist",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Midnight Motorist",
+  "status": "open",
+  "short": "Дом Afton и старший брат.",
+  "body": "Дом Afton и старший брат.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-85",
+    "q": null,
+    "note": "См. вики-страницу Midnight_Motorist",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "old-man-consequences",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Old Man Consequences",
+  "status": "open",
+  "short": "Минигра FFPS.",
+  "body": "Минигра FFPS.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-86",
+    "q": null,
+    "note": "См. вики-страницу Old_Man_Consequences",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "ennard-in-michael",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Ennard в Michael",
+  "status": "open",
+  "short": "Ennard внутри тела Майкла.",
+  "body": "Ennard внутри тела Майкла.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Ennard)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-87",
+    "q": null,
+    "note": "См. вики-страницу Ennard",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "silver-parrot-hw-ingame-games",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-meta",
+  "title": "Игры внутри вселенной (Silver Parrot Media, HW)",
+  "status": "open",
+  "short": "Фан-игры внутри вселенной.",
+  "body": "Фан-игры внутри вселенной.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Help_Wanted_2)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
+  "ev": [
+   {
+    "s": "x-88",
+    "q": null,
+    "note": "См. вики-страницу Help_Wanted_2",
+    "g": "B"
+   }
+  ],
+  "links": [
+   "myth-books-fanfic"
+  ]
+ },
+ {
+  "id": "michael-redemption",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Michael искупает вину (путь искупления)",
+  "status": "open",
+  "short": "Герой SL/FFPS пытается остановить отца и освободить духов.",
+  "body": "Герой SL/FFPS пытается остановить отца и освободить духов.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: не проверялось, финал FFPS и UCN не перечитывал\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "william-killed-own-children",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "William убил своих детей",
+  "status": "open",
+  "short": "Elizabeth и Evan/Crying Child погибли по вине William прямо или косвенно.",
+  "body": "Elizabeth и Evan/Crying Child погибли по вине William прямо или косвенно.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: Elizabeth в SL связана с Baby, но прямую реплику о смерти не проверял; Crying Child погиб по укусу, не от рук William\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "henry-father-charlie-sammy",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "Henry отец Charlie и Sammy",
+  "status": "open",
+  "short": "Dочь Charlie (Puppet) и сын Sammy из книг.",
+  "body": "Dочь Charlie (Puppet) и сын Sammy из книг.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: Charlie подтверждена в FFPS/вики (Puppet), Sammy только книжный; сверка не проводилась\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "william-afton"
+  ]
+ },
+ {
+  "id": "fredbear-afton-voice",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Fredbear говорит голосом Afton",
+  "status": "open",
+  "short": "Голос плюша Fredbear это William или совесть.",
+  "body": "Голос плюша Fredbear это William или совесть.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: не проверено, в вики-фрагментах нет\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "nightmares-childs-fears",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Nightmare-аниматроники это страхи ребёнка",
+  "status": "open",
+  "short": "Разновидность теории FNAF4 dream.",
+  "body": "Разновидность теории FNAF4 dream.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: см. fnaf4-dream-crying-child-head\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "crying-child"
+  ]
+ },
+ {
+  "id": "toy-animatronics-redesigned",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Toy-аниматроники это переделанные оригиналы",
+  "status": "open",
+  "short": "Toy и Withered один и тот же набор.",
+  "body": "Toy и Withered один и тот же набор.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: GT 2026-01-10 утверждает про фильм 2, что Toy не spring lock и дух один; игровой канон не сверялся\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "withered-animatronics",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Withered: состояние и роль",
+  "status": "open",
+  "short": "Withered как повреждённые версии.",
+  "body": "Withered как повреждённые версии.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: не проработано\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "ffps-trap",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-afton",
+  "title": "FFPS ловушка для Afton",
+  "status": "open",
+  "short": "FFPS как план Henry поймать Afton.",
+  "body": "FFPS как план Henry поймать Afton.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: Cassette Man цитата проверена, остальной сюжет FFPS не перечитывался\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "william-afton",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "fnaf3-phantoms-hallucinations",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Phantom-аниматроники FNAF3 как галлюцинации",
+  "status": "open",
+  "short": "Фантомы это страх охранника.",
+  "body": "Фантомы это страх охранника.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: не проработано\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "foxy-bite-87",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-guards",
+  "title": "Фокси укусил (Bite of 87)",
+  "status": "open",
+  "short": "The Week Before указывает на Фокси.",
+  "body": "The Week Before указывает на Фокси.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: основан только на пересказе GT 2024-11-23\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "phone-guy"
+  ]
+ },
+ {
+  "id": "nightmare-fredbear-afton",
+  "kind": "theory",
+  "zone": "z-theories",
+  "cluster": "t-fnaf4",
+  "title": "Nightmare Fredbear связан с Afton",
+  "status": "open",
+  "short": "Страх перед отцом.",
+  "body": "Страх перед отцом.\n\n**кто популяризировал:**\n* источник не установлен в этой сессии (—)\n\n**что закрывает:** \n\ndepth=stub: не проработано\n\n> доказательства по этой теории ещё не собраны, карточка стоит как заготовка",
+  "ev": [],
+  "links": [
+   "crying-child"
+  ]
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "th-william",
+  "title": "Уильям Афтон",
+  "color": "#d4473f",
+  "desc": "от основателя до Springtrap и Glitchtrap",
+  "chain": [
+   "william-afton",
+   "ev-founding",
+   "ev-murray-1979",
+   "ev-charlie-death",
+   "ev-mci",
+   "ev-springlock-death",
+   "ev-fnaf3",
+   "ev-ffps",
+   "ev-ucn",
+   "ev-hw",
+   "ev-sb"
+  ]
+ },
+ {
+  "id": "th-michael",
+  "title": "Майкл Афтон",
+  "color": "#a173d6",
+  "desc": "старший брат, Sister Location, искупление",
+  "chain": [
+   "michael-afton",
+   "ev-bite83",
+   "ev-fnaf4-end",
+   "ev-sl",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "th-cc",
+  "title": "плачущий ребёнок",
+  "color": "#7fb6e8",
+  "desc": "FNAF4, укус 83, Golden Freddy",
+  "chain": [
+   "crying-child",
+   "ev-bite83",
+   "ev-fnaf4-end",
+   "golden-freddy"
+  ]
+ },
+ {
+  "id": "th-elizabeth",
+  "title": "Элизабет и Baby",
+  "color": "#e58ab3",
+  "desc": "Circus Baby, Ennard, Scrap Baby",
+  "chain": [
+   "elizabeth-afton",
+   "ev-elizabeth",
+   "ev-sl",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "th-henry",
+  "title": "Генри и Чарли",
+  "color": "#5a9bd8",
+  "desc": "Puppet, ловушка FFPS",
+  "chain": [
+   "henry-emily",
+   "ev-founding",
+   "ev-charlie-death",
+   "ev-ffps"
+  ]
+ },
+ {
+  "id": "th-mimic",
+  "title": "Мимик",
+  "color": "#5fb86a",
+  "desc": "Мюрреи, M1 и M2, M.X.E.S., Ruin",
+  "chain": [
+   "edwin-murray",
+   "ev-murray-1979",
+   "ev-ruin",
+   "ev-hw2"
+  ]
+ },
+ {
+  "id": "th-company",
+  "title": "Fazbear Entertainment",
+  "color": "#e0b54a",
+  "desc": "заведения, сокрытие, игры внутри мира",
+  "chain": [
+   "ev-founding",
+   "ev-mci",
+   "ev-fnaf2",
+   "ev-fnaf1",
+   "ev-fnaf3",
+   "ev-hw",
+   "ev-sb"
+  ]
+ },
+ {
+  "id": "th-guards",
+  "title": "охранники",
+  "color": "#b5b0bd",
+  "desc": "Phone Guy, Джереми, Майк, Фриц",
+  "chain": [
+   "phone-guy",
+   "ev-fnaf2",
+   "ev-bite87",
+   "ev-fnaf1"
+  ]
+ },
+ {
+  "id": "th-plex",
+  "title": "Пиццаплекс",
+  "color": "#3fb8b0",
+  "desc": "Ванесса, Грегори, Кэсси",
+  "chain": [
+   "vanessa",
+   "ev-sb",
+   "ev-ruin"
+  ]
+ }
+]

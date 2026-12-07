@@ -1,0 +1,1194 @@
+{
+ "books": [
+  {
+   "slug": "survival-logbook",
+   "title": "Five Nights at Freddy's: Survival Logbook (Scholastic, 2018)",
+   "continuity": "игровой канон (официальный интерактивный блокнот, сатирический тон)",
+   "summary": "Интерактивный блокнот для нового ночного охранника: викторины по правилам, шаблоны Event Log и Incident Report с графами Injury, Death, Missing Persons, Police Involved, творческие задания. Сюжета нет, есть кусочки сатирического корпоративного тона Fazbear Entertainment: викторина по spring lock костюмам, правила безопасности, PR-отмазки на тему укусов и пропавших детей. В поисковике слов встречается Afton Robotics. Страницы 11, 23, 52, 58 пусты в тексте, и OCR не видит шифров и записей от лица персонажей; их, вероятно, надо искать по картинкам (Ultimate Guide p88 отсылает к Logbook за секретом скрытой могилы).",
+   "game_links": "Ничего не объясняет, ничему не противоречит. Подтверждает лишь тон бренда: spring lock как костюм и аниматроник (квиз), «Bite» и пропавшие дети как проблемы PR, Afton Robotics в поиске слов. Шифры и лор-записи нужно искать в изображениях страниц (OCR их не взял)."
+  },
+  {
+   "slug": "ultimate-guide",
+   "title": "Five Nights at Freddy's: The Ultimate Guide (Scholastic, 2021)",
+   "continuity": "игровой канон с разделом Fazbear Frights и обзором серии Silver Eyes (отдельная континуальность); гайд сам оговаривает споры о связи книг и игр",
+   "summary": "Покрывает FNAF1-4, Sister Location, Pizzeria Simulator, UCN, Help Wanted, Curse of Dreadbear, Special Delivery, романы и Fazbear Frights. Содержит секции Lore and Theories: Укус 87 и Укус 83, судьба Crying Child, фан-теории о Майкле Афтоне и семье Афтонов, расшифровка HRY223 (Cassette Man = Генри, Remnant, Lefty, Puppet = Шарлотта), Glitchtrap/Vanny/Tape Girl. Каталог 2021 года по Fazbear Frights: Incident Reports (Oswald, Lonely Freddy, In the Flesh, Man in Room 1280, Real Jake, What We Found и т.д.) и meta-сюжет Stitchwraith Stingers (Larson, Jake, Andrew, Eleanor) с отождествлением обожжённого человека из палаты 1280 с Афтоном. Mimic в тексте нет.",
+   "game_links": "Объясняет: Remnant (Scooper, HRY223), Puppet = Шарлотта (Security Puppet), Elizabeth в Circus Baby, Ennard в теле Майкла, Springtrap = Афтон. Оговаривает неопределённость: Golden Freddy, жертва укуса 83/87, Michael Afton лишь с оговоркой. Противоречия: Silver Eyes отдельный канон (Charlie выросла, Henry Emily), гайд сам показывает расхождения; концовка Pizzeria Simulator трактуется как Cassette Man, а Stingers показывают, что план сработал не полностью."
+  },
+  {
+   "slug": "security-breach-files",
+   "title": "Five Nights at Freddy's: The Security Breach Files (Scholastic, 2022)",
+   "continuity": "игровой канон (Security Breach)",
+   "summary": "Пошаговый гайд по Security Breach: ночью в Pizzaplex Грегори прячется в Glamrock Freddy, избегает Chica, Roxy, Monty, Vanessa и Vanny, ищет апгрейды и концовки. Лор почти исчерпывается объяснениями концовок (Stay or Go, Get in the Van, Vanny volumes 1-2, Become a VIP, Burn it All Down), где Ending 6 приводит к остаткам пиццерии Pizzeria Simulator, The Blob и Burntrap (Spring Bonnie, слитый с телом Афтона). Книга не объясняет, чьи души в аниматрониках, не упоминает Mimic.",
+   "game_links": "Подтверждает: Vanny и Vanessa это одна женщина (Vanny на мониторе вместо Ванессы), Burntrap = Спрингтрап с телом Афтона, лифт в сгоревшую пиццерию. Ничего нового о Remnant или душах. Противоречий нет, лор тонкий."
+  },
+  {
+   "slug": "character-encyclopedia",
+   "title": "Five Nights at Freddy's: Character Encyclopedia (Scholastic)",
+   "continuity": "игровой канон с явными ссылками на Silver Eyes и Fazbear Frights; сама оговаривает «альтернативную Шарлотту» из романов",
+   "summary": "Справочник по всем аниматроникам и людям: Data File с играми и книгами, где персонаж появляется. Для людей: Crying Child (FNAF4: брат-хулиган, укус Fredbear, смерть от травм), Elizabeth Afton (Circus Baby, убита клешнёй), Charlotte Emily (FNAF2 Take Cake, Puppet), Henry (Cassette Man, книжное имя Henry Emily), William Afton (Purple Man, Springtrap), Vanessa/Vanny, Gregory. Описывает Twisted-аниматроников из книги, Stitchwraith и Eleanor из Stingers, Burntrap и The Blob из Security Breach. Cassidy и Mimic в тексте нет.",
+   "game_links": "Объясняет: Puppet = дочь Генри, Henry = Cassette Man, Elizabeth в Circus Baby и Scrap Baby, Vanny = Glitchtrap-сторона Vanessa. Прямо оговаривает расхождение: книжная Шарлотта Эмили «выжила в детстве», а игровая убита. Говорит, что Crying Child ничего не называет по имени, а брата не называет Майклом."
+  },
+  {
+   "slug": "fnaf-cookbook",
+   "title": "Five Nights at Freddy's: The Official Cookbook (Scholastic, 2023)",
+   "continuity": "игровой канон (кулинарная книга)",
+   "summary": "Рецепты с аниматрониками: пицца, бургеры, тако, десерты от Freddy, Chica, Bonnie, Foxy, Circus Baby, Funtime, Glamrock-персонажей Security Breach, Lefty, Puppet. Лорных заявлений нет; текст рецептов и предметный указатель.",
+   "game_links": "Ничего не объясняет, ничему не противоречит. Единственное: подтверждает участие персонажей Security Breach, Lefty и Puppet в бренде. Лор-улик в тексте не найдено."
+  }
+ ],
+ "evidence": [
+  {
+   "book": "ultimate-guide",
+   "page": 12,
+   "quote": "Someone was attacked by an animatronic and lost their frontal lobe. This event is why the",
+   "claim": "Гайд пересказывает Укус 87: жертва потеряла лобную долю, из-за этого аниматроникам ограничили ночную и дневную свободу. Кто кусал и кто пострадал, гайд оставляет открытым.",
+   "entities": [
+    "fazbear-entertainment",
+    "bite-of-87"
+   ],
+   "topics": [
+    "bite-87",
+    "frontal-lobe",
+    "fnaf1"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 163,
+   "quote": "References to 1983 arent usually dropped into",
+   "claim": "Гайд сообщает, что большинство фанатов датируют события FNAF4 1983 годом, а Curse of Dreadbear с отсылками к дому FNAF4 стоит рядом по времени.",
+   "entities": [
+    "crying-child",
+    "fredbear"
+   ],
+   "topics": [
+    "timeline",
+    "1983",
+    "fnaf4"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 13,
+   "quote": "is connected to the souls of the missing children inside the animatronics, when the ghost of Michael tells Carlton it is him inside the animatronic.",
+   "claim": "В книге The Silver Eyes фраза IT'S ME связана с душами пропавших детей в аниматрониках: призрак Майкла говорит Карлтону, что это он внутри. Это Майкл Брукс, не Майкл Афтон (серия Silver Eyes).",
+   "entities": [
+    "michael-brooks",
+    "carlton-burke",
+    "remnant"
+   ],
+   "topics": [
+    "its-me",
+    "silver-eyes",
+    "souls"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 45,
+   "quote": "as a crying (but alive) child in a bedroom with plush toys",
+   "claim": "FNAF4: игрок видит себя плачущим (живым) ребёнком в спальне с плюшевыми игрушками; Fredbear-плюш на кровати.",
+   "entities": [
+    "crying-child",
+    "fredbear"
+   ],
+   "topics": [
+    "fnaf4"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 70,
+   "quote": "you call William Afton “father,” and state your name",
+   "claim": "Финальная катсцена Sister Location: игрок называет Уильяма Афтона отцом и представляется Майклом. Гайд считает это почти подтверждением, что игрок Sister Location это Майкл Афтон.",
+   "entities": [
+    "michael-afton",
+    "william-afton"
+   ],
+   "topics": [
+    "sister-location",
+    "michael"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 70,
+   "quote": "Afton seems to have been watching the bite victim in FWAFY",
+   "claim": "Теория гайда: Афтон наблюдает за жертвой укуса (младшим сыном); фраза плюша I will put you back together совпадает с Майклом в Sister Location.",
+   "entities": [
+    "william-afton",
+    "crying-child",
+    "michael-afton"
+   ],
+   "topics": [
+    "fnaf4",
+    "family",
+    "bite-victim"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 68,
+   "quote": "I should be dead, but I'm not.",
+   "claim": "Катсцена Golden Freddy custom night в Sister Location: Майкл говорит, что должен быть мёртв, но жив, и собирается найти отца.",
+   "entities": [
+    "michael-afton",
+    "william-afton",
+    "elizabeth-afton"
+   ],
+   "topics": [
+    "sister-location",
+    "michael",
+    "remnant"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 71,
+   "quote": "we get seeming confirmation that Circus Baby is indeed Afton's daughter, Elizabeth.",
+   "claim": "Гайд: романы и Pizzeria Simulator дают подтверждение, что Circus Baby это дочь Афтона Элизабет.",
+   "entities": [
+    "elizabeth-afton",
+    "circus-baby",
+    "william-afton"
+   ],
+   "topics": [
+    "sister-location",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 266,
+   "quote": "After the possession, Circus Baby's eyes turned green.",
+   "claim": "Каталог аниматроников: душа Элизабет Афтон вселилась в Circus Baby, после чего у неё позеленели глаза; Baby помогает планам отца в The Fourth Closet.",
+   "entities": [
+    "elizabeth-afton",
+    "circus-baby"
+   ],
+   "topics": [
+    "possession",
+    "sister-location",
+    "fourth-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 268,
+   "quote": "instead entering the body of Michael Afton.",
+   "claim": "Ennard (слитые аниматроники Sister Location) не носит плюшевый костюм, а залезает в тело Майкла Афтона; позже распадается на Scrap Baby и Molten Freddy.",
+   "entities": [
+    "ennard",
+    "michael-afton",
+    "scrap-baby",
+    "molten-freddy"
+   ],
+   "topics": [
+    "sister-location",
+    "ennard"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 79,
+   "quote": "You gathered them all together in one place, just like he asked you to. All of these little souls in one place.",
+   "claim": "Настоящая концовка Pizzeria Simulator: Scrap Baby говорит, что игрок по просьбе Афтона собрал души в одном месте.",
+   "entities": [
+    "scrap-baby",
+    "elizabeth-afton",
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "souls",
+    "fire"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 79,
+   "quote": "Scrap Baby, Scraptrap, Lefty, and Molten Freddy are shown burning",
+   "claim": "В финале Pizzeria Simulator горят Scrap Baby, Scraptrap, Lefty и Molten Freddy; Cassette Man объясняет, что ресторан задуман как ловушка, чтобы освободить души.",
+   "entities": [
+    "scrap-baby",
+    "springtrap",
+    "lefty",
+    "molten-freddy",
+    "henry-emily"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "fire",
+    "souls"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "Henry is Cassette Man: Henry is known from the novel series as Afton’s old business partner, and the inventor of the animatronics.",
+   "claim": "Гайд отождествляет Cassette Man с Генри, бывшим партнёром Афтона из романов (файл HRY223).",
+   "entities": [
+    "henry-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "cassette-man"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "small souls trapped in prisons of my own making",
+   "claim": "Цитата Cassette Man: Генри признаёт, что души детей заперты в аниматрониках, которые он сам создал.",
+   "entities": [
+    "henry-emily",
+    "remnant"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "souls",
+    "cassette-man"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "The Security Puppet tried to save her, but short-circuited while holding her, allowing her Spirit to merge with the Puppet.",
+   "claim": "Мини-игра Security Puppet: Шарлотта убита Афтоном, Puppet пытался её спасти, и её дух слился с ним.",
+   "entities": [
+    "charlotte-emily",
+    "puppet",
+    "william-afton"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "puppet",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "you learn that the Scooper from Sister Location infuses things with soul energy, or “Remnant.”",
+   "claim": "По чертежам HRY223 Scooper из Sister Location наделяет предметы энергией души, Remnant, а не просто вынимает эндоскелет.",
+   "entities": [
+    "remnant",
+    "william-afton"
+   ],
+   "topics": [
+    "remnant",
+    "sister-location",
+    "pizzeria-simulator"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "Remnant can be destroyed by overheating, thus the fire.",
+   "claim": "Remnant уничтожается перегревом, поэтому в Pizzeria Simulator нужен был пожар.",
+   "entities": [
+    "remnant",
+    "henry-emily"
+   ],
+   "topics": [
+    "remnant",
+    "fire",
+    "pizzeria-simulator"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "also seems to confirm that William Afton was collecting remnant From the possessed animatronics",
+   "claim": "Гайд: аудио HRY223, похоже, подтверждает, что Афтон собирал Remnant из одержимых аниматроников.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "remnant",
+    "pizzeria-simulator"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 90,
+   "quote": "“2023” could imply that Pizzeria Simulator Follows FNAF3",
+   "claim": "Гайд: 2023 в HRY223 может значить Pizzeria Simulator идёт после FNAF3 (30 лет после FNAF1); интерпретация авторов гайда.",
+   "entities": [
+    "henry-emily"
+   ],
+   "topics": [
+    "timeline",
+    "pizzeria-simulator"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 176,
+   "quote": "the Scooping Machine was actually built to extract Remnant",
+   "claim": "Scooper изначально был построен для извлечения Remnant; эту идею далее развивают романы Fourth Closet и Fazbear Frights.",
+   "entities": [
+    "remnant",
+    "william-afton"
+   ],
+   "topics": [
+    "remnant",
+    "scooping"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 176,
+   "quote": "The Aftons seem to believe that Remnant is the key to power and eternal life, and they want as much of it as they can get.",
+   "claim": "Гайд: Афтоны считают Remnant ключом к власти и вечной жизни.",
+   "entities": [
+    "william-afton",
+    "elizabeth-afton",
+    "remnant"
+   ],
+   "topics": [
+    "remnant",
+    "aftons"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 88,
+   "quote": "The names on the graves are Gabriel, Fritz, Susie, and Seremy",
+   "claim": "Экран Lorekeeper в Pizzeria Simulator: имена на могилах (Gabriel, Fritz, Susie, Jeremy), фанаты считают их жертвами первых убийств. Распознавание шрифта искажает Jeremy.",
+   "entities": [
+    "gabriel",
+    "fritz",
+    "susie",
+    "jeremy"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "victims",
+    "graves"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 88,
+   "quote": "The hidden grave is also believed to be Golden Freddy's.",
+   "claim": "Скрытая могила, по мнению фанатов, принадлежит Golden Freddy (ещё одна жертва/пятый ребёнок). Гайд отсылает к Survival Logbook.",
+   "entities": [
+    "golden-freddy",
+    "cassidy"
+   ],
+   "topics": [
+    "graves",
+    "golden-freddy",
+    "pizzeria-simulator"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 88,
+   "quote": "implying that Henry's daughter is still watching over the children",
+   "claim": "Дальняя могила на холме может быть Шарлотты, дочери Генри, которая присматривает за детьми.",
+   "entities": [
+    "charlotte-emily",
+    "henry-emily"
+   ],
+   "topics": [
+    "graves",
+    "puppet"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 89,
+   "quote": "Some fans suggest the poster behind Lefty represents William Afton and his children.",
+   "claim": "Плакат за Lefty: пожилой кукловод, говорящая кукла и клоун, фанаты читают это как Уильям, Майкл и Элизабет, третий медведь как жертва укуса FNAF4.",
+   "entities": [
+    "william-afton",
+    "michael-afton",
+    "elizabeth-afton",
+    "crying-child"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "family",
+    "rare-screens"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 265,
+   "quote": "Chica was confirmed to be possessed by Susie in the Fazbear Frights story “Coming Home.”",
+   "claim": "Подтверждено каталогом: душа Сьюзи (одной из первых жертв) в Chica; рассказ Fazbear Frights Coming Home.",
+   "entities": [
+    "susie",
+    "chica"
+   ],
+   "topics": [
+    "possession",
+    "fazbear-frights",
+    "victims"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 265,
+   "quote": "Her “youngest” incarnation was the Ella doll, while her “oldest” was unfinished, completed by William Afton, and ultimately possessed by Elizabeth Afton.",
+   "claim": "Каталог (серия Silver Eyes): Чарли это четыре аниматроника Генри; старший достроен Афтоном и в итоге захвачен Элизабет Афтон.",
+   "entities": [
+    "charlie-emily",
+    "ella",
+    "william-afton",
+    "elizabeth-afton",
+    "henry-emily"
+   ],
+   "topics": [
+    "silver-eyes",
+    "fourth-closet",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 189,
+   "quote": "suits in particular feature heavily in both.",
+   "claim": "Гайд отмечает, что spring lock костюмы встречаются и в книгах, и в играх (общая технология Silver Eyes и игр), но связь остаётся предметом споров фанатов.",
+   "entities": [
+    "william-afton"
+   ],
+   "topics": [
+    "continuity",
+    "silver-eyes"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 189,
+   "quote": "we see the superheating and",
+   "claim": "В лаборатории Афтона (The Fourth Closet) показан нагрев и впрыск Remnant в аниматроника и духи детей; гайд проводит параллель с Remnant в играх.",
+   "entities": [
+    "william-afton",
+    "remnant"
+   ],
+   "topics": [
+    "remnant",
+    "fourth-closet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 189,
+   "quote": "match the names etched on the tombstones in Pizzeria Simulator",
+   "claim": "Две жертвы из книг (Susie, Fritz) совпадают с именами на могилах в Pizzeria Simulator: связывает Silver Eyes с играми.",
+   "entities": [
+    "susie",
+    "fritz"
+   ],
+   "topics": [
+    "continuity",
+    "silver-eyes",
+    "graves"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 282,
+   "quote": "Spring Bonnie was often worn by William Afton, who prided himself on effortlessly performing in the suit.",
+   "claim": "Spring Bonnie: один из первых spring lock костюмов Генри, Афтон надевал его и использовал, чтобы завоёвывать доверие детей и убивать.",
+   "entities": [
+    "william-afton",
+    "spring-bonnie",
+    "henry-emily"
+   ],
+   "topics": [
+    "spring-lock",
+    "murders"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 283,
+   "quote": "fused with the corpse of William Afton, who continues to possess the animatronic.",
+   "claim": "Springtrap: Spring Bonnie, слитый с трупом Афтона, который продолжает им управлять.",
+   "entities": [
+    "springtrap",
+    "william-afton"
+   ],
+   "topics": [
+    "springtrap",
+    "possession",
+    "fnaf3"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 269,
+   "quote": "the first known animatronic Henry made",
+   "claim": "Fredbear: первый известный аниматроник Генри, маскот Fredbear's Family Diner; в Silver Eyes Генри носил костюм Fredbear.",
+   "entities": [
+    "fredbear",
+    "henry-emily"
+   ],
+   "topics": [
+    "fredbear",
+    "spring-lock"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 271,
+   "quote": "Though it holds some resemblance to the Fredbear animatronic, its true origins are unknown.",
+   "claim": "Golden Freddy: гайд не знает его происхождения (связь с Fredbear лишь по сходству).",
+   "entities": [
+    "golden-freddy",
+    "fredbear"
+   ],
+   "topics": [
+    "golden-freddy"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 280,
+   "quote": "Henry's daughter, Charlotte, is confirmed to possess the Puppet.",
+   "claim": "Дух Шарлотты (дочь Генри) в Puppet. После смерти она помогла жертвам Афтона вселиться в других аниматроников.",
+   "entities": [
+    "charlotte-emily",
+    "puppet",
+    "henry-emily"
+   ],
+   "topics": [
+    "puppet",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 280,
+   "quote": "After her death, she helped William Afton’s murder victims find",
+   "claim": "Шарлотта-Puppet помогла жертвам Афтона найти новую жизнь и месть в других аниматрониках.",
+   "entities": [
+    "charlotte-emily",
+    "puppet",
+    "william-afton"
+   ],
+   "topics": [
+    "puppet",
+    "possession",
+    "revenge"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 273,
+   "quote": "Lefty is later shown to have the Puppet inside him.",
+   "claim": "В Pizzeria Simulator Puppet заключён внутри Lefty; название Lefty расшифровано как Lure Encapsulate Fuse Transport Extract.",
+   "entities": [
+    "lefty",
+    "puppet",
+    "charlotte-emily"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "lefty"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 87,
+   "quote": "The Puppet slumps over and dies holding the child",
+   "claim": "Мини-игра Security Puppet: Puppet вышел под дождь, упал замертво, держа серого ребёнка на земле.",
+   "entities": [
+    "puppet",
+    "charlotte-emily"
+   ],
+   "topics": [
+    "puppet",
+    "pizzeria-simulator"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 205,
+   "quote": "They take this to mean that there are two souls inside him, tormenting each other",
+   "claim": "Рассказ The Man in Room 1280: в мозге пациента два сигнала, медсёстры считают, что в нём две души. Гайд отождествляет его с Афтоном.",
+   "entities": [
+    "william-afton",
+    "stitchwraith"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "afton-survival",
+    "hospital"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 205,
+   "quote": "the fact that he seems to be unkillable, the supernatural events that surround him",
+   "claim": "Гайд: человек в палате 1280 это Уильям Афтон (ожоги совпадают с концом Pizzeria Simulator, не умирает).",
+   "entities": [
+    "william-afton"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "fire",
+    "hospital",
+    "afton-survival"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 226,
+   "quote": "man described in the Story is William Afton.",
+   "claim": "Meta-сюжет Stitchwraith Stingers: сожжённый человек из Room 1280 это Уильям Афтон.",
+   "entities": [
+    "william-afton",
+    "andrew",
+    "jake",
+    "stitchwraith"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "afton-survival",
+    "stingers"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 224,
+   "quote": "seems aware that William Afton was responsible.",
+   "claim": "В Stitchwraith Stingers детектив Ларсон знает, что убийства совершил Афтон.",
+   "entities": [
+    "larson",
+    "william-afton"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "stingers",
+    "murders"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 224,
+   "quote": "It seems that Cassette Man's plan did not work exactly as intended.",
+   "claim": "Стингеры пересматривают пожар Pizzeria Simulator по полицейским уликам: план Cassette Man сработал не полностью.",
+   "entities": [
+    "larson",
+    "henry-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "fire",
+    "stingers",
+    "pizzeria-simulator"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 207,
+   "quote": "Could this be a reference to Michael Afton?",
+   "claim": "Real Jake: дядя Майкл, богатый и «роботоподобный», фанатам напоминает Майкла Афтона. Вопрос гайда, не утверждение.",
+   "entities": [
+    "michael-afton",
+    "jake"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "michael"
+   ],
+   "strength": "намёк"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 174,
+   "quote": "Ness, Vanny, and Tape Girl are all one and the same, many pieces fall into place",
+   "claim": "Гайд предлагает единую личность Ness / Tape Girl / Vanny (Vanessa), поддавшуюся вирусу Glitchtrap.",
+   "entities": [
+    "vanny",
+    "vanessa",
+    "glitchtrap"
+   ],
+   "topics": [
+    "special-delivery",
+    "help-wanted",
+    "glitchtrap"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 162,
+   "quote": "many fans believe that the Reluctant Follower is Tape Girl, under the influence of the Glitchtrap code",
+   "claim": "Reluctant Follower (секретный тап Help Wanted) связывают с Tape Girl, захваченной Glitchtrap.",
+   "entities": [
+    "vanny",
+    "glitchtrap"
+   ],
+   "topics": [
+    "help-wanted",
+    "dreadbear",
+    "glitchtrap"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "ultimate-guide",
+   "page": 271,
+   "quote": "starting out as green, glitching code with purple eyes, and slowly becoming more solid",
+   "claim": "Glitchtrap: вирус в Freddy Fazbear Virtual Experience, цифровой перенос сознания.",
+   "entities": [
+    "glitchtrap",
+    "william-afton"
+   ],
+   "topics": [
+    "glitchtrap",
+    "help-wanted"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 212,
+   "quote": "In them, we see the child locked in his room by his bullying big brother.",
+   "claim": "FNAF4: ребёнка запирает в комнате старший брат-хулиган. Энциклопедия не называет брата Майклом.",
+   "entities": [
+    "crying-child"
+   ],
+   "topics": [
+    "fnaf4",
+    "family"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 213,
+   "quote": "His brother and his friends force the child’s head into Fredbear’s mouth, where the child’s head becomes stuck before the animatronic bites down.",
+   "claim": "Укус: брат и друзья суют голову Crying Child в пасть Fredbear на дне рождения.",
+   "entities": [
+    "crying-child",
+    "fredbear"
+   ],
+   "topics": [
+    "fnaf4",
+    "bite-of-83",
+    "bite-victim"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 213,
+   "quote": "A final sequence suggests the child later dies of his injuries",
+   "claim": "FNAF4: ребёнок умирает от травм (писк кардиомонитора), Fredbear-плюш обещает собрать его заново.",
+   "entities": [
+    "crying-child",
+    "fredbear"
+   ],
+   "topics": [
+    "fnaf4",
+    "death",
+    "bite-victim"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 216,
+   "quote": "Then the Purple Man arrives and kills her.",
+   "claim": "Take Cake to the Children (FNAF2): Purple Man убивает плачущую девочку у входа. Энциклопедия называет её Шарлотта Эмили.",
+   "entities": [
+    "charlotte-emily",
+    "william-afton",
+    "purple-guy"
+   ],
+   "topics": [
+    "fnaf2",
+    "murders",
+    "puppet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 217,
+   "quote": "you wouldn't be content to disappear, not my daughter.",
+   "claim": "Cassette Man: дочь Генри, закрытая на улице и оставленная умирать, не смогла исчезнуть, превратилась в Puppet.",
+   "entities": [
+    "henry-emily",
+    "charlotte-emily",
+    "puppet"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "puppet",
+    "cassette-man"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 217,
+   "quote": "Her father was William’s colleague, and she was, of course, Charlotte Emily.",
+   "claim": "Энциклопедия идентифицирует Шарлотту из игр с Шарлоттой Эмили из книг, отец Генри коллега Афтона.",
+   "entities": [
+    "charlotte-emily",
+    "henry-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "continuity",
+    "puppet"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 217,
+   "quote": "The children (including Charlotte) vanish, the masks drop, and six balloons rise to indicate they've been released.",
+   "claim": "Happiest Day (FNAF3): пять детей и Шарлотта освобождены; шесть шаров. Но Шарлотта остаётся как Puppet в Pizzeria Simulator.",
+   "entities": [
+    "charlotte-emily",
+    "puppet",
+    "springtrap",
+    "golden-freddy"
+   ],
+   "topics": [
+    "fnaf3",
+    "souls",
+    "release"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 217,
+   "quote": "An alternate version of Charlotte—who survived childhood—appears in the novels.",
+   "claim": "Энциклопедия прямо признаёт, что книжная Шарлотта (Charlie) альтернативна игровой: серия Silver Eyes отдельная континуальность.",
+   "entities": [
+    "charlie-emily",
+    "charlotte-emily"
+   ],
+   "topics": [
+    "continuity",
+    "silver-eyes"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 219,
+   "quote": "the name established for him in the FNaF books is Henry Emily",
+   "claim": "Cassette Man (Генри); в книгах Генри Эмили. Книжное имя применено к игровому персонажу.",
+   "entities": [
+    "henry-emily"
+   ],
+   "topics": [
+    "continuity",
+    "cassette-man"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 215,
+   "quote": "I'm sorry to interrupt you, Elizabeth, if you still even remember that name",
+   "claim": "Cassette Man обращается к Scrap Baby как к Элизабет; в Scrap Baby душа дочери Афтона.",
+   "entities": [
+    "henry-emily",
+    "elizabeth-afton",
+    "scrap-baby"
+   ],
+   "topics": [
+    "pizzeria-simulator",
+    "elizabeth"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 215,
+   "quote": "As seen in Circus Baby’s mini game, she was grabbed by a claw inside Circus Baby's torso, and dragged inside and killed.",
+   "claim": "Смерть Элизабет в мини-игре Circus Baby: утащена клешнёй в туловище.",
+   "entities": [
+    "elizabeth-afton",
+    "circus-baby"
+   ],
+   "topics": [
+    "sister-location",
+    "death",
+    "possession"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 143,
+   "quote": "Ennard/Circus Baby/Elizabeth will reveal its/her plan... to take over your body, hide inside and escape the underground facility, and infiltrate human society.",
+   "claim": "Ennard управляется Circus Baby / Elizabeth, план: занять тело игрока (Майкла) и выбраться в мир людей.",
+   "entities": [
+    "ennard",
+    "elizabeth-afton",
+    "circus-baby",
+    "michael-afton"
+   ],
+   "topics": [
+    "sister-location",
+    "ennard"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 46,
+   "quote": "William Afton (serial killer and cofounder of Fredbear’s Family Diner and Freddy Fazbear’s Pizza)",
+   "claim": "Серия Silver Eyes: Афтон сооснователь Fredbear's Family Diner и Freddy Fazbear's; серийный убийца. Twisted Freddy построен убить Шарлотту Эмили.",
+   "entities": [
+    "william-afton",
+    "henry-emily",
+    "charlie-emily"
+   ],
+   "topics": [
+    "silver-eyes",
+    "twisted-ones",
+    "fredbears-diner"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 47,
+   "quote": "He does then eventually kill Charlotte when she’s trapped inside his chest and a springlock fails.",
+   "claim": "В The Twisted Ones Twisted Freddy убивает Шарлотту (Чарли); исход книги отличается от игр: дальше её история продолжается в The Fourth Closet.",
+   "entities": [
+    "charlie-emily",
+    "william-afton"
+   ],
+   "topics": [
+    "silver-eyes",
+    "twisted-ones",
+    "spring-lock"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 207,
+   "quote": "seeks revenge on William Afton",
+   "claim": "Оригинальные аниматроники (Foxy) в The Twisted Ones мстят Афтону и разрушают Twisted Wolf.",
+   "entities": [
+    "william-afton",
+    "foxy",
+    "twisted-wolf"
+   ],
+   "topics": [
+    "silver-eyes",
+    "twisted-ones",
+    "revenge"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 208,
+   "quote": "those aren’t the design choices we were curious about, Mr. Afton.",
+   "claim": "Sister Location: совет Fazbear Entertainment спрашивает Афтона о странных функциях Circus Baby.",
+   "entities": [
+    "william-afton",
+    "circus-baby",
+    "fazbear-entertainment"
+   ],
+   "topics": [
+    "sister-location"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 210,
+   "quote": "which seemingly lived on in the form of Glitchtrap",
+   "claim": "Burntrap (Security Breach): тот, кто был в Springtrap, судя по всему выжил в виде Glitchtrap.",
+   "entities": [
+    "springtrap",
+    "glitchtrap",
+    "william-afton"
+   ],
+   "topics": [
+    "security-breach",
+    "glitchtrap"
+   ],
+   "strength": "интерпретация"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 221,
+   "quote": "Vanny is the side of her that’s in thrall to Glitchtrap.",
+   "claim": "Vanny и Vanessa один человек: Vanny это часть, захваченная Glitchtrap.",
+   "entities": [
+    "vanny",
+    "vanessa",
+    "glitchtrap"
+   ],
+   "topics": [
+    "security-breach",
+    "glitchtrap"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 223,
+   "quote": "Gregory learns children have been going missing at the Pizzaplex.",
+   "claim": "Security Breach: в Pizzaplex пропадают дети, Грегори пытается выяснить причину.",
+   "entities": [
+    "gregory",
+    "vanessa",
+    "vanny"
+   ],
+   "topics": [
+    "security-breach",
+    "missing-children"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 180,
+   "quote": "believed the most powerful emotion was agony",
+   "claim": "Stitchwraith создан доктором Тагартом, чтобы использовать энергию эмоций, самую сильную он считал агонию.",
+   "entities": [
+    "stitchwraith",
+    "agony"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "stingers",
+    "agony"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "character-encyclopedia",
+   "page": 181,
+   "quote": "He traps Eleanor inside the Stitchwraith and allows it to shut down in a ball pit within a derelict restaurant, before moving on himself.",
+   "claim": "Финал стингеров: Джейк запирает Eleanor и «уходит дальше».",
+   "entities": [
+    "jake",
+    "eleanor",
+    "stitchwraith"
+   ],
+   "topics": [
+    "fazbear-frights",
+    "stingers"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "security-breach-files",
+   "page": 96,
+   "quote": "Burntrap—a Withered Spring Bonnie animatronic merged with the body of Five Nights at Freddy’s antagonist William Afton.",
+   "claim": "Ending #6 Security Breach: официальный гайд называет Burntrap Spring Bonnie, слитым с телом Афтона.",
+   "entities": [
+    "william-afton",
+    "springtrap",
+    "spring-bonnie"
+   ],
+   "topics": [
+    "security-breach",
+    "burntrap"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "security-breach-files",
+   "page": 96,
+   "quote": "Taking this elevator leads to the charred remnants of Freddy Fazbear’s Pizza Place from Five Nights at Freddy’s Pizzeria Simulator.",
+   "claim": "Лифт в Security Breach ведёт в сгоревшие остатки пиццерии Pizzeria Simulator: связывает игры.",
+   "entities": [
+    "william-afton",
+    "fazbear-entertainment"
+   ],
+   "topics": [
+    "security-breach",
+    "fire",
+    "pizzeria-simulator"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "security-breach-files",
+   "page": 40,
+   "quote": "the distorted visage of Vanny (aka “dancing rabbit lady”) replacing Vanessa",
+   "claim": "Lost and Found: лицо Vanny подменяет Ванессу на мониторе.",
+   "entities": [
+    "vanny",
+    "vanessa",
+    "gregory"
+   ],
+   "topics": [
+    "security-breach"
+   ],
+   "strength": "прямо сказано"
+  },
+  {
+   "book": "survival-logbook",
+   "page": 31,
+   "quote": "Afton Robotics",
+   "claim": "Logbook: в поисковом слове есть Afton Robotics: название компании Афтона.",
+   "entities": [
+    "william-afton"
+   ],
+   "topics": [
+    "afton-robotics"
+   ],
+   "strength": "намёк"
+  }
+ ]
+}
