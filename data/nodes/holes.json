@@ -44,7 +44,8 @@
    "mg-fnaf4-ending",
    "ev-fnaf4-end",
    "crying-child"
-  ]
+  ],
+  "img": "card-fnaf4-box-spare-parts"
  },
  {
   "id": "hole-put-back-together",
@@ -92,7 +93,8 @@
    "ev-fnaf4-end",
    "crying-child",
    "william-afton"
-  ]
+  ],
+  "img": "card-fredbear-afton-voice"
  },
  {
   "id": "hole-crying-child-fate",
@@ -141,7 +143,8 @@
    "golden-freddy-two-spirits",
    "ev-bite83",
    "ev-fnaf4-end"
-  ]
+  ],
+  "img": "sp-crying-child"
  },
  {
   "id": "hole-midnight-motorist",
@@ -191,7 +194,8 @@
    "mm-q3",
    "midnight-motorist",
    "mg-ffps-security-puppet"
-  ]
+  ],
+  "img": "mm-f10-purple-car-right"
  },
  {
   "id": "hole-sixth-child-cassidy",
@@ -240,7 +244,8 @@
    "five-six-seven-children",
    "crying-child-cassidy-name",
    "ev-mci"
-  ]
+  ],
+  "img": "sp-golden"
  },
  {
   "id": "hole-afton-death-timing",
@@ -289,7 +294,8 @@
    "mg-fnaf3-follow-me",
    "michael-purple-sl",
    "william-afton"
-  ]
+  ],
+  "img": "sp-purple-run"
  },
  {
   "id": "hole-michael-survives-scooping",
@@ -330,7 +336,8 @@
    "ennard-in-michael",
    "remnant",
    "mg-sl-real-ending-and-custom-night"
-  ]
+  ],
+  "img": "sp-michael"
  },
  {
   "id": "hole-mike-schmidt-is-michael",
@@ -371,7 +378,8 @@
    "tt-mike-schmidt",
    "michael-eggs-benedict",
    "ev-fnaf1"
-  ]
+  ],
+  "img": "wk-mike-schmidt"
  },
  {
   "id": "hole-phone-guy-identity",
@@ -419,7 +427,8 @@
    "phone-guy-henry",
    "phone-guy-william",
    "ev-fnaf1"
-  ]
+  ],
+  "img": "wk-phone-guy"
  },
  {
   "id": "hole-puppet-and-lefty",
@@ -468,7 +477,8 @@
    "lefty-is-puppet-trap",
    "mg-ffps-security-puppet",
    "ev-charlie-death"
-  ]
+  ],
+  "img": "wk-charlie-emily"
  },
  {
   "id": "hole-fnaf3-30-years-fnaf1-year",
@@ -516,7 +526,8 @@
    "ev-fnaf3",
    "ev-ffps",
    "note-dates"
-  ]
+  ],
+  "img": "card-fnaf1-year"
  },
  {
   "id": "hole-burntrap-role-sb",
@@ -565,7 +576,8 @@
    "ev-sb",
    "ev-ruin",
    "tt-mimic-retcon"
-  ]
+  ],
+  "img": "card-burntrap-identity"
  },
  {
   "id": "hole-glitchtrap-mimic-sotm",
@@ -614,7 +626,8 @@
    "tt-mimic-retcon",
    "the-mimic-sotm-edwin",
    "help-wanted-2"
-  ]
+  ],
+  "img": "wk-glitchtrap"
  },
  {
   "id": "hole-henry-disappearance",
@@ -662,7 +675,8 @@
    "ffps-trap",
    "ev-founding",
    "ev-ffps"
-  ]
+  ],
+  "img": "wk-henry-emily"
  },
  {
   "id": "hole-shadow-animatronics",
@@ -709,7 +723,8 @@
    "mg-fnaf3-rwqfsfasxc",
    "mg-fnaf3-follow-me",
    "remnant"
-  ]
+  ],
+  "img": "card-shadow-freddy-bonnie-identity"
  },
  {
   "id": "hole-hw2-sotm-chronology",
@@ -758,7 +773,8 @@
    "help-wanted-2",
    "the-mimic-sotm-edwin",
    "mimic"
-  ]
+  ],
+  "img": "card-ev-murray-1979"
  },
  {
   "id": "hole-fritz-jeremy-identities",
@@ -799,7 +815,8 @@
    "ev-fnaf2",
    "ev-bite87",
    "tt-mike-schmidt"
-  ]
+  ],
+  "img": "wk-jeremy-fitzgerald"
  },
  {
   "id": "hole-golden-freddy-in-fnaf1",
@@ -846,7 +863,8 @@
    "golden-freddy-fredbear",
    "mg-ucn-golden-freddy-final",
    "ev-fnaf1"
-  ]
+  ],
+  "img": "sp-golden"
  },
  {
   "id": "hole-ucn-afton-hell",
@@ -895,7 +913,8 @@
    "mg-ucn-golden-freddy-final",
    "old-man-consequences",
    "william-afton"
-  ]
+  ],
+  "img": "card-tt-ucn-hell"
  },
  {
   "id": "hole-vanny-vanessa",
@@ -942,7 +961,8 @@
    "vanny-vanessa",
    "glitchtrap",
    "ev-sb"
-  ]
+  ],
+  "img": "wk-vanessa"
  },
  {
   "id": "hole-one-actual-retcon",
@@ -982,7 +1002,8 @@
    "bite-83-vs-87",
    "mg-fnaf2-take-cake",
    "charlie-emily"
-  ]
+  ],
+  "img": "card-myth-retcons"
  },
  {
   "id": "hole-fnaf4-dream-vs-experiments",
@@ -1031,7 +1052,8 @@
    "mg-sl-ennard-private-room",
    "crying-child",
    "michael-afton"
-  ]
+  ],
+  "img": "card-tt-fnaf4-dream"
  },
  {
   "id": "hole-bite-of-87-culprit",
@@ -1080,7 +1102,8 @@
    "jeremy-fitzgerald",
    "note-two-bites",
    "myth-frontal-lobe"
-  ]
+  ],
+  "img": "card-ev-bite87"
  },
  {
   "id": "hole-happiest-day-canon-ending",
@@ -1128,7 +1151,8 @@
    "ev-ffps",
    "ev-ucn",
    "lefty-is-puppet-trap"
-  ]
+  ],
+  "img": "mg-fnaf3-happiest-day"
  },
  {
   "id": "hole-gregory-identity",
@@ -1176,6 +1200,7 @@
    "ev-sb",
    "ev-ruin",
    "vanessa"
-  ]
+  ],
+  "img": "wk-gregory"
  }
 ]
