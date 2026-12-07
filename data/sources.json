@@ -2858,5 +2858,21 @@
   "year": 2026,
   "grade": "A",
   "note": "evidence/sb_ruin_findings.md, extract/sb/locres_en.json"
+ },
+ "yt-mumik-mm": {
+  "title": "Мумик: «ФНАФ, Полная Теория по Полуночному Гонщику» (озвучка)",
+  "type": "фанатская теория",
+  "year": 2026,
+  "grade": "D",
+  "url": "https://www.youtube.com/watch?v=_gHpxusdvXE",
+  "note": "русская озвучка чужого ролика; разобрано по автосубтитрам"
+ },
+ "yt-alm-2": {
+  "title": "ALM | ava love me: «Это САМАЯ СТРАННАЯ Теория по FNAF, но Которая ПРОБИРАЕТ ДО МУРАШЕК»",
+  "type": "фанатская теория",
+  "year": 2026,
+  "grade": "D",
+  "url": "https://www.youtube.com/watch?v=H8F9PtX_xV8",
+  "note": "вторая часть теории; разобрано по автосубтитрам"
  }
 }

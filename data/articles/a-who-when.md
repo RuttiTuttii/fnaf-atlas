@@ -8,14 +8,14 @@
 | 2 | 1970-е | [[edwin-murray]], fiona-murray | Эдвин наследует Murray Co. и запускает производство изобретений [[ce-edwin-inherits-mcm]] | твёрдо |
 | 3 | до 1979 | [[henry-emily]], [[william-afton]] | Генри Эмили и Уильям Афтон основывают Fredbear's Family Diner [[ev-founding]] | твёрдо |
 | 4 | 1970-е | [[edwin-murray]], [[henry-emily]] | Эдвин готовит пружинные костюмы для «Hen» (Генри) и закусочной [[ce-edwin-springlocks-for-hen]] | твёрдо |
-| 5 | 1970-е | — | Фиона уезжает на установку Fall Fest и погибает [[ce-fiona-fall-fest-death]] | твёрдо |
+| 5 | 1970-е | без героя | Фиона уезжает на установку Fall Fest и погибает [[ce-fiona-fall-fest-death]] | твёрдо |
 
 ## 1979
 
 | № | когда | кто | что | метка |
 |---|---|---|---|---|
 | 6 | до 1979 | [[edwin-murray]], [[david-murray]], [[mimic]] | Эдвин строит эндоскелет M1 для Дэвида, и M1 перенимает голос Фионы [[ce-edwin-builds-m1]] | твёрдо |
-| 7 | до 1979 | — | Дэвид Мюррей погибает накануне дня рождения в MCM [[ce-david-murray-death]] | твёрдо |
+| 7 | до 1979 | без героя | Дэвид Мюррей погибает накануне дня рождения в MCM [[ce-david-murray-death]] | твёрдо |
 | 8 | до 1979 | [[mimic]], [[edwin-murray]] | F10-N4 (M1) уговаривает Эдвина собрать M2 взамен Дэвида [[ce-edwin-builds-m2]] | твёрдо |
 | 9 | до 1979 | [[edwin-murray]] | Эдвин срывается и избивает M2, прививая Мимику ярость [[ev-murray-1979]] | твёрдо |
 | 10 | до 1979 | [[henry-emily]] | Генри и Fazbear отвергают дизайны Фионы перед сдачей проекта [[ce-fazbear-rejects-fiona-designs]] | твёрдо |
@@ -32,7 +32,7 @@
 |---|---|---|---|---|
 | 17 | ~1982-1983 | дети в пиццерии | Дети запирают Чарли снаружи пиццерии под дождём, а коробку Марионетки заваливают [[ce-charlie-locked-out]] | твёрдо |
 | 18 | ~1982-1983 | [[william-afton]] | Уильям Афтон подъезжает на фиолетовой машине и убивает Чарли у дверей [[ev-charlie-death]] | твёрдо |
-| 19 | ~1982-1983 | — | Марионетка выбирается под дождь, находит тело Чарли и принимает её душу [[ce-puppet-finds-charlie]] | твёрдо |
+| 19 | ~1982-1983 | без героя | Марионетка выбирается под дождь, находит тело Чарли и принимает её душу [[ce-puppet-finds-charlie]] | твёрдо |
 | 20 | ~1982-1983 | [[william-afton]] | Позже той же ночью водитель на фиолетовой машине едет домой мимо JR's [[ce-midnight-motorist-drive]] | реконструкция |
 | 21 | ~1982-1983 | [[william-afton]] | Мальчик сбегает через окно «to that place», оставляя рядом трёхпалые следы [[ce-midnight-motorist-runaway]] | реконструкция |
 | 22 | 1983 | [[michael-afton]] | Старший брат запирает Плачущего ребёнка в спальне за 5 дней до праздника [[ce-fnaf4-day5-locked-in-room]] | твёрдо |
@@ -42,7 +42,7 @@
 | 26 | 1983 | [[michael-afton]] | Брат запирает Плачущего ребёнка в комнате запчастей Parts and Service [[ce-fnaf4-day1-parts-and-service]] | твёрдо |
 | 27 | 1983 | [[michael-afton]], трое друзей брата | Укус 83: брат с друзьями засовывают Плачущего ребёнка в пасть Фредбера [[ev-bite83]] | твёрдо |
 | 28 | 1983 | [[michael-afton]] | Брат просит прощения, а голос обещает «I will put you back together» [[ev-fnaf4-end]] | твёрдо |
-| 29 | 1983 | — | Кошмары FNAF4 с Nightmare-аниматрониками и закрытие Fredbear's [[ce-fnaf4-nightmares]] | спорно |
+| 29 | 1983 | без героя | Кошмары FNAF4 с Nightmare-аниматрониками и закрытие Fredbear's [[ce-fnaf4-nightmares]] | спорно |
 
 ## 1985
 
@@ -57,7 +57,7 @@
 | 36 | ~1985 | [[william-afton]] | Пропавшие дети (MCI): Уильям убивает пятерых детей в подсобке Freddy Fazbear's Pizza [[ev-mci]] | твёрдо |
 | 37 | ~1985 | [[william-afton]] | Фокси выбегает из Pirate Cove и видит ухмыляющегося Уильяма у пяти мёртвых детей [[ce-foxy-gogogo-bodies]] | твёрдо |
 | 38 | ~1985 | [[charlie-emily]] | Марионетка надевает маски на тела детей и связывает их души с аниматрониками (Give Gifts) [[ce-puppet-gives-life]] | твёрдо |
-| 39 | ~1985 | — | Старая Freddy Fazbear's Pizza закрывается после жалоб на запах и кровь у аниматроников [[ce-mci-pizzeria-closes-complaints]] | твёрдо |
+| 39 | ~1985 | без героя | Старая Freddy Fazbear's Pizza закрывается после жалоб на запах и кровь у аниматроников [[ce-mci-pizzeria-closes-complaints]] | твёрдо |
 | 40 | 1985 | Освальд, Жёлтый Кролик (агония) | Into the Pit: Освальд попадает через шаровой бассейн в искажённый 1985 год [[ev-itp-1985]] | спорно |
 
 ## 1987
@@ -93,7 +93,7 @@
 | 49 | ~1993 | [[golden-freddy]], классические аниматроники | Аниматроники окружают офис и убивают Phone Guy на 4-ю ночь [[ce-phone-guy-death-night4]] | твёрдо |
 | 50 | ~1993 | [[mike-schmidt]], [[golden-freddy]], классические аниматроники | Майк Шмидт переживает 5 ночей в FNAF1 и сталкивается с Golden Freddy («IT'S ME») [[ev-fnaf1]] | твёрдо |
 | 51 | ~1993 | Fazbear Entertainment | После 6-й и 7-й ночей (Custom Night) Майка Шмидта увольняют за «Tampering» и «Odor» [[ce-mike-schmidt-fired]] | твёрдо |
-| 52 | ~1993 | — | Последняя Freddy Fazbear's Pizza закрывается к концу года, здание ветшает [[ce-fnaf1-pizzeria-closes]] | твёрдо |
+| 52 | ~1993 | без героя | Последняя Freddy Fazbear's Pizza закрывается к концу года, здание ветшает [[ce-fnaf1-pizzeria-closes]] | твёрдо |
 | 53 | после ~1993 | [[william-afton]], Shadow Freddy | Уильям Афтон проникает в заброшенную пиццерию и разбирает Фредди, Бонни, Чику и Фокси (Follow Me) [[ce-follow-me-dismantling]] | твёрдо |
 | 54 | после ~1993 | [[springtrap]], [[golden-freddy]], missing-children | Духи пяти детей загоняют Уильяма в костюм Spring Bonnie, где его убивают пружинные замки [[ev-springlock-death]] | твёрдо |
 
@@ -106,7 +106,7 @@
 | 65 | ~2023 | охранник Fazbear's Fright, [[springtrap]], [[william-afton]] | Охранник пять ночей сдерживает Springtrap аудиоприманкой на фоне Phantom-галлюцинаций [[ce-fnaf3-guard-survives-phantoms]] | твёрдо |
 | 66 | ~2023 | missing-children, RWQFSFASXC (Shadow Bonnie) | Через скрытые мини-игры FNAF3 четверо плачущих детей получают торт для подготовки Happiest Day [[ce-fnaf3-cake-minigames]] | твёрдо |
 | 67 | ~2023 | [[charlie-emily]] | Happiest Day: Марионетка приносит торт ребёнку в маске Golden Freddy, души отпускают шары [[ce-happiest-day]] | спорно |
-| 68 | ~2023 | — | Fazbear's Fright сгорает дотла после 6-й ночи, но Springtrap переживает пожар [[ce-fazbears-fright-fire]] | твёрдо |
+| 68 | ~2023 | без героя | Fazbear's Fright сгорает дотла после 6-й ночи, но Springtrap переживает пожар [[ce-fazbears-fright-fire]] | твёрдо |
 
 ## FFPS
 
@@ -119,7 +119,7 @@
 | 73 | ~2023 | [[michael-afton]], [[elizabeth-afton]] | Управляющий принимает в пиццерию Scrap Baby (Элизабет), верящую в «подарок» отца [[ce-salvage-scrap-baby]] | твёрдо |
 | 74 | ~2023 | [[michael-afton]], lefty | Lefty с пойманной внутри Марионеткой (Чарли) попадает в пиццерию [[ce-salvage-lefty-puppet]] | твёрдо |
 | 75 | ~2023 | [[henry-emily]] | Генри сжигает лабиринт FFPS вместе с Афтоном, Элизабет, Чарли, Майклом и собой [[ev-ffps]] | твёрдо |
-| 76 | ~2023 | — | Эпилог Lorekeeper: шесть надгробий на холме закрепляют имена жертв [[ce-lorekeeper-graves]] | твёрдо |
+| 76 | ~2023 | без героя | Эпилог Lorekeeper: шесть надгробий на холме закрепляют имена жертв [[ce-lorekeeper-graves]] | твёрдо |
 
 ## UCN
 
@@ -159,7 +159,7 @@
 
 | № | когда | кто | что | метка |
 |---|---|---|---|---|
-| 96 |  | — | Система безопасности M.X.E.S. удерживает Мимика за бетонной стеной под Roxy Raceway [[ce-mxes-seals-mimic-under-raceway]] | реконструкция |
+| 96 |  | без героя | Система безопасности M.X.E.S. удерживает Мимика за бетонной стеной под Roxy Raceway [[ce-mxes-seals-mimic-under-raceway]] | реконструкция |
 | 97 |  | техник HW2 (вероятно отец Кэсси), [[vanessa]] | Help Wanted 2: техник проходит симуляции, а Ванни в Princess Quest IV раздавливает Glitchtrap [[ce-hw2-pq4-crushes-glitchtrap]] | твёрдо |
 | 98 |  | техник HW2 (вероятно отец Кэсси), [[glitchtrap]] | Техник HW2 оказывается в Mask Bot и передаёт Кэсси охранную AR-маску (Batteries Not Included) [[ce-hw2-maskbot-gives-cassie-mask]] | твёрдо |
 | 99 |  | [[mimic]] | Мимик подражает голосу Грегори по рации (`GRIMIC`) и заманивает Кэсси в руины Пиццаплекса [[ce-mimic-lures-cassie-ruin]] | твёрдо |

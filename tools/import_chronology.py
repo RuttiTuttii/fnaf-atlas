@@ -129,7 +129,7 @@ def main() -> int:
         lines += [f"## {era_title[era]}", "", "| № | когда | кто | что | метка |", "|---|---|---|---|---|"]
         for i, e in enumerate(rows, 1):
             who = ", ".join(f"[[{a['id']}]]" if a.get("id") in all_ids else a.get("id", "") for a in e.get("actors", [])
-                            if a.get("role") in ("делает", "помогает")) or "—"
+                            if a.get("role") in ("делает", "помогает")) or "без героя"
             title = e["title"].replace("|", "/")
             lines.append(f"| {int(e.get('order', 0))} | {e.get('year') or ''} | {who} | {title} [[{idmap[e['id']]}]] | {e.get('certainty', '')} |")
         lines.append("")
