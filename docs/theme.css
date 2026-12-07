@@ -1,0 +1,95 @@
+/* стиль под fnaf: ночная смена, мониторы камер, клетчатая плитка, бумаги из игры */
+:root{
+  --bg:#060508; --ink:#ece6d6; --dim:#8f8899; --line:#2a2531; --card:#0e0d12; --card2:#16141b;
+  --cam:#d8d8d8; --sel:#f1d54a;
+  --pixel:"PixelifySans","Pixelify Sans",var(--mono);
+  --mono:"PTMono","PT Mono","DejaVu Sans Mono",monospace;
+  --hand:"Caveat",cursive;
+}
+html,body{background:var(--bg)}
+body{font-family:var(--mono)}
+
+/* шум камеры и строки развёртки поверх всей карты */
+#viewport{background:radial-gradient(ellipse at 50% 35%,#15121b 0%,#060508 75%)}
+#viewport::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;
+  background:repeating-linear-gradient(0deg,#0000 0 2px,#00000038 2px 3px);mix-blend-mode:multiply}
+#viewport::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.035;
+  background:url(assets/static.png) 0 0/1600px 225px;animation:static 0.5s steps(4) infinite}
+@keyframes static{to{background-position:-1600px 0}}
+
+/* регионы: стены пиццерии с клетчатой полосой */
+.region{border:3px solid #1c1922;border-radius:18px;background-color:#ffffff03;background-image:none;overflow:visible}
+.region::before{content:"";position:absolute;left:0;right:0;top:0;height:44px;border-radius:15px 15px 0 0;opacity:.5;
+  background:conic-gradient(#e9e4d8 25%,#111 0 50%,#e9e4d8 0 75%,#111 0) 0 0/44px 44px}
+.region.lane::before{height:auto;bottom:0;right:auto;width:22px;border-radius:15px 0 0 15px;opacity:.18;background-size:22px 22px}
+.region>h2{font-family:var(--pixel);font-weight:700;letter-spacing:0;color:#ece6d6cc;
+  text-shadow:4px 0 #d4473f88,-4px 0 #3a7bd588}
+.region.lane>h2{color:#ece6d630;text-shadow:none;left:60px}
+.region>p{font-family:var(--mono);color:#ece6d655}
+.tick{background:#ffffff14}.tick b{font-family:var(--pixel);color:#ece6d670}
+
+/* карточки: мониторы камер */
+.node{background:var(--card);border:2px solid #2b2733;border-radius:6px;box-shadow:0 0 0 1px #000,0 14px 30px #000a;font-family:var(--mono)}
+.node:hover{border-color:var(--cam)}
+.node.sel{border-color:var(--sel);box-shadow:0 0 0 3px #f1d54a55,0 14px 40px #000c}
+.node .img{position:relative;background-color:#000;filter:contrast(1.05) saturate(.9)}
+.node .img::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px),radial-gradient(ellipse at center,#0000 55%,#000a 100%)}
+.node .img::before{content:attr(data-cam);position:absolute;left:8px;top:6px;z-index:1;font:700 12px var(--mono);color:#fff;text-shadow:0 0 3px #000}
+.node:hover .img::after{background:url(assets/static.png) 0 0/1600px 100%,repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px);opacity:.35;animation:static .3s steps(4) infinite}
+.node .k{font:400 11px var(--mono);letter-spacing:.04em;color:#9a93a6}
+.node .t{font:700 20px/1.15 var(--pixel);letter-spacing:.01em}
+.node .s,.node .b{font-family:var(--mono);overflow-wrap:anywhere}
+.node .k{white-space:normal;overflow-wrap:anywhere}
+.node .rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d4473f;box-shadow:0 0 6px #d4473f}
+
+/* штамп статуса */
+.badge{font:700 11px var(--mono);border-width:2px;border-radius:3px;padding:1px 6px;text-transform:lowercase}
+.node .stamp{position:absolute;right:10px;top:10px;z-index:2;font:700 15px var(--mono);padding:2px 8px;border:3px solid currentColor;border-radius:4px;transform:rotate(-7deg);background:#0009;letter-spacing:.06em}
+
+/* теории: карточки дела */
+.node.theory{background:#121016;border-width:2px}
+.node.theory .t{font-size:18px}
+
+/* пометки: бумага из fnaf1 без текста, перекрашенная в жёлтый */
+.node.note{background:url(assets/paper-yellow.png) center/100% 100% no-repeat;color:#2b2414;border:none;border-radius:2px;box-shadow:0 10px 24px #000b;transform:rotate(-1.2deg)}
+.node.note::before{content:"";position:absolute;left:50%;top:6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff7a6e,#a3241c);box-shadow:0 2px 3px #0008;z-index:2}
+.node.note .t{font:700 30px/1.05 var(--hand);color:#2b2414;margin-top:8px}
+.node.note .k{color:#6b5a2a}.node.note .b,.node.note .s{color:#3b321b;font-size:13px}
+.node.note .thr{display:none}
+
+/* суд: розовое уведомление об увольнении */
+.node.myth{background:url(assets/paper-pink.png) center/100% 100% no-repeat;color:#2a1418;border:none;border-radius:2px;box-shadow:0 12px 28px #000c;transform:rotate(.8deg)}
+.node.myth .k{color:#7a3440}
+.node.myth .k::before{content:"notice of termination · ";letter-spacing:.08em}
+.node.myth .t{font:700 22px/1.2 "Noto Serif","DejaVu Serif",Georgia,serif;color:#24110f}
+.node.myth .b{color:#3a1d20;font-family:var(--hand);font-size:19px;line-height:1.25}
+.node.myth .stamp{color:#b3171a;background:#ffffff40;top:auto;bottom:14px;right:16px;font-size:18px}
+.node.myth.mixed .stamp{color:#6b2fa3}
+
+/* источники: кассеты */
+.node.source{background:#0f1114;border-style:dashed}
+
+/* верхняя панель: кнопки камер */
+#bar button,#btn-home{background:#141218;border:2px solid #cfcfcf;border-radius:3px;font:700 13px var(--mono);color:#e8e8e8;padding:6px 12px}
+#bar button:hover{background:#2b2a12;border-color:var(--sel);color:var(--sel)}
+#bar .logo{font:700 18px var(--pixel);border-color:var(--sel);color:var(--sel);text-shadow:2px 0 #d4473f66}
+#btn-story{background:#3a0f12!important;border-color:#e0453c!important;color:#ffd9d4!important;animation:blink 2.4s steps(1) infinite}
+@keyframes blink{50%{border-color:#7a1d1a!important}}
+#q{background:#0d0c10ee;border:2px solid #3a3542;border-radius:3px;font-family:var(--mono)}
+
+/* досье: планшет охранника */
+#panel{background:#0b0a0ef5;border-left:3px solid #2a2531}
+#panel h1{font:700 28px/1.1 var(--pixel)}
+#panel h3{font:700 12px var(--mono);color:var(--sel)}
+#panel h3::before{content:"> "}
+.ev{background:#ffffff06}
+.ev q{font-family:"Noto Serif","DejaVu Serif",Georgia,serif}
+
+/* библиотека */
+#lib-doc h1,#lib-doc h2{font-family:var(--pixel)}
+#lib-toc a{font-family:var(--mono);font-size:14px}
+
+/* мини-карта как схема камер */
+#minimap{background:#050505e8;border:2px solid #cfcfcf;border-radius:3px}
+#zoomlvl{font:12px var(--mono);color:#cfcfcf;text-shadow:0 0 4px #000}

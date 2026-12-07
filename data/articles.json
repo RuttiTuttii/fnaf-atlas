@@ -1,5 +1,11 @@
 [
  {
+  "id": "a-full-story",
+  "title": "весь сюжет по порядку",
+  "group": "обзор",
+  "file": "a-full-story.md"
+ },
+ {
   "id": "a-true-plot",
   "title": "версии истинного сюжета",
   "group": "обзор",

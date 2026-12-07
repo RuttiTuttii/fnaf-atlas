@@ -79,6 +79,8 @@ for (const t of (A.ticks || [])) {
   d.append(el('b', null, esc(t.label))); regionsEl.append(d);
 }
 const nodeEls = new Map();
+let camNo = 0;
+const STAMP = {debunked: 'опровергнуто', confirmed: 'подтверждено', open: 'открыто', mixed: 'смешано'};
 for (const n of A.nodes) {
   const d = el('div', 'node ' + n.kind + (n.status ? ' ' + n.status : ''));
   d.dataset.id = n.id;
@@ -87,7 +89,8 @@ for (const n of A.nodes) {
   const thr = (n.threads || []).filter(t => threadById.has(t));
   if (thr.length) { const s = el('div', 'thr'); for (const t of thr) { const i = el('i'); i.style.background = threadById.get(t).color; s.append(i); } d.append(s); }
   const m = n.img && media[n.img];
-  if (m) { const im = el('div', 'img' + (m.fit === 'contain' ? ' contain' : '')); im.dataset.src = m.thumb || m.file; if (m.ratio) im.style.aspectRatio = m.ratio; d.append(im); }
+  if (m) { const im = el('div', 'img' + (m.fit === 'contain' ? ' contain' : '')); im.dataset.src = m.thumb || m.file; if (m.ratio) im.style.aspectRatio = m.ratio; im.dataset.cam = 'CAM ' + String(++camNo).padStart(2, '0'); if (m.pixel) im.style.imageRendering = 'pixelated'; d.append(im); }
+  if ((n.kind === 'myth' || n.kind === 'theory') && n.status) d.append(el('div', 'stamp', esc(STAMP[n.status] || n.status)));
   const tx = el('div', 'tx');
   const k = el('div', 'k'); k.innerHTML = esc(KIND[n.kind] || n.kind) + (n.status ? ' <span class="badge st-' + n.status + '">' + esc(STATUS[n.status] || n.status) + '</span>' : '') + (n.year ? '<span class="yr">' + esc(n.year) + '</span>' : '');
   tx.append(k, el('div', 't', esc(n.title)));
@@ -360,14 +363,15 @@ let miniBase = null;
 function drawMiniBase() {
   const c = document.createElement('canvas'); c.width = mini.width; c.height = mini.height; const g = c.getContext('2d');
   const k = Math.min(mini.width / bounds.w, mini.height / bounds.h); miniBase = {c, k};
-  for (const r of A.regions) { g.fillStyle = (r.color || '#ffffff') + '22'; g.fillRect((r.x - bounds.x0) * k, (r.y - bounds.y0) * k, r.w * k, r.h * k); }
-  for (const n of A.nodes) { g.fillStyle = n.kind === 'theory' ? '#e0b54a' : n.kind === 'myth' ? '#d4473f' : n.kind === 'note' ? '#e8d98a' : '#9a93a6'; g.fillRect((n.x - bounds.x0) * k, (n.y - bounds.y0) * k, Math.max(1.5, n.w * k), Math.max(1.5, (n._h || 200) * k)); }
+  g.strokeStyle = '#d8d8d8'; g.lineWidth = 1;
+  for (const r of A.regions) { if (r.lane || r.cluster) continue; g.strokeRect((r.x - bounds.x0) * k + .5, (r.y - bounds.y0) * k + .5, r.w * k, r.h * k); }
+  for (const n of A.nodes) { g.fillStyle = n.kind === 'myth' ? '#f09ab8' : n.kind === 'note' ? '#e8d98a' : n.kind === 'theory' ? '#8f8899' : '#5a5560'; g.fillRect((n.x - bounds.x0) * k, (n.y - bounds.y0) * k, Math.max(1.5, n.w * k), Math.max(1.5, (n._h || 200) * k)); }
 }
 function drawMini() {
   if (!miniBase) return; const {c, k} = miniBase;
   mctx.clearRect(0, 0, mini.width, mini.height); mctx.drawImage(c, 0, 0);
   const x0 = -view.x / view.s, y0 = -view.y / view.s, w = vp.clientWidth / view.s, h = vp.clientHeight / view.s;
-  mctx.strokeStyle = '#e0b54a'; mctx.lineWidth = 1.5; mctx.strokeRect((x0 - bounds.x0) * k, (y0 - bounds.y0) * k, w * k, h * k);
+  mctx.strokeStyle = '#f1d54a'; mctx.lineWidth = 2; mctx.strokeRect((x0 - bounds.x0) * k, (y0 - bounds.y0) * k, w * k, h * k);
 }
 mini.addEventListener('click', e => { const r = mini.getBoundingClientRect(), k = miniBase.k; const wx = (e.clientX - r.left) / k + bounds.x0, wy = (e.clientY - r.top) / k + bounds.y0; animateTo({s: view.s, x: vp.clientWidth / 2 - wx * view.s, y: vp.clientHeight / 2 - wy * view.s}, 300); });
 
@@ -381,6 +385,7 @@ document.addEventListener('keydown', e => {
   else if (e.key === 't') $('#threads').hidden = !$('#threads').hidden;
   else if (e.key === 'l') openLibrary();
   else if (e.key === 's') openSources();
+  else if (e.key === 'p') openLibrary('a-full-story');
   else if (e.key === '?') $('#help').hidden = false;
   else if (e.key === '+' || e.key === '=') animateTo(zoomed(1.5), 200);
   else if (e.key === '-') animateTo(zoomed(1 / 1.5), 200);
@@ -390,6 +395,7 @@ $('#btn-home').onclick = () => home();
 $('#btn-threads').onclick = () => { $('#threads').hidden = !$('#threads').hidden; };
 $('#btn-library').onclick = () => openLibrary();
 $('#btn-sources').onclick = () => openSources();
+$('#btn-story').onclick = () => openLibrary('a-full-story');
 $('#btn-help').onclick = () => { $('#help').hidden = false; };
 $('#grades').innerHTML = Object.entries(A.grades).map(([g, d]) => '<p><span class="badge g-' + g + '">' + g + '</span> <b>' + esc(d.label) + '.</b> ' + esc(d.desc) + '</p>').join('');
 window.addEventListener('resize', () => apply());
