@@ -1928,7 +1928,8 @@
    "the-mimic-sotm-edwin"
   ],
   "w": 360,
-  "year": "1970-е"
+  "year": "1970-е",
+  "img": "card-ce-edwin-meets-fiona"
  },
  {
   "id": "ce-edwin-inherits-mcm",
@@ -1962,7 +1963,8 @@
    "ev-murray-1979"
   ],
   "w": 360,
-  "year": "1970-е"
+  "year": "1970-е",
+  "img": "card-ce-edwin-inherits-mcm"
  },
  {
   "id": "ce-edwin-springlocks-for-hen",
@@ -1997,7 +1999,8 @@
    "ev-founding"
   ],
   "w": 360,
-  "year": "1970-е"
+  "year": "1970-е",
+  "img": "card-ce-edwin-springlocks-for-hen"
  },
  {
   "id": "ce-fiona-fall-fest-death",
@@ -2039,7 +2042,8 @@
    "the-mimic-sotm-edwin"
   ],
   "w": 360,
-  "year": "1970-е"
+  "year": "1970-е",
+  "img": "card-ce-fiona-fall-fest-death"
  },
  {
   "id": "ce-edwin-builds-m1",
@@ -2089,7 +2093,8 @@
    "ev-hw2"
   ],
   "w": 360,
-  "year": "до 1979"
+  "year": "до 1979",
+  "img": "card-ce-edwin-builds-m1"
  },
  {
   "id": "ce-david-murray-death",
@@ -2131,7 +2136,8 @@
    "ev-mimic-tftp"
   ],
   "w": 360,
-  "year": "до 1979"
+  "year": "до 1979",
+  "img": "card-ce-david-murray-death"
  },
  {
   "id": "ce-edwin-builds-m2",
@@ -2166,7 +2172,8 @@
    "david-murray"
   ],
   "w": 360,
-  "year": "до 1979"
+  "year": "до 1979",
+  "img": "card-ce-edwin-builds-m2"
  },
  {
   "id": "ce-fazbear-rejects-fiona-designs",
@@ -2208,7 +2215,8 @@
    "ev-murray-1979"
   ],
   "w": 360,
-  "year": "до 1979"
+  "year": "до 1979",
+  "img": "card-ce-fazbear-rejects-fiona-designs"
  },
  {
   "id": "ce-afton-poaches-mcm-staff",
@@ -2243,7 +2251,8 @@
    "mimic"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-afton-poaches-mcm-staff"
  },
  {
   "id": "ce-afton-buyout-mcm",
@@ -2278,7 +2287,8 @@
    "ev-murray-1979"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-afton-buyout-mcm"
  },
  {
   "id": "ce-f10n4-designs-cradle-mxes",
@@ -2313,7 +2323,8 @@
    "ev-ruin"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-f10n4-designs-cradle-mxes"
  },
  {
   "id": "ce-m2-cripples-edwin",
@@ -2355,7 +2366,8 @@
    "the-mimic-sotm-edwin"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-m2-cripples-edwin"
  },
  {
   "id": "ce-m2-kills-fazbear-teams",
@@ -2389,7 +2401,8 @@
    "ev-murray-1979"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-m2-kills-fazbear-teams"
  },
  {
   "id": "ce-arnold-sotm-expedition",
@@ -2432,7 +2445,8 @@
    "the-mimic-sotm-edwin"
   ],
   "w": 360,
-  "year": "1979"
+  "year": "1979",
+  "img": "card-ce-arnold-sotm-expedition"
  },
  {
   "id": "ce-charlie-locked-out",
@@ -2475,7 +2489,8 @@
    "puppet-charlie"
   ],
   "w": 360,
-  "year": "~1982-1983"
+  "year": "~1982-1983",
+  "img": "card-ce-charlie-locked-out"
  },
  {
   "id": "ce-puppet-finds-charlie",
@@ -2511,7 +2526,8 @@
    "puppet-charlie"
   ],
   "w": 360,
-  "year": "~1982-1983"
+  "year": "~1982-1983",
+  "img": "card-ce-puppet-finds-charlie"
  },
  {
   "id": "ce-midnight-motorist-drive",
@@ -2555,7 +2571,8 @@
    "midnight-motorist"
   ],
   "w": 360,
-  "year": "~1982-1983"
+  "year": "~1982-1983",
+  "img": "card-ce-midnight-motorist-drive"
  },
  {
   "id": "ce-midnight-motorist-runaway",
@@ -2600,7 +2617,8 @@
    "mm-q3"
   ],
   "w": 360,
-  "year": "~1982-1983"
+  "year": "~1982-1983",
+  "img": "card-ce-midnight-motorist-runaway"
  },
  {
   "id": "ce-fnaf4-day5-locked-in-room",
@@ -2635,7 +2653,8 @@
    "mg-fnaf4-cutscenes"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-day5-locked-in-room"
  },
  {
   "id": "ce-fnaf4-day4-foxy-scare",
@@ -2670,7 +2689,8 @@
    "mg-fnaf4-cutscenes"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-day4-foxy-scare"
  },
  {
   "id": "ce-fnaf4-day3-fredbears-william-suit",
@@ -2706,7 +2726,8 @@
    "mg-fnaf4-cutscenes"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-day3-fredbears-william-suit"
  },
  {
   "id": "ce-fnaf4-day2-street-pigtails",
@@ -2741,7 +2762,8 @@
    "ev-fnaf4-end"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-day2-street-pigtails"
  },
  {
   "id": "ce-fnaf4-day1-parts-and-service",
@@ -2776,7 +2798,8 @@
    "mg-fnaf4-cutscenes"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-day1-parts-and-service"
  },
  {
   "id": "ce-fnaf4-nightmares",
@@ -2820,7 +2843,8 @@
    "fnaf4-box-spare-parts"
   ],
   "w": 360,
-  "year": "1983"
+  "year": "1983",
+  "img": "card-ce-fnaf4-nightmares"
  },
  {
   "id": "ce-afton-designs-funtime",
@@ -2855,7 +2879,8 @@
    "ev-elizabeth"
   ],
   "w": 360,
-  "year": "~1984-1985"
+  "year": "~1984-1985",
+  "img": "card-ce-afton-designs-funtime"
  },
  {
   "id": "ce-afton-forbids-elizabeth",
@@ -2891,7 +2916,8 @@
    "elizabeth-is-baby"
   ],
   "w": 360,
-  "year": "~1984-1985"
+  "year": "~1984-1985",
+  "img": "card-ce-afton-forbids-elizabeth"
  },
  {
   "id": "ce-cbpw-cancelled-gas-leaks",
@@ -2927,7 +2953,8 @@
    "ev-sl"
   ],
   "w": 360,
-  "year": "~1984-1985"
+  "year": "~1984-1985",
+  "img": "card-ce-cbpw-cancelled-gas-leaks"
  },
  {
   "id": "ce-springlock-failures-sealed-saferoom",
@@ -2969,7 +2996,8 @@
    "ev-mci"
   ],
   "w": 360,
-  "year": "~1985"
+  "year": "~1985",
+  "img": "card-ce-springlock-failures-sealed-saferoom"
  },
  {
   "id": "ce-afton-lures-susie-fruity-maze",
@@ -3012,7 +3040,8 @@
    "fruity-maze-susie"
   ],
   "w": 360,
-  "year": "~1985"
+  "year": "~1985",
+  "img": "card-ce-afton-lures-susie-fruity-maze"
  },
  {
   "id": "ce-foxy-gogogo-bodies",
@@ -3047,7 +3076,8 @@
    "mg-fnaf2-foxy-gogogo"
   ],
   "w": 360,
-  "year": "~1985"
+  "year": "~1985",
+  "img": "card-ce-foxy-gogogo-bodies"
  },
  {
   "id": "ce-puppet-gives-life",
@@ -3083,7 +3113,8 @@
    "mg-fnaf2-give-gifts"
   ],
   "w": 360,
-  "year": "~1985"
+  "year": "~1985",
+  "img": "card-ce-puppet-gives-life"
  },
  {
   "id": "ce-mci-pizzeria-closes-complaints",
@@ -3118,7 +3149,8 @@
    "fazbear-cover-up"
   ],
   "w": 360,
-  "year": "~1985"
+  "year": "~1985",
+  "img": "card-ce-mci-pizzeria-closes-complaints"
  },
  {
   "id": "ce-afton-savethem-murders",
@@ -3161,7 +3193,8 @@
    "ev-fnaf2"
   ],
   "w": 360,
-  "year": "1987"
+  "year": "1987",
+  "img": "card-ce-afton-savethem-murders"
  },
  {
   "id": "ce-jeremy-night-shifts-fnaf2",
@@ -3196,7 +3229,8 @@
    "ev-fnaf2"
   ],
   "w": 360,
-  "year": "1987"
+  "year": "1987",
+  "img": "card-ce-jeremy-night-shifts-fnaf2"
  },
  {
   "id": "ce-fnaf2-investigation-yellow-suit",
@@ -3239,7 +3273,8 @@
    "ev-fnaf2"
   ],
   "w": 360,
-  "year": "1987"
+  "year": "1987",
+  "img": "card-ce-fnaf2-investigation-yellow-suit"
  },
  {
   "id": "ce-fritz-smith-night7",
@@ -3274,7 +3309,8 @@
    "tt-mike-schmidt"
   ],
   "w": 360,
-  "year": "1987"
+  "year": "1987",
+  "img": "card-ce-fritz-smith-night7"
  },
  {
   "id": "ce-afton-sends-michael-to-sl",
@@ -3310,7 +3346,8 @@
    "ev-sl"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-afton-sends-michael-to-sl"
  },
  {
   "id": "ce-baby-guides-michael",
@@ -3346,7 +3383,8 @@
    "ev-sl"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-baby-guides-michael"
  },
  {
   "id": "ce-michael-night4-springlock-ballora",
@@ -3381,7 +3419,8 @@
    "ev-sl"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-michael-night4-springlock-ballora"
  },
  {
   "id": "ce-sl-private-room-1983",
@@ -3417,7 +3456,8 @@
    "ev-bite83"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-sl-private-room-1983"
  },
  {
   "id": "ce-ennard-scoops-michael",
@@ -3461,7 +3501,8 @@
    "remnant"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-ennard-scoops-michael"
  },
  {
   "id": "ce-michael-rots-ejects-ennard",
@@ -3505,7 +3546,8 @@
    "mg-sl-real-ending-and-custom-night"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-michael-rots-ejects-ennard"
  },
  {
   "id": "ce-ennard-splits-michael-vow",
@@ -3549,7 +3591,8 @@
    "mg-sl-real-ending-and-custom-night"
   ],
   "w": 360,
-  "year": "между 1987 и ~1993"
+  "year": "между 1987 и ~1993",
+  "img": "card-ce-ennard-splits-michael-vow"
  },
  {
   "id": "ce-fnaf1-reopening-budget",
@@ -3584,7 +3627,8 @@
    "fazbear-cover-up"
   ],
   "w": 360,
-  "year": "~1993"
+  "year": "~1993",
+  "img": "card-ce-fnaf1-reopening-budget"
  },
  {
   "id": "ce-phone-guy-last-week",
@@ -3626,7 +3670,8 @@
    "ev-fnaf1"
   ],
   "w": 360,
-  "year": "~1993"
+  "year": "~1993",
+  "img": "card-ce-phone-guy-last-week"
  },
  {
   "id": "ce-phone-guy-death-night4",
@@ -3661,7 +3706,8 @@
    "phone-guy-ralph"
   ],
   "w": 360,
-  "year": "~1993"
+  "year": "~1993",
+  "img": "card-ce-phone-guy-death-night4"
  },
  {
   "id": "ce-mike-schmidt-fired",
@@ -3696,7 +3742,8 @@
    "michael-purple-sl"
   ],
   "w": 360,
-  "year": "~1993"
+  "year": "~1993",
+  "img": "card-ce-mike-schmidt-fired"
  },
  {
   "id": "ce-fnaf1-pizzeria-closes",
@@ -3731,7 +3778,8 @@
    "mg-fnaf3-follow-me"
   ],
   "w": 360,
-  "year": "~1993"
+  "year": "~1993",
+  "img": "card-ce-fnaf1-pizzeria-closes"
  },
  {
   "id": "ce-follow-me-dismantling",
@@ -3774,7 +3822,8 @@
    "remnant"
   ],
   "w": 360,
-  "year": "после ~1993"
+  "year": "после ~1993",
+  "img": "card-ce-follow-me-dismantling"
  },
  {
   "id": "ce-springtrap-found-in-safe-room",
@@ -3810,7 +3859,8 @@
    "ev-fnaf3"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-springtrap-found-in-safe-room"
  },
  {
   "id": "ce-fnaf3-guard-survives-phantoms",
@@ -3846,7 +3896,8 @@
    "ev-fnaf3"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-fnaf3-guard-survives-phantoms"
  },
  {
   "id": "ce-fnaf3-cake-minigames",
@@ -3883,7 +3934,8 @@
    "mg-fnaf3-rwqfsfasxc"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-fnaf3-cake-minigames"
  },
  {
   "id": "ce-happiest-day",
@@ -3926,7 +3978,8 @@
    "ev-fnaf3"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-happiest-day"
  },
  {
   "id": "ce-fazbears-fright-fire",
@@ -3962,7 +4015,8 @@
    "mg-sl-real-ending-and-custom-night"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-fazbears-fright-fire"
  },
  {
   "id": "ce-henry-learns-truth-builds-lefty",
@@ -4005,7 +4059,8 @@
    "henry-cassette-man"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-henry-learns-truth-builds-lefty"
  },
  {
   "id": "ce-henry-opens-trap-pizzeria",
@@ -4041,7 +4096,8 @@
    "ffps-trap"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-henry-opens-trap-pizzeria"
  },
  {
   "id": "ce-salvage-molten-freddy",
@@ -4083,7 +4139,8 @@
    "ffps-trap"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-salvage-molten-freddy"
  },
  {
   "id": "ce-salvage-scraptrap",
@@ -4127,7 +4184,8 @@
    "ffps-trap"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-salvage-scraptrap"
  },
  {
   "id": "ce-salvage-scrap-baby",
@@ -4170,7 +4228,8 @@
    "elizabeth-is-baby"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-salvage-scrap-baby"
  },
  {
   "id": "ce-salvage-lefty-puppet",
@@ -4213,7 +4272,8 @@
    "ev-ffps"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-salvage-lefty-puppet"
  },
  {
   "id": "ce-lorekeeper-graves",
@@ -4250,7 +4310,8 @@
    "mm-q8"
   ],
   "w": 360,
-  "year": "~2023"
+  "year": "~2023",
+  "img": "card-ce-lorekeeper-graves"
  },
  {
   "id": "ce-ucn-omc-rest",
@@ -4286,7 +4347,8 @@
    "old-man-consequences"
   ],
   "w": 360,
-  "year": "после FFPS"
+  "year": "после FFPS",
+  "img": "card-ce-ucn-omc-rest"
  },
  {
   "id": "ce-ucn-golden-freddy-twitching",
@@ -4321,7 +4383,8 @@
    "ev-ucn"
   ],
   "w": 360,
-  "year": "после FFPS"
+  "year": "после FFPS",
+  "img": "card-ce-ucn-golden-freddy-twitching"
  },
  {
   "id": "ce-fazbear-hires-indie-dev",
@@ -4362,7 +4425,8 @@
    "silver-parrot-hw-ingame-games",
    "fazbear-cover-up"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-fazbear-hires-indie-dev"
  },
  {
   "id": "ce-hw1-jeremy-breakdown",
@@ -4402,7 +4466,8 @@
    "glitchtrap",
    "ev-hw"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-hw1-jeremy-breakdown"
  },
  {
   "id": "ce-tape-girl-fragments-glitchtrap",
@@ -4435,7 +4500,8 @@
    "glitchtrap",
    "ev-hw"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-tape-girl-fragments-glitchtrap"
  },
  {
   "id": "ce-vanessa-merges-glitchtrap",
@@ -4470,7 +4536,8 @@
    "vanny-vanessa",
    "ev-hw"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-vanessa-merges-glitchtrap"
  },
  {
   "id": "ce-vanessa-makes-vanny-mask",
@@ -4505,7 +4572,8 @@
    "vanny-vanessa",
    "ev-hw"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-vanessa-makes-vanny-mask"
  },
  {
   "id": "ce-pizzaplex-built-over-sinkhole",
@@ -4539,7 +4607,8 @@
    "ev-sb",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-pizzaplex-built-over-sinkhole"
  },
  {
   "id": "ce-vanessa-hired-security-therapy",
@@ -4573,7 +4642,8 @@
    "vanny-vanessa",
    "ev-sb"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-vanessa-hired-security-therapy"
  },
  {
   "id": "ce-patient-46-hacks-pizzaplex",
@@ -4615,7 +4685,8 @@
    "ev-sb",
    "gregory-crying-child-evan"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-patient-46-hacks-pizzaplex"
  },
  {
   "id": "ce-glamrock-bonnie-missing",
@@ -4648,7 +4719,8 @@
    "ev-sb",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-glamrock-bonnie-missing"
  },
  {
   "id": "ce-vanny-disappearances-freddy-sinkhole",
@@ -4682,7 +4754,8 @@
    "vanny-vanessa",
    "ev-sb"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-vanny-disappearances-freddy-sinkhole"
  },
  {
   "id": "ce-vanessa-vanny-hunt-gregory",
@@ -4724,7 +4797,8 @@
    "vanny-vanessa",
    "ev-sb"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-vanessa-vanny-hunt-gregory"
  },
  {
   "id": "ce-gregory-decommissions-glamrocks",
@@ -4758,7 +4832,8 @@
    "ev-sb",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-gregory-decommissions-glamrocks"
  },
  {
   "id": "ce-gregory-sinkhole-burntrap",
@@ -4793,7 +4868,8 @@
    "ev-sb",
    "ev-ffps"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-gregory-sinkhole-burntrap"
  },
  {
   "id": "ce-gregory-frees-vanessa-pq",
@@ -4829,7 +4905,8 @@
    "ev-sb",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-gregory-frees-vanessa-pq"
  },
  {
   "id": "ce-mxes-seals-mimic-under-raceway",
@@ -4865,7 +4942,8 @@
    "ev-ruin",
    "ev-hw2"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-mxes-seals-mimic-under-raceway"
  },
  {
   "id": "ce-hw2-pq4-crushes-glitchtrap",
@@ -4907,7 +4985,8 @@
    "ev-hw2",
    "help-wanted-2"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-hw2-pq4-crushes-glitchtrap"
  },
  {
   "id": "ce-hw2-maskbot-gives-cassie-mask",
@@ -4942,7 +5021,8 @@
    "ev-ruin",
    "help-wanted-2"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-hw2-maskbot-gives-cassie-mask"
  },
  {
   "id": "ce-mimic-lures-cassie-ruin",
@@ -4977,7 +5057,8 @@
    "gregory",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-mimic-lures-cassie-ruin"
  },
  {
   "id": "ce-cassie-disables-nodes-and-roxy",
@@ -5011,7 +5092,8 @@
    "mimic",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-cassie-disables-nodes-and-roxy"
  },
  {
   "id": "ce-ruin-elevator-drop",
@@ -5046,6 +5128,7 @@
    "mimic",
    "ev-ruin"
   ],
-  "w": 360
+  "w": 360,
+  "img": "card-ce-ruin-elevator-drop"
  }
 ]
