@@ -97,7 +97,8 @@
    "ev-fnaf4-end",
    "tt-fnaf4-dream"
   ],
-  "article": "a-lobe"
+  "article": "a-lobe",
+  "img": "card-myth-frontal-lobe"
  },
  {
   "id": "myth-sequels",
@@ -151,7 +152,8 @@
    "ev-sl",
    "ev-ffps"
   ],
-  "article": "a-sequels"
+  "article": "a-sequels",
+  "img": "card-myth-sequels"
  },
  {
   "id": "myth-retcons",
@@ -209,7 +211,8 @@
    "ev-mimic-tftp",
    "ev-sl"
   ],
-  "article": "a-retcons"
+  "article": "a-retcons",
+  "img": "card-myth-retcons"
  },
  {
   "id": "myth-no-plan",
@@ -248,7 +251,8 @@
   "links": [
    "myth-retcons"
   ],
-  "article": "a-retcons"
+  "article": "a-retcons",
+  "img": "card-myth-no-plan"
  },
  {
   "id": "myth-books-fanfic",
@@ -286,6 +290,7 @@
   "links": [
    "ev-mimic-tftp",
    "charlie-books"
-  ]
+  ],
+  "img": "card-myth-books-fanfic"
  }
 ]

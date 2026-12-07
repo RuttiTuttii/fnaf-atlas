@@ -1501,5 +1501,730 @@
   "public": true,
   "pixel": true,
   "fit": "contain"
+ },
+ "card-charlie-books": {
+  "path": "media/game/cards/charlie-books.png",
+  "title": "Чарли Эмили (The Silver Eyes: The Graphic Novel)",
+  "author": "Scott Cawthon / Kira Breed-Wrisley / Claudia Schröder",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-myth-frontal-lobe": {
+  "path": "media/game/cards/myth-frontal-lobe.png",
+  "title": "Стойка с капельницей у кровати (FNAF 4, спальня, 00807.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-myth-sequels": {
+  "path": "media/game/cards/myth-sequels.png",
+  "title": "Хорошая концовка FNAF 3: 'the end' (FNAF 3, 00172.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-myth-retcons": {
+  "path": "media/game/cards/myth-retcons.png",
+  "title": "Мониторы Private Room с камерами спальни FNAF 4 (SL, 02009 + 01906..01908)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-myth-no-plan": {
+  "path": "media/game/cards/myth-no-plan.png",
+  "title": "Закрытый сундук FNAF 4 (FNAF 4, frame_09 'lockbox')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-myth-books-fanfic": {
+  "path": "media/game/cards/myth-books-fanfic.jpg",
+  "title": "Обложка официального гайда Five Nights at Freddy's: The Ultimate Guide",
+  "author": "Scott Cawthon / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-tt-fnaf4-dream": {
+  "path": "media/game/cards/tt-fnaf4-dream.png",
+  "title": "Спальня и игрушки в комнате FNAF 4 (FNAF 4, 00015.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-tt-fnaf4-michael-guilt": {
+  "path": "media/game/cards/tt-fnaf4-michael-guilt.png",
+  "title": "Старший брат в маске Фокси и его друзья (FNAF 4, frame_12)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-crying-child-died": {
+  "path": "media/game/cards/crying-child-died.png",
+  "title": "Финал плачущего ребенка с плюшевыми игрушками (FNAF 4, frame_13 'ending')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-crying-child-is-michael": {
+  "path": "media/game/cards/crying-child-is-michael.png",
+  "title": "Пиксельный спрайт Michael Afton (SL, 03314.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-bite-83-vs-87": {
+  "path": "media/game/cards/bite-83-vs-87.png",
+  "title": "Укус 83 года: Fredbear на сцене (FNAF 4, frame_12)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-fnaf4-box-spare-parts": {
+  "path": "media/game/cards/fnaf4-box-spare-parts.png",
+  "title": "Комната запчастей Night 4 (FNAF 4, frame_12)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-golden-freddy-cassidy": {
+  "path": "media/game/cards/golden-freddy-cassidy.png",
+  "title": "Withered Golden Freddy (UCN, 00188.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-golden-freddy-two-spirits": {
+  "path": "media/game/cards/golden-freddy-two-spirits.png",
+  "title": "Golden Freddy крупным планом (FNAF 1, 00548.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-golden-freddy-fredbear": {
+  "path": "media/game/cards/golden-freddy-fredbear.png",
+  "title": "Fredbear jumpscare после Death Coin (UCN, 02155.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-lefty-is-puppet-trap": {
+  "path": "media/game/cards/lefty-is-puppet-trap.png",
+  "title": "Чертеж L.E.F.T.E. (FFPS, 02013.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-phone-guy-ralph": {
+  "path": "media/game/cards/phone-guy-ralph.jpg",
+  "title": "Обложка книги Five Nights at Freddy's: The Week Before (FNAF Wiki)",
+  "author": "Scott Cawthon / E.C. Myers / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/a/ae/FNaF_The_Week_Before.jpg/revision/latest?cb=20240330030348"
+ },
+ "card-phone-guy-henry": {
+  "path": "media/game/cards/phone-guy-henry.png",
+  "title": "Офис охранника FNAF 1 (FNAF 1, 00039.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-phone-guy-william": {
+  "path": "media/game/cards/phone-guy-william.png",
+  "title": "Фиолетовый человек с жетоном из SAVETHEM (FNAF 2, 00671.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-tt-mike-schmidt": {
+  "path": "media/game/cards/tt-mike-schmidt.png",
+  "title": "HandUnit с наклейкой 'MIKE' (SL, 00303.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-jeremy-fritz-fates": {
+  "path": "media/game/cards/jeremy-fritz-fates.png",
+  "title": "Чек Jeremy Fitzgerald 11-13-1987 и газета (FNAF 2, frame_10 'the end 2')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-purple-guy-william-afton": {
+  "path": "media/game/cards/purple-guy-william-afton.png",
+  "title": "Спрайт Purple Guy из Take Cake / Go Go Go (FNAF 2, 00699.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-dave-miller-william": {
+  "path": "media/game/cards/dave-miller-william.png",
+  "title": "Dave Miller в костюме Spring Bonnie (The Silver Eyes GN, стр. 116)",
+  "author": "Scott Cawthon / Kira Breed-Wrisley / Claudia Schröder",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-tt-glitchtrap": {
+  "path": "media/game/cards/tt-glitchtrap.jpg",
+  "title": "Glitchtrap на фоне неба (Help Wanted, FNAF Wiki File:Glitchtrap.jpg)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/a/af/Glitchtrap.jpg/revision/latest?cb=20191101142124"
+ },
+ "card-burntrap-identity": {
+  "path": "media/game/cards/burntrap-identity.png",
+  "title": "Burntrap в финале Security Breach (FNAF Wiki File:Burntrap_full_body.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/91/Burntrap_full_body.png/revision/latest?cb=20211219075426"
+ },
+ "card-tt-mimic-retcon": {
+  "path": "media/game/cards/tt-mimic-retcon.png",
+  "title": "Официальный рендер The Mimic (RUIN, FNAF Wiki File:Mimic_Render.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/62/Mimic_Render.png/revision/latest?cb=20250504181308"
+ },
+ "card-michael-eggs-benedict": {
+  "path": "media/game/cards/michael-eggs-benedict.png",
+  "title": "HandUnit с автокоррекцией 'Eggs Benedict' (SL, 00315 + 00294)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-michael-purple-sl": {
+  "path": "media/game/cards/michael-purple-sl.png",
+  "title": "Фиолетовый зомбированный Майкл (SL, 03305.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-elizabeth-is-baby": {
+  "path": "media/game/cards/elizabeth-is-baby.png",
+  "title": "Смерть Элизабет от клешни Circus Baby (SL, frame_26 '8-bit Baby Game')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-henry-cassette-man": {
+  "path": "media/game/cards/henry-cassette-man.png",
+  "title": "Certificate of Insanity Генри (FFPS, 01878.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-shadow-freddy-bonnie-identity": {
+  "path": "media/game/cards/shadow-freddy-bonnie-identity.png",
+  "title": "Shadow Freddy и RWQFSFASXC (FNAF 2, 00269 и 00518)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-remnant-agony-books": {
+  "path": "media/game/cards/remnant-agony-books.png",
+  "title": "Чертеж S.C.U.P. с Remnant Injector (FFPS, 02012.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-tt-stitchwraith": {
+  "path": "media/game/cards/tt-stitchwraith.png",
+  "title": "Иллюстрация The Stitchwraith (Character Encyclopedia, стр. 179)",
+  "author": "Scott Cawthon / Claudia Schröder / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-tt-ucn-hell": {
+  "path": "media/game/cards/tt-ucn-hell.png",
+  "title": "The One You Shouldn't Have Killed (UCN, 01903.png 'face')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-vanny-vanessa": {
+  "path": "media/game/cards/vanny-vanessa.png",
+  "title": "Охранница Vanessa и Vanny (FNAF Wiki, Security Breach)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/fc/VannyOfficialRenderFullBody.png/revision/latest?cb=20250421124219"
+ },
+ "card-gregory-crying-child-evan": {
+  "path": "media/game/cards/gregory-crying-child-evan.png",
+  "title": "Официальный рендер Gregory с Fazwatch (FNAF Wiki File:GregoryTSBFnobackround.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/d4/GregoryTSBFnobackround.png/revision/latest?cb=20260306161406"
+ },
+ "card-cassie-ruin": {
+  "path": "media/game/cards/cassie-ruin.png",
+  "title": "Официальный рендер Cassie (RUIN, FNAF Wiki File:Cassie_newRender.png)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/6/6f/Cassie_newRender.png/revision/latest?cb=20230729091059"
+ },
+ "card-crying-child-evan-name": {
+  "path": "media/game/cards/crying-child-evan-name.png",
+  "title": "Страница Foxy Grid в Survival Logbook (стр. 49 PDF)",
+  "author": "Scott Cawthon / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-crying-child-cassidy-name": {
+  "path": "media/game/cards/crying-child-cassidy-name.png",
+  "title": "Word Search в Survival Logbook с вопросом 'WHAT IS YOUR NAME' (стр. 31 PDF)",
+  "author": "Scott Cawthon / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-five-six-seven-children": {
+  "path": "media/game/cards/five-six-seven-children.png",
+  "title": "Газетная вырезка о пропаже пяти детей (FNAF 1, CAM 4B, 00551.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-the-mimic-sotm-edwin": {
+  "path": "media/game/cards/the-mimic-sotm-edwin.jpg",
+  "title": "Портрет Эдвина Мюррея (TFTP: The Storyteller, FNAF Wiki)",
+  "author": "Scott Cawthon / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f5/Edwin_Murray_TFTP_%28storyteller%29.jpeg/revision/latest?cb=20260806163202"
+ },
+ "card-movies-separate-canon": {
+  "path": "media/game/cards/movies-separate-canon.jpg",
+  "title": "Официальный постер фильма Five Nights at Freddy's (FNAF Wiki)",
+  "author": "Scott Cawthon / Blumhouse Productions / Universal Pictures",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/8/8d/FNaFMovie_poster_full.jpg/revision/latest?cb=20231128210130"
+ },
+ "card-books-separate-canon": {
+  "path": "media/game/cards/books-separate-canon.jpg",
+  "title": "Три книжные серии FNAF: Silver Eyes, Fazbear Frights #1, Tales #1",
+  "author": "Scott Cawthon / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-fnaf1-year": {
+  "path": "media/game/cards/fnaf1-year.png",
+  "title": "Чек Mike Schmidt 11-12-xx на $120.00 (FNAF 1, frame_09 'the end')",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-fazbear-cover-up": {
+  "path": "media/game/cards/fazbear-cover-up.png",
+  "title": "Засекреченный документ Fazbear Entertainment (FFPS, 01916.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-help-wanted-2": {
+  "path": "media/game/cards/help-wanted-2.jpg",
+  "title": "Ключевой арт Five Nights at Freddy's: Help Wanted 2 (FNAF Wiki)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/3/33/HelpWanted2_KeyArt_WithLogo.jpg/revision/latest?cb=20241117040341"
+ },
+ "card-into-the-pit-oswald": {
+  "path": "media/game/cards/into-the-pit-oswald.png",
+  "title": "Освальд в бассейне с шариками и Желтый Кролик (Fazbear Frights GN #1)",
+  "author": "Scott Cawthon / Elley Cooper / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-fnaf-world-story-clock": {
+  "path": "media/game/cards/fnaf-world-story-clock.png",
+  "title": "Послание плюшевого Фредбера и Clock (FNAF World, 04804 и 04772)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-fruity-maze-susie": {
+  "path": "media/game/cards/fruity-maze-susie.png",
+  "title": "Плачущая Сьюзи и Spring Bonnie в отражении (FFPS, Fruity Maze, 01581.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ennard-in-michael": {
+  "path": "media/game/cards/ennard-in-michael.png",
+  "title": "Отражение в зеркале ванной с фиолетовыми глазами Ennard (SL, frame_22)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-silver-parrot-hw-ingame-games": {
+  "path": "media/game/cards/silver-parrot-hw-ingame-games.png",
+  "title": "Фотография инди-разработчика в интро Help Wanted (FNAF Wiki)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/91/IntroPoster_ScottCawthon.png/revision/latest?cb=20190619132401"
+ },
+ "card-michael-redemption": {
+  "path": "media/game/cards/michael-redemption.png",
+  "title": "Руины сгоревшего Fazbear's Fright и Springtrap (SL, Custom Night 02777 + 02808)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-william-killed-own-children": {
+  "path": "media/game/cards/william-killed-own-children.png",
+  "title": "Карта подземного комплекса Afton Robotics LLC (SL, 00028.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-henry-father-charlie-sammy": {
+  "path": "media/game/cards/henry-father-charlie-sammy.png",
+  "title": "Марионетка рядом с телом Чарли под дождем (FFPS, frame_51 Security Puppet)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-fredbear-afton-voice": {
+  "path": "media/game/cards/fredbear-afton-voice.png",
+  "title": "Плюшевый Фредбер с рацией на столе в Private Room (SL, 02009.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-nightmares-childs-fears": {
+  "path": "media/game/cards/nightmares-childs-fears.png",
+  "title": "Nightmare Bonnie в коридоре спальни (FNAF 4, 00462.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-toy-animatronics-redesigned": {
+  "path": "media/game/cards/toy-animatronics-redesigned.png",
+  "title": "Глянцевый Toy Bonnie в офисе (FNAF 2, 00130.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-withered-animatronics": {
+  "path": "media/game/cards/withered-animatronics.png",
+  "title": "Списанные Withered-аниматроники в Parts & Service (FNAF 2, 00018.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ffps-trap": {
+  "path": "media/game/cards/ffps-trap.png",
+  "title": "Scraptrap на стуле в комнате спасения (FFPS, 01912.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-fnaf3-phantoms-hallucinations": {
+  "path": "media/game/cards/fnaf3-phantoms-hallucinations.png",
+  "title": "Phantom Foxy в полный рост (FNAF 3, 00170.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-foxy-bite-87": {
+  "path": "media/game/cards/foxy-bite-87.png",
+  "title": "Withered Foxy с открытой челюстью (FNAF 2, 00627.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-nightmare-fredbear-afton": {
+  "path": "media/game/cards/nightmare-fredbear-afton.png",
+  "title": "Nightmare Fredbear в темноте комнаты (FNAF 4, 00265.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-mg-ucn-golden-freddy-final": {
+  "path": "media/game/cards/mg-ucn-golden-freddy-final.png",
+  "title": "Концовка Golden Freddy (UCN, frame_12 'Final', 01959.png)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ev-murray-1979": {
+  "path": "media/game/cards/ev-murray-1979.png",
+  "title": "Особняк и владения Murray's Costume Manor (Secret of the Mimic, FNAF Wiki)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/3/36/Murraysmanor.png/revision/latest?cb=20250624214755"
+ },
+ "card-ev-mimic-tftp": {
+  "path": "media/game/cards/ev-mimic-tftp.jpg",
+  "title": "Обложка Tales from the Pizzaplex #6: Nexie (сборник с рассказом 'The Mimic')",
+  "author": "Scott Cawthon / Kelly Parra / Andrea Waggener / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ev-itp-1985": {
+  "path": "media/game/cards/ev-itp-1985.png",
+  "title": "Желтый Кролик на месте отца Освальда (Into the Pit GN, стр. 50 PDF)",
+  "author": "Scott Cawthon / Elley Cooper / Scholastic",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ev-ffps": {
+  "path": "media/game/cards/ev-ffps.png",
+  "title": "Четыре цели ловушки Генри в FFPS (01908, 01910, 01912, 02008)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ev-ucn": {
+  "path": "media/game/cards/ev-ucn.png",
+  "title": "Полный ростер из 50 аниматроников (UCN, frame_01)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "card-ev-hw": {
+  "path": "media/game/cards/ev-hw.jpg",
+  "title": "Ключевой арт Five Nights at Freddy's: Help Wanted (FNAF Wiki)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/ff/HelpWanted_SwitchKeyArt.jpg/revision/latest?cb=20250120215221"
+ },
+ "card-ev-ruin": {
+  "path": "media/game/cards/ev-ruin.jpg",
+  "title": "Постер DLC Security Breach: RUIN (FNAF Wiki File:RUIN.jpg)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/1/12/RUIN.jpg/revision/latest?cb=20230725202429"
+ },
+ "card-ev-hw2": {
+  "path": "media/game/cards/ev-hw2.jpg",
+  "title": "Mask Bot из финала Help Wanted 2 (FNAF Wiki File:Maskbot.jpg)",
+  "author": "Scott Cawthon / Steel Wool Studios",
+  "license": "официальный материал игры",
+  "kind": "official",
+  "public": true,
+  "pixel": false,
+  "fit": "contain",
+  "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/4/42/Maskbot.jpg/revision/latest?cb=20230803193459"
  }
 }
