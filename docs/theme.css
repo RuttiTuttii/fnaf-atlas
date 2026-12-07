@@ -73,12 +73,15 @@ body{font-family:var(--mono)}
 .node.source{background:#0f1114;border-style:dashed}
 
 /* верхняя панель: кнопки камер */
-#bar button,#btn-home{background:#141218;border:2px solid #cfcfcf;border-radius:3px;font:700 13px var(--mono);color:#e8e8e8;padding:6px 12px}
+/* одна высота, один кегль и одна рамка для всех элементов панели */
+#bar{align-items:center}
+#bar button,#btn-home,#q{box-sizing:border-box;height:40px;line-height:1;background:#141218;border:2px solid #cfcfcf;border-radius:3px;font:700 14px var(--mono);color:#e8e8e8;padding:0 14px;white-space:nowrap}
 #bar button:hover{background:#2b2a12;border-color:var(--sel);color:var(--sel)}
-#bar .logo{font:700 18px var(--pixel);border-color:var(--sel);color:var(--sel);text-shadow:2px 0 #d4473f66}
+#bar .logo{font:700 14px var(--pixel);letter-spacing:.04em;border-color:var(--sel);color:var(--sel);text-shadow:2px 0 #d4473f66}
 #btn-story{background:#3a0f12!important;border-color:#e0453c!important;color:#ffd9d4!important;animation:blink 2.4s steps(1) infinite}
 @keyframes blink{50%{border-color:#7a1d1a!important}}
-#q{background:#0d0c10ee;border:2px solid #3a3542;border-radius:3px;font-family:var(--mono)}
+#q{width:100%;background:#0d0c10ee;border-color:#3a3542;font-weight:400}
+#q::placeholder{color:#8a8494}
 
 /* досье: планшет охранника */
 #panel{background:#0b0a0ef5;border-left:3px solid #2a2531}

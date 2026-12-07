@@ -422,7 +422,8 @@ requestAnimationFrame(() => {
     const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
     for (let i = 0; i < titles.length; i++) { for (let j = i + 1; j < titles.length; j++) if (hit(titles[i], titles[j])) tOver.push(titles[i].id + '~' + titles[j].id); for (const n of r) if (hit(titles[i], n)) tHit.push(titles[i].id + '~' + n.id); }
     const textSpill = A.nodes.filter(n => { const d = nodeEls.get(n.id); return [...d.querySelectorAll('.t,.s,.k')].some(e => e.scrollWidth > e.clientWidth + 1); }).map(n => n.id);
-    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
+    const barEls = [...document.querySelectorAll('#bar button, #q')]; const barH = new Set(barEls.map(e => Math.round(e.getBoundingClientRect().height))); const barF = new Set(barEls.map(e => getComputedStyle(e).fontSize)); const barMismatch = barH.size > 1 || barF.size > 1 ? {h: [...barH], f: [...barF]} : null;
+    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, barMismatch, overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
   }
 });
 })();
