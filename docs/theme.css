@@ -40,6 +40,8 @@ body{font-family:var(--mono)}
 .node .k{font:400 11px var(--mono);letter-spacing:.04em;color:#9a93a6}
 .node .t{font:700 20px/1.15 var(--pixel);letter-spacing:.01em}
 .node .s,.node .b{font-family:var(--mono);overflow-wrap:anywhere}
+.node .t,.node .k{overflow-wrap:anywhere;hyphens:auto;min-width:0}
+.node .k{flex-wrap:wrap}
 .node .k{white-space:normal;overflow-wrap:anywhere}
 .node .rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d4473f;box-shadow:0 0 6px #d4473f}
 
