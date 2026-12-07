@@ -1,0 +1,2903 @@
+[
+  {
+    "id": "fnaf4-box-spare-parts",
+    "status": "open",
+    "verdict": "Запрос соединяет две загадки FNAF 4: запертый сундук после Ночи 7 (lockbox) и комнату запчастей из мини-игры Ночи 4, где ребёнка запирают среди деталей и безголового жёлтого костюма. По коду игры у сундука нет события открытия (при Night >= 8 замки лишь сдвигаются и уничтожаются, после чего кадр выходит в меню), а Скотт Коутон трижды признал, что содержимое коробки менялось и так и не было реализовано. Что именно лежит в коробке и что торчит из горловины жёлтого костюма в комнате запчастей, в первоисточниках не раскрыто.",
+    "for": [
+      {
+        "claim": "В мини-игре Ночи 4 ребёнка действительно запирают в комнате запчастей (Parts and Service) среди деталей аниматроников.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p213",
+        "quote": "On the fourth night, we see the child locked in the Parts and Service Room, surrounded by pieces of animatronics.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Сам Скотт в Steam-анонсе 2015-08-24 описал содержимое коробки FNAF 4 как сложенные воедино куски истории.",
+        "source": "scott.md (Steam: Halloween Content Update, 2015-08-24)",
+        "loc": "section 3",
+        "quote": "What's in the box? It's the pieces put together.",
+        "grade": "A",
+        "url": "https://steamcommunity.com/games/388090/announcements/detail/125327007944045364"
+      },
+      {
+        "claim": "В коде кадра lockbox сохранился нереализованный фрагмент для Night >= 8: клик по замкам запускает таймер на 10 тиков и уничтожает объект замков, что указывает на изначально планировавшееся открытие сундука.",
+        "source": "extract/fnaf4/frame_09.txt",
+        "loc": "frame_09 (lockbox), events [3], [13]",
+        "quote": "if   [Night].CompareCounter(>= 8)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В комнате запчастей Ночи 4 виден обмякший безголовый жёлтый костюм с чем-то, торчащим из горловины, что фанаты трактуют как провода либо чьи-то волосы.",
+        "source": "FNAF Wiki: Crying Child",
+        "loc": "History -> Night 4",
+        "quote": "including a slumped, headless yellow suit with something sticking out of the neck hole, which can be interpreted as wires or someone's hair.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде FNAF 4 вообще нет события, открывающего сундук или показывающего предметы внутри: спустя 20 секунд (20000ms) кадр lockbox просто возвращает игрока в меню.",
+        "source": "extract/fnaf4/frame_09.txt",
+        "loc": "frame_09 (lockbox), events [9], [11]",
+        "quote": "if   Timer.TimerEquals(20000ms, 0)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В интервью Dawko (2018) Скотт подтвердил, что содержимое коробки не было фиксированным и менялось с годами по мере развития сюжета.",
+        "source": "scott.md (Dawko Interview, 2018-08-08)",
+        "loc": "section 3, 00:36:30-00:37:12",
+        "quote": "the contents of that box have changed over the years",
+        "grade": "A",
+        "url": "https://www.youtube.com/watch?v=03E_hZdXqBE"
+      },
+      {
+        "claim": "В интервью Dawko 2.0 (2024) Скотт прямо признал, что так и не довёл эту линию до конца и уже не уверен, сможет ли вновь найти исходный замысел содержимого коробки.",
+        "source": "scott.md (Dawko Interview 2.0, 2024-08-04)",
+        "loc": "section 3, 00:53:08-00:54:55",
+        "quote": "there is something in the box but I never pursued it and I don't know if I can find it again",
+        "grade": "A",
+        "url": "https://www.youtube.com/watch?v=lrgSbteWMC8"
+      }
+    ]
+  },
+  {
+    "id": "golden-freddy-two-spirits",
+    "status": "open",
+    "verdict": "Гипотеза GoldenDuo опирается на диалог двух сущностей в Survival Logbook (блеклый и изменённый текст), структурную параллель со Stitchwraith из Fazbear Frights (Джейк и Эндрю в одном эндоскелете) и сцены с множественными голосами Golden Freddy в The Week Before. Однако ни одна игра и ни один официальный гайд прямо не подтверждают наличие двух душ внутри Golden Freddy, а The Ultimate Guide открыто называет его происхождение неизвестным. В альтернативных книжных линиях (The Silver Eyes, Fazbear Frights) аналоги Golden Freddy не связаны с Bite Victim, поэтому теория остаётся открытой.",
+    "for": [
+      {
+        "claim": "В Survival Logbook на страницах журналов Ночи 4 и Ночи 5 печатные подписи подменены репликами от первого лица (I can't see, I'm scared, It was for me), которые выглядят как ответы второго духа на вопросы блеклого текста.",
+        "source": "survival-logbook.txt",
+        "loc": "p46, p56",
+        "quote": "I can't see:",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В эпилогах Fazbear Frights показан прецедент двух детских душ в одном теле (Stitchwraith): мягкий мальчик Джейк, умерший от болезни мозга, и мстительный Эндрю, удерживавший убийцу от смерти.",
+        "source": "04-step-closer.txt",
+        "loc": "p140 (Epilogue 4)",
+        "quote": "I think I attached myself to him. I got into his soul, made sure he couldn’t move on when he shoulda died.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Survival Logbook блеклый текст задаёт вопросы, адресованные Crying Child (The party was for you, What do you see?), а изменённый текст отвечает на них, что интерпретируют как диалог двух духов внутри Golden Freddy.",
+        "source": "FNAF Wiki: Five Nights at Freddy's: Survival Logbook",
+        "loc": "Speculation",
+        "quote": "This spirit is theorized to be the Crying Child, this lead to a big idea and theory, that the Crying Child, and this other spirit possess an animatronic, Golden Freddy.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s%3A_Survival_Logbook"
+      },
+      {
+        "claim": "В интерактивной новелле The Week Before (концовка с кодом 1-9-8-3) Ральф слышит плач ребёнка даже после окончания записи перед гибелью от укуса, а в финале Ночи 6 из Golden Freddy звучат множественные голоса.",
+        "source": "FNAF Wiki: Five Nights at Freddy's Interactive Novel 1: The Week Before",
+        "loc": "Trivia",
+        "quote": "The crying, specifically the Crying Child's crying, is still heard by Ralph even after the recording ended.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_Interactive_Novel_1%3A_The_Week_Before"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Официальный The Ultimate Guide не подтверждает наличие двух душ и прямо пишет, что истинное происхождение Golden Freddy неизвестно.",
+        "source": "ultimate-guide.txt",
+        "loc": "p271",
+        "quote": "Though it holds some resemblance to the Fredbear animatronic, its true origins are unknown.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В романной трилогии The Silver Eyes жёлтый Фредди одержим одним духом жертвы убийств (Майкл Брукс), без объединения с Bite Victim.",
+        "source": "the-silver-eyes.txt",
+        "loc": "p317",
+        "quote": "Unlike the others, there seemed to be nothing inside of it; it stood of its own accord, by its own will.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Вики фиксирует, что книжные аналоги Golden Freddy (Эндрю в Fazbear Frights и Майкл Брукс в трилогии романов) вообще не связаны с Bite Victim, а существенная часть теоретиков относит Golden Freddy к одной жертве MCI.",
+        "source": "FNAF Wiki: Golden Freddy",
+        "loc": "Speculation",
+        "quote": "The iterations of Golden Freddy in the original novel trilogy and the Fazbear Frights, Andrew and Michael Brooks are not related to the Bite Victim at all.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy"
+      },
+      {
+        "claim": "Даже популяризатор версии Game Theory (2021) формулировал наличие двух духов лишь как высокую вероятность по косвенным параллелям, а не как прямо доказанный факт игр.",
+        "source": "Game Theory: Did Reddit Just SOLVE FNAF? (2021-02-20)",
+        "loc": "video thesis",
+        "quote": "high likelihood of two spirits",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=C-icyHEb7W4"
+      }
+    ]
+  },
+  {
+    "id": "golden-freddy-fredbear",
+    "status": "mixed",
+    "verdict": "Связь Golden Freddy с Fredbear подкреплена сильными прямыми уликами: в коде UCN использование Death Coin на Golden Freddy (AI 1) напрямую запускает скример Fredbear, в FNAF 3 мини-игра Stage 01 с Fredbear называется GFreddy, а в The Silver Eyes жёлтый Фредди прямо назван костюмом из старой закусочной. Однако полному отождествлению мешают физические и канонические расхождения: у Golden Freddy чёрные аксессуары и призрачное поведение с меняющейся формой между FNAF 1 и FNAF 2, тогда как у Fredbear фиолетовые цилиндр и бабочка. Официальные справочники (Ultimate Guide и Character Encyclopedia) до сих пор разделяют их статьи и указывают, что истинная природа Golden Freddy неизвестна.",
+    "for": [
+      {
+        "claim": "В коде UCN (frame_02, события 1334-1336) при активном только Golden Freddy на уровне 1 (cschar 37, point value = 10) применение Death Coin ставит на стол шляпу и запускает jumpscare = 41 (Fredbear, звук FJumpb).",
+        "source": "extract/ucn/frame_02.txt",
+        "loc": "frame_02, events [1336], [258]",
+        "quote": "then [jumpscare].SetCounterValue(41)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В файлах FNAF 3 мини-игра Stage 01, где на сцене выступают Fredbear и Spring Bonnie, называется GFreddy (сокращение от Golden Freddy).",
+        "source": "extract/fnaf3/frame_22.txt",
+        "loc": "frame_22 header",
+        "quote": "# frame frame_22: GFreddy (3072x2304)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В романе The Silver Eyes Чарли прямо опознаёт жёлтого Фредди как старый костюм из Fredbear's Family Diner, который носил её отец Генри.",
+        "source": "the-silver-eyes.txt",
+        "loc": "p317",
+        "quote": "It was the other one, the one she remembered, the yellow Freddy from the diner. The costume her father used to wear.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В The Ultimate Guide Fredbear (p269) и Golden Freddy (p271) разнесены по разным статьям, и про Golden Freddy прямо сказано, что он лишь напоминает Fredbear, а его истинное происхождение неизвестно.",
+        "source": "ultimate-guide.txt",
+        "loc": "p271",
+        "quote": "Though it holds some resemblance to the Fredbear animatronic, its true origins are unknown.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia подчёркивает призрачную природу Golden Freddy (телепортация, гигантская парящая голова в FNAF 2, исчезновение при скримере) и признаёт, что точно не известно, чем он является.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p19",
+        "quote": "Its jump scare also involves its body vanishing if you don’t put your mask on fast enough.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Физический Fredbear в UCN отличается от Golden Freddy из FNAF 1 фиолетовыми цилиндром и бабочкой (вместо чёрных), иной формой головы и ушей, а также четырёхпалые кисти Golden Freddy плохо стыкуются с пятипалым springlock-костюмом.",
+        "source": "FNAF Wiki: Fredbear",
+        "loc": "Physical Appearance",
+        "quote": "Fredbear's appearance is similar to Golden Freddy from the first game but his top hat and bowtie are purple rather than black, and seemingly glow.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fredbear"
+      }
+    ]
+  },
+  {
+    "id": "lefty-is-puppet-trap",
+    "status": "confirmed",
+    "verdict": "Назначение Lefty как аниматроника-ловушки для поимки и удержания Марионетки полностью подтверждено первоисточниками FFPS, UCN и официальными справочниками. Секретный чертёж расшифровывает имя как L.E.F.T.E. (Lure Encapsulate Fuse Transport and Extract), на редком экране в переулке внутри корпуса видна полосатая рука Марионетки, а в UCN Lefty успокаивается глобальной музыкальной шкатулкой. Недосказанность держится лишь на первом слое игры, где Lefty продаётся в каталоге за 5 долларов без упоминания Марионетки.",
+    "for": [
+      {
+        "claim": "Официальная Character Encyclopedia расшифровывает Lefty как аббревиатуру L.E.F.T.E. (Lure Encapsulate Fuse Transport and Extract), прямо описывающую механизм захвата и транспортировки.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p28",
+        "quote": "L.E.F.T.E. stands for Lure Encapsulate Fuse Transport and Extract, but it’s pronounced “Lefty,” so that’s what everyone calls him.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальный Ultimate Guide подтверждает, что на редком экране Lefty в переулке из его руки выглядывает полосатая конечность Марионетки, а чертёж HRY223 создан для её поимки.",
+        "source": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+        "loc": "p89",
+        "quote": "On Lefty's rare screen, you can spot a thin-striped appendage",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia прямо заявляет, что дух Шарлотты (Марионетки) в Pizzeria Simulator продолжает действовать именно внутри корпуса Lefty.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p217",
+        "quote": "which is why she is still active in Pizza Simulator inside of Lefty.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В текстовом описании Ultimate Custom Night механика Lefty прямо наследует уязвимость Марионетки: его способна успокоить глобальная музыкальная шкатулка.",
+        "source": "Ultimate Custom Night (extract/ucn/frame_01.txt)",
+        "loc": "frame_01 L2382",
+        "quote": "Lefty: He becomes active from noise and heat. He is too far away from the music box to be soothed by it, but the global music box can calm him down.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В режиме каталога FFPS Lefty замаскирован под обычный дешёвый «Heavy Animatronic» ценой 5 долларов с высоким риском 9, без какого-либо указания на Марионетку внутри.",
+        "source": "Freddy Fazbear's Pizzeria Simulator (extract/ffps/frame_04.txt)",
+        "loc": "frame_04 L912-L914",
+        "quote": "then [item name].SetString(\"Lefty\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "На самом чертеже L.E.F.T.E. перечислены технические модули (ложный сенсорный сигнал, усыпляющая колыбельная), но имя The Puppet на схеме прямо не написано, поэтому связь выводится из сопоставления с Security Puppet, редким экраном и финалом FFPS.",
+        "source": "FNAF Wiki: Lefty",
+        "loc": "Functionality",
+        "quote": "Lefty, according to his blueprint, has several capabilities",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Lefty"
+      }
+    ]
+  },
+  {
+    "id": "phone-guy-henry",
+    "status": "debunked",
+    "verdict": "Теория «Phone Guy = Henry Emily (PhoneHenry)» опровергнута играми и книгой The Week Before. На пятой ночи FNaF 2 Phone Guy сообщает о попытке разыскать первоначального владельца и неуверенно вспоминает название Fredbear's Family Diner, что исключает его тождество с соучредителем Генри. Кроме того, Phone Guy гибнет на записи четвёртой ночи перед FNaF 1 (озвучен Скоттом Коутоном) и носит имя Ральф, тогда как Генри выступает Cassette Man в FFPS спустя десятилетия (озвучен Дэйвом Стилом) и погибает в устроенном им самим пожаре.",
+    "for": [
+      {
+        "claim": "Phone Guy был опытным сотрудником Fazbear Entertainment, записывавшим обучающие инструкции по аниматроникам и спринглок-костюмам, что внешне напоминало формат кассет Генри в FFPS.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p279",
+        "quote": "PHONE GUY: A former night guard at Freddy Fazbear's Pizza,\nresponsible for training the new night guard.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "До 2024 года сторонники версии PhoneHenry объясняли осведомлённость Phone Guy о тайнах ресторана, заботу о бренде и симпатию к Фокси тем, что он якобы и есть соучредитель Генри.",
+        "source": "FNAF Theories Wiki: PhoneHenry",
+        "loc": "Evidence [Obsolete]",
+        "quote": "The Phone guy knows everything about the restaurant and the animatronics; it could be due to the fact that it is Henry, the founder and creator of the animatronics.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/PhoneHenry"
+      }
+    ],
+    "against": [
+      {
+        "claim": "The Ultimate Guide подтверждает, что соучредитель и изобретатель аниматроников Генри в играх это Cassette Man (аудиофайл HRY223) из Freddy Fazbear's Pizzeria Simulator.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p90",
+        "quote": "Henry is Cassette Man: Henry is known from the novel series as Afton’s old business\npartner, and the inventor of the animatronics.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Генри доживает до событий FFPS спустя десятилетия после FNaF 1 и сознательно остаётся в подожжённой им пиццерии, тогда как Phone Guy гибнет от аниматроников на четвёртой ночи FNaF 1.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p219",
+        "quote": "He declares his intent to remain in the\npizzeria as it burns.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "На пятой ночи FNaF 2 сам Phone Guy упоминает Генри в третьем лице как пропавшего первоначального владельца Fredbear's Family Diner, которого пытается разыскать компания (к тому же их озвучивают разные актёры: Скотт Коутон и Дэйв Стил).",
+        "source": "FNAF Wiki: Henry Emily",
+        "loc": "Trivia",
+        "quote": "Henry was indirectly mentioned in Five Nights at Freddy's 2 by Ralph, who states that the company was looking for the \"original restaurant owner\" of Fredbear's Family Diner.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily"
+      },
+      {
+        "claim": "Книга The Week Before (2024) прямо устанавливает, что Phone Guy зовут Ральф, окончательно разделяя его с Генри Эмили.",
+        "source": "FNAF Wiki: Ralph",
+        "loc": "Lead / Reference to The Week Before",
+        "quote": "You're feeling a bit nostalgic and thinking about your legacy as \"The Phone Guy,\" so you decide to leave a message for the next person in this chair.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ralph"
+      }
+    ]
+  },
+  {
+    "id": "phone-guy-william",
+    "status": "debunked",
+    "verdict": "Ранняя фанатская теория «Phone Guy = William Afton (PurplePhone)» полностью опровергнута играми, книгами и комментариями Скотта Коутона. Phone Guy гибнет в офисе на четвёртой ночи FNaF 1, тогда как Уильям Афтон погибает внутри костюма Спринг Бонни в мини-играх FNaF 3; в UCN Afton и Phone Guy присутствуют одновременно как два отдельных персонажа. Интерактивный роман The Week Before (2024) окончательно закрепил за Phone Guy отдельную личность охранника по имени Ральф.",
+    "for": [
+      {
+        "claim": "В 2014-2015 годах сторонники теории опирались на фиолетовый предмет в руке убийцы в мини-игре SAVETHEM (FNaF 2), напоминающий телефонную трубку.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p27",
+        "quote": "People Say that the rare\nPurple Guy\nkill in SAVETHEM shows\nPurple Guy holding a\nPhone",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Дополнительными аргументами служили будничный тон Phone Guy при упоминании погибших охранников в FNaF 1, его стремление прикрывать репутацию компании и симпатия к Фокси.",
+        "source": "FNAF Theories Wiki: PurplePhone",
+        "loc": "Evidence [Obsolete]",
+        "quote": "Phone Guy tries to cover up the dirt of Fazbear Entertainment, acting like the company is innocent, and in FNaF 1 he talks pretty casually about corpses of stuffed guards.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/PurplePhone"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде Ultimate Custom Night персонажи Afton и Phone Guy существуют одновременно как две независимые сущности с отдельными описаниями и механиками.",
+        "source": "extract/ucn/frame_01.txt",
+        "loc": "frame_01 (Frame 1), roster strings",
+        "quote": "Phone Guy: When he calls, quickly mute him, otherwise it will create a lengthy audio disturbance.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Обстоятельства гибели несовместимы: Phone Guy попадает под атаку в офисе на четвёртой ночи FNaF 1 (The Ultimate Guide p233), тогда как Уильям Афтон прячется от призраков в костюме Спринг Бонни и погибает в FNaF 3.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p209",
+        "quote": "hides from\nghosts inside the Spring Bonnie suit\nand dies in Five Nights at Freddy’s 3",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Интерактивный роман The Week Before (2024) раскрывает, что Phone Guy это обычный ночной охранник по имени Ральф (отец Коппелии), не имеющий отношения к Уильяму Афтону.",
+        "source": "FNAF Wiki: Ralph",
+        "loc": "Lead / Reference to The Week Before",
+        "quote": "You're feeling a bit nostalgic and thinking about your legacy as \"The Phone Guy,\" so you decide to leave a message for the next person in this chair.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ralph"
+      },
+      {
+        "claim": "Сам Скотт Коутон неоднократно опровергал PurplePhone: указал, что MatPat в разборе FNaF 2 угадал «почти всё», а перед выходом UCN высмеял теорию шутливым описанием про невозможность звонить, пока Springtrap в вентиляции.",
+        "source": "FNAF Theories Wiki: PurplePhone",
+        "loc": "Problems",
+        "quote": "He cannot call, however, if Springtrap is in the vents, because he can't be in two places at the same time.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/PurplePhone"
+      }
+    ]
+  },
+  {
+    "id": "dave-miller-william",
+    "status": "confirmed",
+    "verdict": "В книжной трилогии The Silver Eyes личность охранника заброшенного молла Dave Miller прямо подтверждена как псевдоним William Afton. Это доказывают полицейская проверка биографии с фотографией, шрамы от спринг-замков и прямое признание самого Афтона в The Fourth Closet. Вместе с тем имя Dave Miller ни разу не появляется в основных играх, а книжная трилогия официально отнесена Скоттом Коутоном к отдельной континуальности.",
+    "for": [
+      {
+        "claim": "Офицер Клэй Бёрк сверяет анкету на проверку биографии охранника Dave Miller с фотографией и безошибочно опознаёт в нём Уильяма Афтона.",
+        "source": "The Silver Eyes (books/text/the-silver-eyes.txt)",
+        "loc": "p299",
+        "quote": "The background check application was labeled “Dave Miller,” but it was unmistakably William Afton.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Дэйв описывает гибель от срабатывания спринг-замков по личному опыту, демонстрируя симметричные шрамы на груди, что выдает в нём сооснователя пиццерии.",
+        "source": "The Silver Eyes (books/text/the-silver-eyes.txt)",
+        "loc": "p229",
+        "quote": "Carlton knew with chilling certainty that Dave wasn’t predicting. He was reminiscing.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В The Fourth Closet сам Уильям Афтон прямо подтверждает Джессике, что охранник Дэйв был придуманной на скорую руку ролью, чтобы одурачить подростков.",
+        "source": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+        "loc": "p107",
+        "quote": "Dave the guard was a character, one concocted on a moment’s notice to play you for a fool, you and your friends.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki фиксирует Dave Miller как псевдоним Уильяма Афтона в книжной трилогии после его возвращения в Хёрикейн.",
+        "source": "FNAF Wiki: William Afton (Novel Trilogy)",
+        "loc": "Lead",
+        "quote": "He left and came back to Hurricane, Utah, under the alias Dave Miller, a security guard at an abandoned mall built over Freddy Fazbear’s Pizza.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton_(Novel_Trilogy)"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Скотт Коутон прямо указал при выходе The Silver Eyes, что роман разворачивается в иной временной линии и альтернативной вселенной, поэтому псевдоним Dave Miller не переносится автоматически на игры.",
+        "source": "Scott Cawthon, Steam FNaF 4 Discussions 2015-12-17 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "Sometimes a timeline gets so full that the only way to tell a real story is have the story set in a different timeline, an alternate universe, a different location, or perhaps from a vantage point that isn't entirely what it appears to be.",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/"
+      },
+      {
+        "claim": "Внешнее преображение Афтона (от тучного и приветливого бизнесмена к истощённому охраннику с обвисшей кожей) долго скрывало совпадение личности от жителей Хёрикейна и читателей.",
+        "source": "The Silver Eyes (books/text/the-silver-eyes.txt)",
+        "loc": "p299",
+        "quote": "the man in the picture was sallow and thin, his skin sagging and his expression unpleasant",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki подчёркивает, что игры и книги являются отдельными континуальностями, и в игровой серии псевдоним Dave Miller не используется.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Lead",
+        "quote": "The games and books should be considered separate continuities, even if they do share familiar elements.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ]
+  },
+  {
+    "id": "springtrap-william",
+    "status": "confirmed",
+    "verdict": "Тождество Springtrap и William Afton подтверждено первоисточниками как в игровой, так и в книжной континуальностях. Афтон погибает в пружинном костюме Spring Bonnie в FNaF 3, указан как William Afton в титрах FFPS и списке UCN, а в The Twisted Ones сам провозглашает себя Springtrap. Старая теория Miketrap была опровергнута титрами FFPS и Скоттом Коутоном, а путаница в эпоху Steel Wool касается лишь Glitchtrap и Burntrap (связанных с Mimic), но не оригинального Springtrap.",
+    "for": [
+      {
+        "claim": "В романе The Twisted Ones бывший Дэйв (Уильям Афтон), сросшись с пружинным костюмом, сам называет себя именем Springtrap.",
+        "source": "The Twisted Ones (books/text/the-twisted-ones.txt)",
+        "loc": "p140",
+        "quote": "My name is Springtrap!” The man who had once been Dave cried the name with a hoarse glee",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная Character Encyclopedia прямо подтверждает, что именно Уильям Афтон прячется от призраков в костюме Spring Bonnie и погибает в FNaF 3.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p209",
+        "quote": "He kills children in the Five Nights at Freddy’s 2 mini games, hides from ghosts inside the Spring Bonnie suit and dies in Five Nights at Freddy’s 3",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В текстовом описании ростера Ultimate Custom Night повреждённая версия Springtrap из FFPS (Scraptrap) прямо обозначена именем Afton.",
+        "source": "Ultimate Custom Night (extract/ucn/frame_01.txt)",
+        "loc": "frame_01 L2347",
+        "quote": "Afton: He will attack once per night, making a lot of noise and causing the lights to flicker before attacking.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В титрах FFPS актёр PJ Heywood указан как голос William Afton (Scraptrap), а Скотт Коутон подтвердил WillTrap и приравнял William Afton к Scraptrap.",
+        "source": "FNAF Theories Wiki: WillTrap",
+        "loc": "Lead",
+        "quote": "This theory was confirmed in the end credits sequence of Freddy Fazbear's Pizzeria Simulator, during which Scraptrap is referred to as William Afton.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/WillTrap"
+      }
+    ],
+    "against": [
+      {
+        "claim": "После финальной катсцены Sister Location Custom Night (2016) возникла популярная альтернативная теория MikeTrap, утверждавшая, что внутри Springtrap находится Майкл Афтон, до опровержения в 2017 году.",
+        "source": "FNAF Theories Wiki: MikeTrap",
+        "loc": "Lead",
+        "quote": "MikeTrap was the theory that Michael Afton is the corpse inside Springtrap.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/MikeTrap"
+      },
+      {
+        "claim": "В ростере Ultimate Custom Night персонажи Springtrap и Afton присутствуют одновременно как две отдельные механики, что вне контекста FFPS может создавать видимость двух разных сущностей.",
+        "source": "Ultimate Custom Night (extract/ucn/frame_01.txt)",
+        "loc": "frame_01 L2242",
+        "quote": "Springtrap: He makes his way toward the vent opening embedded in the wall in front of you.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В играх эпохи Steel Wool похожие на Springtrap образы (Glitchtrap и Burntrap) связывают с The Mimic, что размывает позднюю линию Афтона, но не отменяет личность Springtrap из FNaF 3.",
+        "source": "FNAF Wiki: William Afton",
+        "loc": "Lead",
+        "quote": "Afton's role in the series is pivotal, yet his legacy seems to be carried on by The Mimic (who may have also been Glitchtrap and Burntrap).",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton"
+      }
+    ]
+  },
+  {
+    "id": "burntrap-identity",
+    "status": "open",
+    "verdict": "Личность Burntrap в играх прямо не названа. Официальные гайды 2022-2023 годов связывают его с телом William Afton и Springtrap, однако эпилоги Tales from the Pizzaplex и дополнение RUIN перенаправляют ветку подземелья под Roxy Raceway на The Mimic. В интервью Dawko 2024 года Скотт Коутон признал, что сюжет Security Breach разошёлся с его замыслом, а Burntrap изначально не должен был двигаться и выступать боссом, из-за чего спор BurnAfton против BurnMimic остаётся открытым.",
+    "for": [
+      {
+        "claim": "Официальный гайд Security Breach Files прямо называет Burntrap аниматроником Withered Spring Bonnie, слитым с телом William Afton, и описывает финал как победу над Афтоном.",
+        "source": "Five Nights at Freddy's: The Security Breach Files (security-breach-files.txt)",
+        "loc": "p96",
+        "quote": "Withered Spring Bonnie animatronic merged with the body of Five Nights at Freddy’s antagonist William Afton. Defeat Afton, and this ending is yours.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia описывает Burntrap как очередное воплощение Springtrap, оживлённое тем, что выжило в форме Glitchtrap.",
+        "source": "Five Nights at Freddy's: Character Encyclopedia (character-encyclopedia.txt)",
+        "loc": "p210",
+        "quote": "He appears to be another incarnation of Springtrap, animated by .. . whatever was inside Springtrap, which seemingly lived on in the form of Glitchtrap.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Security Breach Glamrock Freddy подтверждает, что Vanny приводила его в сгоревшую пиццерию из Pizzeria Simulator под Pizzaplex, связывая сцену с Burntrap и прежней аркой Афтона.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_FREDDY_00122",
+        "quote": "I know what this is. I have been here before. She brought me here. I found myself for the first time when I cleared the path.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В первом эпилоге Tales from the Pizzaplex в обгоревшую пиццерию под Pizzaplex приносят эндоскелет Mimic, описанный как обгоревший и с парой согнутых металлических ушей, похожих на антенны.",
+        "source": "Tales from the Pizzaplex #1: Lally's Game (lally-s-game-1.txt)",
+        "loc": "p190 (Epilogue 1)",
+        "quote": "The rest was dark and discolored, as if it had survived some kind of fire. The upper part of the shiny skull contained bulging white eyes encased in steel sockets, and the lower part contained a hinged, metal-toothed mouth. Jutting from the top of the head, a pair of bent metal ears stuck out like antennae.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В дополнении RUIN угрозой в провале под Roxy Raceway оказывается не Burntrap, а запертый программой M.X.E.S. Mimic, который давно находится внизу.",
+        "source": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+        "loc": "DLC.locres / Loc_Subtitles_DLC / Loc_Subtitle_RN_GREGORY_00014",
+        "quote": "That thing in the sinkhole tricked you. I really don't know what it is, but it's been trapped down here a really long time. That M.X.E.S. security program was designed to keep it hidden, but you shut down the security. Now it's free.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В интервью Dawko 2.0 Скотт Коутон признал, что итоговый сюжет Security Breach сильно отличался от его замысла, а Burntrap изначально вообще не должен был двигаться.",
+        "source": "Scott Cawthon, Dawko 2.0 interview 2024-08-04 (research/scott.md)",
+        "loc": "section 5, 00:19:28-00:22:30",
+        "quote": "very different than the one that got in the game",
+        "grade": "A",
+        "url": "https://www.youtube.com/watch?v=lrgSbteWMC8"
+      },
+      {
+        "claim": "FNAF Wiki намеренно разводит William Afton, Glitchtrap, Burntrap и The Mimic как отдельные сущности из-за отсутствия прямого подтверждения их тождества.",
+        "source": "FNAF Wiki: Glitchtrap / Burntrap",
+        "loc": "Theories and Speculation",
+        "quote": "they will be treated as separate entities on this wiki for the sake of unbiased documentation until further, concrete evidence is provided.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap"
+      }
+    ]
+  },
+  {
+    "id": "michael-eggs-benedict",
+    "status": "confirmed",
+    "verdict": "Протагонист Sister Location, получивший от HandUnit прозвище Eggs Benedict, подтверждён первоисточниками как Майкл Афтон, сын Уильяма Афтона. На это прямо указывают имя звукового файла финальной катсцены (Michael_Afton_3), монолог с обращением к отцу и наклейка Mike на панели в лифте, зафиксированная в The Ultimate Guide. При этом само Eggs Benedict является лишь сбоем автозамены HandUnit, а отождествление Майкла с Майком Шмидтом из FNaF 1 строится уже на дополнительных источниках вроде Survival Logbook.",
+    "for": [
+      {
+        "claim": "В коде финальной катсцены режима Custom Night (Golden Freddy) монолог героя запускается из аудиофайла с прямым именем Michael_Afton_3.",
+        "source": "extract/sl/frame_35.txt",
+        "loc": "frame_35 (Final Cutscene), event [10]",
+        "quote": "then Sound.PlayChannelSample(sound:Michael_Afton_3, 2)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В файле сцены лифта Sister Location объект экрана автозамены имени игрока прямо назван [eggs], а официальный гайд подтверждает наклейку Mike на клавиатуре HandUnit.",
+        "source": "extract/sl/frame_02.txt",
+        "loc": "frame_02 (Elevator), instances L30",
+        "quote": "[eggs] @ (616,435) layer 2",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "The Ultimate Guide напрямую связывает протагониста Sister Location с наклейкой Mike на панели в лифте и финальным монологом Майкла о его выживании после событий в бункере.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p70",
+        "quote": "how we saw “Mike” taped to\n\nthe keypad in the elevator?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В расшифровке финального монолога Sister Location на FNAF Wiki герой прямо представляется отцу как Майкл и описывает, как нашёл бункер и сестру.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Audio",
+        "quote": "Father. It's me, Michael. I did it. I found it. It was right where you said it would be.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Прозвище Eggs Benedict не является настоящим именем или псевдонимом Майкла: это сбой автозамены HandUnit, а буквы B на клавиатуре вообще нет.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Trivia",
+        "quote": "The name \"Eggs Benedict\" is impossible to type on HandUnit's keypad since the letter B is missing.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      },
+      {
+        "claim": "В базовой версии Sister Location имя Майкла не звучало до выхода обновления Custom Night, а связь Майкла Афтона с охранником Майком Шмидтом из FNaF 1 выводится косвенно через Survival Logbook.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Theories and Speculations",
+        "quote": "The Survival Logbook heavily implies that Mike Schmidt and Michael Afton are the same person",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      }
+    ]
+  },
+  {
+    "id": "michael-purple-sl",
+    "status": "confirmed",
+    "verdict": "В 8-битных катсценах обновления Custom Night для Sister Location тело Майкла Афтона действительно поэтапно разлагается и становится тёмно-фиолетовым после того, как Ennard использует его как оболочку. Код кадра frame_34.txt фиксирует смену спрайтов по шагам end scene no, извержение эндоскелета (puke2) и воскрешение под реплику youwontdie. Важная оговорка: буквальная фиолетовая кожа Майкла не делает его Фиолетовым человеком (убийцей) или Спрингтрапом, поскольку Уильям Афтон изображался фиолетовым в мини-играх условно.",
+    "for": [
+      {
+        "claim": "В коде 8-битных катсцен Custom Night счётчик end scene no последовательно переключает анимации разложения спрайта героя (анимации 22, 12, 13, 14, 15), завершаясь извержением Ennard (puke2).",
+        "source": "extract/sl/frame_34.txt",
+        "loc": "frame_34 (custom 8-bit cutscene), event [36]",
+        "quote": "then Sound.PlayChannelSample(sound:puke2, 2)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "После того как фиолетовое разложившееся тело падает без чувств, в том же кадре запускается повторяющийся голос Baby (youwontdie), после чего тело неестественно поднимается.",
+        "source": "extract/sl/frame_34.txt",
+        "loc": "frame_34 (custom 8-bit cutscene), event [40]",
+        "quote": "then Sound.PlayChannelSample(sound:youwontdie, 3)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В финальном монологе из The Ultimate Guide Майкл прямо подтверждает, что с его телом произошло нечто противоестественное и он должен быть мёртв.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p68",
+        "quote": "I should be dead,\nbut I'm not.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki описывает поэтапное изменение цвета кожи Майкла в шести катсценах Custom Night от обычного до тёмно-фиолетового гниющего трупа с белыми точками в пустых глазницах.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Physical Appearance",
+        "quote": "After being reanimated and becoming a living corpse, he appears to be physically dark purple, due to his skin rotting.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Фиолетовая кожа Майкла в SL породила ошибочную теорию Miketrap, однако Character Encyclopedia прямо закрепляет роль Фиолетового человека и гибель в костюме Спринг Бонни за Уильямом Афтоном.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p209",
+        "quote": "hides from\nghosts inside the Spring Bonnie suit\nand dies in Five Nights at Freddy’s 3",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В разборах сообщества отмечается, что фиолетовый спрайт убийцы в ранних играх был условностью (в FNaF World персонаж прямо говорит, что он лишь игровой спрайт), а Скотт Коутон подтвердил это в комментарии к видео MatPat 2017 года.",
+        "source": "FNAF Theories Wiki: MikeTrap",
+        "loc": "Problems",
+        "quote": "In FNaF World, Adventure Purple Guy has the line: \"Don't confuse me with the actual Purple Guy. I'm just a game sprite.\"",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/MikeTrap"
+      }
+    ]
+  },
+  {
+    "id": "elizabeth-is-baby",
+    "status": "confirmed",
+    "verdict": "Тождество духа Элизабет Афтон и Circus Baby (впоследствии Scrap Baby) полностью подтверждено играми и официальными справочниками. Мини-игра Sister Location показывает гибель девочки от клешни внутри Circus Baby и смену цвета глаз аниматроника на зелёный, а в финале Freddy Fazbear's Pizzeria Simulator Генри прямо называет Scrap Baby именем Элизабет. При анализе стоит учитывать лишь то, что в самой SL Baby говорит о девочке в третьем лице, а в отдельной книжной трилогии (The Fourth Closet) образ Элизабет/Baby дополнительно соединён с четвёртой куклой Чарли.",
+    "for": [
+      {
+        "claim": "Character Encyclopedia в статье об Элизабет Афтон прямо описывает, как в мини-игре Circus Baby скрытая клешня внутри торса схватила девочку, затащила внутрь и убила её.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p215",
+        "quote": "As seen in Circus Baby’s mini game,\nshe was grabbed by a claw inside Circus Baby's\ntorso, and dragged inside and killed.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В финале Freddy Fazbear's Pizzeria Simulator Cassette Man (Генри) прерывает речь Scrap Baby, прямо обращаясь к ней по имени Элизабет.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p215",
+        "quote": "I'm sorry to interrupt you, Elizabeth, if you\nstill even remember that name",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "The Ultimate Guide подтверждает, что после вселения души Элизабет Афтон глаза Circus Baby стали зелёными.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p266",
+        "quote": "After the possession, Circus Baby's eyes turned green.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальный гайд отдельно подытоживает, что романы и Pizzeria Simulator дают подтверждение: Circus Baby действительно является дочерью Афтона Элизабет.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p71",
+        "quote": "confirmation that Circus Baby is indeed\nAfton's daughter, Elizabeth.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Внутри самой Sister Location имя Элизабет не произносилось, а Circus Baby на третьей ночи рассказывала о погибшей девочке в третьем лице, что отражает смешение программы аниматроника и души ребёнка.",
+        "source": "FNAF Wiki: Elizabeth Afton",
+        "loc": "Trivia",
+        "quote": "A little girl, standing by herself. I was no longer...myself.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton"
+      },
+      {
+        "claim": "В отдельной книжной континуальности (The Fourth Closet) природа Элизабет/Baby отличается от игр: её ярость происходит от Генри, создавшего четвёртую незавершённую куклу Чарли.",
+        "source": "books/text/the-fourth-closet.txt",
+        "loc": "p192",
+        "quote": "“The anger isn’t from her,” Elizabeth said",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "henry-cassette-man",
+    "status": "confirmed",
+    "verdict": "Тождество Cassette Man из FFPS и Henry Emily подтверждено официальными справочниками, меткой секретной аудиозаписи HRY223 и прямой отсылкой к «Hen» в Secret of the Mimic. В FFPS оратор называет Афтона старым другом, признаёт авторство аниматроников и обращается к своей дочери в Марионетке. Единственная оговорка состоит в том, что в самой FFPS имя Henry не произносится вслух, а книжный Генри Эмили из отдельной континуальности погиб ещё в 1985 году.",
+    "for": [
+      {
+        "claim": "Официальная Character Encyclopedia помещает Cassette Man из FFPS под заголовок «Name: Henry» и связывает его с книжным Henry Emily.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p219",
+        "quote": "the name established for him in the FNaF books is Henry Emily.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальный Ultimate Guide прямо называет Cassette Man Генри, ссылаясь на аудиофайл HRY223 в Insanity Ending, обращение «old friend» и его роль сооснователя и изобретателя аниматроников.",
+        "source": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+        "loc": "p90",
+        "quote": "Henry is known from the novel series as Afton’s old business partner, and the inventor of the animatronics.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Игра Secret of the Mimic подтверждает существование «Hen» в игровой континуальности: Эдвин Мюррей получает от него правки по контракту Fazbear и упоминает его в связи со спринг-замками.",
+        "source": "Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Loc_Subtitles/EDWIN_00608",
+        "quote": "Test test... journal entry. I got the change order from Hen last night.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki фиксирует, что метка аудиозаписи HRY223 в Insanity Ending и заявление актёра PJ Heywood на The FNaF Show связали Cassette Man с Генри Эмили.",
+        "source": "FNAF Wiki: Henry Emily",
+        "loc": "Trivia",
+        "quote": "His real name was only hinted at in the Insanity Ending, as the audio tape playing through the office monitor is called \"HRY223.\"",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В титрах самой FFPS персонаж Дэйва Стила указан исключительно как Cassette Man, и ни в одной реплике FFPS его настоящее имя не звучит.",
+        "source": "FNAF Wiki: Henry Emily",
+        "loc": "Trivia",
+        "quote": "Henry Emily was initially known as Cassette Man in Pizzeria Simulator's credits.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily"
+      },
+      {
+        "claim": "В книжной трилогии, откуда взято полное имя Henry Emily, Генри покончил с собой после трагедии во Freddy's, поэтому его судьба не совпадает с дожившим до FFPS Cassette Man.",
+        "source": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+        "loc": "p29",
+        "quote": "childhood in Hurricane, then the tragedy at Freddy’s, then her father’s suicide.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Поскольку книги Silver Eyes заявлены Скоттом как отдельная континуальность, перенос фамилии Emily и биографии из романов на персонажа FFPS не мог опираться только на текст FFPS без поздних подтверждений.",
+        "source": "Scott Cawthon, Steam FNaF 4 Discussions 2015-12-17 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "after a while lore can become so dense that there isn't room for a story anymore",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/"
+      }
+    ]
+  },
+  {
+    "id": "remnant-agony-books",
+    "status": "mixed",
+    "verdict": "Утверждение, что Remnant и Agony являются исключительно книжными субстанциями, неточно и верно лишь наполовину. Сам термин Remnant впервые появился именно в игре (чертёж SCUP в Insanity Ending FFPS, 2017) и позже стал собираемым ресурсом в FNaF AR: Special Delivery, тогда как книги (The Fourth Closet и Fazbear Frights) лишь дали ему развёрнутую механику. Напротив, Agony как самостоятельная эмоциональная энергия, способная заряжать предметы без участия души, действительно введена и названа по имени в Fazbear Frights #3 и напрямую в играх не именуется.",
+    "for": [
+      {
+        "claim": "В эпилоге Fazbear Frights #3 доктор Финеас Таггарт вводит концепцию Agony: по-настоящему проклятые предметы заряжены не призраками, а человеческой агонией.",
+        "source": "Fazbear Frights #3: 1:35 AM (books/text/03-1-35am.txt)",
+        "loc": "p161",
+        "quote": "These items on Phineas’s shelves weren’t possessed by ghosts; the ones that were truly haunted were energized by agony.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Таггарт формулирует ключевой закон книжной метафизики: агония обладает наибольшим энергетическим радиусом и силой среди всех человеческих эмоций.",
+        "source": "Fazbear Frights #3: 1:35 AM (books/text/03-1-35am.txt)",
+        "loc": "p165",
+        "quote": "You see, I’m convinced that agony has a greater energetic radius and power than any other emotion.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В эпилоге Fazbear Frights #11 доктор Талберт даёт развёрнутое определение Remnant как смешения осязаемого с неосязаемым и памяти с настоящим.",
+        "source": "Fazbear Frights #11: Prankster (books/text/11-prankster.txt)",
+        "loc": "p136",
+        "quote": "Remnant is the mixing of the tangible with the intangible, of memory with the present.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В романе The Fourth Closet показаны опыты Афтона по переплавке эндоскелетов и переносу духовной субстанции шприцем с условием добровольной отдачи части себя.",
+        "source": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+        "loc": "p199",
+        "quote": "The process only truly works if they freely release a portion of themselves.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Термин Remnant дебютировал не в книгах, а в игре FFPS (декабрь 2017) на секретном чертеже SCUP (Scooper из Sister Location), раньше выхода The Fourth Closet и Fazbear Frights.",
+        "source": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+        "loc": "p90",
+        "quote": "From the HRY223 blueprints, you learn that the Scooper from Sister Location infuses things with soul energy, or “Remnant.”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В игре FNaF AR: Special Delivery Remnant является полноценной игровой механикой: игрок собирает светлый и теневой Remnant (последний призывает RWQFSFASXC).",
+        "source": "FNAF Wiki: Remnant",
+        "loc": "Physical Appearance",
+        "quote": "In Five Nights at Freddy's AR: Special Delivery, Remnant appears as a bright shimmering orb of light resembling a star.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Remnant"
+      },
+      {
+        "claim": "В FNaF AR: Special Delivery присутствуют два типа Remnant (светлый и теневой), которые официальный гид связывает с позитивными и негативными эмоциями, показывая, что эмоциональная природа Remnant отражена и в играх.",
+        "source": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+        "loc": "p177",
+        "quote": "it's possible that bright Remnant forms from positive emotions, while shadowy Remnant is formed From negative ones.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "stitchwraith",
+    "status": "confirmed",
+    "verdict": "Сущность и происхождение Stitchwraith полностью подтверждены в эпилогах серии Fazbear Frights (Stitchwraith Stingers): это сломанный эндоскелет, собранный доктором Финеасом Таггартом из головы куклы Саймона и батарейного блока собаки Fetch и населённый душами мальчиков Джейка и Эндрю с Уильямом Афтоном в роли третьего «попутчика». Вместе с тем истинным источником агонии в финале оказалась не сама фигура Stitchwraith и не Афтон, а Элеонора. Попытки же напрямую встроить сюжет Stitchwraith в основной игровой канон (StitchlineGames) сталкиваются с противоречиями и считаются опровергнутыми.",
+    "for": [
+      {
+        "claim": "В эпилоге Fazbear Frights #3 Финеас Таггарт вручную собирает Stitchwraith: прикрепляет нарисованную чёрным маркером голову куклы к эндоскелету и вставляет батарейный блок Fetch.",
+        "source": "Fazbear Frights #3: 1:35 AM (books/text/03-1-35am.txt)",
+        "loc": "p166",
+        "quote": "Uninterested in the doll’s body, Phineas grabbed the doll’s flat blackmarker-drawn face and pulled it from the doll’s neck. He then affixed the head to the top of the endoskeleton.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная Character Encyclopedia подтверждает, что в результате экспериментов Таггарта внутри Stitchwraith оказались души двух погибших мальчиков, Джейка и Эндрю.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p181",
+        "quote": "As a result of Taggart’s experiments, it’s inhabited by the souls of two dead boys",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В эпилоге Fazbear Frights #6 Джейк и Эндрю прямо борются друг с другом за управление общим аниматронным телом Stitchwraith на глазах детектива Ларсона.",
+        "source": "Fazbear Frights #6: Blackbird (books/text/06-blackbird.txt)",
+        "loc": "p166",
+        "quote": "He threw his nonexistent shoulder into Andrew’s equally nonexistent chest, and the two of them began fighting for control over the animatronic container that held them.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В эпилоге Fazbear Frights #4 Джейк догадывается, что смертоносное прикосновение вызывает третья сущность («попутчик»), находящаяся внутри Stitchwraith вместе с ними.",
+        "source": "Fazbear Frights #4: Step Closer (books/text/04-step-closer.txt)",
+        "loc": "p142",
+        "quote": "Maybe something else is here with us.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Вопреки ранним версиям о том, что главной силой за Stitchwraith и мусорной амальгамой был Афтон, в Fazbear Frights #10 выясняется, что монстра питала именно Элеонора.",
+        "source": "Fazbear Frights #10: Friendly Face (books/text/10-friendly-face.txt)",
+        "loc": "p175",
+        "quote": "Eleanor had given him his last burst of strength; but he failed, and she escaped.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В эпилоге Fazbear Frights #7 амальгама Афтона распадается и тонет в озере вместе с маской Марионетки, что напрямую конфликтует с присутствием маски Марионетки в The Blob и линией Security Breach.",
+        "source": "Fazbear Frights #7: The Cliffs (books/text/07-the-cliffs.txt)",
+        "loc": "p124",
+        "quote": "The last piece of Afton’s trash-self that the lake slipped down its liquid gullet was the purple-striped mask of the marionette.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Хотя Stitchwraith появляется как пасхалка в игре Into the Pit (2024), теория StitchlineGames о прямом вхождении эпилогов Stitchwraith в игровой канон считается теоретическим сообществом опровергнутой из-за расхождений с Secret of the Mimic и основными играми.",
+        "source": "FNAF Theories Wiki: StitchlineGames",
+        "loc": "Lead",
+        "quote": "Due the the various contradictions between the books and the games, this theory is considered debunked.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/StitchlineGames"
+      }
+    ]
+  },
+  {
+    "id": "vanny-vanessa",
+    "status": "confirmed",
+    "verdict": "Тождество охранницы Vanessa и убийцы в костюме кролика Vanny подтверждено напрямую терапевтическими кассетами Security Breach, диалогом Фредди и официальной Character Encyclopedia. Исторический контраргумент с «двумя Ванессами» в концовке Fire Exit на крыше не опровергает канон и в сообществе трактуется как дух Ванессы или визуальная метафора, хотя отдельный образ Vanny в Princess Quest IV (Help Wanted 2) оставляет вопросы о её статусе после освобождения.",
+    "for": [
+      {
+        "claim": "На ретро-кассете 11-7145 психотерапевт прямо обращается к Ванессе и уличает её в покупке искусственного меха для тайного костюма, о котором она боится говорить.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_Play_Tape_11_7145",
+        "quote": "Good morning, Vanessa.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В той же записи 11-7145 терапевт прямо фиксирует покупку искусственного меха для костюма во время рабочих перерывов Ванессы.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_Play_Tape_11_7145",
+        "quote": "So, on your breaks it looks like you were shopping for a costume. You purchased some fake fur material. What are you going to make?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Glamrock Freddy в самой игре прямо указывает на связь имён Vanessa, Bunny и Vanny.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_FREDDY_00177b",
+        "quote": "\"Vanny.\" It is very similar to Vanessa... and also Bunny. That cannot be a coincidence.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia объединяет их в одну статью Vanessa/Vanny и прямо называет Vanny стороной Ванессы, подчинённой Glitchtrap.",
+        "source": "Five Nights at Freddy's: Character Encyclopedia (character-encyclopedia.txt)",
+        "loc": "p221",
+        "quote": "Vanny is the side of her that’s in thrall to Glitchtrap. She wears a rabbit costume she made herself in homage to Spring Bonnie",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Security Breach Files отмечает сцену в Lost and Found, где искажённое лицо Vanny подменяет Ванессу на мониторах.",
+        "source": "Five Nights at Freddy's: The Security Breach Files (security-breach-files.txt)",
+        "loc": "p40",
+        "quote": "the distorted visage of Vanny (aka “dancing rabbit lady”) replacing Vanessa.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В концовке Fire Exit (VIP) Фредди сбрасывает Vanny с крыши и снимает маску, открывая лицо Ванессы, но на горящей крыше одновременно видна ещё одна Ванесса, что породило теорию о двух сёстрах.",
+        "source": "FNAF Wiki: Vanessa",
+        "loc": "Theories and Speculation",
+        "quote": "Vanny has also been theorized to be Vanessa’s sister, as Vanessa is still on the rooftop even after being knocked off by Freddy in the Fire Exit ending.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa"
+      },
+      {
+        "claim": "В основном геймплее Security Breach Ванесса ведёт себя как раздражённая охранница, запирающая Грегори в Lost and Found до приезда родителей или полиции, а не пытается убить его на месте.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_VANESSA_00008",
+        "quote": "So, you are going to wait right there in Lost and Found until your parents or the police arrive.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "gregory-crying-child-evan",
+    "status": "debunked",
+    "verdict": "Теория GregBot (Грегори как робот-реконструкция Crying Child / Evan Afton) не имеет подтверждений в первоисточниках и противоречит ретро-кассетам Security Breach и рассказу GGY. На кассете 16-4679 психотерапевт уличает Пациента 46 во лжи о трагическом прошлом и прямо говорит о его хороших родителях и счастливом детстве, а рассказ GGY (связанный с играми через ачивку GGY в Help Wanted 2) показывает Грегори обычным школьником, а не андроидом.",
+    "for": [
+      {
+        "claim": "В Security Breach Glamrock Freddy при сканировании не находит Грегори в гостевой базе данных Pizzaplex.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_FREDDY_00007",
+        "quote": "Scanning complete. How odd. Your guest profile is unknown to me. Who are you?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Фредди произносит фразу «I feel you are broken», перекликающуюся с репликой «You are broken» из финала FNaF 4, а при приближении Vanny зрение Грегори искажается помехами.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_FREDDY_00024a",
+        "quote": "I feel you are broken.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Теорию о Грегори как роботе-реконструкции Crying Child популяризировал MatPat (Game Theory), опираясь на внешнее сходство дизайна (полосатая футболка, карие волосы) и параллели с Чарли-роботом из новелл.",
+        "source": "Game Theory / MatPat: Don't Trust Gregory (2022-01-01)",
+        "loc": "YouTube video 8ANfAt4hJ6Y",
+        "quote": "Don't Trust Gregory",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=8ANfAt4hJ6Y"
+      }
+    ],
+    "against": [
+      {
+        "claim": "На ретро-кассете 16-4679 психотерапевт прямо разоблачает выдуманную трагедию Пациента 46, утверждая, что у него были отличные родители и счастливое детство, что несовместимо с биографией Crying Child.",
+        "source": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / Loc_Subtitle_Play_Tape_16_4679",
+        "quote": "The truth is, you had great parents, a great childhood. Why did you lie?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В рассказе GGY (Tales from the Pizzaplex) Грегори («Greg», прозвище «Rab» / Dr. Rabbit) показан живым школьником-одноклассником Тони и Эллиса, который сам стрижёт волосы и взламывает автоматы Pizzaplex под инициалами GGY.",
+        "source": "Tales from the Pizzaplex #5: The Bobbiedots Conclusion (the-bobbiedots-conclusion-4.txt)",
+        "loc": "p69 (GGY)",
+        "quote": "“Thanks, Greg,” Tony said with exaggerated politeness. Like Ellis, Tony was done calling Greg by his nickname, “Rab.” It was Greg from here on out.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Инициалы GGY перенесены напрямую в игры через достижение GGY («Beat all high scores.») в Help Wanted 2 и пасхалку на аркадах в Into the Pit, подкрепляя книжную версию биографии Грегори.",
+        "source": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/locres_en.json)",
+        "loc": "Game.locres / Loc_Thumper / Thumper_Achievement_Name_12 & Desc_12",
+        "quote": "Beat all high scores.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki классифицирует Грегори строго как человека и прямо запрещает добавлять ему статус робота, отмечая, что он ест и дышит как обычный ребёнок.",
+        "source": "FNAF Wiki: Gregory",
+        "loc": "Infobox Character",
+        "quote": "Please do not add Robot to this species. He eats and breaths like real kids.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory"
+      }
+    ]
+  },
+  {
+    "id": "cassie-ruin",
+    "status": "debunked",
+    "verdict": "Версия о том, что Cassie из дополнения RUIN является Cassidy или одной из жертв MCI 1985 года, не выдерживает проверки по текстам игры. По диалогам и предметам RUIN, Cassie это живая девочка эпохи Mega Pizzaplex, дочь техника Fazbear Entertainment, любившего Бонни, и близкая подруга Грегори. Сходство имён Cassie и Cassidy остаётся лишь возможной отсылкой, а реальная связь семьи Cassie с классической эпохой ведёт через её отца и маску Бонни из Help Wanted 2.",
+    "for": [
+      {
+        "claim": "FNAF Wiki отмечает, что имя Cassie может быть отсылкой к Cassidy, одной из жертв Missing Children Incident.",
+        "source": "FNAF Wiki: Cassie",
+        "loc": "Trivia",
+        "quote": "Cassie's name may be a callback to Cassidy, one of the victims",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Cassie"
+      },
+      {
+        "claim": "Через отца у Cassie действительно есть тематическая привязка к классическому Бонни и маске Бонни, что заставляло теоретиков искать её корни в событиях 1980-х годов.",
+        "source": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+        "loc": "DLC.locres / DLC_Data_ChowdaInventoryTable_ARBonnieLunchboxDescription",
+        "quote": "Bonnie was my dad’s favorite.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "До выхода RUIN гипотезу о тесной связи Cassie с Cassidy и старой сюжетной линией активно развивал MatPat (Game Theory), а затем сопоставление имён разбирал и N-time.",
+        "source": "Game Theory / MatPat: I SOLVED Ruin! (2023-06-06)",
+        "loc": "YouTube video kRsAOW2zE20",
+        "quote": "I SOLVED Ruin!",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=kRsAOW2zE20"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Cassie прямо говорит, что Faz-Wrench точно такой же, как у её отца, а описания предметов RUIN уточняют, что её отец работал техником в Fazbear и не рассказывал ей о замене Glamrock Bonnie.",
+        "source": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+        "loc": "DLC.locres / Loc_Subtitles_DLC / Loc_Subtitle_CASSIE_00012",
+        "quote": "A Faz-Wrench. It's just like my dad's.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В RUIN подтверждается, что Cassie жила и праздновала свой недавний день рождения в Mega Pizzaplex вместе с Roxy и Грегори, то есть спустя десятилетия после MCI 1985 года.",
+        "source": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+        "loc": "DLC.locres / Loc_Subtitles_DLC / Loc_Subtitle_RN_ROXY_00027",
+        "quote": "I love carrot cake. Happy birthday, Cassie...",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Help Wanted 2 связывает маску Бонни и роль Mask Bot с техником-протагонистом (по популярной гипотезе, отцом Cassie и задирой в маске Бонни из FNaF 4), а не с Cassidy.",
+        "source": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/locres_en.json)",
+        "loc": "Game.locres / Loc_Thumper / Thumper_PQ4_BonnieMaskText",
+        "quote": "This looks familiar...",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Описание AR Glam Bonnie Plush в RUIN дополнительно привязывает отца Cassie к современной эпохе Mega Pizzaplex, а не к духам 1985 года.",
+        "source": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+        "loc": "DLC.locres / DLC_Data_ChowdaInventoryTable_ARGlamBonniePlushDescription",
+        "quote": "Dad wouldn't tell me why they replaced Bonnie.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "crying-child-evan-name",
+    "status": "open",
+    "verdict": "Имя Evan для Crying Child ни разу не встречается в играх и официальных справочниках: в Character Encyclopedia (2023) персонаж по-прежнему указан без имени как The Crying Child. Версия возникла в 2021 году из фанатской расшифровки сетки Foxy Grid в Survival Logbook и параллели с рассказом The Real Jake (братья Evan и Michael, отец общается с умирающим сыном через скрытый радиомонитор). Однако шифр ломается на четвёртой букве N, в нём усомнился сам автор поста на Reddit, а та же сетка допускает альтернативные прочтения (например, Dave), поэтому имя остаётся неподтверждённым.",
+    "for": [
+      {
+        "claim": "В рассказе The Real Jake из Fazbear Frights 6 появляется пара братьев Evan и Michael, что фанаты читают как именную параллель Майклу Афтону и его младшему брату.",
+        "source": "06-blackbird.txt",
+        "loc": "p90 (The Real Jake)",
+        "quote": "Evan had wanted Jake to meet his uncle for the first time. Michael, Evan’s brother",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В том же рассказе Эван общается с умирающим от опухоли мозга сыном Джейком через скрытый радиомонитор под видом друга из шкафчика (Simon), что перекликается с мотивом плюшевого Фредбера и рации в FNAF 4/SL.",
+        "source": "06-blackbird.txt",
+        "loc": "p89 (The Real Jake)",
+        "quote": "Evan, still overseas, was “Simon.”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Пользователь Reddit u/Wolfie1740Kingdom (2 февраля 2021) вывел имя Evan из координат сетки Foxy Grid в Survival Logbook, сопоставив номера страниц с вопросами изменённого текста.",
+        "source": "FNAF Wiki: Crying Child",
+        "loc": "Speculation",
+        "quote": "On February 2, 2021, a Reddit user named u/Wolfie1740Kingdom made a post on the official Five Nights at Freddy's subreddit in which they possibly figured out Crying Child's first name, it being \"Evan\", using the Five Nights at Freddy's: Survival Logbook.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Официальная энциклопедия Character Encyclopedia (2023) не даёт мальчику личного имени и называет его исключительно The Crying Child.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p212",
+        "quote": "Name: The Crying Child",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В самом тексте Survival Logbook имя Evan нигде не встречается, а страница с сеткой Foxy Grid (p49) оформлена только как упражнение на перевод Фокси в 8-битную графику без явного ключа шифра.",
+        "source": "survival-logbook.txt",
+        "loc": "p49",
+        "quote": "Use the grids below to convert Foxy into an 8-bit graphic!",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Сам автор исходного разбора u/Wolfie1740Kingdom впоследствии усомнился в достоверности кода Evan, а другие пользователи Reddit получили из той же сетки иные имена (в частности, Dave).",
+        "source": "FNAF Wiki: Crying Child",
+        "loc": "Speculation",
+        "quote": "u/Wolfie1740Kingdom themself doubts the likeliness of the Evan code nowadays.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child"
+      },
+      {
+        "claim": "В разборе Game Theory (2021-02-20) отмечено, что методика извлечения первых трёх букв E-V-A не срабатывает для четвёртой буквы N и требует смены правила ради подгонки результата.",
+        "source": "Game Theory: Did Reddit Just SOLVE FNAF? (2021-02-20)",
+        "loc": "video critique of Evan grid",
+        "quote": "Did Reddit Just SOLVE FNAF?",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=C-icyHEb7W4"
+      }
+    ]
+  },
+  {
+    "id": "crying-child-cassidy-name",
+    "status": "open",
+    "verdict": "Теория CassidyVictim (популяризированная Dual Process Theory и Game Theory в 2024 году) объединяет Bite Victim и мстительного духа Golden Freddy под именем Cassidy Afton. Её опора сводится к мужским местоимениям в адрес The One You Should Not Have Killed в UCN и переосмыслению кроссворда с IT'S ME в Survival Logbook. Однако первоисточники сильно противоречат этой склейке: в The Fourth Closet Кэссиди прямо описана как длинноволосая брюнетка из числа пяти жертв MCI, а в Survival Logbook блеклый текст (где спрятан шифр MY NAME -> CASSIDY) ведёт диалог с Crying Child, то есть относится к другому говорящему.",
+    "for": [
+      {
+        "claim": "Официальный The Ultimate Guide прямо связывает скрытую пятую могилу из FFPS (предположительно Golden Freddy) с загадкой Survival Logbook, откуда и извлекается имя Cassidy.",
+        "source": "ultimate-guide.txt",
+        "loc": "p88",
+        "quote": "The hidden grave is also believed to be Golden Freddy's. To uncover the secret of the hidden grave, check out the Survival Logbook.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В UCN реплики Mangle и Withered Chica называют мстительного духа мужским местоимением (He's here), что сторонники CassidyVictim трактуют как указание на мальчика Crying Child, а не девочку из романов.",
+        "source": "ultimate-guide.txt",
+        "loc": "p107",
+        "quote": "Mangle: “He’s here and always watching. The one you shouldn't have killed.”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Game Theory (2024-07-13, разбор Dual Process Theory) выдвинул трактовку, по которой имя Crying Child и есть Cassidy Afton, а вопросы в Survival Logbook якобы пишет Майкл своему погибшему брату.",
+        "source": "Game Theory: We SOLVED Golden Freddy... Again! (2024-07-13)",
+        "loc": "video thesis",
+        "quote": "We SOLVED Golden Freddy... Again!",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=3Kh67eRsiao"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В романе The Fourth Closet Кэссиди прямо представлена как девочка с длинными чёрными волосами и одна из пяти детей, убитых Афтоном в инциденте MCI, что противоречит образу Crying Child.",
+        "source": "the-fourth-closet.txt",
+        "loc": "p208",
+        "quote": "“My name is Susie,” she added. “And that’s Cassidy.” A girl with long black hair approached, carrying more pictures in her arms.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Survival Logbook изменённый текст (It was for me, I can't see) отвечает на вопросы блеклого текста, которому принадлежат подсказки MY NAME для имени CASSIDY, то есть это два разных собеседника.",
+        "source": "survival-logbook.txt",
+        "loc": "p46",
+        "quote": "It was for me:",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia описывает Crying Child как мальчика, погибшего от челюстей Fredbear из-за шутки старшего брата, а не как жертву похищения Уильяма Афтона.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p213",
+        "quote": "His brother and his friends force the child’s head into Fredbear’s mouth, where the child’s head becomes stuck before the animatronic bites down.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Вики фиксирует консенсус, что Cassidy относится к пятой жертве MCI, а Crying Child не был убит непосредственно Уильямом Афтоном.",
+        "source": "FNAF Wiki: The Missing Children",
+        "loc": "Speculation",
+        "quote": "However, they were not killed directly by William Afton",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Missing_Children"
+      }
+    ]
+  },
+  {
+    "id": "five-six-seven-children",
+    "status": "open",
+    "verdict": "Единой цифры «главных» жертв в каноне нет, потому что разные первоисточники считают разные группы детей. Газеты FNAF 1 прямо привязывают к Missing Children Incident пятерых детей, экран могил FFPS показывает шестерых (пятеро плюс дальняя могила на холме), в Into the Pit фигурируют шесть тел, а катсцены Toy Chica: The High School Years в UCN показывают семерых жертв (не считая ещё пяти тел в мини-игре SAVETHEM из FNAF 2). Спор между 5, 6 и 7 сводится к тому, кого включать в базовый список (Шарлотту, Crying Child или Эндрю), и закрытого ответа нет.",
+    "for": [
+      {
+        "claim": "В книге Into the Pit Освальд находит в подсобке пиццерии 1985 года ровно полдюжины (шесть) мёртвых детей в праздничных колпаках.",
+        "source": "atlas/books/text/01-into-the-pit.txt",
+        "loc": "p27",
+        "quote": "Half a dozen kids, none of them older than Oswald, their lifeless bodies",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Экран Lorekeeper в Pizzeria Simulator показывает ровно шесть могил: четыре читаемых имени (Gabriel, Fritz, Susie, Jeremy), пятую скрытую травой и шестую вдали на холме (Шарлотта).",
+        "source": "atlas/books/text/ultimate-guide.txt",
+        "loc": "p88",
+        "quote": "One of the graves is hidden from view.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В UCN в серии катсцен Toy Chica: The High School Years (6 эпизодов в frame_08.txt) фигурируют 6 новых жертв плюс уже лежащий в сумке крюк Фокси, что даёт число 7 (5 MCI + Шарлотта + 7-я жертва).",
+        "source": "FNAF Wiki: Toy Chica: The High School Years",
+        "loc": "Theories and Speculations",
+        "quote": "Toy Chica has 7 victims in her bag. While she kills 6 of them in the cutscenes, Foxy's hook is visible in the bag.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Chica:_The_High_School_Years"
+      },
+      {
+        "claim": "В разборе Game Theory от 2024-07-13 сопоставляются модели 7 ключевых детей (5 MCI + Шарлотта + Crying Child) и 6 детей из Dual Process Theory.",
+        "source": "Game Theory (2024-07-13)",
+        "loc": "YouTube video 3Kh67eRsiao",
+        "quote": "Five MCI + Charlie + Crying Child = 7 vs Dual Process 6",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=3Kh67eRsiao"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Газетные вырезки из FNAF 1 прямо связывают сам Missing Children Incident именно с пятью детьми, а не с шестью или семью.",
+        "source": "FNAF Wiki: The Missing Children Incident",
+        "loc": "Lead / Newspaper quote",
+        "quote": "Five children are now linked to the incident at Freddy Fazbear's Pizza, where a man dressed as a cartoon mascot lured them into a back room.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Missing_Children_Incident"
+      },
+      {
+        "claim": "В мини-игре Happiest Day из FNAF 3 освобождаются ровно пять детей в масках аниматроников плюс Шарлотта (всего шесть шаров), без седьмой жертвы.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p217",
+        "quote": "encounters five children wearing the masks",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Попытка дотянуть число прямых жертв Уильяма Афтона до семи за счёт Crying Child или Элизабет Афтон противоречит фактам: ни один из них не был убит им напрямую так же, как жертвы MCI.",
+        "source": "FNAF Wiki: Toy Chica: The High School Years",
+        "loc": "Theories and Speculations",
+        "quote": "The identity of the seventh victim is debated, with other characters being put in the equation, such as the [[Crying Child]] and [[Elizabeth Afton]]. However, they were not killed directly by William Afton",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Chica:_The_High_School_Years"
+      }
+    ]
+  },
+  {
+    "id": "the-mimic-sotm-edwin",
+    "status": "confirmed",
+    "verdict": "Создание Mimic инженером Edwin Murray полностью подтверждено напрямую в игре Secret of the Mimic (2025): аудиологи и текстовые записи раскрывают разработку M1 и M2, конфликт Эдвина с Henry Emily («Hen») и William Afton («W.A.») и передачу насилия эндоскелету. При этом игровая версия расходится с книгой Tales from the Pizzaplex («The Mimic») в ключевых деталях, включая обстоятельства гибели Фионы и Дэвида и добавление F10-N4 и M.X.E.S.",
+    "for": [
+      {
+        "claim": "В Secret of the Mimic Диспетчер напрямую называет подрядчика Edwin Murray и объясняет, что эндоскелет Mimic скопировал его жестокое поведение.",
+        "source": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / DISPATCH_01005 & DISPATCH_01045",
+        "quote": "We had this contractor named Edwin Murray; he was developing some tech for us but he's gone quiet.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Сам Edwin Murray в аудиологах игры знакомит сына Дэвида с M1 как с новой «няней» и позже извиняется перед M2 за то, что сорвался на него в гневе.",
+        "source": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / EDWIN_00407",
+        "quote": "I’m… I’m sorry, M2. I… lost my temper. I was always going to fix you…",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Записи и аудиологи Secret of the Mimic прямо связывают мастерскую Эдвина с Henry («Hen») и William Afton («W.A.»), которые меняли заказы и переманивали его сотрудников.",
+        "source": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / EDWIN_00608",
+        "quote": "Test test... journal entry. I got the change order from Hen last night.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В книге Tales from the Pizzaplex #6 (рассказ «The Mimic») Эдвин Мюррей впервые представлен как автор программы Mimic1 и создатель эндоскелета для Дэвида.",
+        "source": "Tales from the Pizzaplex #6: Nexie (nexie-6.txt)",
+        "loc": "p135 (The Mimic)",
+        "quote": "He’d called the program Mimic1. Well, that would work. “How about Mimic?” he suggested.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Книга и игра прямо противоречат друг другу в судьбе Фионы: в рассказе «The Mimic» она умерла при родах Дэвида, тогда как в Secret of the Mimic она жива в детстве Дэвида и гибнет после поездки на установку Fall Fest.",
+        "source": "Tales from the Pizzaplex #6: Nexie (nexie-6.txt)",
+        "loc": "p123 (The Mimic)",
+        "quote": "After Fiona had died giving birth to David, Edwin had been tempted to get rid of all the lace.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Secret of the Mimic Фиона уезжает помогать команде Fall Fest, а затем M1 начинает говорить её голосом и подталкивает Эдвина создать M2 (систему F10-N4 и M.X.E.S. #1, которых вообще нет в книге).",
+        "source": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / FIONA_00629",
+        "quote": "I have to go help the Fall Fest crew… just for a few days until the installation is finished.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В книге Дэвид погибает под колёсами белого фургона, а в Secret of the Mimic причина его гибели не названа, ограничиваясь служебной запиской о «недавних трагических событиях».",
+        "source": "Tales from the Pizzaplex #6: Nexie (nexie-6.txt)",
+        "loc": "p147 (The Mimic)",
+        "quote": "Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Разработчики Steel Wool в интервью Dawko (май 2025) прямо подчеркнули, что чтение книг не даёт полной истории игры.",
+        "source": "Steel Wool Studios, Dawko interview May 2025 (research/latest.md)",
+        "loc": "section 3.4, 00:04:59",
+        "quote": "if you've read the books you you don't know the full story",
+        "grade": "A",
+        "url": "https://www.youtube.com/watch?v=5kh4D57hlLc"
+      }
+    ]
+  },
+  {
+    "id": "movies-separate-canon",
+    "status": "confirmed",
+    "verdict": "Экранизации Five Nights at Freddy's (2023) и Five Nights at Freddy's 2 (2025) существуют в отдельной от игр континуальности. Ещё в 2018 году Скотт Коутон заявил, что киновселенная опирается только на FNaF 1-3, а сами фильмы радикально меняют семейные связи и события: Ванесса становится дочерью Уильяма Афтона, а второй фильм прямо разводит Mike Schmidt и злодея Michael Afton как двух разных персонажей. При этом фильмы заимствуют имена и мотивы игр, не меняя игровой таймлайн.",
+    "for": [
+      {
+        "claim": "Скотт Коутон ещё в 2018 году прямо обозначил отдельную рамку киновселенной: фильмы разворачиваются только в пространстве FNaF 1-3, а последующих игр в их вселенной не существует.",
+        "source": "Scott Cawthon, Steam mega-thread 2018-11-12 (research/scott.md)",
+        "loc": "section 6",
+        "quote": "the movie (and sequels I hope) will take place in the universe of FNAF 1-3 only. The games after Five Nights at Freddy's 3 will not exist in the movie universe.",
+        "grade": "A",
+        "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/"
+      },
+      {
+        "claim": "В первом фильме (2023) Ванесса является дочерью серийного убийцы William Afton, а охранник Mike Schmidt не принадлежит к семье Афтонов и ищет похищенного брата Гарретта.",
+        "source": "FNAF Wiki: Five Nights at Freddy's (Film)",
+        "loc": "Plot",
+        "quote": "Vanessa reveals that she is the daughter of William Afton, a serial killer who murdered Garrett and the five children by hiding their bodies in the animatronics",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_(Film)"
+      },
+      {
+        "claim": "Во втором фильме (2025) Michael Afton представлен братом Ванессы и антагонистом, продолжающим дело отца, что окончательно разводит его с Mike Schmidt в киновселенной.",
+        "source": "FNAF Wiki: Five Nights at Freddy's 2 (Film)",
+        "loc": "Plot",
+        "quote": "Soon, Michael arrives and reveals himself to be Vanessa's brother, explaining that he intends to continue their father's legacy and uses the Fazfest to unleash a massacre.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_2_(Film)"
+      },
+      {
+        "claim": "Страница Continuities на FNAF Wiki официально фиксирует, что киносерия идёт в собственной континуальности со значительными изменениями ключевых персонажей.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Film Series",
+        "quote": "It takes place in its own continuity, with characters such as Mike Schmidt or Vanessa undergoing significant changes.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Актёр Matthew Lillard в интервью ScreenRant заявил, что задача фильмов с участием Скотта Коутона и Эммы Тамми «доставлять лор» и заполнять пробелы, из-за чего часть фанатов использует кино как подсказки к играм.",
+        "source": "FNAF Wiki: Continuities (цитата Matthew Lillard / ScreenRant)",
+        "loc": "Film Series",
+        "quote": "I mean, frankly, our job in that movie is to deliver lore, right? So much of the game is fans have for so long filled in the blanks, and our job is to fill in where we can",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      },
+      {
+        "claim": "Сценарий обоих фильмов соавторствовал или написал единолично сам Скотт Коутон, перенося в кино базовый костяк игрового канона (Уильям Афтон и Springtrap, Генри Эмили, Шарлотта и Марионетка).",
+        "source": "Game Theory / Film Theory (2023-11-12 & 2026-01-10)",
+        "loc": "YouTube videos okAAL53Rj_0 & 0i_fVDpQBJs",
+        "quote": "Mike Schmidt and Michael Afton",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs"
+      }
+    ]
+  },
+  {
+    "id": "books-separate-canon",
+    "status": "mixed",
+    "verdict": "Единого правила «все книги это отдельный канон» не существует: статус зависит от конкретной серии. Трилогия The Silver Eyes официально вынесена Скоттом Коутоном в отдельную континуальность, а Tales from the Pizzaplex прямо противоречит игре Secret of the Mimic в биографии Фионы и Эдвина. При этом сам Скотт заявлял, что часть рассказов Fazbear Frights связана с играми напрямую и закрывает пробелы прошлого, а Survival Logbook и ключевые имена персонажей (William Afton, Henry, Charlotte, Mimic) являются общими для игр и книг.",
+    "for": [
+      {
+        "claim": "При выходе The Silver Eyes Скотт Коутон прямо объяснил, что роман разворачивается в другой временной линии и альтернативной вселенной, а не в игровой континуальности.",
+        "source": "Scott Cawthon, Steam FNaF 4 Discussions 2015-12-17 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "Sometimes a timeline gets so full that the only way to tell a real story is have the story set in a different timeline, an alternate universe, a different location, or perhaps from a vantage point that isn't entirely what it appears to be.",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/"
+      },
+      {
+        "claim": "В рассказе The Mimic из Tales from the Pizzaplex #6 жена Эдвина Фиона умирает при родах Дэвида, что прямо противоречит игре Secret of the Mimic.",
+        "source": "Tales from the Pizzaplex #6: Nexie (books/text/nexie-6.txt)",
+        "loc": "p123",
+        "quote": "After Fiona had died giving birth to David, Edwin had been tempted to get rid of all the lace.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В самой игре Secret of the Mimic текстовый лог подтверждает, что Фиона жила после рождения Дэвида и погибла на Fall Fest, исключая полное совпадение континуальностей с Tales from the Pizzaplex.",
+        "source": "Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Loc_TextLogs/Loc_TextLogs_Misc03_Content",
+        "quote": "Why would Edwin lie about Fall Fest? Did they fake her death for insurance money?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki цитирует формулировку Скотта о том, что игры и книги являются отдельными континуальностями и не обязаны складываться как два куска пазла.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Lead",
+        "quote": "The games and books should be considered separate continuities, even if they do share familiar elements. So yes, the book is canon, just as the games are. That doesn't mean that they are intended to fit together like two puzzle pieces.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В мега-треде 2018 года Скотт Коутон прямо отметил, что серия Fazbear Frights отличается от первой трилогии и содержит сюжеты, напрямую связанные с играми.",
+        "source": "Scott Cawthon, Steam UCN Mega-Thread 2018-11-12 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "unique characters and plot lines, some connected directly to the games, and some not",
+        "grade": "A",
+        "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/"
+      },
+      {
+        "claim": "В посте на Reddit от 29 января 2020 года Скотт прямо посоветовал фанатам обращаться к книгам, чтобы закрывать пробелы в прошлом игровой серии.",
+        "source": "Scott Cawthon, Reddit u/animdude 2020-01-29 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "future games will look forward; but look to the novels to fill in some of blanks to the past!",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/evttcv/just_a_note_about_the_story/"
+      },
+      {
+        "claim": "Ключевые имена и связи, впервые введённые в книгах (William Afton, Henry Emily, Charlotte Emily), были перенесены в игры и закреплены в официальных энциклопедиях.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p219",
+        "quote": "the name established for him in the FNaF books is Henry Emily.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Отдельные книги-артефакты вроде Survival Logbook представлены как внутриигровые предметы охранников Freddy Fazbear's Pizza и относятся вики к основной игровой континуальности.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Survival Logbook",
+        "quote": "It's presented as an in-universe item given to security guards at Freddy Fazbear's Pizza",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ]
+  },
+  {
+    "id": "fnaf1-year",
+    "status": "open",
+    "verdict": "Точный год действия FNAF 1 в первоисточниках прямо не назван, поэтому вопрос остаётся открытым. Классическая датировка 1993 годом опирается на сумму чека Майка Шмидта ($120 за 30 часов), календарное совпадение 12 ноября с пятницей и привязку FNaF 3 к 2023 году через файл HRY223. Интерактивная новелла The Week Before (2024) добавляет ориентиры на начало или середину 1990-х через возраст дочери Ральфа и отсылки к 1990 году, но сама книга официально не закреплена в основном игровом каноне.",
+    "for": [
+      {
+        "claim": "В официальном гайде указано, что код HRY223 трактуют как 2023 год, что при интервале в 30 лет после закрытия пиццерии из FNAF 1 даёт 1993 год.",
+        "source": "atlas/books/text/ultimate-guide.txt",
+        "loc": "p90",
+        "quote": "“2023” could imply that Pizzeria Simulator Follows FNAF3,",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В FNAF 1 Phone Guy говорит, что аниматроники поют одни и те же песни уже двадцать лет, что отсчитывает действие игры примерно на два десятилетия вперёд от ранних заведений 1970-х (подтверждено субтитром Help Wanted).",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "DD83C2D84A2A2032516856ABC9F56050",
+        "quote": "If I were forced to sing those same stupid songs for twenty years and I never got a bath?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Фандом-вики фиксирует консенсусную датировку 1993 годом: чек Майка Шмидта ($120 за 5 ночей, 11-12-XX) сходится с минимальной ставкой оплаты труда США начала 1990-х и календарём 1993 года.",
+        "source": "FNAF Wiki: Five Nights at Freddy's",
+        "loc": "Trivia",
+        "quote": "many have assumed that it takes place around 1993, as the paycheck at the end of the game lines up with the calendar year and the minimum wage of the time.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s"
+      },
+      {
+        "claim": "По данным The Week Before дочь Ральфа Коппелия родилась около времени его первых записей для Freddy's, а к событиям книги ей почти 12 лет, что указывает на 1992-1994 годы.",
+        "source": "FNAF Wiki: Timeline (Core Series)",
+        "loc": "Five Nights at Freddy's",
+        "quote": "With Coppelia being nearly 12 years old during the events of the story, this would suggest that the game takes place in the early to mid-1990s.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)"
+      },
+      {
+        "claim": "Разбор Game Theory от 2024-11-23 использует возраст Коппелии и даты в The Week Before, чтобы противопоставить 1993 и 1994 годы действия FNAF 1.",
+        "source": "Game Theory (2024-11-23)",
+        "loc": "YouTube video UgnvIn4uWko",
+        "quote": "1993 vs 1994 from Ralph's daughter in The Week Before",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=UgnvIn4uWko"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В самой игре FNAF 1 год на чеке Майка Шмидта скрыт (указаны лишь день и месяц), поэтому любая точная цифра года остаётся расчётным выводом, а не прямым фактом игры.",
+        "source": "FNAF Wiki: Five Nights at Freddy's",
+        "loc": "Trivia",
+        "quote": "Even though there is no specified year in which the game takes place,",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s"
+      },
+      {
+        "claim": "Поп-культурные отсылки в The Week Before обрываются на декабре 1990 года («Крёстный отец 3»), а 30-летний отсчёт FNaF 3 мог идти от закрытия первой пиццерии в 1985 году, что подрывает жёсткую привязку к 1993 или 1994 году.",
+        "source": "FNAF Wiki: Timeline (Core Series)",
+        "loc": "Five Nights at Freddy's",
+        "quote": "many contemporary pop culture references are made, cutting off at 1990,with a refrence to Godfather 3 which came out in December 1990.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)"
+      },
+      {
+        "claim": "Серия Interactive Novels (включая The Week Before) описывается на вики как отдельный цикл разных авторов и не имеет прямого заявления Скотта о включении в основной игровой канон.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Interactive Novel Series",
+        "quote": "is a series of four interactive mystery horror novels, each one written by a different author, in collaboration with Scott Cawthon.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ]
+  },
+  {
+    "id": "fazbear-cover-up",
+    "status": "confirmed",
+    "verdict": "Систематическое сокрытие инцидентов и подмена фактов со стороны Fazbear Entertainment прямо подтверждены первоисточниками всей серии. Компания откладывала заявления о пропаже сотрудников до отбеливания помещений и замены ковров (FNAF 1), запрещала общаться со страховщиками (Survival Logbook), а в Help Wanted развернула кампанию по дискредитации реальных трагедий через заказные инди-игры. В Secret of the Mimic (1979) показана и ранняя корпоративная агрессия Fazbear с подкупом сотрудников и захватом разработок Эдвина Мюррея.",
+    "for": [
+      {
+        "claim": "Tape Girl в Help Wanted прямо называет VR-проект и предшествующие инди-игры не просто ребрендингом, а продуманным сокрытием и кампанией по дискредитации реальных событий.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "95FD4BE146001864E8C6E1849D3E6D8D",
+        "quote": "This isn't just an attempt to rebrand, it's an elaborate coverup- A campaign to discredit everything.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Ещё в FNAF 1 корпоративное правило предписывало подавать заявление о пропаже сотрудника лишь после тщательной уборки с отбеливателем и замены ковров (субтитр Help Wanted).",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "2367C00F462727405F588DAD7293A9E8",
+        "quote": "...or as soon property and premises have been thoroughly cleaned and bleached, and the carpets have been replaced.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Во вступлении Help Wanted HandUnit от лица Fazbear Entertainment отмахивается от прошлых трагедий фразой, что в суде ничего не доказано, и списывает их на выдумки «сумасшедшего».",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "10FC82124055AF317F0566BBAD8B16DA",
+        "quote": "Nothing was ever proven in a court of law.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В официальном Survival Logbook компания прямо инструктирует сотрудников не говорить со страховыми агентами о spring lock костюмах и открыто упоминает регулярный ребрендинг после PR-катастроф.",
+        "source": "atlas/books/text/survival-logbook.txt",
+        "loc": "p28",
+        "quote": "spring lock suit, and don’t speak to any insurance agents should",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Secret of the Mimic (1979) переписка Уильяма Афтона (W.A.) подтверждает корпоративный саботаж: подкуп персонала Murray's Costume Manor ради контактов сотрудников и захвата активов.",
+        "source": "extract/sotm/locres_en.json",
+        "loc": "Loc_TextLogs_Misc02_Content",
+        "quote": "We are almost there. I need the rest of the Murray staff contact info. The sooner the better. You get that for me, and I can sweeten the deal. How would you like to manage one of the new franchise locations? - W.A.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Сам Скотт Коутон в посте на Reddit (2019-09-29) пояснил, что сюжетный ход с «инди-разработчиком» в Help Wanted служил мета-объяснением для каноничного сбора персонажей в VR, а не обнулением событий старых игр как выдумки Fazbear.",
+        "source": "atlas/research/scott.md",
+        "loc": "section 4 (Reddit 2019-09-29)",
+        "quote": "the existence of a game developer that supposedly made video games based on actual events",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/"
+      },
+      {
+        "claim": "Сокрытия Fazbear не давали компании полной безнаказанности: судебные иски, проверки и скандалы регулярно угрожали проектам, что прямо упоминает Tape Girl в Help Wanted.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "1B3CE6C0413BBC3018A0F28C66A18135",
+        "quote": "It really feels like this project is in trouble, in no small part because of the lawsuit I'm sure.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Радикальная версия после Secret of the Mimic (разбор Game Theory 2025-08-16), будто Fazbear «украла абсолютно всё» у Эдвина Мюррея, оспаривается наличием собственных концепций Fazbear, которые сам Эдвин называет пугающими.",
+        "source": "extract/sotm/locres_en.json",
+        "loc": "Loc_TextLogs_Misc27a_Content",
+        "quote": "The new concepts are frankly creepy.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "help-wanted-2",
+    "status": "open",
+    "verdict": "Help Wanted 2 прямо вводит механику сбора «воспоминаний» в виде плюшевых кукол и через обновление с белым тигром, кодом 4625 и фургоном M.X.E.S. напрямую связывает игру с Secret of the Mimic. Однако внутри самой Help Wanted 2 ни Mimic, ни Edwin не называются источником Glitchtrap или шести классических кукол памяти, а заявление разработчика о гибели Glitchtrap в Princess Quest IV оставляет открытым вопрос о тождестве Glitchtrap и M2.",
+    "for": [
+      {
+        "claim": "Таинственный голос и Mystic Hippo в Help Wanted 2 прямо называют скрытые коллекционные куклы «заточёнными воспоминаниями» сущности, привязанной к прошлому.",
+        "source": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / VOICE_HW2_00007",
+        "quote": "It is bound to the past. Find its memories and return.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В файлах Help Wanted 2 вместе с шестью классическими куклами (Freddy, Bonnie, Chica, Foxy, Golden Freddy, Puppet) лежит седьмая коллекционная кукла WhiteTiger, напрямую отсылающая к плюшевому тигру Дэвида Мюррея из линии Mimic.",
+        "source": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/files.tsv)",
+        "loc": "Thumper/Content/Blueprints/Collectibles/Dolls",
+        "quote": "Thumper/Content/Blueprints/Collectibles/Dolls/BP_CollectibleDoll_WhiteTiger.uasset",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Код 4625 из обновления Help Wanted 2 для блока M.X.E.S. точно совпадает с радиочастотой, которую настраивает Edwin Murray в Secret of the Mimic, связывая арку HW2 с историей M1/M2.",
+        "source": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / EDWIN_00605",
+        "quote": "Set frequency to 4625...",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Раздел Speculation на FNAF Wiki фиксирует популярную гипотезу, что именно M2 создал Glitchtrap и куклы памяти в Help Wanted 2, опираясь на данные о прошлых инцидентах Fazbear.",
+        "source": "FNAF Wiki: The Mimic",
+        "loc": "Speculation",
+        "quote": "Because of this, M2 created Glitchtrap and the memory plushies from Help Wanted 2.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Ни в одной реплике Help Wanted 2 сущность не названа Mimic: голос говорит лишь об оставшемся фрагменте «его кода», что допускает прочтение и через Glitchtrap/Афтона.",
+        "source": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/locres_en.json)",
+        "loc": "Game.locres / Loc_Subtitles / VOICE_HW2_00006",
+        "quote": "You need to listen to me carefully. Don’t help it escape. It’s using you to finish where she left off. Only a small piece of his code remains.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В интервью FuhNaff представитель Steel Wool (атрибутируется Jason Topolski) назвал финал Princess Quest IV концом Glitchtrap, тогда как физический Mimic (M2) остаётся активен в RUIN.",
+        "source": "Steel Wool Studios, FuhNaff interview (research/latest.md)",
+        "loc": "section 1, 00:54:53",
+        "quote": "this is you know the end of glitch trap ... squished gone byebye",
+        "grade": "A",
+        "url": "https://www.youtube.com/watch?v=YbEyTsel7g0"
+      },
+      {
+        "claim": "FNAF Wiki отказывается объединять Glitchtrap и The Mimic в одну сущность из-за нехватки прямых доказательств в играх.",
+        "source": "FNAF Wiki: Glitchtrap",
+        "loc": "Theories and Speculation",
+        "quote": "they will be treated as separate entities on this wiki for the sake of unbiased documentation until further, concrete evidence is provided.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap"
+      }
+    ]
+  },
+  {
+    "id": "into-the-pit-oswald",
+    "status": "open",
+    "verdict": "Игровая адаптация Into the Pit (2024, Mega Cat Studios) и исходный рассказ Fazbear Frights фиксируют июнь 1985 года как дату убийств в Freddy Fazbear's Pizza и насыщены отсылками к основному канону игр (GGY, скрытая реплика Чики «Susie?», Укус 83). Тем не менее каноничность игры для основной игровой линии официально не подтверждена, а ряд деталей (шесть погибших детей в рассказе против пяти в FNaF 1, мета-пасхалки вроде Exotic Butters в 1985 году) делает статус Into the Pit в таймлайне открытым.",
+    "for": [
+      {
+        "claim": "И оригинальный рассказ, и игра Into the Pit 2024 года привязывают трагедию в Freddy Fazbear's Pizza к июню 1985 года, что сходится с датировкой MCI в других ветках франшизы.",
+        "source": "Five Nights at Freddy's: Into the Pit (extract/itp/LocalizationData.csv)",
+        "loc": "row L202",
+        "quote": "June... 1985?!",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В текстах игры 2024 года присутствуют прямые переклички с основным игровым каноном: таблица рекордов с инициалами GGY и скрытая реплика Чики «Susie?» (подтверждена в LocalizationData.csv и файлах аудио).",
+        "source": "Five Nights at Freddy's: Into the Pit (extract/itp/LocalizationData.csv)",
+        "loc": "row L1010",
+        "quote": "Wow, whoever \"GGY\" is has the top score on every game. They must be really good.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В локализации и файлах Into the Pit обнаружена пасхалка с репликой Чики, называющей имя Сьюзи (хотя в релизной версии 1.0.11.7 клип заглушён 3D-затуханием на дистанции ~1115 единиц).",
+        "source": "Five Nights at Freddy's: Into the Pit (extract/itp/LocalizationData.csv)",
+        "loc": "row L1855 (см. evidence/itp_findings.md)",
+        "quote": "Chica said “Susie?”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Сам Скотт Коутон писал о серии Fazbear Frights, что часть её историй напрямую связана с играми и призвана закрывать пробелы прошлого.",
+        "source": "Scott Cawthon, Steam mega-thread 2018-11-12 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "unique characters and plot lines, some connected directly to the games, and some not",
+        "grade": "A",
+        "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В исходном рассказе Into the Pit Освальд видит в комнате шестерых («half a dozen») мёртвых детей в праздничных колпаках, что расходится с пятью жертвами MCI из газетных вырезок FNaF 1.",
+        "source": "Fazbear Frights #1: Into the Pit (01-into-the-pit.txt)",
+        "loc": "p27",
+        "quote": "Half a dozen kids, none of them older than Oswald, their lifeless bodies propped into sitting positions, their legs stretched out in front of them.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Многие отсылки в игре (пицца «The Golden Bite» с 83 ломтиками сыра и «exotic butters», GGY на автоматах) оформлены как юбилейные мета-шутки к 10-летию серии, а не строгая хронология.",
+        "source": "Five Nights at Freddy's: Into the Pit (extract/itp/LocalizationData.csv)",
+        "loc": "row L1368",
+        "quote": "Our Pizza of the Month is Freddy's personal favorite: The Golden Bite, with exactly 83 slices of cheese smothered in a molten layer of fine, exotic butters!",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "FNAF Wiki прямо фиксирует, что связь игры Into the Pit с основным игровым каноном не подтверждена и оспаривается фанатами, поскольку она адаптирует спорный книжный цикл Fazbear Frights.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "Into the Pit",
+        "quote": "its exact relationship to the rest of the series has been called into question by many fans, as it adapts many elements from the ambiguously canon Fazbear Frights book series",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      }
+    ]
+  },
+  {
+    "id": "fnaf-world-story-clock",
+    "status": "mixed",
+    "verdict": "Сюжетный статус FNaF World и ветки Clock Ending остаётся гибридным. Скотт Коутон ещё в 2015 году заявлял, что игра не дополняет основной сюжет, а позже назвал попытку привязать её к канону ошибкой, и Ultimate Guide выводит её за пределы канона. При этом код Clock Ending напрямую воспроизводит ключи мини-игр FNAF 3 (включая код 395248) и выдаёт трофей Crying Child, а сцена Old Man Consequences в UCN программно записывает флаг beatgame4 = 1 в общий файл сохранений, открывая трофей в FNaF World.",
+    "for": [
+      {
+        "claim": "В ветке часов 8-битный Фредбер (Glitchbear) прямо объявляет основное приключение обманом и поручает игроку расставить «хлебные крошки», чтобы помочь «ему» найти дорогу.",
+        "source": "extract/world/frame_27.txt",
+        "loc": "cinematic",
+        "quote": "There is a task for you to complete. You have to leave breadcrumbs for him, to help him find his way.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Пять часовых мини-игр в коде FNaF World один в один воспроизводят триггеры секретных мини-игр FNAF 3 для концовки Happiest Day, включая точный шестизначный код плитки 395248.",
+        "source": "extract/world/frame_28.txt",
+        "loc": "clock",
+        "quote": "then [code].SetCounterValue(395248)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Вход в секретную сцену Old Man Consequences в Ultimate Custom Night (frame_15: your own) напрямую записывает beatgame4 = 1 в ini-файл info, разблокируя трофей в FNaF World (frame_03).",
+        "source": "extract/ucn/frame_15.txt",
+        "loc": "your own event [20]",
+        "quote": "then [Ini].kcini.action87(\"beatgame4\", 1)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Завершение Clock Ending отсылает к финальным фразам FNAF 4 («We are still your friends», «the pieces are in place for you») и открывает на экране выбора файла трофей Crying Child (spirit trophy, флаг beatgame5).",
+        "source": "FNAF Wiki: Endings (FW)",
+        "loc": "Clock Ending",
+        "quote": "Upon completing this ending, the Crying Child trophy is earned for the file select screen.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Endings_(FW)"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В официальном анонсе на Steam от 2015-09-15 Скотт прямо заявил, что история FNAF завершена, а новая игра не будет ничего к ней добавлять.",
+        "source": "atlas/research/scott.md",
+        "loc": "section 2 (Steam 2015-09-15)",
+        "quote": "The story is complete, and the Halloween update and new game will not add to it.",
+        "grade": "A",
+        "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=388090&count=500&maxlength=0&feeds=steam_community_announcements"
+      },
+      {
+        "claim": "В интервью Dawko (2018) Скотт признал ошибкой попытку привязать FNaF World к каноничной игре, а на странице Continuities отмечено, что The Ultimate Guide вывел её из канона.",
+        "source": "FNAF Wiki: Continuities",
+        "loc": "FNaF World",
+        "quote": "I should have just done something that was obviously... for fun, and not try to somehow tie it into a canon game, you know?",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities"
+      },
+      {
+        "claim": "Внутри самой игры (Update 2) сюжет открыто ломает четвёртую стену, высмеивает собственный провал и подчёркивает неканоничность персонажей-спрайтов.",
+        "source": "extract/world/frame_34.txt",
+        "loc": "halloween land",
+        "quote": "Don't confuse me with the actual Purple Guy. I'm just a game sprite.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "fruity-maze-susie",
+    "status": "confirmed",
+    "verdict": "То, что девочка из мини-игры Fruity Maze это Сьюзи, одна из жертв Missing Children Incident, заманенная Уильямом Афтоном в костюме Спринг Бонни обещанием вернуть её погибшего щенка и вселившаяся в Чику, подтверждено первоисточниками. Эту связку напрямую скрепляют The Fourth Closet, рассказ Coming Home, официальный The Ultimate Guide и пасхальная реплика Чики «Susie?» в файлах Into the Pit. Открытыми остаются лишь второстепенные гипотезы о судьбе собаки (Мангл или Мистер Кекс) и буквальном смысле реплики Withered Chica «I was the first».",
+    "for": [
+      {
+        "claim": "В романе The Fourth Closet призрак Сьюзи прямо защищает жёлтого кролика перед Карлтоном, заявляя, что тот «нашёл её щенка», что дословно повторяет сюжет Fruity Maze.",
+        "source": "atlas/books/text/the-fourth-closet.txt",
+        "loc": "p209",
+        "quote": "“He is my friend! He found my puppy!” she cried,",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальный Ultimate Guide прямо подтверждает, что Чикой одержима именно Сьюзи, ссылаясь на рассказ Coming Home из Fazbear Frights.",
+        "source": "atlas/books/text/ultimate-guide.txt",
+        "loc": "p265",
+        "quote": "was confirmed to be possessed by Susie in the Fazbear Frights story",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В рассказе Coming Home (Fazbear Frights #4) именно аниматроник Чика приходит за духом убитой девочки Сьюзи и уводит её за руку.",
+        "source": "atlas/books/text/04-step-closer.txt",
+        "loc": "p97",
+        "quote": "Letting Chica take her hand, Susie walked away from her house.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В локализации игры Into the Pit присутствует официальный субтитр к аудиоклипу Chica VO - Susie, напрямую связывающий Чику с именем Сьюзи внутри игровой ветки.",
+        "source": "extract/itp/LocalizationData.csv",
+        "loc": "L1855",
+        "quote": "Chica said “Susie?”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В финале третьего раунда Fruity Maze позади плачущей блондинки появляется Спринг Бонни, и на экране выводятся реплики, которыми он уводит девочку за обещанным псом.",
+        "source": "FNAF Wiki: Fruity Maze",
+        "loc": "Secret Gameplay",
+        "quote": "(In blue text) \"He's not really dead.\"",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Внутри самой мини-игры Fruity Maze в Pizzeria Simulator имя девочки не называется; без книг и сопоставления с могилами Lorekeeper связь оставалась косвенной, а сопутствующая теория о том, что собака Сьюзи стала Мангл, так и не получила подтверждения.",
+        "source": "FNAF Wiki: Fruity Maze",
+        "loc": "Theories and Speculations",
+        "quote": "Another theory is that Susie's dying dog would later become [[Mangle]]. The dog appears to have one of its eyes missing, much like Mangle.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze"
+      },
+      {
+        "claim": "Реплика Withered Chica в UCN «I was the first! I have seen everything!» конфликтует с хронологией убийства Шарлотты (Puppet), оставляя открытым вопрос, была ли Сьюзи самой первой жертвой Афтона вообще или только первой в пятёрке MCI.",
+        "source": "FNAF Wiki: Chica the Chicken/Audio",
+        "loc": "Ultimate Custom Night",
+        "quote": "I was the first! I have seen everything!",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken/Audio"
+      },
+      {
+        "claim": "Два главных текстовых подтверждения (The Fourth Closet и Coming Home) взяты из книжных серий, про которые сам Скотт прямо оговорил, что не все их сюжетные линии напрямую связаны с играми, а в игре Into the Pit (1.0.11.7) клип «Susie?» сломан по дистанции 3D-звука и в ванили не слышен.",
+        "source": "atlas/research/scott.md",
+        "loc": "section 4 (Steam Mega-Thread 2018-11-12)",
+        "quote": "unique characters and plot lines, some connected directly to the games, and some not",
+        "grade": "A",
+        "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/"
+      }
+    ]
+  },
+  {
+    "id": "midnight-motorist",
+    "status": "open",
+    "verdict": "Смысл секретной секции мини-игры Midnight Motorist в FFPS остаётся открытым вопросом, несмотря на сильные аргументы в пользу дома Афтонов (теория AftonMM). Имя кадра Later that night, проливной дождь, фиолетовая машина и более поздняя отсылка в демо Five Laps at Freddy's (антенна Спринг Бонни на Midnight Motor) связывают Жёлтого человека с Уильямом Афтоном. Однако жёлтый цвет спрайта, отсутствие Элизабет, альтернативная версия с отцом похищенного ребёнка, а также нераскрытые детали JR's, холма в лесу и аниматронных следов под дождём не дают окончательного подтверждения.",
+    "for": [
+      {
+        "claim": "Внутреннее имя кадра секретной части в коде FFPS (Later that night) в сочетании с ливнем и фиолетовой машиной связывает сцену с ночью убийства Шарлотты Эмили (Security Puppet / Take Cake).",
+        "source": "extract/ffps/frame_10.txt",
+        "loc": "frame_10 (Later that night), L1",
+        "quote": "# frame frame_10: Later that night (19200x10800)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Человек в кресле перед телевизором говорит серым текстом (RGB 180,180,180), перекликаясь со старшим братом из FNaF 4 и привычкой Майкла смотреть ТВ в SL; прохождение сцены выставляет флаг lo2 = 1 для концовки Lorekeeper.",
+        "source": "extract/ffps/frame_10.txt",
+        "loc": "frame_10 (Later that night), event [34]",
+        "quote": "then [text 2].SetString(\"Leave him alone tonight. He had a rough day.\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В демо спин-оффа Five Laps at Freddy's машина Midnight Motor получила антенну с головой Спринг Бонни, а в файлах упоминается побег с места преступления, что усиливает связь с Уильямом Афтоном.",
+        "source": "FNAF Wiki: Midnight Motorist",
+        "loc": "Theories and Speculations",
+        "quote": "In Five Laps at Freddy's, the vehicle Midnight Motor (named after the mini-game) has a radio antennae with the head of Spring Bonnie on it.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде мини-игры нет ни одного имени персонажа, а финал обрывается туманной репликой без объяснения того, кто сбежал, что такое JR's, чей земляной холм и кому принадлежат трёхпалые следы под дождём.",
+        "source": "extract/ffps/frame_10.txt",
+        "loc": "frame_10 (Later that night), event [60]",
+        "quote": "then [text 2].SetString(\"Ran off to that place again. He will be sorry when he gets back.\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Существует влиятельная контр-теория (упомянутая в The Ultimate Guide на стр. 93), по которой Жёлтый человек не Афтон, а жестокий отец одной из жертв похищения, чьего сына увёл Уильям в костюме.",
+        "source": "FNAF Wiki: Midnight Motorist",
+        "loc": "Theories and Speculations",
+        "quote": "A counter-theory is that the Yellow Man could instead be the abusive parent of one of the Missing Children Incident victims.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist"
+      },
+      {
+        "claim": "Критики AftonMM указывают на отсутствие Элизабет (обе реплики о беглеце используют мужской род), несоответствие планировки дома FNaF 4, непривычный жёлтый цвет спрайта Уильяма и спорный лор-статус демо Five Laps at Freddy's.",
+        "source": "FNAF Theories Wiki: AftonMM",
+        "loc": "Problems",
+        "quote": "Elizabeth is seemingly missing from the events Midnight Motorist. As Elizabeth doesn't fit either The Runaway or the Couch Person.",
+        "grade": "C",
+        "url": "https://fnaftheories.fandom.com/wiki/AftonMM"
+      }
+    ]
+  },
+  {
+    "id": "old-man-consequences",
+    "status": "open",
+    "verdict": "Old Man Consequences дебютировал не в FFPS, а в FNAF World, затем вернулся в Ultimate Custom Night, а позже в образе Красного Старика в мини-играх Princess Quest (Security Breach и Help Wanted 2, где в локализации он прямо помечен ключами OMC и ачивкой CONSEQUENCES). Код UCN и FNAF World напрямую связан: сцена озера в UCN записывает в файл info тот же флаг beatgame4 = 1, что и концовка в FNAF World. Его роль проводника, призывающего оставить месть и обрести покой, подтверждена первоисточниками, но личность персонажа (Генри Эмили, Phone Guy или абстрактная сущность) остаётся нераскрытой.",
+    "for": [
+      {
+        "claim": "Character Encyclopedia подтверждает дебют Old Man Consequences в FNAF World и дословно приводит его реплику у озера в UCN с призывом оставить демона его демонам и упокоить душу.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p195",
+        "quote": "“Come sit with me a while,” he says. “Leave the demon to his demons. Rest your own soul. There is nothing else.”",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде UCN (frame_15: your own, событие 20) сцена у озера Old Man Consequences записывает флаг beatgame4 = 1 в тот же INI-файл info, что и концовка FNAF World (frame_15: lost world, событие 21), создавая прямую техническую связь двух игр.",
+        "source": "extract/ucn/frame_15.txt",
+        "loc": "frame_15 (your own), event [20]",
+        "quote": "then [Ini].kcini.action87(\"beatgame4\", 1)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В файлах локализации Help Wanted 2 реплики Старика в Princess Quest IV прямо подписаны ключами OMC (Thumper_PQ4_OMCText1..3, Thumper_PQ4_OMC3), а концовка носит имя ачивки CONSEQUENCES.",
+        "source": "extract/hw2/locres_en.json",
+        "loc": "Loc_Thumper.Thumper_PQ4_OMCText1",
+        "quote": "You are Won. And you remain.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Security Breach (Princess Quest II) Старик выполняет ту же роль наставника и в финале призывает к покою (Time to sleep), перекликаясь со сценой озера в UCN.",
+        "source": "extract/sb/locres_en.json",
+        "loc": "Loc_Minigames.Loc_PrincessQuest2_UI_HUD_OldManEnd",
+        "quote": "Congratulation! Your quest is done. Time to sleep.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Официальная Character Encyclopedia не раскрывает происхождение и человеческую личность персонажа, указывая в графе Type лишь знак вопроса.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p195",
+        "quote": "Type: ?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В дебютной сцене FNAF World сам персонаж выступает как мета-сущность четвёртого слоя кода, а не как конкретный герой прошлых игр, что осложняет его буквальное отождествление с Генри Эмили.",
+        "source": "FNAF Wiki: Old Man Consequences",
+        "loc": "Dialogue -> FNaF World",
+        "quote": "I'm sorry to say that you have gone too deep into the code. There is no way back out.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences"
+      },
+      {
+        "claim": "Вики подчёркивает, что версии о личности Old Man Consequences (Генри Эмили или Phone Guy), а также вопрос, является ли Король в Princess Quest буквально тем же существом или его цифровым двойником, остаются фанатскими спекуляциями.",
+        "source": "FNAF Wiki: Old Man Consequences/Trivia",
+        "loc": "General",
+        "quote": "It is implied that Old Man Consequences and the Old Man from the Princess Quest minigames are either one and the same or that the Old Man is an expy of Old Man Consequences, as the latter is referred to as \"OMC\" in his subtitles.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences/Trivia"
+      }
+    ]
+  },
+  {
+    "id": "ennard-in-michael",
+    "status": "confirmed",
+    "verdict": "Проникновение амальгамы Ennard внутрь тела Майкла Афтона через Scooper прямо подтверждено самой Sister Location и официальными справочниками. The Ultimate Guide и Character Encyclopedia открыто описывают план Ennard выпотрошить героя, скрыться внутри его кожи и выбраться из подземного комплекса, а в коде Custom Night показано последующее извержение эндоскелета в канализацию. Оговорки касаются только неканоничной концовки Private Room (где Майкл избегает Scooper) и временности этого союза: позже Ennard покинул сгнившее тело и распался на Molten Freddy и Scrap Baby.",
+    "for": [
+      {
+        "claim": "The Ultimate Guide в энциклопедической статье об Ennard прямо указывает, что вместо обычного плюшевого костюма амальгама проникла в тело Майкла Афтона.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p268",
+        "quote": "Ennard does not wear a typical plush suit, instead entering\nthe body of Michael Afton.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia подтверждает, что в Scooping Room Ennard/Circus Baby раскрывает план захватить тело игрока, спрятаться внутри и сбежать в человеческое общество.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p143",
+        "quote": "to take over your body, hide inside and escape\nthe underground facility, and infiltrate human\nsociety.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде кадра Scooping Room присутствует объект [Ennard], проигрывается монолог ScoopingRoom-02, после чего срабатывает анимация удара Scooper и экран заливается красным.",
+        "source": "extract/sl/frame_20.txt",
+        "loc": "frame_20 (Scooping Room), event [11]",
+        "quote": "then Sound.PlayChannelSample(sound:ScoopingRoom-02, 24)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В шестой 8-битной катсцене Custom Night тело Майкла сотрясается и извергает сплетение проводов и глаз Ennard в канализацию (звук puke2).",
+        "source": "extract/sl/frame_34.txt",
+        "loc": "frame_34 (custom 8-bit cutscene), event [36]",
+        "quote": "then Sound.PlayChannelSample(sound:puke2, 2)",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В альтернативной (неканоничной) концовке Private Room протагонист избегает Scooping Room и не становится оболочкой для Ennard, вместо этого Ennard просто следует за ним домой.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p66",
+        "quote": "Ennard has followed you-",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Пребывание Ennard в Майкле было временным: после разложения тела амальгама покинула его и распалась на Molten Freddy (под контролем Funtime Freddy) и Scrap Baby.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p147",
+        "quote": "He is\na damaged version of Ennard, but Funtime\nFreddy is controlling him.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "silver-parrot-hw-ingame-games",
+    "status": "mixed",
+    "verdict": "Существование внутривселенских игр о трагедиях Fazbear и первой VR-студии подтверждено в Help Wanted, но популярная формулировка теории содержит две ошибки. Компания-разработчик VR-игры называется Silver Parasol Games (не «Silver Parrot Media»), а внутривселенские хоррор-игры делал нанятый Fazbear Entertainment инди-разработчик (Steve Snodgrass в Tales), причём Скотт Коутон прямо опроверг, что он сам является каноном или что игры FNaF 1-6 были выдумкой.",
+    "for": [
+      {
+        "claim": "Кассеты Tape Girl в Help Wanted прямо разоблачают корпоративный подлог: Fazbear Entertainment сама наняла инди-разработчика, чтобы превратить реальные трагедии в шутку и скрыть прошлое.",
+        "source": "Five Nights at Freddy's: Help Wanted (extract/hw1/locres_en.json)",
+        "loc": "Game.locres / 93EA30EA406F1CA07D3DC89CD0D27103 & 54AB01034601727DA49ECEBFE3006C08",
+        "quote": "Fazbear Entertainment hired the game developer.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Tape Girl прямо объясняет цель этих внутривселенских инди-игр: скрыть и обесценить то, что произошло на самом деле.",
+        "source": "Five Nights at Freddy's: Help Wanted (extract/hw1/locres_en.json)",
+        "loc": "Game.locres / 54AB01034601727DA49ECEBFE3006C08",
+        "quote": "Those indie games were designed to conceal and make light of what happened.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "HandUnit в Help Wanted подтверждает существование предыдущей команды разработчиков VR-игры (Silver Parasol Games), чья ошибка впустила аномалию в код.",
+        "source": "Five Nights at Freddy's: Help Wanted (extract/hw1/locres_en.json)",
+        "loc": "Game.locres / 1BE33F784F433107990D648F32636CC1",
+        "quote": "One of the previous development teams made a hilarious mistake...",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Рассказ «Help Wanted» из Tales from the Pizzaplex #2 (Happs) раскрывает заказ Fazbear Entertainment инди-разработчику Steve Snodgrass на серию из четырёх хоррор-игр по слухам о пиццериях.",
+        "source": "Tales from the Pizzaplex #2: Happs (happs-2.txt)",
+        "loc": "p10-p11 (Help Wanted)",
+        "quote": "We’d like you to develop a series of four games for us, Mr. Snodgrass.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Скотт Коутон на Reddit подтвердил каноничность самого факта существования внутривселенского разработчика игр по реальным событиям.",
+        "source": "Scott Cawthon, Reddit post 2019-09-29 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "the existence of a game developer that supposedly made video games based on actual events",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Название «Silver Parrot Media» ошибочно: каноничная студия называется Silver Parasol Games, и она разрабатывала VR-игру The Freddy Fazbear Virtual Experience, а не ранние инди-игры.",
+        "source": "FNAF Wiki: Silver Parasol Games",
+        "loc": "Lead / History",
+        "quote": "Silver Parasol Games was the first game studio hired by Fazbear Entertainment LLC to create The Freddy Fazbear Virtual Experience until strange events occurred and the project was taken to another studio.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Silver_Parasol_Games"
+      },
+      {
+        "claim": "Скотт Коутон прямо опроверг трактовку «Скотт каноничен, а FNaF 1-6 были просто выдуманными играми» в том же посте на Reddit.",
+        "source": "Scott Cawthon, Reddit post 2019-09-29 (research/scott.md)",
+        "loc": "section 4",
+        "quote": "So no, I'm not canon... YOU aren't canon",
+        "grade": "A",
+        "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/"
+      },
+      {
+        "claim": "Даже вступительный дисклеймер HandUnit признаёт, что истории, связанные с именем Fazbear, были основаны на реальных событиях, а не являлись чистыми фан-играми.",
+        "source": "Five Nights at Freddy's: Help Wanted (extract/hw1/locres_en.json)",
+        "loc": "Game.locres / E5505AF849285DF6AEA33783BF21A5A4",
+        "quote": "...and while it's true that some stories associated with our name were loosely based on actual events,",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "michael-redemption",
+    "status": "open",
+    "verdict": "Трактовка истории Майкла Афтона как последовательного пути искупления остаётся открытой интерпретацией. В её пользу работают извинение старшего брата в финале FNaF 4 (если принять MikeBro), решимость Майкла найти отца после Sister Location и готовность протагониста FFPS остаться в горящем здании вопреки подготовленному выходу. Однако первоисточники дают и обратные сигналы: в бункер SL Майкл пошёл по поручению самого Уильяма, в FFPS имя менеджера прямо не названо, а в Survival Logbook Майк шутит про бесплатную пиццу и выбирает корзину с наличными.",
+    "for": [
+      {
+        "claim": "В финале FNaF 4 старший брат (серый текст 120,120,120) просит прощения у умирающего младшего брата; при версии MikeBro это формирует отправную точку вины Майкла.",
+        "source": "extract/fnaf4/frame_13.txt",
+        "loc": "frame_13 (ending), event [22]",
+        "quote": "then [talk box].SetString(\"....I'm sorry.\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В финальной речи FFPS Генри называет протагониста храбрым добровольцем и отмечает, что тот сам предпочитает остаться в огне и не пользоваться заготовленным путём к отступлению.",
+        "source": "FNAF Wiki: Henry Emily",
+        "loc": "Audio (Completion Ending)",
+        "quote": "although there was a way out planned for you, I have a feeling that's not what you want. I have a feeling that you are right where you want to be.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily"
+      },
+      {
+        "claim": "После освобождения сестры в финальном монологе Sister Location Майкл говорит, что ему остаётся сделать лишь одно: разыскать отца.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Audio",
+        "quote": "I've been living in shadows. There is only one thing left for me to do now. I'm going to come find you.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      }
+    ],
+    "against": [
+      {
+        "claim": "По данным Character Encyclopedia и самому монологу SL («just like you asked me to»), в подземный комплекс Майкл спустился по поручению Уильяма Афтона, а не ради борьбы с ним.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p215",
+        "quote": "There are hints that Michael was following\nhis father’s instructions when he went to Circus\nBaby’s Entertainment and Rental",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Survival Logbook Майк саркастично указывает, что пошёл работать в пиццерию ради бесплатной пиццы и предпочитает корзину с деньгами, что расходится с образом чистого альтруиста.",
+        "source": "FNAF Wiki: Five Nights at Freddy's: Survival Logbook",
+        "loc": "Notable Details",
+        "quote": "On page 6, Mike implies that he applied to Freddy Fazbear's Pizza because \"Employees get free pizza\".",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s:_Survival_Logbook"
+      },
+      {
+        "claim": "Внутри самой FFPS личность менеджера ни разу прямо не названа Майклом Афтоном, а в FNaF 4 старший брат также остаётся безымянным, поэтому связка строится на реконструкции сообщества.",
+        "source": "FNAF Wiki: Michael Afton",
+        "loc": "Theories and Speculations",
+        "quote": "A theory prominent in the Five Nights at Freddy's community is that Michael may be the protagonist in Freddy Fazbear's Pizzeria Simulator.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton"
+      }
+    ]
+  },
+  {
+    "id": "william-killed-own-children",
+    "status": "mixed",
+    "verdict": "Тезис о том, что Уильям Афтон убил своих детей, подтверждается лишь частично и только в смысле косвенной ответственности. Элизабет погибла от механизма захвата внутри Circus Baby, который Уильям сам спроектировал для убийства детей, однако он прямо запрещал дочери приближаться к аниматронику и не планировал её смерти. Плачущий ребёнок погиб в Укусе 83 по вине старшего брата и его друзей, а не от рук Уильяма, тогда как Майкл был отправлен отцом в смертельно опасный комплекс SL и позже преследовался Scraptrap в FFPS.",
+    "for": [
+      {
+        "claim": "Уильям намеренно сконструировал Circus Baby со скрытой клешнёй для захвата детей, и именно это устройство напрямую убило Элизабет, когда она осталась с роботом наедине.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p214",
+        "quote": "William wouldn't\nlet her play with him because of what\nhe’d designed Circus Baby to do.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Уильям направил собственного сына Майкла в Circus Baby's Entertainment and Rental к агрессивным аниматроникам, где того выпотрошил Scooper, а в FFPS Scraptrap открыто пытается убить менеджера.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p215",
+        "quote": "There are hints that Michael was following\nhis father’s instructions when he went to Circus\nBaby’s Entertainment and Rental",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Камеры в Private Room Sister Location и схема дома на карте Breaker Room указывают, что Уильям наблюдал за младшим сыном в FNaF 4, но не остановил травлю со стороны старшего брата.",
+        "source": "books/text/ultimate-guide.txt",
+        "loc": "p70",
+        "quote": "William Afton seems to have been watching the bite victim",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Character Encyclopedia прямо отмечает, что Уильям не намеревался убивать Элизабет: он запрещал ей приближаться к Circus Baby, и девочка нарушила его запрет.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p215",
+        "quote": "William\nevidently didn’t intend his daughter to fall\nvictim to Circus Baby.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Плачущий ребёнок (жертва Укуса 83) погиб не от рук Уильяма Афтона: в его гибели непосредственно виновны старший брат и друзья, засунувшие голову мальчика в пасть Фредбера.",
+        "source": "books/text/character-encyclopedia.txt",
+        "loc": "p213",
+        "quote": "His\nbrother and his friends force the child’s head\ninto Fredbear’s mouth",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде мини-игры пятой ночи FNaF 4 именно старший брат произносит подстрекательскую фразу перед тем, как поднести младшего брата к челюстям Фредбера.",
+        "source": "extract/fnaf4/frame_12.txt",
+        "loc": "frame_12 (Cutscenes), L969",
+        "quote": "then [talk box].SetString(\"Hey guys, I think the little man said he wants to give Fredbear a big kiss!\")",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "henry-father-charlie-sammy",
+    "status": "mixed",
+    "verdict": "Утверждение полностью подтверждено для книжной трилогии, но для игровой континуальности верно лишь наполовину. В романах The Silver Eyes и The Fourth Closet у Генри действительно двое близнецов, Шарлотта (Charlie) и Сэмми (Sammy), причём в 1983 году погибла именно Шарлотта, а Сэмми уехал с матерью. В играх подтверждена только дочь Генри (Шарлотта Эмили, Марионетка), тогда как Сэмми ни разу не упоминается ни в одной игре, а ранняя путаница возникала из-за фразы SAVE HIM в мини-игре FNaF 2.",
+    "for": [
+      {
+        "claim": "В The Silver Eyes Чарли вспоминает, что у неё был брат-близнец Сэмми, с которым она росла в ресторане отца.",
+        "source": "The Silver Eyes (books/text/the-silver-eyes.txt)",
+        "loc": "p122",
+        "quote": "I think he was my twin brother.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В The Fourth Closet тётя Джен напоминает Генри, что его жена и сын (Сэмми) всё ещё живы и могут остаться частью его жизни, если он отпустит куклу погибшей дочери.",
+        "source": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+        "loc": "p193",
+        "quote": "Your wife; your son, they can still be a part of your life, but you have to let go of this.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Финал The Fourth Closet на надгробии рядом с могилой Генри прямо называет его погибшую дочь Charlotte Emily.",
+        "source": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+        "loc": "p218",
+        "quote": "BELOVED DAUGHTER CHARLOTTE EMILY",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная Character Encyclopedia переносит имя Шарлотты Эмили в игровой канон, прямо называя её дочерью коллеги Афтона (Генри) и душой в Марионетке.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p217",
+        "quote": "Her father was William’s colleague, and she was, of course, Charlotte Emily.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде мини-игры Take Cake to the Children из FNaF 2 проигрываются голосовые буквы S-A-V-E-H-I-M (SAVE HIM), что породило ранние теории о сыне/Сэмми в Марионетке и противоречит последующему раскрытию жертвы как дочери Генри в FFPS.",
+        "source": "Five Nights at Freddy's 2 (extract/fnaf2/frame_23.txt)",
+        "loc": "frame_23 L220",
+        "quote": "then Sound.PlayChannelSample(sound:H2, 1)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Сэмми Эмили существует исключительно в книжной трилогии (от The Silver Eyes до The Fourth Closet) и не имеет ни одного подтверждённого появления или упоминания в играх.",
+        "source": "FNAF Wiki: Sammy Emily",
+        "loc": "Lead",
+        "quote": "Sammy Emily is a major character that appears in the Five Nights at Freddy's novel series.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Sammy_Emily"
+      },
+      {
+        "claim": "В самой FFPS Cassette Man называет Марионетку только «my daughter», без имени Шарлотта и без малейшего намёка на существование второго ребёнка.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p217",
+        "quote": "you wouldn't be content to disappear, not my daughter.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "fredbear-afton-voice",
+    "status": "mixed",
+    "verdict": "Sister Location и Fazbear Frights дают сильные аргументы за то, что Уильям Афтон следил за ребёнком и говорил через плюшевого Фредбера: в Private Room плюш стоит на столе рядом с рацией и экранами дома FNAF 4 (код 1983), карта Breaker Room помечает зоны дома как obs1 и obs2, а в The Real Jake отец ровно так же говорит с умирающим сыном через скрытый радиомонитор. Однако в самой FNAF 4 это объясняет не всё: плюш телепортируется (в том числе в цветок), говорит, когда Фиолетовый человек занят в кадре с сотрудником, а финальный монолог Ночи 6 (I will put you back together) в коде написан другим цветом RGB (255, 255, 160 против 255, 255, 87 у плюша). Итог смешанный: наблюдение Афтона через устройство подтверждено косвенно SL и книгами, но сверхъестественное поведение плюша и смена говорящего в финале не сводятся целиком к одной рации.",
+    "for": [
+      {
+        "claim": "На карте Breaker Room в коде Sister Location помещения дома FNAF 4 и коридора Плюштрапа напрямую подписаны как наблюдательные камеры obs1 и obs2.",
+        "source": "extract/sl/frame_09.txt",
+        "loc": "frame_09 (Breaker Room), instances",
+        "quote": "[obs1] @ (497,150) layer 4",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В рассказе The Real Jake дана прямая сюжетная параллель: отец Эван говорит с умирающим сыном изменённым голосом через скрытый радиомонитор внутри шкафчика в спальне мальчика.",
+        "source": "06-blackbird.txt",
+        "loc": "p89 (The Real Jake)",
+        "quote": "That monitor was linked with the one Margie now held, and so it picked up and played Evan’s disguised voice from inside the cabinet.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В мини-играх FNAF 4 голос плюшевого Фредбера проявляет осведомлённость о происходящем в закусочной и направляет действия ребёнка, как наблюдатель за камерами.",
+        "source": "extract/fnaf4/frame_12.txt",
+        "loc": "frame_12 (Cutscenes)",
+        "quote": "then [talk box].SetString(\"NO! Don't you remember what you saw? The exit is the other way! Hurry and leave.\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Private Room (Sister Location) плюшевый Фредбер из FNAF 4 стоит на столе прямо рядом с пультом/рацией, а ввод 1-9-8-3 открывает на трёх мониторах камеры спальни, кровати и коридора из FNAF 4.",
+        "source": "FNAF Wiki: Private Room/Trivia",
+        "loc": "General",
+        "quote": "Also, a Fredbear plush can be seen, similar to the one from the fourth game as well, alongside a remote control.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Private_Room/Trivia"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде FNAF 4 все 18 реплик плюшевого Фредбера в Ночах 1-5 заданы цветом RGB 255, 255, 87, тогда как весь финальный монолог Ночи 6 (включая I will put you back together) задан другим цветом RGB 255, 255, 160.",
+        "source": "extract/fnaf4/frame_13.txt",
+        "loc": "frame_13 (ending), events [24], [34]",
+        "quote": "then [talk box].SetTextColor(\"255, 255, 160\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Финальная реплика I will put you back together сюжетно перекликается с интро и Clock Ending в FNAF World (где светящиеся глаза запускают подготовку мини-игр FNAF 3), что указывает на сверхъестественную сущность, а не обычную рацию.",
+        "source": "extract/fnaf4/frame_13.txt",
+        "loc": "frame_13 (ending), event [34]",
+        "quote": "then [talk box].SetString(\"I will put you back together.\")",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В мини-играх FNAF 4 плюш мгновенно оказывается в любой локации по пути ребёнка (включая цветок и дорогу домой), его белые зрачки следят за мальчиком, а в Ночи 2 голос продолжает говорить, пока Фиолетовый человек занят надеванием костюма на сотрудника.",
+        "source": "FNAF Wiki: Plushies and Toys",
+        "loc": "Fredbear Plush",
+        "quote": "constantly appearing in every location wherever the Crying Child goes, and even his gazing white pupils always following the crying child.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Plushies_and_Toys"
+      }
+    ]
+  },
+  {
+    "id": "nightmares-childs-fears",
+    "status": "mixed",
+    "verdict": "Внутри самой FNAF 4 трактовка Nightmare-аниматроников как кошмаров ребёнка опирается на 1-процентные пасхалки у кровати (цветы, капельница, таблетки) и описание в Character Encyclopedia, где Crying Child назван жертвой Nightmare-аниматроников в спальне. Однако более поздние первоисточники опровергают чисто психологическую версию: в коде FNAF 4 фоном звучит перевёрнутый звонок Phone Guy из FNAF 1 (call3), в Survival Logbook Nightmare Fredbear рисует Майкл Афтон как свой недавний сон, а карта Breaker Room в SL (obs1, obs2) и рассказ Dittophobia (B7-2) раскрывают реальный подземный эксперимент с манекенами на рельсах и галлюциногенным газом страха. Таким образом, образы связаны со страхами ребёнка, но в каноне имеют реальную экспериментальную основу и переживаются Майклом во снах.",
+    "for": [
+      {
+        "claim": "Официальная энциклопедия Character Encyclopedia прямо описывает Crying Child как главного героя FNAF 4, которого в его спальне терроризируют Nightmare-аниматроники.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p212",
+        "quote": "The Crying Child is the main character in Five Nights at Freddy’s 4. He’s terrorized by the Nightmare Animatronics in his bedroom",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде уровня FNAF 4 (frame_03, события 232-234) с шансом 1% при взгляде на кровать подменяется анимация тумбочки (23, 24, 25: цветы, капельница, баночка таблеток), что отсылает к больничной палате и предсмертному бреду.",
+        "source": "extract/fnaf4/frame_03.txt",
+        "loc": "frame_03 (level), events [232]-[234]",
+        "quote": "then [bed view].ForceAnimation(23)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Четвёрка основных Nightmare-аниматроников (Freddy, Bonnie, Chica, Foxy) тематически повторяет образы старшего брата и троих его друзей в масках, запугивавших Crying Child в мини-играх.",
+        "source": "FNAF Wiki: Nightmare Animatronics",
+        "loc": "Trivia / Speculation",
+        "quote": "Nightmare Freddy, Nightmare Bonnie, Nightmare Chica, and Nightmare Foxy are a metaphor to the Older Brother and his friends tormenting the Crying Child in the real world.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Animatronics"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Рассказ Dittophobia (Tales from the Pizzaplex 8: B7-2) показывает, что спальня FNAF 4 это бутафорская подземная камера при комплексе Circus Baby (Funtime Auditorium), где в комнату подают галлюциногенный газ, превращающий манекены на рельсах в монстров.",
+        "source": "b7-2-8.txt",
+        "loc": "p138 (Dittophobia)",
+        "quote": "The gas was also the source of his night terrors. Apparently, the whole thing was a nasty experiment designed to study the effects of ongoing fear in children.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Dittophobia физические существа из спальни оказываются всего лишь пустыми фигурами-марионетками на металлических рельсах и люках под кроватью, а не чистым плодом воображения.",
+        "source": "b7-2-8.txt",
+        "loc": "p134 (Dittophobia)",
+        "quote": "Beneath the trapdoor, he saw the horrific bear that always blocked his escape from the creatures. It, too, was nothing more than an oversize puppet.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде FNAF 4 на протяжении ночей фоном на 31-м канале зациклен искажённый звонок Phone Guy из FNAF 1 (call3), который Crying Child в 1983 году не мог слышать, в отличие от охранника Майкла.",
+        "source": "extract/fnaf4/frame_03.txt",
+        "loc": "frame_03 (level), event [457]",
+        "quote": "then Sound.PlayLoopingChannelSample(sound:call3, 31, = 0)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "На карте Breaker Room в коде Sister Location спальня FNAF 4 и коридор Плюштрапа обозначены как физические наблюдательные секции obs1 и obs2 подземного комплекса.",
+        "source": "extract/sl/frame_09.txt",
+        "loc": "frame_09 (Breaker Room), instances",
+        "quote": "[obs2] @ (1082,142) layer 4",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Survival Logbook на странице для зарисовки недавних снов именно Майкл Афтон рисует красной ручкой Nightmare Fredbear, показывая, что кошмары FNAF 4 видел Майкл.",
+        "source": "FNAF Wiki: Nightmare Animatronics",
+        "loc": "Trivia / Speculation",
+        "quote": "was the one experiencing the nightmares, as he made artwork of Nightmare Fredbear and labelled him a \"recent dream.\"",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Animatronics"
+      }
+    ]
+  },
+  {
+    "id": "toy-animatronics-redesigned",
+    "status": "debunked",
+    "verdict": "Утверждение, что Toy-аниматроники и Withered это один и тот же переделанный набор машин, прямо опровергнуто FNAF 2. В коде и сюжете игры обе линейки одновременно активны в одном ресторане как отдельные физические роботы: компания бросила попытку модернизировать старые модели и заказала новых Toy с распознаванием лиц, используя оригиналы лишь как доноров запчастей. После закрытия пиццерии в 1987 году Toy списали на лом, а старые модели сохранили.",
+    "for": [
+      {
+        "claim": "Phone Guy в FNAF 2 говорит, что старых аниматроников теперь используют на запчасти, поэтому часть их деталей могла пойти на обслуживание новых моделей.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "3AC9A47D4152160F8048F3AFDF95AA0C",
+        "quote": "We just use them for parts now.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В звонке FNAF 2 звучит фраза о попытке «переделать Фокси» (remake Foxy), что иногда ошибочно понимают как физическую перестройку старого робота, хотя речь идёт о создании нового образа Мангл.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "220C8E0A4D43A334CF4932A98C4A931E",
+        "quote": "They tried to remake Foxy, ya know?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная энциклопедия называет Мангл «более дружелюбным редизайном Фокси», что подтверждает преемственность дизайна персонажей, но не тождество физических корпусов.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p174",
+        "quote": "This was meant to be a friendlier-looking",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В коде геймплея FNAF 2 обе линейки присутствуют одновременно как независимые объекты и ИИ-контроллеры ([old bonnie], [old freddy], [old chica], [old foxy] параллельно с [new bonnie], [new freddy], [new chica], [new foxy]).",
+        "source": "extract/fnaf2/frame_03.txt",
+        "loc": "Frame 1 instances",
+        "quote": "[old bonnie] @ (582,799) layer 3",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Phone Guy прямо объясняет, что модернизацию старых моделей остановили из-за их пугающего вида и запаха, после чего решили пойти в новом направлении.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "31AF0795461D5A9C0BA76DAFF4597315",
+        "quote": "uh, they even started retrofitting them with some of the newer technology, but they were just so ugly, you know?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Fazbear Entertainment потратила отдельное состояние на производство новых Toy-аниматроников с продвинутой подвижностью и системой распознавания лиц.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "48942E0D460D3A8048B64A9C63225277",
+        "quote": "They've spent a small fortune on these new animatronics, uh, facial recognition, advanced mobility...",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Финальная газета FNAF 2 окончательно разводит их судьбы: новые Toy списаны на лом, а оригинальные модели сохранены отдельно в расчёте на перезапуск компании.",
+        "source": "FNAF Wiki: Timeline (Core Series)",
+        "loc": "1987",
+        "quote": "The new animatronics will be scrapped due to possible malfunctions, however the original characters are being kept in hopes of a possible reorganization of the company.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)"
+      }
+    ]
+  },
+  {
+    "id": "withered-animatronics",
+    "status": "confirmed",
+    "verdict": "Статус Withered-аниматроников как повреждённых версий оригинального состава из предыдущей пиццерии полностью подтверждён первоисточниками. В 1987 году их начали модернизировать новой электроникой, но бросили в комнате Parts/Service из-за уродливого вида и запаха, пустив на запчасти для Toy-линейки, а после закрытия пиццерии сохранили для восстановления в FNAF 1. Открытым остаётся лишь частный вопрос о том, почему пропорции и детали корпусов Withered заметно отличаются от классических моделей FNAF 1.",
+    "for": [
+      {
+        "claim": "Phone Guy в FNAF 2 прямо называет Withered старыми моделями из предыдущей локации, оставленными в подсобке.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "54A1C2EC473E09B50C1180AEFBCBCD17",
+        "quote": "Uh, by now I'm sure you've noticed the older models sitting in the back room.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Их разрушенное состояние прямо объяснено прерванной модернизацией и последующим использованием в качестве доноров запчастей.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "31AF0795461D5A9C0BA76DAFF4597315",
+        "quote": "uh, they even started retrofitting them with some of the newer technology, but they were just so ugly, you know?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная энциклопедия определяет Withered Freddy как потрёпанную версию Фредди Фазбера из комнаты Parts and Service, а Withered Foxy как оставленного ржаветь после создания Мангл.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p16",
+        "quote": "Old and unimproved! And just kind of thrown in a corner.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Газета 6-й ночи FNAF 2 подтверждает, что именно оригинальных персонажей сохранили после списания Toy для возможной реорганизации компании, что ведёт к составу FNAF 1.",
+        "source": "FNAF Wiki: Timeline (Core Series)",
+        "loc": "1987",
+        "quote": "however the original characters are being kept in hopes of a possible reorganization of the company.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Официальная энциклопедия подчёркивает, что Withered Chica конструктивно сильно отличается от своей версии из FNAF 1 (форма тела, широкий клюв, число зубов), что не сводится только к износу и повреждениям.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p78",
+        "quote": "Withered Chica looks very different",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "У Withered Bonnie полностью отсутствуют лицо и рука, а вместо глаз стоят красные светодиоды, что требует серьёзной перестройки корпуса и эндоскелета перед FNAF 1, а не простого ремонта.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p52",
+        "quote": "and his eyes are just two red",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Вики фиксирует, что классический состав до FNAF 2 и после него имеет расхождения во внешнем виде (спор об Unwithered-версиях), поскольку к 1987 году их уже успели частично переделывать новой электроникой.",
+        "source": "FNAF Wiki: Classic Animatronics",
+        "loc": "History",
+        "quote": "After sitting in the [[Parts/Service]] room, the Classics became \"withered\" due to being used as spare parts for their corporate replacements.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Classic_Animatronics"
+      }
+    ]
+  },
+  {
+    "id": "ffps-trap",
+    "status": "confirmed",
+    "verdict": "То, что пиццерия в FFPS была спроектирована Генри как смертельная ловушка-лабиринт для поимки и сожжения Афтона и остальных аниматроников, прямо подтверждено финальным монологом Completion Ending и справочниками. Уточнения касаются масштаба и последствий: ловушка предназначалась сразу для четырёх целей (Scrap Baby, Molten Freddy, Scraptrap и Lefty), а не только для Уильяма, а последующие игры и книги (UCN, Security Breach, Fazbear Frights) оспаривают то, насколько окончательно пожар поставил точку в истории Афтона и душ.",
+    "for": [
+      {
+        "claim": "В финальном монологе Completion Ending Генри открыто объясняет, что всё заведение представляет собой лабиринт без выхода и награды, куда их всех заманили в ловушку.",
+        "source": "FNAF Wiki: Henry Emily",
+        "loc": "Completion Ending",
+        "quote": "You have all been called here into a labyrinth of sounds and smells, misdirection and misfortune. A labyrinth with no exit, a maze with no prize. You don't even realize that you are trapped.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily"
+      },
+      {
+        "claim": "Официальная Character Encyclopedia прямо подтверждает, что новая пиццерия была частью плана Генри, и цитирует его обращение к горящему Афтону.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p219",
+        "quote": "the darkest pit of hell has opened to swallow you whole, so don’t keep the devil waiting, old friend.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальный Ultimate Guide прямо резюмирует замысел Cassette Man: ресторан был создан, чтобы заманить аниматроников внутрь и освободить запертые души огнём.",
+        "source": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+        "loc": "p79",
+        "quote": "Cassette Man further states that the restaurant was made to lure the animatronics inside",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде Completion Ending завершение пожара выставляет флаг сертификата завершения и, при собранных секретах Lorekeeper, открывает экран шести могил в титрах.",
+        "source": "Freddy Fazbear's Pizzeria Simulator (extract/ffps/frame_24.txt)",
+        "loc": "frame_24 event 24",
+        "quote": "then [Ini].kcini.action87(\"6th\", 1)",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "Ловушка предназначалась не исключительно для Уильяма Афтона: в ней вместе с ним должны были сгореть Scrap Baby (Элизабет), Molten Freddy, Lefty (Шарлотта) и сам Генри, решивший остаться внутри.",
+        "source": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+        "loc": "p219",
+        "quote": "He declares his intent to remain in the pizzeria as it burns.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Security Breach обгоревшие руины пиццерии FFPS сохраняются под Мега-Пиццаплексом, где находятся The Blob и Burntrap, что ставит под сомнение полную необратимость финала FFPS.",
+        "source": "The Security Breach Files (books/text/security-breach-files.txt)",
+        "loc": "p96",
+        "quote": "Taking this elevator leads to the charred remnants of Freddy Fazbear’s Pizza Place from Five Nights at Freddy’s Pizzeria Simulator.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В линии Fazbear Frights (The Man in Room 1280 и эпилоги) мстительный дух Эндрю удерживает обгоревшего Афтона от смерти после пожара, показывая, что огонь сам по себе не гарантировал мгновенный конец.",
+        "source": "Fazbear Frights #4: Step Closer (books/text/04-step-closer.txt)",
+        "loc": "p140",
+        "quote": "I got into his soul, made sure he couldn’t move on when he shoulda died.",
+        "grade": "A",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "fnaf3-phantoms-hallucinations",
+    "status": "mixed",
+    "verdict": "То, что Phantom-аниматроники в FNAF 3 являются нелетальными галлюцинациями, а не физическими роботами, прямо подтверждено кодом игры, звонком Phone Dude и официальными справочниками. В коде убить игрока может только Спрингтрап, тогда как Фантомы лишь отключают вентиляцию и усиливают галлюцинации. Однако упрощённый тезис, что это исключительно страх охранника и нехватка воздуха, остаётся спорным: обгоревший облик Фантомов ещё до пожара, реальный сбой электроники при их атаке и рассказ What We Found указывают на возможное паранормальное влияние Спрингтрапа.",
+    "for": [
+      {
+        "claim": "Phone Dude в FNAF 3 прямо предупреждает охранника, что при отключении вентиляции тот начнёт видеть галлюцинации (crazy stuff).",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "416092E145B105F95945FF97A8163327",
+        "quote": "...and if you let that ventilation go offline then you'll start seeing some crazy stuff, man.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде FNAF 3 сбой вентиляции напрямую включает состояние [hallucinating], а на экран Game Over переводят исключительно анимации джампскейра Спрингтрапа.",
+        "source": "extract/fnaf3/frame_03.txt",
+        "loc": "Frame 1 event [351]",
+        "quote": "then [hallucinating].SetCounterValue(1)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Официальная энциклопедия прямо называет Фантомов галлюцинациями (burnt hallucinations) и подтверждает, что их джампскейр не приводит к Game Over, а лишь отключает вентиляцию.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p101",
+        "quote": "a game over, but it will disable the ventilation",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Даже в Ultimate Custom Night Фантомы сохраняют нелетальную роль помех и отвлекающих видений, не убивая игрока напрямую.",
+        "source": "extract/ucn/frame_01.txt",
+        "loc": "Phantom Mangle help text",
+        "quote": "Phantom Mangle: When you see him on your monitor, quickly close it, or he will appear in your office and create an audio disturbance.",
+        "grade": "A",
+        "url": ""
+      }
+    ],
+    "against": [
+      {
+        "claim": "В рассказе What We Found (Fazbear Frights), разворачивающемся в Fazbear's Fright, охранник Хадсон переживает навязчивые галлюцинации и атаки оживающих деталей после контакта со Спрингтрапом, что указывает на внешний паранормальный источник видений.",
+        "source": "atlas/books/text/08-gumdrop-angel.txt",
+        "loc": "p135",
+        "quote": "hallucinate a scene from his childhood?",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Все Фантомы выглядят обгоревшими ещё до того, как аттракцион сгорает в финале FNAF 3, что плохо объясняется одним лишь страхом охранника без сверхъестественного фактора.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p100",
+        "quote": "shows signs of fire damage,",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В коде FNAF 3 атака Фантома физически роняет параметр вентиляции в системе здания до критической ошибки, чего чисто воображаемый страх сам по себе не должен вызывать.",
+        "source": "extract/fnaf3/frame_03.txt",
+        "loc": "Frame 1 event [557]",
+        "quote": "then [ventilation text].SetAlterableValue(0, -10)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "На вики отдельно описана альтернативная версия сообщества, что Фантомов создаёт сам Спрингтрап, чтобы дезориентировать охранника и упростить себе охоту.",
+        "source": "FNAF Wiki: Phantom Animatronics",
+        "loc": "Speculation",
+        "quote": "A theory that the Phantom animatronics exist could be because they were created by Springtrap in order to help him kill the night guard easier.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Animatronics"
+      }
+    ]
+  },
+  {
+    "id": "foxy-bite-87",
+    "status": "open",
+    "verdict": "Виновник Укуса 87 в играх официально не назван, поэтому версия о виновности Фокси остаётся открытой. В пользу Фокси говорят его статус Out of Order, отвисшая челюсть, неподверженность маске Фредди в FNAF 2 и фраза из The Week Before о том, что он никогда не кусал именно детей. Против неё работают списание именно новых Toy-аниматроников после 1987 года (при сохранении старых моделей) и сильная конкурирующая версия с Мангл.",
+    "for": [
+      {
+        "claim": "Официальная энциклопедия выделяет Фокси среди основной четвёрки: он выведен из строя, имеет видимые повреждения, а его челюсть с рядами острых зубов отвисает.",
+        "source": "atlas/books/text/character-encyclopedia.txt",
+        "loc": "p96",
+        "quote": "and his jaw (with its rows of sharp teeth) hangs loose.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В FNAF 2 именно Withered Foxy выделяется нестандартным поведением: Phone Guy предупреждает, что его нельзя обмануть маской Фредди, а его система распознавания сбоит.",
+        "source": "extract/hw1/locres_en.json",
+        "loc": "D073881545F2400AFF7EC581D4E237B8",
+        "quote": "uh...I'm not sure the Freddy head trick will work on Foxy.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В The Week Before (стр. 18) отмечено, что Фокси «никогда не кусал детей» с курсивным выделением слова kids, что трактуется как намёк на укус взрослого в 1987 году.",
+        "source": "FNAF Wiki: The Bite of '87",
+        "loc": "Theories, Speculations, and Possible Culprits",
+        "quote": "Foxy is mentioned to have \"never bitten any ''kids''\", with the word \"kids\" italicized.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Bite_of_%2787"
+      },
+      {
+        "claim": "Game Theory (2024-11-23) опирается на оговорки Ральфа о Фокси в The Week Before как на главный аргумент в пользу того, что Укус 87 совершил именно Фокси.",
+        "source": "Game Theory (2024-11-23)",
+        "loc": "YouTube video UgnvIn4uWko",
+        "quote": "The Week Before points to Foxy as the Bite of '87 culprit",
+        "grade": "C",
+        "url": "https://www.youtube.com/watch?v=UgnvIn4uWko"
+      }
+    ],
+    "against": [
+      {
+        "claim": "Официальный Ultimate Guide прямо констатирует, что вопрос о том, какой именно аниматроник совершил Укус 87 и кто стал жертвой, остаётся нерешённым.",
+        "source": "atlas/books/text/ultimate-guide.txt",
+        "loc": "p12",
+        "quote": "animatronic committed the bite, whether an employee",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Газета после 6-й ночи FNAF 2 сообщает, что на списание из-за возможных неисправностей отправили именно новых Toy-аниматроников, тогда как старых персонажей (включая Фокси) оставили для будущего перезапуска.",
+        "source": "FNAF Wiki: Timeline (Core Series)",
+        "loc": "1987",
+        "quote": "The new animatronics will be scrapped due to possible malfunctions, however the original characters are being kept in hopes of a possible reorganization of the company.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)"
+      },
+      {
+        "claim": "Withered Foxy в 1987 году находился в служебной комнате Parts/Service, тогда как Мангл свободно контактировала с гостями днём и в джампскейре атакует сверху прямо в лобную часть головы.",
+        "source": "FNAF Wiki: The Bite of '87",
+        "loc": "Theories, Speculations, and Possible Culprits",
+        "quote": "Another popular theory among fans is that [[Mangle]] was the cause of the bite, as its jumpscare involves it swinging from the ceiling",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Bite_of_%2787"
+      }
+    ]
+  },
+  {
+    "id": "nightmare-fredbear-afton",
+    "status": "mixed",
+    "verdict": "Прямых доказательств, что Nightmare Fredbear в FNAF 4 символизирует именно страх ребёнка перед отцом, в первоисточниках нет: визуально он связан с самим Fredbear и Укусом 83, а в Survival Logbook его рисует Майкл как свой недавний сон. Однако связь Nightmare Fredbear и его теневой версии Nightmare с Уильямом Афтоном отчётливо проявляется в Ultimate Custom Night: Nightmare Fredbear глумится над игроком перевёрнутыми репликами плюшевого Фредбера и упоминает иллюзию, а Nightmare прямо называет себя воплощённым злом Афтона. При этом в физическом газовом эксперименте из Dittophobia манекена Nightmare Fredbear нет, поэтому его связь с Афтоном носит скорее символический и UCN-контекстный характер.",
+    "for": [
+      {
+        "claim": "В коде UCN (frame_04, события 35 и 152-156) у Nightmare Fredbear есть пять отдельных реплик после смерти игрока (Fredbear1-Fredbear5), обращённых к мучимому протагонисту UCN.",
+        "source": "extract/ucn/frame_04.txt",
+        "loc": "frame_04 (game over), event [152]",
+        "quote": "then Sound.PlayChannelSample(sound:Fredbear1, 2)",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В UCN Nightmare Fredbear переиначивает ключевую фразу финала FNAF 4 (I will put you back together) в угрозу разобрать жертву снова и снова, прямо связывая свой образ с трагедией семьи Афтонов.",
+        "source": "FNAF Wiki: Nightmare Fredbear/Audio",
+        "loc": "Dialogue -> UCN (Fredbear1.oga)",
+        "quote": "Let me put you back together, then take you apart all over again.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Fredbear/Audio"
+      },
+      {
+        "claim": "Другая реплика Nightmare Fredbear в UCN (Fredbear4.oga) упоминает, что на этот раз бояться придётся больше, чем иллюзии, отсылая к иллюзорным/галлюцинаторным экспериментам Афтона.",
+        "source": "FNAF Wiki: Nightmare Fredbear/Audio",
+        "loc": "Dialogue -> UCN (Fredbear4.oga)",
+        "quote": "This time, there is more than an illusion to fear.",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Fredbear/Audio"
+      },
+      {
+        "claim": "Nightmare (инвертированная версия Nightmare Fredbear по Character Encyclopedia p25) в UCN прямо называет себя воплощённым злом игрока, связывая этот архетип с Уильямом Афтоном.",
+        "source": "FNAF Wiki: Nightmare/Audio",
+        "loc": "Dialogue -> UCN (Mare3.oga)",
+        "quote": "I AM YOUR WICKEDNESS... MADE OF FLESH",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare/Audio"
+      }
+    ],
+    "against": [
+      {
+        "claim": "В рассказе Dittophobia (B7-2), описывающем реальную камеру страха Афтона, действуют лишь четыре физических манекена (коричневый медведь, фиолетово-синий кролик, жёлтый цыплёнок и лис), а Nightmare Fredbear в эксперименте отсутствует.",
+        "source": "b7-2-8.txt",
+        "loc": "p110 (Dittophobia)",
+        "quote": "A mutilated brown bear with even larger teeth than those of the other creatures shot up from beneath Rory’s bed and blocked his escape.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "Character Encyclopedia (p24) трактует Nightmare Fredbear просто как кошмарного двойника обычного Fredbear из Fredbear's Family Diner, без привязки к образу отца или Уильяма Афтона.",
+        "source": "character-encyclopedia.txt",
+        "loc": "p24",
+        "quote": "The normal Fredbear is another version of Freddy Fazbear and the mascot of Fredbear’s Family Diner.",
+        "grade": "A",
+        "url": ""
+      },
+      {
+        "claim": "В Survival Logbook (p22-23) Nightmare Fredbear рисует именно Майкл Афтон под заданием о недавних снах, что связывает образ скорее с виной Майкла за Укус 83, чем со страхом младшего ребёнка перед отцом.",
+        "source": "FNAF Wiki: Nightmare Animatronics",
+        "loc": "Trivia / Speculation",
+        "quote": "was the one experiencing the nightmares, as he made artwork of Nightmare Fredbear and labelled him a \"recent dream.\"",
+        "grade": "B",
+        "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Animatronics"
+      }
+    ]
+  }
+]

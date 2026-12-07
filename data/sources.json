@@ -766,14 +766,6 @@
   "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Entertainment",
   "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
  },
- "w-silver-parrot-media": {
-  "title": "FNAF Wiki: Silver Parrot Media",
-  "type": "вики",
-  "year": 2026,
-  "grade": "B",
-  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Silver_Parrot_Media",
-  "note": "вики-транскрипты и сводки; проверяемо, но это пересказ редакторов"
- },
  "w-five-nights-at-freddys-2-film": {
   "title": "FNAF Wiki: Five Nights at Freddy's 2 (Film)",
   "type": "вики",
@@ -1708,5 +1700,1135 @@
   "year": 2025,
   "grade": "A",
   "note": "своя континуальность; Чарли гибнет, спасая мальчика; Springtrap в сцене после титров"
+ },
+ "w-silver-parasol-games": {
+  "title": "FNAF Wiki: Silver Parasol Games",
+  "type": "вики",
+  "year": 2026,
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Silver_Parasol_Games",
+  "note": "студия, делавшая VR-игру внутри мира Help Wanted"
+ },
+ "x-89": {
+  "title": "character-encyclopedia.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-90": {
+  "title": "scott.md (Steam: Halloween Content Update, 2015-08-24)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://steamcommunity.com/games/388090/announcements/detail/125327007944045364",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-91": {
+  "title": "extract/fnaf4/frame_09.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-92": {
+  "title": "FNAF Wiki: Crying Child",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Crying_Child",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-93": {
+  "title": "scott.md (Dawko Interview, 2018-08-08)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=03E_hZdXqBE",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-94": {
+  "title": "scott.md (Dawko Interview 2.0, 2024-08-04)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=lrgSbteWMC8",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-95": {
+  "title": "survival-logbook.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-96": {
+  "title": "04-step-closer.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-97": {
+  "title": "FNAF Wiki: Five Nights at Freddy's: Survival Logbook",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s%3A_Survival_Logbook",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-98": {
+  "title": "FNAF Wiki: Five Nights at Freddy's Interactive Novel 1: The Week Before",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_Interactive_Novel_1%3A_The_Week_Before",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-99": {
+  "title": "ultimate-guide.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-100": {
+  "title": "the-silver-eyes.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-101": {
+  "title": "FNAF Wiki: Golden Freddy",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Golden_Freddy",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-102": {
+  "title": "Game Theory: Did Reddit Just SOLVE FNAF? (2021-02-20)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=C-icyHEb7W4",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-103": {
+  "title": "extract/ucn/frame_02.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-104": {
+  "title": "extract/fnaf3/frame_22.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-105": {
+  "title": "FNAF Wiki: Fredbear",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fredbear",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-106": {
+  "title": "Character Encyclopedia (books/text/character-encyclopedia.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-107": {
+  "title": "The Ultimate Guide (books/text/ultimate-guide.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-108": {
+  "title": "Ultimate Custom Night (extract/ucn/frame_01.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-109": {
+  "title": "Freddy Fazbear's Pizzeria Simulator (extract/ffps/frame_04.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-110": {
+  "title": "FNAF Wiki: Lefty",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Lefty",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-111": {
+  "title": "books/text/ultimate-guide.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-112": {
+  "title": "FNAF Theories Wiki: PhoneHenry",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/PhoneHenry",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-113": {
+  "title": "books/text/character-encyclopedia.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-114": {
+  "title": "FNAF Wiki: Henry Emily",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Henry_Emily",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-115": {
+  "title": "FNAF Wiki: Ralph",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Ralph",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-116": {
+  "title": "FNAF Theories Wiki: PurplePhone",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/PurplePhone",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-117": {
+  "title": "extract/ucn/frame_01.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-118": {
+  "title": "The Silver Eyes (books/text/the-silver-eyes.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-119": {
+  "title": "The Fourth Closet (books/text/the-fourth-closet.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-120": {
+  "title": "FNAF Wiki: William Afton (Novel Trilogy)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton_(Novel_Trilogy)",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-121": {
+  "title": "Scott Cawthon, Steam FNaF 4 Discussions 2015-12-17 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/2016/https://steamcommunity.com/app/388090/discussions/0/494632506578092413/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-122": {
+  "title": "FNAF Wiki: Continuities",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-123": {
+  "title": "The Twisted Ones (books/text/the-twisted-ones.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-124": {
+  "title": "FNAF Theories Wiki: WillTrap",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/WillTrap",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-125": {
+  "title": "FNAF Theories Wiki: MikeTrap",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/MikeTrap",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-126": {
+  "title": "FNAF Wiki: William Afton",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/William_Afton",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-127": {
+  "title": "Five Nights at Freddy's: The Security Breach Files (security-breach-files.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-128": {
+  "title": "Five Nights at Freddy's: Character Encyclopedia (character-encyclopedia.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-129": {
+  "title": "Five Nights at Freddy's: Security Breach (extract/sb/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-130": {
+  "title": "Tales from the Pizzaplex #1: Lally's Game (lally-s-game-1.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-131": {
+  "title": "Five Nights at Freddy's: Security Breach - RUIN (extract/sb/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-132": {
+  "title": "Scott Cawthon, Dawko 2.0 interview 2024-08-04 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=lrgSbteWMC8",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-133": {
+  "title": "FNAF Wiki: Glitchtrap / Burntrap",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Burntrap",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-134": {
+  "title": "extract/sl/frame_35.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-135": {
+  "title": "extract/sl/frame_02.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-136": {
+  "title": "FNAF Wiki: Michael Afton",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Michael_Afton",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-137": {
+  "title": "extract/sl/frame_34.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-138": {
+  "title": "FNAF Wiki: Elizabeth Afton",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Elizabeth_Afton",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-139": {
+  "title": "books/text/the-fourth-closet.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-140": {
+  "title": "Secret of the Mimic (extract/sotm/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-141": {
+  "title": "Fazbear Frights #3: 1:35 AM (books/text/03-1-35am.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-142": {
+  "title": "Fazbear Frights #11: Prankster (books/text/11-prankster.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-143": {
+  "title": "FNAF Wiki: Remnant",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Remnant",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-144": {
+  "title": "Fazbear Frights #6: Blackbird (books/text/06-blackbird.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-145": {
+  "title": "Fazbear Frights #4: Step Closer (books/text/04-step-closer.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-146": {
+  "title": "Fazbear Frights #10: Friendly Face (books/text/10-friendly-face.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-147": {
+  "title": "Fazbear Frights #7: The Cliffs (books/text/07-the-cliffs.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-148": {
+  "title": "FNAF Theories Wiki: StitchlineGames",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/StitchlineGames",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-149": {
+  "title": "FNAF Wiki: Vanessa",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Vanessa",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-150": {
+  "title": "Game Theory / MatPat: Don't Trust Gregory (2022-01-01)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=8ANfAt4hJ6Y",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-151": {
+  "title": "Tales from the Pizzaplex #5: The Bobbiedots Conclusion (the-bobbiedots-conclusion-4.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-152": {
+  "title": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-153": {
+  "title": "FNAF Wiki: Gregory",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Gregory",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-154": {
+  "title": "FNAF Wiki: Cassie",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Cassie",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-155": {
+  "title": "Game Theory / MatPat: I SOLVED Ruin! (2023-06-06)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=kRsAOW2zE20",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-156": {
+  "title": "06-blackbird.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-157": {
+  "title": "Game Theory: We SOLVED Golden Freddy... Again! (2024-07-13)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=3Kh67eRsiao",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-158": {
+  "title": "the-fourth-closet.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-159": {
+  "title": "FNAF Wiki: The Missing Children",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Missing_Children",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-160": {
+  "title": "atlas/books/text/01-into-the-pit.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-161": {
+  "title": "atlas/books/text/ultimate-guide.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-162": {
+  "title": "FNAF Wiki: Toy Chica: The High School Years",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Toy_Chica:_The_High_School_Years",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-163": {
+  "title": "Game Theory (2024-07-13)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=3Kh67eRsiao",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-164": {
+  "title": "FNAF Wiki: The Missing Children Incident",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Missing_Children_Incident",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-165": {
+  "title": "atlas/books/text/character-encyclopedia.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-166": {
+  "title": "Five Nights at Freddy's: Secret of the Mimic (extract/sotm/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-167": {
+  "title": "Tales from the Pizzaplex #6: Nexie (nexie-6.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-168": {
+  "title": "Steel Wool Studios, Dawko interview May 2025 (research/latest.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=5kh4D57hlLc",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-169": {
+  "title": "Scott Cawthon, Steam mega-thread 2018-11-12 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-170": {
+  "title": "FNAF Wiki: Five Nights at Freddy's (Film)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_(Film)",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-171": {
+  "title": "FNAF Wiki: Five Nights at Freddy's 2 (Film)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s_2_(Film)",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-172": {
+  "title": "FNAF Wiki: Continuities (цитата Matthew Lillard / ScreenRant)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Continuities",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-173": {
+  "title": "Game Theory / Film Theory (2023-11-12 & 2026-01-10)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=0i_fVDpQBJs",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-174": {
+  "title": "Tales from the Pizzaplex #6: Nexie (books/text/nexie-6.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-175": {
+  "title": "Scott Cawthon, Steam UCN Mega-Thread 2018-11-12 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-176": {
+  "title": "Scott Cawthon, Reddit u/animdude 2020-01-29 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/evttcv/just_a_note_about_the_story/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-177": {
+  "title": "extract/hw1/locres_en.json",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-178": {
+  "title": "FNAF Wiki: Five Nights at Freddy's",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-179": {
+  "title": "FNAF Wiki: Timeline (Core Series)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Timeline_(Core_Series)",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-180": {
+  "title": "Game Theory (2024-11-23)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://www.youtube.com/watch?v=UgnvIn4uWko",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-181": {
+  "title": "atlas/books/text/survival-logbook.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-182": {
+  "title": "extract/sotm/locres_en.json",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-183": {
+  "title": "atlas/research/scott.md",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-184": {
+  "title": "Five Nights at Freddy's: Help Wanted 2 (extract/hw2/files.tsv)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-185": {
+  "title": "FNAF Wiki: The Mimic",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Mimic",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-186": {
+  "title": "Steel Wool Studios, FuhNaff interview (research/latest.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://www.youtube.com/watch?v=YbEyTsel7g0",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-187": {
+  "title": "FNAF Wiki: Glitchtrap",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Glitchtrap",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-188": {
+  "title": "Five Nights at Freddy's: Into the Pit (extract/itp/LocalizationData.csv)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-189": {
+  "title": "Fazbear Frights #1: Into the Pit (01-into-the-pit.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-190": {
+  "title": "extract/world/frame_27.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-191": {
+  "title": "extract/world/frame_28.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-192": {
+  "title": "extract/ucn/frame_15.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-193": {
+  "title": "FNAF Wiki: Endings (FW)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Endings_(FW)",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-194": {
+  "title": "atlas/research/scott.md",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=388090&count=500&maxlength=0&feeds=steam_community_announcements",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-195": {
+  "title": "extract/world/frame_34.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-196": {
+  "title": "atlas/books/text/the-fourth-closet.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-197": {
+  "title": "atlas/books/text/04-step-closer.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-198": {
+  "title": "extract/itp/LocalizationData.csv",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-199": {
+  "title": "FNAF Wiki: Fruity Maze",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Fruity_Maze",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-200": {
+  "title": "FNAF Wiki: Chica the Chicken/Audio",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Chica_the_Chicken/Audio",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-201": {
+  "title": "atlas/research/scott.md",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/20181114095349/https://steamcommunity.com/app/871720/discussions/0/1733210552660120120/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-202": {
+  "title": "extract/ffps/frame_10.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-203": {
+  "title": "FNAF Wiki: Midnight Motorist",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Midnight_Motorist",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-204": {
+  "title": "FNAF Theories Wiki: AftonMM",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "C",
+  "url": "https://fnaftheories.fandom.com/wiki/AftonMM",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-205": {
+  "title": "extract/hw2/locres_en.json",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-206": {
+  "title": "extract/sb/locres_en.json",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-207": {
+  "title": "FNAF Wiki: Old Man Consequences",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-208": {
+  "title": "FNAF Wiki: Old Man Consequences/Trivia",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences/Trivia",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-209": {
+  "title": "extract/sl/frame_20.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-210": {
+  "title": "Five Nights at Freddy's: Help Wanted (extract/hw1/locres_en.json)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-211": {
+  "title": "Tales from the Pizzaplex #2: Happs (happs-2.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-212": {
+  "title": "Scott Cawthon, Reddit post 2019-09-29 (research/scott.md)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "url": "https://web.archive.org/web/2023/https://old.reddit.com/r/fivenightsatfreddys/comments/daxx9z/a_lore_question_about_help_wanted_and_an_answer/",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-213": {
+  "title": "FNAF Wiki: Silver Parasol Games",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Silver_Parasol_Games",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-214": {
+  "title": "extract/fnaf4/frame_13.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-215": {
+  "title": "FNAF Wiki: Five Nights at Freddy's: Survival Logbook",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Five_Nights_at_Freddy%27s:_Survival_Logbook",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-216": {
+  "title": "extract/fnaf4/frame_12.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-217": {
+  "title": "Five Nights at Freddy's 2 (extract/fnaf2/frame_23.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-218": {
+  "title": "FNAF Wiki: Sammy Emily",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Sammy_Emily",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-219": {
+  "title": "extract/sl/frame_09.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-220": {
+  "title": "extract/fnaf4/frame_12.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-221": {
+  "title": "FNAF Wiki: Private Room/Trivia",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Private_Room/Trivia",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-222": {
+  "title": "extract/fnaf4/frame_13.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-223": {
+  "title": "FNAF Wiki: Plushies and Toys",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Plushies_and_Toys",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-224": {
+  "title": "extract/fnaf4/frame_03.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-225": {
+  "title": "FNAF Wiki: Nightmare Animatronics",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Animatronics",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-226": {
+  "title": "b7-2-8.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-227": {
+  "title": "extract/fnaf2/frame_03.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-228": {
+  "title": "FNAF Wiki: Classic Animatronics",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Classic_Animatronics",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-229": {
+  "title": "Freddy Fazbear's Pizzeria Simulator (extract/ffps/frame_24.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-230": {
+  "title": "The Security Breach Files (books/text/security-breach-files.txt)",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-231": {
+  "title": "extract/fnaf3/frame_03.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-232": {
+  "title": "extract/ucn/frame_01.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-233": {
+  "title": "atlas/books/text/08-gumdrop-angel.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-234": {
+  "title": "FNAF Wiki: Phantom Animatronics",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Phantom_Animatronics",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-235": {
+  "title": "FNAF Wiki: The Bite of '87",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/The_Bite_of_%2787",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-236": {
+  "title": "extract/ucn/frame_04.txt",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "A",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-237": {
+  "title": "FNAF Wiki: Nightmare Fredbear/Audio",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare_Fredbear/Audio",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "x-238": {
+  "title": "FNAF Wiki: Nightmare/Audio",
+  "type": "из углублённого разбора",
+  "year": "",
+  "grade": "B",
+  "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare/Audio",
+  "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
  }
 }
