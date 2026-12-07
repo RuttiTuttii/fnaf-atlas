@@ -59,6 +59,41 @@
     "loc": "стр. 298",
     "q": "stacks of journals full of raving paranoia, passages about Henry that ranged from wild jealousy to near worship",
     "note": "В доме Афтона нашли дневники с паранойей, ревностью и почти обожанием Генри; рядом жёлтый кроличий костюм и механические детали."
+   },
+   {
+    "s": "g-world",
+    "loc": "кадр frame_34 (halloween land (2000x2000)), события 47",
+    "q": "Don't confuse me with the actual Purple Guy. I'm just a game sprite. Did you know there is a secret path that leads to this graveyard from the very beginning of the game?",
+    "note": "Персонаж отрицает, что он Purple Guy (\"I'm just a game sprite\"). Прямое упоминание Purple Guy в тексте World: игра отделяет спрайт от канонического персонажа. Говорит: игровой спрайт в Halloween land (имя в дампе не названо).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 375",
+    "q": "Springtrap: He makes his way toward the vent opening embedded in the wall in front of you. When he is poised to attack you will see his face looking down at you. Close the vent door to send him away.",
+    "note": "Springtrap в UCN описан как аниматроник, который ползет к вентиляции и смотрит вниз: образ тела, в котором сидит Афтон (см. wiki Springtrap, редирект на William Afton). Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 396",
+    "q": "Afton: He will attack once per night, making a lot of noise and causing the lights to flicker before attacking. Close the right vent door to block him.",
+    "note": "В UCN в тексте подсказок назван \"Afton\": именно под этим именем в игре упоминается Уильям Афтон (вентиляционная атака раз за ночь, мигание света). Это первое упоминание фамилии в подсказках, без имени Уильям. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «William Afton History», блок цитат",
+    "q": "We are almost there. I need the rest of the Murray staff contact info. The sooner the better.",
+    "note": "Письмо (по вики, William Afton/History): нужны контакты персонала Murray, что связывает Afton с Murray. Говорит: неизвестный отправитель (письмо, по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Elizabeth Afton», блок цитат",
+    "q": "Daddy, just once let me go play with her. She's so pretty and shiny. Didn't you make her just for me?",
+    "note": "Elizabeth просит «Daddy» разрешить поиграть с Circus Baby: прямая реплика Elizabeth. Говорит: Elizabeth Afton.",
+    "g": "B"
    }
   ],
   "img": "wk-william-afton"
@@ -110,6 +145,55 @@
     "loc": "стр. 268",
     "q": "instead entering the body of Michael Afton.",
     "note": "Ennard (слитые аниматроники Sister Location) не носит плюшевый костюм, а залезает в тело Майкла Афтона; позже распадается на Scrap Baby и Molten Freddy."
+   },
+   {
+    "s": "g-sl",
+    "loc": "кадр frame_35 (Final Cutscene (2280x1220))",
+    "q": "then Sound.PlayChannelSample(sound:Michael_Afton_3, 2)",
+    "note": "В кадре frame_35 SL проигрывается семпл Michael_Afton_3. Это единственная внутриигровая аудио-ссылка на Майкла Афтона в самом кадре, которую дает дамп (голосовые реплики пишутся на аудио, не в тексте); строка 0 кадра и его название в дампе см. в where. Говорит: не применимо (звуковой триггер в событии кадра).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 149, 151, 152",
+    "q": "You heard the little man! He wants to get even closer! Ha ha ha! Hey guys, I think the little man said he wants to give Fredbear a big kiss! On THREE! One.... two.....",
+    "note": "Кульминация сцены: \"On THREE! One.... two.....\" перед броском ребенка к Фредберу. Фраза \"give Fredbear a big kiss\" показывает, что в этот момент его подводят к аниматронику. Цвет текста в событии: RGB 120,120,120. Говорит: старший брат и его друзья (цвет 120,120,120).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 143, 144, 146",
+    "q": "It's hilarious. Why don't we help him get a closer look! He will love it! Come on guys, let's give this little man a lift. He wants to get up close and personal!",
+    "note": "Старший брат предлагает \"помочь\" младшему подойти ближе к Фредберу. Этот монолог ведет к сцене, где ребенка подносят к плюшевому медведю. Цвет текста в событии: RGB 120,120,120. Говорит: старший брат (цвет 120,120,120).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 142",
+    "q": "Wow, your brother is kind of a baby isn't he?",
+    "note": "Друг брата дразнит младшего (\"kind of a baby\"). Сама реплика короткая, но задает роли: старший брат и его друзья издеваются над плачущим ребенком перед сценой с Фредбером. Говорит: друг брата (цвет 87,192,255).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "страница вики «Minor Characters (FNaF4)», блок цитат",
+    "q": "Wow, your brother is kind of a baby isn't he?",
+    "note": "Вики атрибутирует «Wow, your brother is kind of a baby» одному из хулиганов. Говорит: один из хулиганов (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "страница вики «Minor Characters (FNaF4)», блок цитат",
+    "q": "It's hilarious. Why don't we help him get a closer look! He will love it!|The Crying Child's older brother",
+    "note": "Вики атрибутирует «It's hilarious. Why don't we help him get a closer look!» старшему брату Crying Child. Говорит: старший брат Crying Child (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Circus Baby», блок цитат",
+    "q": "I don't recognize you. You are new. I remember this scenario, however.",
+    "note": "Circus Baby говорит, что не узнает игрока, он новичок, но «помнит этот сценарий»: память о прошлых сценариях. Говорит: Circus Baby.",
+    "g": "B"
    }
   ],
   "img": "wk-michael-afton"
@@ -155,6 +239,55 @@
     "loc": "стр. 213",
     "q": "His brother and his friends force the child’s head into Fredbear’s mouth, where the child’s head becomes stuck before the animatronic bites down.",
     "note": "Укус: брат и друзья суют голову Crying Child в пасть Fredbear на дне рождения."
+   },
+   {
+    "s": "g-fnaf4h",
+    "loc": "кадр frame_13 (fnaf4_halloween), строка SetString",
+    "q": "I will put you back together.",
+    "note": "Строка финала Halloween-версии FNaF4 совпадает с основной игрой (frame_13 обеих сборок). Говорит: неизвестный говорящий (финал Halloween-версии).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4h",
+    "loc": "кадр frame_13 (fnaf4_halloween), строка SetString",
+    "q": "I'm still here.",
+    "note": "Строка финала Halloween-версии FNaF4 совпадает с основной игрой (frame_13 обеих сборок). Говорит: неизвестный говорящий (финал Halloween-версии).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4h",
+    "loc": "кадр frame_13 (fnaf4_halloween), строка SetString",
+    "q": "Do you still believe that?",
+    "note": "Строка финала Halloween-версии FNaF4 совпадает с основной игрой (frame_13 обеих сборок). Говорит: неизвестный говорящий (финал Halloween-версии).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4h",
+    "loc": "кадр frame_13 (fnaf4_halloween), строка SetString",
+    "q": "We are still your friends.",
+    "note": "Строка финала Halloween-версии FNaF4 совпадает с основной игрой (frame_13 обеих сборок). Говорит: неизвестный говорящий (финал Halloween-версии).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4h",
+    "loc": "кадр frame_13 (fnaf4_halloween), строка SetString",
+    "q": "You're broken.",
+    "note": "Строка финала Halloween-версии FNaF4 совпадает с основной игрой (frame_13 обеих сборок). Говорит: неизвестный говорящий (финал Halloween-версии).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_13 (ending (1024x768)), события 20, 21, 22",
+    "q": "Can you hear me? I don't know if you can hear me. ....I'm sorry.",
+    "note": "Финальный эпизод ночи 5: говорящий обращается к ребенку, который уже не отвечает (\"if you can hear me\"), и извиняется. Цвет реплик (120,120,120) совпадает с цветом старшего брата из сцены с Фредбером; по цвету это совпадение, а не прямое указание на личность. Говорит: старший брат (цвет 120,120,120).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 148, 128, 132",
+    "q": "No! I don't want to go! Please let me out. ...please let me out....",
+    "note": "Реплики ребенка, которого тащат: \"Please let me out\" повторяется, то есть он пытается выйти из своей роли и не хочет идти к медведю. Цвет текста в событии: RGB 255,255,255. Говорит: плачущий ребенок (цвет 255,255,255).",
+    "g": "A"
    }
   ],
   "img": "wk-crying-child",
@@ -209,6 +342,55 @@
     "loc": "стр. 102",
     "q": "I wanted so desperately to have been the one on that stage, but it was always her. All of his love went into her.",
     "note": "Элизабет завидует Circus Baby (аниматронику, в который Афтон вложил любовь)."
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00026a",
+    "q": "Go on. Take it.",
+    "note": "Circus Baby: «Go on. Take it.», повтор принуждения из «Eat it». Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00013",
+    "q": "Do I need to call HR?",
+    "note": "Circus Baby спрашивает, нужно ли звонить в HR: шутка про регламент. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00024",
+    "q": "Time to Clock Out.",
+    "note": "Circus Baby: «Time to Clock Out», конец смены. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00022a",
+    "q": "Time flies when you're having so much fun.",
+    "note": "Circus Baby: «Time flies when you're having so much fun», тема времени в смене. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00022",
+    "q": "Look at the time.",
+    "note": "Circus Baby: «Look at the time», намек на время смены. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00018",
+    "q": "I feel bad for you.",
+    "note": "Circus Baby: «I feel bad for you», жалость звучит как угроза. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ BABY_HW2_00020",
+    "q": "Good job. You are a very hard worker.",
+    "note": "Circus Baby хвалит трудолюбие игрока: похвала как часть работы. Говорит: CIRCUS BABY (по префиксу строки).",
+    "g": "A"
    }
   ],
   "img": "wk-elizabeth-afton"
@@ -311,6 +493,48 @@
     "loc": "стр. 139",
     "q": "The one I saw the night Michael disappeared, the bear, I’m pretty sure he was yellow, too.",
     "note": "Медведь с ночи исчезновения Майкла тоже был жёлтым (золотой Фредбер), то есть первоисточник связывает два похищения через жёлтые костюмы."
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ Thumper_LevelDesc_OfficeSLPuppetMaster",
+    "q": "This custom night is just for you.",
+    "note": "Описание custom night для Puppet Master: «персональная» ночь. Говорит: описание ночи (ключ Thumper).",
+    "g": "A"
+   },
+   {
+    "s": "g-world",
+    "loc": "кадр frame_27 (cinematic (800x480)), события 121, 128, 144",
+    "q": "Play along for now. You are being pulled on a string for his amusement. The one who pulls the strings is always watching. He allows you to progress. Don't be deceived by the one pulling the strings.",
+    "note": "В катсцене World говорится о том, кто \"pulls the strings\" и наблюдает за игроком; это образ кукловода (в концовках Scott Cawthon (Boss) говорит о себе как о puppet-master). Прямой связи с Марионеткой по тексту нет. Говорит: неизвестный персонаж катсцены (по дампу не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-world",
+    "loc": "кадр frame_20 (ending 1 (800x480)), события 12, 14",
+    "q": "You beat an imaginary monster in an imaginary game, without taking any risks, and without finding anything interesting. So great job. I am still in control of you, and I say that you are finished here. You did away with a pretty powerful creation, but as for me- I remain out of your reach.",
+    "note": "Концовка 1 FNAF World: игрок побеждает \"imaginary monster\", но говорящий остается \"in control\" и \"out of your reach\". Первая из трех концовок, где кукловод сохраняет контроль. Говорит: неизвестный говорящий в концовке 1 (по дампу не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 402",
+    "q": "Marionette: Keep his music box wound or he will come to get you! The global music box also works against him.",
+    "note": "Марионетка приходит, если музыкальная шкатулка не заведена. Это правило из FNAF2, перенесенное в UCN без изменений. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-world",
+    "loc": "страница вики «Scott Cawthon (Boss)», блок цитат",
+    "q": "It was fun being the puppet-master, but now I grow weary. It’s time to put you back in your place.",
+    "note": "Scott Cawthon (Boss) по вики: быть кукловодом было весело, но теперь он устал и вернет игрока на место. Говорит: Scott Cawthon (Boss, FNaF World, по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-world",
+    "loc": "страница вики «Endings (FW)», блок цитат",
+    "q": "It was fun being the puppet master, but now I grow weary. It is time to put you in your place.",
+    "note": "Концовка FNaF World: Animdude говорит, что быть кукловодом было весело, но теперь он устал и поставит игрока на место. Говорит: Animdude (по вики, концовка FNaF World).",
+    "g": "B"
    }
   ],
   "img": "wk-charlie-emily"
@@ -342,6 +566,55 @@
     "s": "w-the-week-before",
     "loc": "страница книги",
     "note": "Ralph на последней неделе ночным охранником, «Five nights (or is it six?)»."
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 404",
+    "q": "Phone Guy: When he calls, quickly mute him, otherwise it will create a lengthy audio disturbance. The mute button will appear in different places each time.",
+    "note": "Phone Guy в UCN описан как источник звукового шума при звонке; кнопка выключения меняет место. Роль звонков из FNAF1-2 переведена в механику. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf1",
+    "loc": "страница вики «Phone Guy», блок цитат",
+    "q": "Hello? Hello hello? Well, if you're hearing this, then chances are you've made a very poor career choice.",
+    "note": "Ralph (Phone Guy): «very poor career choice», ирония о выборе работы. Говорит: Ralph.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf1",
+    "loc": "страница вики «Night 3 (FNaF1)», блок цитат",
+    "q": "Hello, hello? Hey you're doing great! Most people don’t last this long.",
+    "note": "Ralph (Night 3): «you're doing great», большинство людей до этой ночи не доживают. Говорит: Ralph.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Night 2 (FNaF2)», блок цитат",
+    "q": "Ah...hello, hello! Uh, see, I told you your first night wouldn't be a problem. You're a natural!",
+    "note": "Ralph (Night 2): «you're a natural», по его словам, первая ночь прошла хорошо. Говорит: Ralph.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf1",
+    "loc": "страница вики «Night 2 (FNaF1)», блок цитат",
+    "q": "Uhh, Hello? Hello? Uh, well, if you're hearing this and you made it to day two, uh, congrats!",
+    "note": "Ralph (Night 2): поздравляет тех, кто дожил до второго дня. Говорит: Ralph.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf1",
+    "loc": "страница вики «Night 1 (FNaF1)», блок цитат",
+    "q": "Uh, I wanted to record a message for you to help you get settled in on your first night.",
+    "note": "Ralph (Night 1): записал сообщение, чтобы помочь освоиться в первую ночь. Говорит: Ralph.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Minor Characters (FNaF3)», блок цитат",
+    "q": "Management also requests that this room not be mentioned to family, friends, or insurance representatives.",
+    "note": "Phone Guy: руководство просит не упоминать эту комнату семье, друзьям или страховым представителям. Говорит: Phone Guy.",
+    "g": "B"
    }
   ],
   "img": "wk-phone-guy"
@@ -393,6 +666,55 @@
     "s": "dm-graves",
     "loc": "FFPS credits, image 1808",
     "note": "надгробия Gabriel, Fritz, Susie, Jeremy"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ Thumper_Achievement_Name_11",
+    "q": "REMEMBER JEREMY?",
+    "note": "Название достижения «REMEMBER JEREMY?» связывает HW2 с Джереми из HW1. Говорит: достижение в игре (ключ Thumper).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 06194BEC441E028E91CDBA8FA7EA8E52",
+    "q": "\"But then, \"\"he\"\" started appearing. At least, that's what Jeremy said.\"",
+    "note": "По словам Джереми, «he» начал появляться: первое упоминание появления в логах. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 73BDF776456FF24D73270EA0C9E4740A",
+    "q": "I think Jeremy was too far gone to consider that option though.",
+    "note": "Джереми зашел слишком далеко, чтобы рассматривать другой вариант. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ F1ED0B5B49397AD4338293ACF2F86596",
+    "q": "I was told I had three days to finish Jeremy's work but I know it's just passing the time.",
+    "note": "Разработчику дали три дня на работу Джереми. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 2CFE7C8C482416BFCB0318B19F947478",
+    "q": "Jeremy used to do design work.",
+    "note": "Джереми раньше занимался дизайном. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ F0540FB44A4FC670194693B10A0427AD",
+    "q": "I think it's made worse by the fact that Jeremy tried to tell us something was wrong.",
+    "note": "Джереми пытался предупредить, что что-то не так; разработчик винит себя. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 7F5387384BD3EB342AAA979860A5A991",
+    "q": "It was only then that I heard a shuffle from the testing room and realized Jeremy must be there.",
+    "note": "В тестовой комнате слышен шорох, разработчик понимает, что там Джереми. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
    }
   ],
   "img": "wk-jeremy-fitzgerald",
@@ -441,6 +763,55 @@
     "loc": "стр. 223",
     "q": "Gregory learns children have been going missing at the Pizzaplex.",
     "note": "Security Breach: в Pizzaplex пропадают дети, Грегори пытается выяснить причину."
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_16_4679",
+    "q": "(Audio Tape 16-4679) I got another message from the techs at the Pizzaplex. I'm afraid it's about you again. The techs have been struggling to fix some serious glitches with the robots.",
+    "note": "Запись 16: техники Pizzaplex сообщают о сбоях роботов и о Vanessa. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_15_4678",
+    "q": "(Audio Tape 15-4678) I saw some ink blot test results in your file. I like ink blot tests. You wanna do one?",
+    "note": "Запись 15: голос упоминает результаты теста Роршаха в файле Vanessa. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_14_4677",
+    "q": "(Audio Tape 14-4677) Do you know a place called Freddy Fazbear's Mega Pizzaplex? I'll take your silence as a yes. And besides, I know you know it.",
+    "note": "Запись 14: голос спрашивает, знает ли Vanessa Freddy Fazbear's Mega Pizzaplex. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_9_7143",
+    "q": "(Audio Tape 9-7143) What are you doing? Oh, you like those? I do too.",
+    "note": "Запись 9: голос говорит о сладком запахе, на который Vanessa, по-видимому, реагирует. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_8_4675",
+    "q": "(Audio Tape 8-4675) Have you thought more about what we talked about? In our last session you told me you were sad and scared about what happened to you. I suggested you write down exactly what made you so sad and scared, did you do that?",
+    "note": "Запись 8: голос напоминает о прошлой сессии и о том, что Vanessa говорила. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_7_7142",
+    "q": "(Audio Tape 7-7142) Hi, Vanessa. Would you like a candy? Butterscotch today.",
+    "note": "Запись 7: голос предлагает леденец, Vanessa отказывается. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_Play_Tape_6_4674",
+    "q": "(Audio Tape 6-4674) Good morning! It's good to meet you! I've read your files, so I'm up to speed on what you and your previous therapists have worked on.",
+    "note": "Запись 6: голос говорит, что прочитал файлы Vanessa. Говорит: голос на аудиозаписи (тапе для Vanessa, имя не назван).",
+    "g": "A"
    }
   ],
   "img": "wk-vanessa"
@@ -461,6 +832,55 @@
    {
     "s": "w-gregory",
     "loc": "страница персонажа"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_FreddyIntro_Description",
+    "q": "Hello, Gregory. It is me, Freddy. I will escort you to the main entrance.",
+    "note": "Freddy обращается к Gregory: он проводит его к главному входу, но не может покинуть свою комнату. Говорит: Freddy (сообщение сотрудника).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Comics_FreddyGregoryontheRoof_0005",
+    "q": "“Vanny! I can see you now! I have new eyes!”",
+    "note": "В комиксе на крыше Freddy говорит Vanny, что видит ее и у него новые глаза. Говорит: Freddy (реплика в комиксе).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Comics_GregoryinAlley_0002",
+    "q": "Missing Local Residents Continue to Disappear",
+    "note": "Заголовок комикса: местные жители продолжают исчезать. Говорит: заголовок комикса (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_FREDDY_00245",
+    "q": "(Freddy) Gregory, are you certain you have seen a dancing rabbit lady? I believe you if you say you have, but it is highly unlikely. I have not seen her and she does not sound like a character we have at the Pizzaplex.",
+    "note": "Фредди спрашивает Грегори, уверен ли он, что видел танцующую кролиху. Говорит: Freddy (субтитр SB).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_Subtitle_FREDDY_00130",
+    "q": "(Freddy) Gregory, I know why you are not in the customer database... I remember you from the....",
+    "note": "Фредди обращается к Грегори и говорит, что знает, почему его нет в базе клиентов, и помнит его. Говорит: Freddy (субтитр SB).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "страница вики «Vanessa», блок цитат",
+    "q": "I'll bet you think you're real clever, Gregory. Yeah, I know your name. You're in big trouble!",
+    "note": "Vanessa говорит Gregory, что знает его имя: он «в большой беде». Говорит: Vanessa.",
+    "g": "B"
+   },
+   {
+    "s": "g-sb",
+    "loc": "страница вики «Gregory», блок цитат",
+    "q": "No. No! Wait!",
+    "note": "Gregory в SB: «No. No! Wait! I'm still here!» реплика, в которой он пытается остаться заметным. Говорит: Gregory.",
+    "g": "B"
    }
   ],
   "img": "wk-gregory"
@@ -478,7 +898,30 @@
    "th-plex",
    "th-mimic"
   ],
-  "img": "wk-cassie"
+  "img": "wk-cassie",
+  "ev": [
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ DLC_BP_Cassie_HelpyMessage_03",
+    "q": "Just another Faz-mazing benefit of being a Class V technician. Of course, you will have to put your mask back on to get any REAL work done.",
+    "note": "Helpy говорит о статусе Class V техника и о том, что маску надо надеть для работы. Говорит: Helpy (ИИ-помощник, сообщение из блупринта Cassie).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ DLC_BP_Cassie_HelpyMessage_02",
+    "q": "Lucky for you, the transponder implant allows me to communicate wirelessly even when your mask is removed.",
+    "note": "Helpy объясняет, что транспондер позволяет связываться без маски: технология связи Cassie в RUIN. Говорит: Helpy (ИИ-помощник, сообщение из блупринта Cassie).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "страница вики «Cassie», блок цитат",
+    "q": "Gregory? Gregory? You there?",
+    "note": "Cassie зовет Gregory и говорит, что получила его сообщение: начало связи в RUIN. Говорит: [[Five Nights at Freddy's: Security Breach - RUIN.",
+    "g": "B"
+   }
+  ]
  },
  {
   "id": "edwin-murray",
@@ -502,6 +945,41 @@
     "q": "Stop. You're not him.",
     "g": "B",
     "note": "Эдвин срывается на M2, говорящем голосом Дэвида."
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ /Loc_UI_Subterminals_InventorsHouseAttic_Text1",
+    "q": "Edwin Personal Computer,. H.E.L.P.E.R. bios ver 2.32 initiated.",
+    "note": "Компьютер на чердаке Edwin загружает H.E.L.P.E.R. 2.32: программный помощник Эдвина. Говорит: терминал (интерфейс SotM).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ /Loc_UI_Subterminals_AdminWing_Text1",
+    "q": "Greetings, Mr. Murray. How can I help you today?",
+    "note": "Терминал в административном крыле приветствует «мистера Мюррея»: это его рабочая зона. Говорит: терминал (интерфейс SotM).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «Nurse Dollie», блок цитат",
+    "q": "I am recycling! Edwin Murray coined the term and it will soon be a industry standard!",
+    "note": "Nurse Dollie: «I am recycling! Edwin Murray coined the term», переработка как идея Murray. Говорит: Nurse Dollie.",
+    "g": "B"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «Five Nights at Freddy s  Secret of the Mimic», блок цитат",
+    "q": "Murray's been working on a custom endoskeleton for our new restaurant project. Everything was going great until...",
+    "note": "Dispatch сообщает, что Murray работает над custom endoskeleton для Freddy Fazbear's Pizza: работа Murray над аниматроником. Говорит: Dispatch (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «Edwin Murray», блок цитат",
+    "q": "Stop. You're not him. You're not!",
+    "note": "Edwin Murray говорит M2: «You're not him», требует перестать говорить как он: тема подражания и идентичности. Говорит: Edwin Murray to M2.",
+    "g": "B"
    }
   ],
   "img": "wk-edwin-murray"
@@ -554,6 +1032,20 @@
     "s": "sc-2024-dawko",
     "loc": "00:23:41",
     "note": "Скотт про Мимика: «I don't think it's the last that we've seen of the mimic»."
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «The Mimic», блок цитат",
+    "q": "Daddy's busy, buddy. Why don't you go outside and play?",
+    "note": "Mimic по вики: «Daddy's busy, buddy», фраза, в которой ребенка отправляют на улицу, тема отца, который занят. Говорит: The Mimic (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "страница вики «Five Nights at Freddy s  Secret of the Mimic», блок цитат",
+    "q": "Murray's been working on a custom endoskeleton for our new restaurant project. Everything was going great until...",
+    "note": "Dispatch сообщает, что Murray работает над custom endoskeleton для Freddy Fazbear's Pizza: работа Murray над аниматроником. Говорит: Dispatch (по вики).",
+    "g": "B"
    }
   ],
   "img": "wk-mimic"
@@ -592,6 +1084,13 @@
     "loc": "стр. 88 · интерпретация",
     "q": "The hidden grave is also believed to be Golden Freddy's.",
     "note": "Скрытая могила, по мнению фанатов, принадлежит Golden Freddy (ещё одна жертва/пятый ребёнок). Гайд отсылает к Survival Logbook."
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 401",
+    "q": "Golden Freddy: He will occasionally appear in your office. Throw on your Freddy mask or pull up your monitor quickly to cause him to disappear.",
+    "note": "Golden Freddy в UCN появляется в офисе; правило убрать его маской или монитором совпадает с его поведением в FNAF1-2. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
    }
   ],
   "img": "wk-golden-freddy"
@@ -630,6 +1129,13 @@
     "loc": "стр. 140",
     "q": "You’ve made me one with my creation. My name is Springtrap!",
     "note": "Афтон называет себя Спрингтрэпом: слияние человека и костюма."
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 375",
+    "q": "Springtrap: He makes his way toward the vent opening embedded in the wall in front of you. When he is poised to attack you will see his face looking down at you. Close the vent door to send him away.",
+    "note": "Springtrap в UCN описан как аниматроник, который ползет к вентиляции и смотрит вниз: образ тела, в котором сидит Афтон (см. wiki Springtrap, редирект на William Afton). Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
    }
   ]
  },

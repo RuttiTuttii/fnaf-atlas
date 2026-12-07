@@ -50,6 +50,55 @@
     "loc": "аудиолог «Death»",
     "q": "How am I supposed to tell David that his mother is gone?",
     "g": "B"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_Game_EmptyBigTopShowroom_Text7",
+    "q": "Spin Prize Wheel",
+    "note": "Подсказка: крутить Prize Wheel в пустом Big Top. Говорит: подсказка действия (интерфейс).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_Game_BigTopShowRoom_Text14",
+    "q": "Big Top looms in front of the Prize Wheel. Mannequins stand in silence around him.",
+    "note": "Big Top стоит перед Prize Wheel, вокруг неподвижные манекены: локация с колесом призов. Говорит: текст сцены (автор не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act1_Text23",
+    "q": "A Grand Prize Trophy. Stolen in the night from the Moon's bedroom.",
+    "note": "Кубок Grand Prize украден ночью из спальни Moon: предмет сюжетной сцены. Говорит: текст предмета (автор не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_DollHospital_Text15",
+    "q": "The Moon grabs you from Dollie's clutches. \"YOU'RE NOT ALLOWED HERE!\" he screams as he pushes you out of the world.",
+    "note": "Moon вырывает игрока из рук Dollie и выталкивает из мира: сцена ухода с ролью Moon. Говорит: текст сцены (автор не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_DollHospital_Text3",
+    "q": "\"You fixed my dollies!\" the Nurse says. \"My work is done!\" She then leaves the Doll Hospital, happy forever more.",
+    "note": "Финал Doll Hospital: Nurse Dollie уходит счастливой, починив кукол. Говорит: текст сцены (автор не назван).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_DollHospital_Text16",
+    "q": "\"My dollies are all broken!\" She cries. \"I cannot fix them. So I will fix you!\"",
+    "note": "Nurse Dollie плачет, что ее куклы сломаны и она не может их починить, и решает починить игрока. Говорит: Nurse Dollie (сцена).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "sotm/locres_en.json, ключ Loc_2DGame_Act3_DollHospital_Text2",
+    "q": "Talk to Nurse Dollie",
+    "note": "Подсказка: поговорить с Nurse Dollie в Doll Hospital. Говорит: подсказка действия (интерфейс).",
+    "g": "A"
    }
   ]
  },
@@ -127,6 +176,55 @@
    {
     "s": "w-the-bite-of-83",
     "loc": "страница события"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_13 (ending (1024x768)), события 24, 28, 30, 32, 34",
+    "q": "You're broken. We are still your friends. Do you still believe that? I'm still here. I will put you back together.",
+    "note": "Финальный монолог FNAF4: \"I will put you back together\" говорит тот же цвет, что и у девочки с косичками из ночи 3. Это цветовая улика, а не доказательство личности говорящего: два разных ребенка используют один цвет (192,255,160), поэтому \"кто говорит\" остается открытым. Цвет текста в событии: RGB 255,255,160. Говорит: неизвестный говорящий; цвет совпадает с девочкой-с-косичками (255,255,160).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 149, 151, 152",
+    "q": "You heard the little man! He wants to get even closer! Ha ha ha! Hey guys, I think the little man said he wants to give Fredbear a big kiss! On THREE! One.... two.....",
+    "note": "Кульминация сцены: \"On THREE! One.... two.....\" перед броском ребенка к Фредберу. Фраза \"give Fredbear a big kiss\" показывает, что в этот момент его подводят к аниматронику. Цвет текста в событии: RGB 120,120,120. Говорит: старший брат и его друзья (цвет 120,120,120).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 143, 144, 146",
+    "q": "It's hilarious. Why don't we help him get a closer look! He will love it! Come on guys, let's give this little man a lift. He wants to get up close and personal!",
+    "note": "Старший брат предлагает \"помочь\" младшему подойти ближе к Фредберу. Этот монолог ведет к сцене, где ребенка подносят к плюшевому медведю. Цвет текста в событии: RGB 120,120,120. Говорит: старший брат (цвет 120,120,120).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 112, 113, 114",
+    "q": "You'd better watch out! I hear they come to life at night. And if you die, they hide your body and never tell anyone. Why do you look so worried? See you at the party! Ha ha ha!",
+    "note": "Сказанное детьми \"если умрешь, тело спрячут и никому не скажут\" в ночи 3 прямо связывает аниматроников с исчезновениями детей. Цвет 255,255,160 совпадает с финальным монологом концовки (см. fnaf4-ending-final). Цвет текста в событии: RGB 255,255,160. Говорит: девочка с косичками (цвет 255,255,160, по evidence).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 116, 118, 120",
+    "q": "NO! Don't you remember what you saw? The exit is the other way! Hurry and leave. It's too late. Hurry the other way and find someone who will help! You know what will happen if he catches you! You can find help if you can get past them. You have to be strong.",
+    "note": "Ребенку говорят, что выход в другой стороне, и что помощь есть только за теми, кто его держит. Это прямой текст о том, что он уже видел то, что случилось, и что за ним охотятся. Цвет текста в событии: RGB 255,255,87. Говорит: плюшевый Фредбер (цвет 255,255,87).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 88, 90, 92",
+    "q": "You are right beside the exit. If you run, you can make it. Hurry, run toward the exit. Be careful.",
+    "note": "Подсказка про выход рядом с ребенком: \"If you run, you can make it\" дает смысл маршрута побега из мини-игры, цвет тот же, что у всех реплик Фредбера. Цвет текста в событии: RGB 255,255,87. Говорит: плюшевый Фредбер (цвет 255,255,87).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "кадр frame_12 (Cutscenes (5120x3840)), события 84, 86, 87",
+    "q": "Over there. He left without you. He knows that you hate it here.",
+    "note": "Ребенка оставляют одного: \"He left without you\", то есть фигура, которая уходит, не берет его с собой. Подсказка к маршруту в ночи 5. Цвет текста в событии: RGB 255,255,87. Говорит: плюшевый Фредбер (цвет 255,255,87).",
+    "g": "A"
    }
   ],
   "img": "wk-ev-bite83"
@@ -155,6 +253,13 @@
     "s": "dm-fnaf4",
     "loc": "frame lockbox",
     "note": "событие открытия сундука в коде отсутствует, при Night >= 8 сдвигается только замок"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 379",
+    "q": "Nightmare Fredbear: He is invisible to the cameras and can only be seen when he reaches your left doorway. Close the door on his face to send him back into the darkness!",
+    "note": "Кошмарный Фредбер невидим для камер, виден только у левой двери; это версия из мини-игр FNAF4 (кошмарные аниматроники). Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
    }
   ],
   "gallery": [
@@ -241,6 +346,55 @@
     "loc": "стр. 27",
     "q": "In front of him stood the man in the yellow bunny costume … if it was a man under there.",
     "note": "Неясно, человек ли под костюмом; жёлтый кролик ведёт Освальда в служебный коридор."
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 161, колонка English",
+    "q": "Ha! A kid who doesn't know about Fazbear's? You're a racket, dude.",
+    "note": "Насмешка над ребенком, который не знает о Fazbear's: незнание пиццерии воспринимается как странность. Говорит: не указан в CSV (диалог Into the Pit).",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 159, колонка English",
+    "q": "This is the latest and greatest model from Fazbear's, so I'm not surprised. Pretty exclusive stuff we got here.",
+    "note": "Реплика о том, что это новейшая модель Fazbear's и «exclusive stuff»: реклама продукта в Jeff's. Говорит: не указан в CSV (диалог Into the Pit).",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 126, колонка English",
+    "q": "It looks… kinda gross, but I wonder what Dad would do if I hid and went “missing” for a while. Maybe teach him a lesson not to leave me at such a creepy place all day.",
+    "note": "Освальд думает спрятаться и «пропасть», чтобы проучить отца; замысел исчезновения дальше связан с ямой с шариками. Говорит: не указан в CSV (диалог Into the Pit).",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 445, колонка English",
+    "q": "This is that blue rabbit's guitar! But the strings are broken…",
+    "note": "Освальд находит гитару «синего кролика» со сломанными струнами; кролик назван только так, по имени не указан. Говорит: Oswald.",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 601, колонка English",
+    "q": "I think it's time your mom and I talked about moving somewhere better. For all of us. Even Grandma.",
+    "note": "Родители решают переехать в место получше, и бабушка едет с ними; решение продолжает линию переезда из строки 103. Говорит: отец (по обращению к Oswald).",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 599, колонка English",
+    "q": "I'm the one who's sorry. Things haven't been fair to you at all lately, and it's up to me and your mom to keep you happy.",
+    "note": "Отец извиняется, что жизнь была несправедлива, и говорит, что родители обязаны держать сына счастливым. Говорит: отец (по обращению «you»).",
+    "g": "A"
+   },
+   {
+    "s": "g-itp",
+    "loc": "LocalizationData.csv, строка 587, колонка English",
+    "q": "I'm sorry, Dad. I know I'm a pain sometimes.",
+    "note": "Освальд извиняется перед отцом за то, что он «pain sometimes»; эмоциональная связь показана через извинения. Говорит: Oswald.",
+    "g": "A"
    }
   ]
  },
@@ -263,6 +417,48 @@
     "s": "dm-pinkslip",
     "loc": "FNAF2, чеки",
     "note": "Jeremy Fitzgerald, 11-12-1987 и 11-13-1987"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Minor Characters (FNaF2)», блок цитат",
+    "q": "But the characters have been acting very unusual, almost aggressive towards the staff. Uh they interact with the kids just fine, but when they encounter an adult, they just...stare.|Phone Guy",
+    "note": "Персонажи ведут себя необычно и агрессивно по отношению к персоналу (Night 4). Говорит: служебная запись (по вики, Night 4).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Minor Characters (FNaF2)», блок цитат",
+    "q": "It's a minor setback. We are confident that we will reopen someday, even if it is with a much smaller budget.",
+    "note": "Заявление CEO: «minor setback», компания уверена, что откроется снова, но с меньшим бюджетом. Говорит: CEO Fazbear Ent..",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Minor Characters (FNaF2)», блок цитат",
+    "q": "The staff literally had to put Foxy back together during just every shift. So eventually they just stopped trying and left him in some kind of \"take apart, put back together\" attraction. Now he's just a mess of parts.",
+    "note": "Персонал каждую смену собирает Foxy заново: объяснение состояния Foxy в начале FNaF2. Говорит: служебная запись (по вики, Night 3).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Mangle», блок цитат",
+    "q": "Don't be afraid! Soon you will look just like me...Beautiful!",
+    "note": "Mangle: «Soon you will look just like me... Beautiful!» угроза превратить игрока в себя. Говорит: Mangle.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Jeremy Fitzgerald», блок цитат",
+    "q": "As the new security guard working nights, your job is to monitor cameras and make sure nothing goes wrong after-hours.",
+    "note": "Рекламный текст о работе Джереми: ночной охранник следит за камерами и не дает ничему выйти из-под контроля. Говорит: рекламный текст игры (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf2",
+    "loc": "страница вики «Fritz Smith», блок цитат",
+    "q": "GREAT!! (Now get out.) note: First day on the job? Really?!?!",
+    "note": "Записка Fritz Smith: «GREAT!! (Now get out.) First day on the job? Really?!?!» саркастическая реакция на первый день сотрудника. Говорит: записка для Fritz Smith (по вики).",
+    "g": "B"
    }
   ]
  },
@@ -284,6 +480,20 @@
     "s": "g-fnaf1",
     "loc": "ночь 1, звонок Phone Guy",
     "q": "It's amazing that the human body can live without the frontal lobe, you know?",
+    "g": "B"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ D20BC9F24597AD7470E85796BAB66151",
+    "q": "But then there was The Bite of '87. Yeah.",
+    "note": "Упоминание Bite of '87 в логах: укус 1987 года связан с Джереми. Говорит: разработчик (голос логов hw1, по тексту).",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf1",
+    "loc": "страница вики «Minor Characters (FNaF1)», блок цитат",
+    "q": "Uh, they used to be allowed to walk around during the day too. But then there was \"The Bite of '87.\" Yeah. I-It's amazing that the human body can live without the frontal lobe, you know?|Phone Guy",
+    "note": "Ralph (Night 1) вспоминает «The Bite of '87»: раньше аниматроникам разрешали ходить и днем. Говорит: Ralph (по вики, Night 1).",
     "g": "B"
    }
   ],
@@ -357,6 +567,41 @@
     "s": "dm-sl",
     "loc": "frame Final Encounter, события 77-87",
     "note": "код 1-9-8-3 показывает спальню, коридор и кровать из дома FNAF4 (картинки 1906-1908)"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Private Room», блок цитат",
+    "q": "It seems that you have accidentally wandered into a restricted area. Due to the sensitive nature of the materials that you may be exposed to here, you will not be allowed to leave until the clean-up crew arrives at 6AM. So hang tight.",
+    "note": "Private Room HandUnit: игрок случайно попал в ограниченную зону. Говорит: HandUnit.",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Night 6 (FNaF  SL)», блок цитат",
+    "q": "Well, hello again! Hahaha! Are you ready for round two?",
+    "note": "Funtime Freddy (Night 6): «Are you ready for round two?» угроза второго раунда. Говорит: Funtime Freddy.",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Night 2 (FNaF  SL)», блок цитат",
+    "q": "Welcome back to another night of intellectual stimulation, pivotal career choices, and self-reflection on past mistakes.",
+    "note": "HandUnit (Night 2): возвращение к «самоанализу» карьеры, ирония в тоне. Говорит: HandUnit.",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «Night 1 (FNaF  SL)», блок цитат",
+    "q": "Welcome to the first day of your exciting new career.",
+    "note": "HandUnit (Night 1): приветствие первого дня новой карьеры. Говорит: HandUnit.",
+    "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "страница вики «HandUnit», блок цитат",
+    "q": "I will be your personal guide to help you get started. I'm a model 5 of the Handyman's Robotics and Unit Repair System. But, you can call me \"HandUnit\".",
+    "note": "HandUnit представляется как персональный гид модели 5 из Handyman's Robotics: первая реплика работы в Pizza World. Говорит: HandUnit.",
+    "g": "B"
    }
   ]
  },
@@ -379,6 +624,41 @@
     "s": "g-fnaf3",
     "loc": "газета после 6-й ночи",
     "g": "A"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Night 1 (FNaF3)», блок цитат",
+    "q": "Hey man! Glad you came back for another night! I promise you it'll be a lot more interesting this time!",
+    "note": "Phone Dude (Night 1): «Glad you came back for another night», обещает, что будет интереснее. Говорит: Phone Dude.",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Minor Characters (FNaF3)», блок цитат",
+    "q": "Authorities have not ruled out foul play, but at the moment it seems to have been caused by faulty wiring.|IT BURNS! - Fazbear's Fright burns to the ground!",
+    "note": "Концовка Nightmare: власти не исключают злой умысел, но пока считают причиной неисправную проводку. Говорит: сообщение властей в концовке (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Minor Characters (FNaF3)», блок цитат",
+    "q": "Safety is our top priority at Freddy Fazbear's Pizza, which is why the classic suits are being retired to an appropriate location, while being looked at by our technician.|Phone Guy",
+    "note": "Классические костюмы выводятся из эксплуатации по соображениям безопасности (Night 4). Говорит: служебная запись (по вики, Night 4).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Minor Characters (FNaF3)», блок цитат",
+    "q": "And under no circumstance should a customer ever be taken into this room, and out of the main show area.|Phone Guy",
+    "note": "Служебная запись (Night 5): клиента нельзя водить в эту комнату за пределы зоны шоу. Говорит: служебная запись (по вики, Night 5).",
+    "g": "B"
+   },
+   {
+    "s": "g-fnaf3",
+    "loc": "страница вики «Fazbear's Fright  The Horror Attraction», блок цитат",
+    "q": "...this new attraction is guaranteed to bring back your childhood in the worst possible way!",
+    "note": "Газетная статья о Fazbear's Fright: новый аттракцион вернет детство «в худшем виде»: газетный текст о месте действия FNaF3. Говорит: газетная статья (по вики).",
+    "g": "B"
    }
   ],
   "img": "wk-ev-fnaf3"
@@ -410,6 +690,55 @@
     "loc": "стр. 79",
     "q": "Scrap Baby, Scraptrap, Lefty, and Molten Freddy are shown burning",
     "note": "В финале Pizzeria Simulator горят Scrap Baby, Scraptrap, Lefty и Molten Freddy; Cassette Man объясняет, что ресторан задуман как ловушка, чтобы освободить души."
+   },
+   {
+    "s": "g-ffps",
+    "loc": "кадр frame_25 (Insanity Ending (1920x1080)), событие с Sound.PlayChannelSample",
+    "q": "then Sound.PlayChannelSample(sound:Insanity-1, 2)",
+    "note": "Кадр \"Insanity Ending\" (ФФПС) проигрывает три звука Insanity-1, Insanity-2, Insanity-3 подряд по окончании предыдущего. Структурное подтверждение, что концовка Insanity это отдельный кадр с последовательностью звуков; текста в дампе нет. Говорит: не применимо (звуковой триггер в событии кадра).",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "кадр frame_10 (Later that night (19200x10800)), события 53, 55, 57, 60",
+    "q": "This is my house. He can't ignore me like that. OPEN THE DOOR! I'll find a way in from outside... Ran off to that place again. He will be sorry when he gets back.",
+    "note": "Продолжение сцены у дома: \"This is my house\", \"OPEN THE DOOR!\", попытка зайти снаружи, \"Ran off to that place again\". Сцена описывает конфликт вокруг запертой двери дома, что по вики связано с сюжетом Afton в FFPS. Говорит: персонаж у дома (по дампу не назван, см. вики Minor Characters (FFPS)).",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "кадр frame_10 (Later that night (19200x10800)), события 33, 34, 51",
+    "q": "Come on, you know you can't be here. Don't make this more difficult than it has to be. Leave him alone tonight. He had a rough day. I told you not to close your door.",
+    "note": "Кадр \"Later that night\": разговор у дома, где кто-то не должен быть на месте и \"rough day\" у ребенка. Дом и закрытая дверь повторяются в FFPS как место ночных событий, вики связывает эти реплики с персонажами FFPS. Говорит: персонаж у дома (по дампу не назван, см. вики Minor Characters (FFPS)).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 403",
+    "q": "Lefty: He becomes active from noise and heat. He is too far away from the music box to be soothed by it, but the global music box can calm him down.",
+    "note": "Lefty в UCN активируется от шума и тепла, а не от музыкальной шкатулки, как Марионетка. Игровое правило, которое дает Лефти отдельную роль. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "страница вики «Tutorial Unit», блок цитат",
+    "q": "Don't forget Saturday! You want them all to be in one place.",
+    "note": "Tutorial Unit (по вики): «Don't forget Saturday! You want them all to be in one place.» напоминание о дне недели в FFPS. Говорит: Tutorial Unit (по вики).",
+    "g": "B"
+   },
+   {
+    "s": "g-ffps",
+    "loc": "страница вики «Molten Freddy», блок цитат",
+    "q": "Thanks for letting me join the party, I'll try not to disappoint...",
+    "note": "Molten Freddy: «Thanks for letting me join the party», обещает не разочаровать. Говорит: Molten Freddy.",
+    "g": "B"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "страница вики «Lefty», блок цитат",
+    "q": "Shhhh... come spend eternity inside with me.",
+    "note": "Lefty в UCN: «come spend eternity inside with me» приглашение внутрь, тема вечного заточения. Говорит: Lefty.",
+    "g": "B"
    }
   ]
  },
@@ -428,6 +757,57 @@
   ],
   "links": [
    "tt-ucn-hell"
+  ],
+  "ev": [
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev411",
+    "q": "Nightmare Bonnie: Buy his plush from the Prize Counter when he appears in the hallway to avoid his jumpscare. He can't be stopped by the office door.",
+    "note": "Nightmare Bonnie в UCN останавливается плюшевой игрушкой из Prize Counter; дверь его не сдерживает. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev406",
+    "q": "Nightmare BB: When he is slumped over in your office, do not shine your light on him. When he is sitting up however, you must use your flashlight to reset him.",
+    "note": "Nightmare BB в UCN: если он сидит, его сбрасывают фонариком; если сгорблен, свет на него нельзя направлять. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev398",
+    "q": "Music Man: Keep the noise down, or you'll begin to hear his cymbals crashing faster and faster, eventually leading to a jumpscare.",
+    "note": "Music Man в UCN активируется от шума: при громкой игре его тарелки стучат все быстрее до скримера. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev393",
+    "q": "Mr. Hippo: He makes his way toward your office using the air ducts. Use the audio-lure to hold him in place, or the heater to push him back.",
+    "note": "Mr. Hippo в UCN идет к офису по вентиляционным каналам; его держат аудио-приманкой или отгоняют обогревателем. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev383",
+    "q": "Ballora: She will approach from the one of the hallways. Listen for which hall she is in and shut the appropriate door.",
+    "note": "Ballora в UCN приходит по одному из коридоров, его определяют на слух и закрывают нужную дверь. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev380",
+    "q": "Nightmare: He is invisible to the cameras and can only be seen when he reaches your right doorway. Close the door on his face to send him back into the darkness!",
+    "note": "Nightmare в UCN невидим для камер и появляется только у правой двери; дверь закрывают на его лицо. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   },
+   {
+    "s": "g-ucn",
+    "loc": "кадр frame_01 (Help), событие ev377",
+    "q": "Nightmare Mangle: Purchase his plush toy from the Prize Counter when he appears in the right hall to avoid his attack! He can't be stopped by the office door.",
+    "note": "Nightmare Mangle в UCN останавливается только плюшевой игрушкой из Prize Counter, дверь его не сдерживает. Говорит: подсказка в игре (help text, frame_01).",
+    "g": "A"
+   }
   ]
  },
  {
@@ -449,6 +829,55 @@
     "s": "sc-2019-09-29",
     "loc": "Reddit",
     "q": "So no, I'm not canon... YOU aren't canon"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ NURSE_HW2_00008",
+    "q": "Adequate work. You have received your Fazbear First Aid certification. You are now qualified to administer medical support in all Fazbear Entertainment franchises.",
+    "note": "Carnival Nurse: игрок получил сертификат Fazbear First Aid и теперь может оказывать поддержку во всех франшизах. Говорит: CARNIVAL NURSE (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ EF3C5AFA4852A7068544039B215BD6BB",
+    "q": "However, in case of an emergency, it is important to remember that as the vent technician...",
+    "note": "Инструкция вентиляционного техника: при аварии помнить о своей роли. Говорит: инструкция hw1.",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 615709A349BD822E770989B4BA57DBD3",
+    "q": "Ladies and gentlemen, boys and girls, Fazbear Entertainment would like you to put your hands together for the one, the only, Freddy Fazbear!",
+    "note": "Объявление выхода Freddy Fazbear на сцену: шоу-текст. Говорит: объявление шоу hw1.",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ C00D63C44B1EE6044D72568D4AAF008E",
+    "q": "Fazbear Entertainment prides itself on having the most comfortable facilities.",
+    "note": "Реклама: Fazbear гордится самыми комфортными помещениями. Говорит: корпоративный текст hw1.",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ B6E45AF444CE9CACCB951280FDBC4C22",
+    "q": "Fazbear Entertainment is excited to join the digital age, and what better way to do that...",
+    "note": "Fazbear Entertainment рад выйти в цифровую эпоху: корпоративная реклама игры. Говорит: корпоративный текст hw1.",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ 93EA30EA406F1CA07D3DC89CD0D27103",
+    "q": "Fazbear Entertainment hired the game developer.",
+    "note": "Fazbear Entertainment наняли разработчика игры: связь компании и разработчика. Говорит: корпоративный текст hw1.",
+    "g": "A"
+   },
+   {
+    "s": "g-hw1",
+    "loc": "strings.tsv, ключ D3AE861B426E4EB4332401A3B2DC2973",
+    "q": "Faz Fact: Everyone loves Fazbear Entertainment",
+    "note": "Рекламный «Faz Fact» в логах: «Everyone loves Fazbear Entertainment»: ирония корпоративного текста. Говорит: рекламная строка hw1.",
+    "g": "A"
    }
   ]
  },
@@ -471,6 +900,55 @@
     "s": "sc-2024-dawko",
     "loc": "00:19-00:22",
     "note": "Скотт признаёт, что сюжет SB вышел не тем, что он задумывал, и винит себя"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_MontyBoss1_Description",
+    "q": "MAINTENANCE REPORT - I still can't find what is making all the clanging noise in the AC system. This is the fifth visit this week. If I could reach that stupid vent behind the exercise maze room, I could get to the catwalks over Gator Golf and take a look.",
+    "note": "Отчет по обслуживанию: не удается найти источник лязга в системе кондиционирования. Говорит: отчет по обслуживанию (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_MontyClawsUntitled1_Description",
+    "q": "MAINT LOG: MONTY - Montgomery's Claw upgrades allow him to play the bass. Following performances, he mostly uses them to cause damage. The fence repairs are getting costly.",
+    "note": "Журнал обслуживания: апгрейд когтей Montgomery позволяет ему играть на басу. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ChicaVoiceBoxUntitled1_Description",
+    "q": "MAINT LOG: CHICA - Don't let her sing! Messes with the navigation of the other bots. Horrible results when she sang during live performance.",
+    "note": "Журнал обслуживания: нельзя давать Chica петь, она сбивает навигацию других ботов. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_TornPaper_Description",
+    "q": "It is there, but you can't see. Alone in the dark. I found the key.",
+    "note": "Записка: «It is there, but you can't see. Alone in the dark. I found the key.» Намек на ключ в темноте. Говорит: записка (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_MontyMischief_Description",
+    "q": "ERRANT BEHAVIOR REPORT - Monty didn't show up for the main stage performance again. We found him in the same place we always do, the catwalks over Monty Golf. We can't have a repeat of last month.",
+    "note": "Отчет: Monty не пришел на главную сцену, его нашли в той же комнате. Говорит: отчет о неправильном поведении (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ChicaBoss4_Description",
+    "q": "ERRANT BEHAVIOR REPORT - Chica's personality chip has always been a bit 'quirky', but the new Pizza Flavored Monty Mystery Mix Slushy Syrup has adverse effects on her programming. She has attacked patrons, employees and S.T.A.F.F. for it.",
+    "note": "Отчет о неправильном поведении: чип личности Chica всегда был «странным», а новый чип... Говорит: отчет о неправильном поведении (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-sb",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_Complaint2_Description",
+    "q": "CUSTOMER COMPLAINT - You should fire Dave. He sucks.",
+    "note": "Жалоба клиента: Dave должен быть уволен. Говорит: жалоба клиента.",
+    "g": "A"
    }
   ],
   "img": "wk-ev-sb"
@@ -488,6 +966,57 @@
   "threads": [
    "th-plex",
    "th-mimic"
+  ],
+  "ev": [
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitches7_Description",
+    "q": "MAINTENANCE LOG - I did it!. I did what you wanted! I beat parts 1 and 2.",
+    "note": "Журнал: кто-то прошел части 1 и 2 игры и спрашивает, почему она не включается. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitchesUntitled5_Description",
+    "q": "MAINTENANCE LOG - Princess Quest 2 - Won't boot properly. No idea why! Shuts down when I try to play?",
+    "note": "Журнал: Princess Quest 2 не загружается и выключается, когда пытаются играть. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitchesUntitled1_Description",
+    "q": "MAINTENANCE LOG - The BB World game has been acting up. Customers have complained that it starts to glitch over time. I headed to the theater to fix it and now it's gone.",
+    "note": "Журнал: игра BB World глючит, клиенты жалуются на зависания. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitchesUntitled2_Description",
+    "q": "MAINTENANCE LOG - Chica Feeding Frenzy in the bakery won't turn off. Even when unplugged, the game just kept running. There is no way it has that much residual charge.",
+    "note": "Журнал: Chica Feeding Frenzy в пекарне не выключается, даже если отключен от сети. Говорит: журнал обслуживания (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitchesUntitled6_Description",
+    "q": "INVENTORY CHECK - There is no record of a PQ3 arcade, yet there is a cabinet tucked away in Fazer Blast. Won't work though. Sometimes I hear it in attract mode, but I have never seen a single image displayed.",
+    "note": "Инвентарная проверка: нет записи о PQ3-аркаде, но в Fazer Blast спрятан шкаф. Говорит: инвентарная проверка (автор не указан).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_ArcadeGlitches8_Description",
+    "q": "EXIT INTERVIEW: They are working together. The arcades. They are hiding something.",
+    "note": "Запись: аркады работают вместе, что-то скрывают, глюки указывают на связь. Говорит: запись на выходе (EXIT INTERVIEW).",
+    "g": "A"
+   },
+   {
+    "s": "g-ruin",
+    "loc": "sb/locres_en.json, ключ Loc_MessageData_Chasingcars_Description",
+    "q": "ERRANT BEHAVIOR REPORT - Roxy never misses a race. She must be frying her circuits waiting for the raceway to reopen. Every time there is a test run on the track she gets in the way.",
+    "note": "Roxy никогда не пропускает гонку; она, вероятно, перегружает схемы, пока трасса не открыта. Говорит: отчет о неправильном поведении (автор не указан).",
+    "g": "A"
+   }
   ]
  },
  {
@@ -505,6 +1034,29 @@
   ],
   "links": [
    "myth-retcons"
+  ],
+  "ev": [
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ TH_FREDDY_00001",
+    "q": "I require assistance. My stomach hatch is frozen shut and I am unable to deliver this birthday cake. Please help.",
+    "note": "Glam Freddy просит помощи: сцена с аниматроником в роли просителя. Говорит: GLAM FREDDY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ SH_ROXY_HW2_00007",
+    "q": "He did this to me.",
+    "note": "Roxy обвиняет «he» в том, что он сделал с ней; связь с Afton через «he». Говорит: SHATTERED ROXY (по префиксу строки).",
+    "g": "A"
+   },
+   {
+    "s": "g-hw2",
+    "loc": "strings.tsv, ключ D13C12534741F25DEBFD3B85B9DE0480",
+    "q": "This looks familiar...",
+    "note": "Текст про маску Бонни: «This looks familiar», намек на предыдущую историю. Говорит: подсказка (ключ Thumper).",
+    "g": "A"
+   }
   ]
  }
 ]
