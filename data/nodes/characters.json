@@ -653,7 +653,7 @@
   "title": "Майк Шмидт",
   "sub": "охранник FNAF1",
   "short": "Имя на чеке FNAF1. Майкл Афтон ли это, спорят до сих пор.",
-  "body": "Чек после 5-й ночи FNAF1 выписан на Mike Schmidt, $120. После 7-й ночи (custom night) приходит увольнение без имени. Связь с Майклом Афтоном держится на имени и на фразе SL «Father, it's me, Michael», прямого подтверждения нет.",
+  "body": "Чек после 5-й ночи FNAF1 выписан на Mike Schmidt, $120. После 7-й ночи (custom night) приходит увольнение без имени. Связь с Майклом Афтоном держится на имени и на фразе SL «Father, it's me, Michael», прямого подтверждения нет.\n\n### спор\nМайк Шмидт = Майкл Афтон? За: в SL сын Афтона прямо назван Майклом (Michael_Afton_3), в FNAF4 фоном крутится перевёрнутый звонок первой ночи FNAF1 (call3), а увольнение «Odor» хорошо ложится на гниющего после SL Майкла. Против: ни одна игра не говорит «Шмидт это Афтон», та же формулировка «Odor» есть у Фрица Смита в FNAF2, в фильмах это два разных человека. Вердикт: самая сильная фанатская склейка, но вывод, а не факт из игры.",
   "threads": [
    "th-guards",
    "th-michael"
@@ -663,6 +663,26 @@
     "s": "dm-pinkslip",
     "loc": "FNAF1 frame «the end», image 210",
     "note": "чек Mike Schmidt $120; увольнение только за 7-ю ночь"
+   },
+   {
+    "s": "dm-pinkslip",
+    "loc": "evidence/pink_slip_findings.md; extract/fnaf1/frame_11.txt (the end 2, image 522) и frame_13.txt (the end 3, image 523)",
+    "q": "REASON: Tampering with the animatronics. General unprofessionalism. Odor.",
+    "note": "Чек за 6-ю ночь ($120.50 overtime) также выписан на Mike Schmidt, а бланк увольнения после 7-й ночи (Custom Night) не содержит имени вообще и повторяет формулировку «Tampering with the animatronics... Odor», как и у Fritz Smith в FNAF2.",
+    "g": "A"
+   },
+   {
+    "s": "g-fnaf4",
+    "loc": "extract/fnaf4/frame_03.txt (level), события [457]-[462]; sounds.json",
+    "q": "then Sound.PlayLoopingChannelSample(sound:call3, 31, = 0)",
+    "note": "В основном геймплее FNAF4 на канале 31 зациклен звук call3 (перевёрнутый и искажённый звонок 1-й ночи Phone Guy из FNAF1), громкость которого случайно поднимается до 30-60. Это доказывает, что герой кошмаров FNAF4 слышал звонок первой ночи FNAF1, связывая охранника FNAF1 (Майка) с семьёй Афтонов.",
+    "g": "A"
+   },
+   {
+    "s": "g-sl",
+    "loc": "extract/sl/frame_35.txt, событие с sound:Michael_Afton_3",
+    "note": "в финальной сцене Custom Night герой называет себя Майклом и обращается к отцу: сын Афтона в игре именно Майкл, но фамилии Шмидт рядом нет",
+    "g": "A"
    }
   ],
   "img": "wk-mike-schmidt",
@@ -1034,7 +1054,7 @@
   "title": "Дэвид Мюррей",
   "sub": "сын Эдвина",
   "short": "Мальчик с белым тигром. Его смерть запускает историю Мимика.",
-  "body": "Сын Эдвина и Фионы. Белый тигр, сказка на ночь, M1 как няня. Запись хихиканья DAVID_00100 в файлах SotM использована для белого тигра (наш датамайн).",
+  "body": "Сын Эдвина и Фионы. Белый тигр, сказка на ночь, M1 как няня. Запись хихиканья DAVID_00100 в файлах SotM использована для белого тигра (наш датамайн).\n\n### спор\nКак погиб Дэвид и одержим ли им Белый Тигр (TigerDavid): в книге Tales from the Pizzaplex #6 Дэвида в 4 года сбивает белый фургон, а его мать умерла при родах; в Secret of the Mimic (2025) Фиона была жива при жизни Дэвида, а причина его смерти оставлена без пояснения («recent tragic events»), поэтому перенос «белого фургона» в игры остаётся допущением. В пользу связи духа Дэвида с Белым Тигром в SotM работает датамайн (хихиканье тигра vo_white_tiger_child_giggles использует запись DAVID_00100), но прямого подтверждения одержимости в игре нет.",
   "threads": [
    "th-mimic"
   ],
@@ -1043,6 +1063,48 @@
     "s": "dm-sotm",
     "loc": "события vo_white_tiger_child_giggles",
     "note": "хихиканье белого тигра собрано из записи DAVID_00100"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_EmptyChicaPartyRoom_Text1",
+    "q": "His first birthday present. The White Tiger doll. His favorite.",
+    "note": "Прямое подтверждение в файлах SotM: плюшевый белый тигр был подарком на первый день рождения Дэвида и его любимой игрушкой.",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_EmptyJackieShowroom_Text6",
+    "q": "His third birthday present. Inside are a set of children's blocks that spell DAVID.",
+    "note": "Кубики с именем DAVID из инвентаря SotM — подарок на его третий день рождения.",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "extract/sotm/locres_en.json, Loc_Subtitles/DAVID_00701 и EDWIN_00655",
+    "q": "(DAVID)\\\\Wait for Mama. Mama loves presents. / (EDWIN)\\\\Ugh! How am I supposed to tell David that his mother is gone?",
+    "note": "Субтитры SotM доказывают, что в игровой версии Дэвид знал свою мать Фиону и ждал её на праздник, прежде чем она погибла (в отличие от книги, где она умерла при родах).",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "extract/sotm/locres_en.json, Loc_TextLogs/Loc_TextLogs_Admin12_Content",
+    "q": "To all Admin staff members. Mr. Murray’s party has been canceled, due to the recent tragic events. Please do not enter the conference room until further notice. - Milton",
+    "note": "Служебная записка фиксирует отмену вечеринки из-за «недавних трагических событий» (гибели Дэвида), но конкретная причина его смерти в файлах игры не называется.",
+    "g": "A"
+   },
+   {
+    "s": "g-sotm",
+    "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_DavidsRoom_Part2_Text1",
+    "q": "The book has changed. \"The end comes from the beginning. To sleep the tiger, you must complete the story.\"",
+    "note": "В 2D-эпизоде комнаты Дэвида в SotM завершение сказки на ночь напрямую связано с усыплением «тигра» (Мимика/M2) в концовке Redeemed.",
+    "g": "A"
+   },
+   {
+    "s": "b-tftp6",
+    "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 124, 128, 147",
+    "q": "David, who was clutching a plush white tiger in his left hand ... Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway.",
+    "note": "Первоисточник образа Дэвида в книге: 4-летний мальчик с плюшевым белым тигром «Tiger» и кроватью в виде головы тигра, погибающий под белым фургоном.",
+    "g": "A"
    }
   ],
   "img": "wk-david-murray"

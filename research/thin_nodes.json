@@ -1,0 +1,396 @@
+{
+  "nodes": {
+    "ev-founding": {
+      "ev": [
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_TextLogs/Loc_TextLogs_Misc27b_Content",
+          "q": "Fiona, the new springlocks are working well, even with the water damage. They should be ready for the diner soon. I’ll just make sure to warn Hen about some of the more… odd behaviors they might have.",
+          "note": "Эдвин Мюррей в 1979 году пишет Фионе про новые пружинные костюмы для закусочной (diner) и упоминает Генри (Hen), подтверждая работу над технологией и раннее существование закусочной.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_Subtitles/EDWIN_00608",
+          "q": "(EDWIN)\\\\Test test... journal entry. I got the change order from Hen last night.",
+          "note": "Прямое указание на участие Генри (Hen) в управлении Fazbear Project в 1979 году.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_TextLogs/Loc_TextLogs_Misc02_Content",
+          "q": "We are almost there. I need the rest of the Murray staff contact info. The sooner the better. You get that for me, and I can sweeten the deal. How would you like to manage one of the new franchise locations? - W.A.",
+          "note": "Письмо за подписью W.A. (William Afton) подтверждает его роль как совладельца, который в 1979 году уже строит сеть франшиз и переманивает сотрудников конкурента.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act_ForestPath_WOOwl_Text20",
+          "q": "There is a square record nailed to the three. \"Fredbear's Singing Show\". Our favorite restaurant.",
+          "note": "Упоминание самого раннего ресторана бренда, «Fredbear's Singing Show», предшественника Fredbear's Family Diner.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf3",
+          "loc": "extract/fnaf3/frame_03.txt (Frame 1), события [624]-[629]; sounds.json",
+          "q": "then Sound.PlayChannelSample(sound:night4final, 18)",
+          "note": "В коде FNAF3 шесть ночных звонков (night1final, night2final2, night3final..night6final) привязаны к каналу 18; именно кассеты 2-6 ночи фиксируют протоколы двухрежимных пружинных костюмов и безопасной комнаты.",
+          "g": "A"
+        },
+        {
+          "s": "b-se",
+          "loc": "The Silver Eyes, стр. 297",
+          "q": "William Afton was the one who made Freddy’s a business, as he had the previous restaurant.",
+          "note": "В книжной континуальности прямо описано разделение ролей партнёров: Генри создавал механизмы, а Уильям Афтон поставил на коммерческие рельсы и Fredbear's Family Diner, и Freddy Fazbear's.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Кто именно изобрёл пружинные костюмы и когда открылась первая закусочная: в FNAF3 и книжной трилогии (The Silver Eyes, стр. 121, 141) пружинные костюмы связывали с Генри и Fredbear's Family Diner, но Secret of the Mimic (2025) показывает, что в 1979 году костюмы для diner и Fazbear Project разрабатывались подрядчиком Murray Co. (Эдвином и Фионой), а Генри и W.A. выступали заказчиками и совладельцами. Точный год основания Fredbear's Family Diner в играх не назван."
+    },
+    "ev-mimic-tftp": {
+      "ev": [
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 123",
+          "q": "After Fiona had died giving birth to David, Edwin had been tempted to get rid of all the lace.",
+          "note": "Ключевое расхождение с Secret of the Mimic: в книге Фиона умирает при родах Дэвида, а не позже на Fall Fest.",
+          "g": "A"
+        },
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 133-134",
+          "q": "Edwin wanted to create a thinking mind that would learn by mimicking what it observed.",
+          "note": "Мотив создания эндоскелета в книге: Эдвин делает самообучающуюся машину-няню для четырёхлетнего Дэвида (стр. 134: «wondering how a four-year-old boy would see it»), чтобы освободить время для заказов Fazbear Entertainment.",
+          "g": "A"
+        },
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 147",
+          "q": "Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway. His gaze was locked on the bright red ball.",
+          "note": "Книжная причина смерти Дэвида: выбежал за красным мячом на шоссе и попал под белый фургон; в игре SotM причина смерти не названа.",
+          "g": "A"
+        },
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 150",
+          "q": "Edwin battered Mimic over and over and over with the metal rod. Metal sparked against metal.",
+          "note": "Ключевой эпизод, перенесённый в игру: после гибели сына Эдвин в приступе горя избивает Мимика металлическим прутом, после чего эндоскелет перенимает жестокость.",
+          "g": "A"
+        },
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 131, 157, 175",
+          "q": "“You’re doing the right thing,” Grant Starling, the portly Fazbear Entertainment exec who’d negotiated the buyout, said as he watched Edwin scrawl his signature on the bottom of the twelve-page contract.",
+          "note": "В книге сделку о выкупе ведёт менеджер Grant Starling (Афтона и Генри в рассказе нет), а после исчезновения Эдвина Fazbear Entertainment посылает на заброшенную фабрику команды зачистки (Team A и команду Доминика), которых убивает Мимик.",
+          "g": "A"
+        },
+        {
+          "s": "sw-2025-dawko",
+          "loc": "интервью Steel Wool для Dawko (2025), около 00:04:59",
+          "q": "if you've read the books you you don't know the full story",
+          "note": "Разработчики подтверждают, что Secret of the Mimic создавался параллельно с выходом книг и намеренно расходится с ними, не являясь буквальной экранизацией рассказа.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Входит ли рассказ «The Mimic» (и вся серия Tales from the Pizzaplex) в единую континуальность с играми (TalesGames): за говорят общие персонажи (Эдвин, Фиона, Дэвид, белый тигр, Мимик), выкуп фабрики Fazbear и сцена избиения эндоскелета в горе; против говорят прямые противоречия с Secret of the Mimic (2025) по смерти Фионы (роды vs Fall Fest), роли Уильяма Афтона и Генри (отсутствуют в книге), а также появлению M1/F10-N4 и M.X.E.S. в игре. Вердикт: рассказ работает как альтернативная версия или черновик игрового канона, но не совпадает с ним буквально."
+    },
+    "ev-charlie-death": {
+      "ev": [
+        {
+          "s": "g-fnaf2",
+          "loc": "extract/fnaf2/frame_23.txt (minigame 1), объекты [car], [man], [kid 2] и события [31]-[37], [41]",
+          "q": "then Sound.PlayChannelSample(sound:S2, 1) ... sound:H2 ... sound:I2 ... sound:M2",
+          "note": "Точное устройство мини-игры Take Cake to the Children в коде FNAF2: за пределами комнаты стоит [kid 2] @ (404,118), подъезжает [car] и выходит [man]; голос по буквам произносит S-A-V-E-H-I-M (в мужском роде), после чего событие [41] запускает скример Марионетки (Xscream2).",
+          "g": "A"
+        },
+        {
+          "s": "g-ffps",
+          "loc": "extract/ffps/frame_51.txt (puppet 3), объекты [puppet], [break], [Active 6..8], события [0], [53]",
+          "q": "then Sound.PlayLoopingChannelSample(sound:rain2, 1, = 0) ... then [Ini].kcini.action87(\"lo3\", 1)",
+          "note": "Мини-игра Security Puppet в FFPS реконструирует ту же сцену с другой стороны: Марионетка выбирается под дождь (rain2), трижды ломается (объекты [break]) и находит тело ребёнка в переулке ([Active 6..8]). Завершение сцены выставляет ключ lo3 = 1, один из трёх флагов концовки Lorekeeper.",
+          "g": "A"
+        },
+        {
+          "s": "g-ffps",
+          "loc": "extract/ffps/frame_24.txt (completion ending), события [2]-[6]",
+          "q": "then Sound.PlayChannelSample(sound:Good-1, 2) ... Good-4",
+          "note": "Последовательность аудиофайлов Good-1..Good-4 в кадре completion ending содержит монолог Генри, который прямо связывает ребёнка у дверей («shut out and left to die») со своей дочерью и Марионеткой.",
+          "g": "A"
+        },
+        {
+          "s": "dm-graves",
+          "loc": "evidence/ffps_graves_findings.md; extract/ffps/frame_35.txt (credits), image 1808",
+          "note": "Шестое надгробие вдали на холме в концовке Lorekeeper (показывается только при lo1 = lo2 = lo3 = 1, включая прохождение Security Puppet) отделено от пяти жертв MCI и содержит строку из 8-9 знаков, что по длине соответствует «Charlotte».",
+          "g": "A"
+        },
+        {
+          "s": "sc-2017-09-04",
+          "loc": "Reddit, пост u/animdude «The retcon issue» (2017-09-04)",
+          "q": "one actual retcon",
+          "note": "Скотт признал один незаметный реткон в ранней серии; смена «SAVE HIM» из FNAF2 на дочь Генри в FFPS является одним из главных кандидатов, хотя официально место реткона не названо.",
+          "g": "B"
+        },
+        {
+          "s": "w-five-nights-at-freddys-2-film",
+          "loc": "atlas/research/latest.md, раздел 4 (фильм FNAF 2, 2025)",
+          "note": "В киновселенной (отдельная континуальность) смерть Шарлотты датирована 1982 годом, но обставлена иначе: она гибнет внутри заведения, спасая мальчика от Афтона, и падает в люк к Марионетке.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Два спора: 1) Дата смерти (1982 vs 1983, до или после Укуса 83). В играх год не назван; в The Silver Eyes (1982) и позже в The Fourth Closet (1983 на надгробии) книги сами расходятся, а фильм FNAF 2 (2025) даёт 1982 в отдельной континуальности. В пользу «до MCI и до или около 1983» говорит фраза Генри в Insanity Ending про «a wound first inflicted on me». 2) Пол ребёнка: в коде FNAF2 (frame_23) однозначно звучит S-A-V-E-H-I-M, тогда как в FFPS это дочь Генри. Это либо осознанный реткон пола, либо изначальная неточность при расширении сюжета."
+    },
+    "ev-elizabeth": {
+      "ev": [
+        {
+          "s": "g-sl",
+          "loc": "extract/sl/frame_26.txt (8-bit Baby Game), события [75]-[80]",
+          "q": "then [Active].ForceAnimation(13) ... then Sound.PlayChannelSample(sound:scream op3-2, 1) ... then [catch].Show() ... then [Ini].kcini.action87(\"keycard\", 1)",
+          "note": "Сцена захвата девочки клешнёй в коде SL находится не в Custom Night, а в кадре 8-bit Baby Game (frame_26): при выдаче мороженого ([ammo image] = 4) девочка ([Active 8]) подходит, срабатывает анимация 13, объект [catch] и крик scream op3-2, после чего открывается ключ keycard = 1 для Private Room.",
+          "g": "A"
+        },
+        {
+          "s": "g-sl",
+          "loc": "extract/sl/frame_25.txt (Girl Voice), события [0]-[5]",
+          "q": "then Sound.PlayChannelSample(sound:line_1, 1) ... line_6",
+          "note": "Отдельный кадр Girl Voice проигрывает между ночами 6 реплик девочки (line_1..line_6), где она умоляет отца («Daddy») пустить её к Circus Baby, подтверждая, что аниматроник создан отцом девочки и он запрещал ей приближаться.",
+          "g": "A"
+        },
+        {
+          "s": "g-sl",
+          "loc": "extract/sl/frame_17.txt (intro), событие [0]; sounds.json",
+          "q": "then Sound.PlayChannelSample(sound:intro, 4)",
+          "note": "Вступительный диалог (звук intro) прямо обращается к «Mr. Afton» по поводу подозрительных «design choices» Circus Baby (встроенный диспенсер мороженого и резервуар внутри корпуса).",
+          "g": "A"
+        },
+        {
+          "s": "g-sl",
+          "loc": "extract/sl/rare.json, кадр load (1280x720), события [14]-[15]",
+          "q": "[print] = 1 (Random 10000 + 1, задано в [14]) -> [Active].Show()",
+          "note": "Редкий экран загрузки (шанс 1/10000) и меню Extras показывают чертежи Circus Baby с внутренним диспенсером мороженого и отсеком хранения, технически объясняя механизм похищения из мини-игры.",
+          "g": "A"
+        },
+        {
+          "s": "g-ffps",
+          "loc": "extract/ffps/frame_24.txt (completion ending), события [2]-[3]",
+          "q": "then Sound.PlayChannelSample(sound:Good-1, 2)",
+          "note": "В монологе Completion Ending Генри прерывает Scrap Baby и впервые в играх называет её по имени («I'm sorry to interrupt you, Elizabeth»), окончательно закрепляя имя девочки из мини-игры SL.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Когда погибла Элизабет: до 1983 (до Укуса 83) или после 1985 (после MCI). В пользу «до 1983» приводят пустую розовую комнату девочки со сломанной игрушкой Mangle в мини-игре FNAF4, где Элизабет нет на дне рождения брата. Против (в пользу «после 1985»): в Sister Location HandUnit прямо говорит, что Circus Baby's Entertainment and Rental открылся после «unfortunate closing of Freddy Fazbear's Pizza», а сама технология продвинутых Funtime-аниматроников выглядит значительно новее 1983 года. Прямой даты в играх нет."
+    },
+    "ev-mci": {
+      "ev": [
+        {
+          "s": "g-fnaf1",
+          "loc": "extract/fnaf1/frame_03.txt (Frame 1), события [51]-[54]; rare.json",
+          "q": "if [viewing].CompareCounter(= 42) ... if [random for pic].CompareCounter(= 97..100) then [Active 3].ForceAnimation(69..72)",
+          "note": "Четыре газетные вырезки на камере CAM 4B ([viewing] = 42) в коде FNAF1 срабатывают по 1% каждая (анимации 69-72 объекта [Active 3]): две пропажи 26 июня, затем пять детей, арест подозреваемого, жалобы на кровь и слизь у аниматроников и закрытие ресторана.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf2",
+          "loc": "extract/fnaf2/frame_24.txt (minigame 2), объекты [help] (x4), [child 5], [chica/bonnie/freddy head] и события [21]-[28], [32]",
+          "q": "then Sound.PlayChannelSample(sound:H2, 1) ... sound:M2 ... sound:Xscream2",
+          "note": "Мини-игра Give Gifts, Give Life в коде FNAF2: четыре тела [help] получают маски аниматроников под побуквенный голос H-E-L-P-T-H-E-M, а пятый объект [child 5] @ (536,425) появляется в центре на миг перед скримером Golden Freddy (Xscream2).",
+          "g": "A"
+        },
+        {
+          "s": "g-ffps",
+          "loc": "extract/ffps/frame_11.txt (Fruity Maze), объекты [girl], [girl 2], событие [142]",
+          "q": "then [Ini].kcini.action87(\"lo1\", 1)",
+          "note": "Мини-игра Fruity Maze показывает заманивание девочки (Сьюзи) обещанием вернуть погибшего щенка и выставляет флаг lo1 = 1, связывая жертву напрямую с могилами концовки Lorekeeper.",
+          "g": "A"
+        },
+        {
+          "s": "dm-graves",
+          "loc": "evidence/ffps_graves_findings.md; extract/ffps/frame_35.txt (credits), image 1808",
+          "note": "На картинке 1808 в титрах FFPS (появляется при ключе 6th = 1) видны четыре читаемых имени жертв на переднем плане (Gabriel, Fritz, Susie, Jeremy) и пятое надгробие справа, закрытое травой (связываемое с Golden Freddy).",
+          "g": "A"
+        },
+        {
+          "s": "dm-itp",
+          "loc": "evidence/itp_findings.md; класс SusieEasterEggNoise, клип «Chica VO - Susie»",
+          "q": "Chica said \"Susie?\"",
+          "note": "В коде Into the Pit (1.0.11.7) при патруле Чики в комнате Освальда с шансом 10% вызывается 3D-клип «Chica VO - Susie» с субтитром на всех 19 языках (в релизе не слышен из-за бага дистанции 1115 единиц), напрямую связывающий Чику с именем Сьюзи.",
+          "g": "A"
+        },
+        {
+          "s": "b-ff1",
+          "loc": "Fazbear Frights #1: Into the Pit, стр. 22",
+          "q": "He had even caught sight of a calendar hanging in an open office that helped him pinpoint the date: 1985.",
+          "note": "Книга (как и The Silver Eyes) задаёт 1985 год для инцидента в Freddy Fazbear's Pizza, хотя в FNAF1-4 сам год ни разу не указан.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Два спора: 1) Год инцидента. В играх FNAF1-FFPS год не назван (известна только дата 26 июня из газеты FNAF1); 1985 год пришёл из The Silver Eyes и Into the Pit (книги 2019 и игры 2024) и стал консенсусом, но формально в основной серии игр напрямую не подтверждён. 2) Число жертв: в газетах FNAF1, Give Gifts, Give Life и могилах FFPS жертв пять (плюс отдельно Чарли), тогда как в рассказе и игре Into the Pit упоминаются шесть детей, что чаще всего объясняют искажением памяти в шаровом бассейне или включением Чарли/дополнительной жертвы."
+    },
+    "ev-fnaf1": {
+      "ev": [
+        {
+          "s": "dm-pinkslip",
+          "loc": "evidence/pink_slip_findings.md; extract/fnaf1/frame_06.txt (next day), кадры frame_09 (the end, image 210) и frame_11 (the end 2, image 522)",
+          "note": "В коде FNAF1 после 5-й ночи выдаётся чек Mike Schmidt на $120 (11-12-XX), после 6-й ночи чек за переработку на $120.50 (11-13-XX), а после 7-й ночи (только через Custom Night) открывается кадр the end 3 с увольнением.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf1",
+          "loc": "extract/fnaf1/frame_03.txt (Frame 1), события [361]-[365]; sounds.json",
+          "q": "then Sound.PlayChannelSample(sound:voiceover4, 19)",
+          "note": "Звонки Phone Guy (voiceover1c, voiceover2a, voiceover3, voiceover4, voiceover5) проигрываются на канале 19 по номеру ночи; в 4-й ночи запись обрывается атакой аниматроников, а 5-я ночь (voiceover5) воспроизводит искажённый фрагмент из «Автобиографии йога».",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf1",
+          "loc": "extract/fnaf1/frame_03.txt (Frame 1), события [418], [424]; rare.json",
+          "q": "if Special.Compare(Random 100000), = 1) then [yellow bear].SetAlterableValue(0, 1)",
+          "note": "В коде первой игры заложены два ключевых паранормальных триггера: галлюцинации IT'S ME ([Active 21], шанс 1/1000 в секунду, событие [418]) и появление Golden Freddy ([yellow bear], шанс 1/100000 в секунду, событие [424]).",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf1",
+          "loc": "extract/fnaf1/frame_10.txt (ad), объект [Backdrop]",
+          "note": "Стартовая газета «Help Wanted» в кадре ad (перед 1-й ночью) фиксирует оклад «$120 a week» за смены с полуночи до 6 утра, на котором строятся расчёты года действия игры.",
+          "g": "A"
+        },
+        {
+          "s": "b-ultimate",
+          "loc": "The Ultimate Guide, стр. 82 (про файл HRY223 в FFPS)",
+          "q": "An audio file called “HRY223” plays",
+          "note": "Косвенная привязка датировки: если HRY223 в FFPS означает 2023 год, а Fazbear's Fright (FNAF3) открывается через 30 лет после закрытия Freddy Fazbear's Pizza, то закрытие FNAF1 приходится на 1993 год.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Точный год событий FNAF1 в играх не указан (на чеках стоит XX). В пользу 1993 года: ставка $120 за 30 часов = $4.00/час (минимальная зарплата в США с 1991 по 1996 год), 12 ноября 1993 года было пятницей (стандартный день зарплаты), а вычитание 30 лет из 2023 (HRY223 в FFPS) даёт ровно 1993. Против: Скотт в FNAF1 вряд ли подбирал сумму $120 по трудовому кодексу, переработка $0.50 за 6 часов не укладывается в $4/час, а новелла The Week Before (2024) даёт лишь размытые ориентиры на начало-середину 1990-х и официально не закреплена в игровом каноне. Вердикт: ~1993 год остаётся самой сильной реконструкцией, но не доказанным фактом уровня A."
+    },
+    "ev-springlock-death": {
+      "ev": [
+        {
+          "s": "g-fnaf3",
+          "loc": "extract/fnaf3/frame_16.txt (cutscenes), объекты [f parts], [bonnie parts], [foxy parts], [raindrop], событие [32]",
+          "q": "then Sound.PlayLoopingChannelSample(sound:rainstorm2, 2, = 0)",
+          "note": "Все мини-игры Follow Me (ночи 1-5) происходят в одном кадре frame_16 в заброшенной пиццерии с протекающей крышей (объекты [raindrop] и звук rainstorm2), где Афтон последовательно разбирает Фредди, Бонни, Чику и Фокси.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf3",
+          "loc": "extract/fnaf3/frame_16.txt (cutscenes), события [162]-[164], [178]-[180], [183]",
+          "q": "then Sound.PlayChannelSample(sound:insuit, 5) ... sound:laugh ... sound:crush ... Create.CreateObject([brud]) ... [child].Destroy()",
+          "note": "Точная механика смерти в 5-й мини-игре: после 4 попыток убежать от призрака ([count trips] = 4) [man run] забирается в костюм [Active 4] (звук insuit), смеётся (laugh), затем останавливаются все звуки, срабатывает crush (срыв пружинных замков), из костюма спавнится кровь ([brud], событие [183]), а души детей ([child], [child 2]) исчезают.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf3",
+          "loc": "extract/fnaf3/frame_00.txt (Frame 17), события [3], [5]-[7] и кадры frame_12..14 (rare1/2/3)",
+          "q": "then [rare random].SetCounterValue(Random 1000) + 1) ... then Frame.JumpToFrame(16)",
+          "note": "Редкие экраны FNAF3 (шанс 1/1000 при запуске) показывают Springtrap, пытающегося раскрыть маску, под которой видна мумифицированная голова человека внутри костюма.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf3",
+          "loc": "extract/fnaf3/frame_03.txt (Frame 1), событие [629]; sounds.json",
+          "q": "then Sound.PlayChannelSample(sound:night6final, 18)",
+          "note": "Кассета 6-й ночи (night6final) объясняет, что безопасные комнаты замуровываются фальшстеной и всё оставшееся внутри остаётся там, объясняя, почему тело Афтона пролежало нетронутым до событий FNAF3.",
+          "g": "A"
+        },
+        {
+          "s": "b-tto",
+          "loc": "The Twisted Ones, стр. 49, 140",
+          "q": "The spring locks might not have killed him right away, but this is where he died. ... You’ve made me one with my creation. My name is Springtrap!",
+          "note": "В книжной трилогии подтверждено, что Афтон погиб именно от срабатывания пружинных замков в костюме и стал единым целым со Springtrap.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Когда именно умер Афтон: сразу после закрытия пиццерии FNAF1 (~1993-1995) или намного позже. В пользу «после закрытия FNAF1» говорят протекающая крыша и крысы ([rat spawn], [raindrop] в frame_16), а также то, что разбираются именно классические аниматроники FNAF1. Однако открыт вопрос, когда именно Афтон успел переплавить их эндоскелеты для Funtime-аниматроников (теория MoltenMCI) и успел ли отправить Майкла в Sister Location до своей гибели в костюме: если Follow Me идёт в несколько ночей, Афтон мог унести металл после 1-4 ночей и погибнуть в 5-ю, либо Sister Location происходит уже после его смерти."
+    },
+    "mike-schmidt": {
+      "ev": [
+        {
+          "s": "dm-pinkslip",
+          "loc": "evidence/pink_slip_findings.md; extract/fnaf1/frame_11.txt (the end 2, image 522) и frame_13.txt (the end 3, image 523)",
+          "q": "REASON: Tampering with the animatronics. General unprofessionalism. Odor.",
+          "note": "Чек за 6-ю ночь ($120.50 overtime) также выписан на Mike Schmidt, а бланк увольнения после 7-й ночи (Custom Night) не содержит имени вообще и повторяет формулировку «Tampering with the animatronics... Odor», как и у Fritz Smith в FNAF2.",
+          "g": "A"
+        },
+        {
+          "s": "g-fnaf4",
+          "loc": "extract/fnaf4/frame_03.txt (level), события [457]-[462]; sounds.json",
+          "q": "then Sound.PlayLoopingChannelSample(sound:call3, 31, = 0)",
+          "note": "В основном геймплее FNAF4 на канале 31 зациклен звук call3 (перевёрнутый и искажённый звонок 1-й ночи Phone Guy из FNAF1), громкость которого случайно поднимается до 30-60. Это доказывает, что герой кошмаров FNAF4 слышал звонок первой ночи FNAF1, связывая охранника FNAF1 (Майка) с семьёй Афтонов.",
+          "g": "A"
+        },
+        {
+          "s": "b-logbook",
+          "loc": "Survival Logbook, стр. 3-4, 22, 48 (красные пометки владельца «MIKE»)",
+          "q": "Studies show that you forget half of your dreams in the first five minutes after waking. Use this page and the next page to sketch and write notes about your recent dreams.",
+          "note": "Журнал охранника Freddy Fazbear's Pizza подписан именем «MIKE», при этом в разделе недавних снов владелец рисует Nightmare Fredbear (из FNAF4), а на других страницах упоминает Exotic Butters и Casual Bongos (из Sister Location), напрямую сводя Mike Schmidt и Michael Afton в одного персонажа.",
+          "g": "B"
+        },
+        {
+          "s": "g-sl",
+          "loc": "extract/sl/frame_02.txt (Elevator), объект [keypad] (HandUnit); ср. atlas/research/theories_deep.json (michael-eggs-benedict)",
+          "note": "На панели HandUnit в лифте Sister Location наклеена бумажка с именем «Mike», а в финальной катсцене (frame_35, звук Michael_Afton_3) герой называет себя Майклом, сыном Афтона.",
+          "g": "B"
+        }
+      ],
+      "dispute": "Является ли Майк Шмидт из FNAF1 псевдонимом Майкла Афтона: аргументы ЗА очень сильные — Survival Logbook (владелец «MIKE» рисует Nightmare Fredbear и знает шутки SL про Exotic Butters), наклейка «Mike» на HandUnit в SL, зацикленный звонок FNAF1 (call3) в ночах FNAF4 и причина увольнения «Odor» (если SL происходит до FNAF1 и Майкл уже разлагается). Аргументы ПРОТИВ: ни одна игра не произносит «Майк Шмидт = Майкл Афтон» прямо; формулировка «Odor» повторяется в pink slip Фрица Смита в FNAF2 и в 2014 году могла быть просто комедийным объяснением (запах страха или аниматроников); в киновселенной (фильмы FNAF 1-2) Майк Шмидт и Майкл Афтон вообще два разных человека. Вердикт: в игровой континуальности тождество Mike Schmidt = Michael Afton является доминирующим и хорошо подкреплённым Survival Logbook, но не подтверждено прямой репликой в играх."
+    },
+    "david-murray": {
+      "ev": [
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_EmptyChicaPartyRoom_Text1",
+          "q": "His first birthday present. The White Tiger doll. His favorite.",
+          "note": "Прямое подтверждение в файлах SotM: плюшевый белый тигр был подарком на первый день рождения Дэвида и его любимой игрушкой.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_EmptyJackieShowroom_Text6",
+          "q": "His third birthday present. Inside are a set of children's blocks that spell DAVID.",
+          "note": "Кубики с именем DAVID из инвентаря SotM — подарок на его третий день рождения.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_Subtitles/DAVID_00701 и EDWIN_00655",
+          "q": "(DAVID)\\\\Wait for Mama. Mama loves presents. / (EDWIN)\\\\Ugh! How am I supposed to tell David that his mother is gone?",
+          "note": "Субтитры SotM доказывают, что в игровой версии Дэвид знал свою мать Фиону и ждал её на праздник, прежде чем она погибла (в отличие от книги, где она умерла при родах).",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_TextLogs/Loc_TextLogs_Admin12_Content",
+          "q": "To all Admin staff members. Mr. Murray’s party has been canceled, due to the recent tragic events. Please do not enter the conference room until further notice. - Milton",
+          "note": "Служебная записка фиксирует отмену вечеринки из-за «недавних трагических событий» (гибели Дэвида), но конкретная причина его смерти в файлах игры не называется.",
+          "g": "A"
+        },
+        {
+          "s": "g-sotm",
+          "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act3_Game_DavidsRoom_Part2_Text1",
+          "q": "The book has changed. \"The end comes from the beginning. To sleep the tiger, you must complete the story.\"",
+          "note": "В 2D-эпизоде комнаты Дэвида в SotM завершение сказки на ночь напрямую связано с усыплением «тигра» (Мимика/M2) в концовке Redeemed.",
+          "g": "A"
+        },
+        {
+          "s": "b-tftp6",
+          "loc": "Tales from the Pizzaplex #6: Nexie, рассказ «The Mimic», стр. 124, 128, 147",
+          "q": "David, who was clutching a plush white tiger in his left hand ... Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway.",
+          "note": "Первоисточник образа Дэвида в книге: 4-летний мальчик с плюшевым белым тигром «Tiger» и кроватью в виде головы тигра, погибающий под белым фургоном.",
+          "g": "A"
+        }
+      ],
+      "dispute": "Как погиб Дэвид и одержим ли им Белый Тигр (TigerDavid): в книге Tales from the Pizzaplex #6 Дэвида в 4 года сбивает белый фургон, а его мать умерла при родах; в Secret of the Mimic (2025) Фиона была жива при жизни Дэвида, а причина его смерти оставлена без пояснения («recent tragic events»), поэтому перенос «белого фургона» в игры остаётся допущением. В пользу связи духа Дэвида с Белым Тигром в SotM работает датамайн (хихиканье тигра vo_white_tiger_child_giggles использует запись DAVID_00100), но прямого подтверждения одержимости в игре нет."
+    }
+  },
+  "new_sources": [
+    {
+      "id": "dm-itp",
+      "title": "датамайн Into the Pit: пасхалка Чики «Susie?» и семейное фото",
+      "type": "датамайн",
+      "year": 2026,
+      "grade": "A",
+      "note": "evidence/itp_findings.md; сборка 1.0.11.7, класс SusieEasterEggNoise и клип Chica VO - Susie"
+    }
+  ]
+}

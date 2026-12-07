@@ -2830,5 +2830,12 @@
   "grade": "B",
   "url": "https://freddy-fazbears-pizza.fandom.com/wiki/Nightmare/Audio",
   "note": "собрано Gemini neon, цитаты уровня A сверены grep по локальным файлам"
+ },
+ "dm-itp": {
+  "title": "датамайн Into the Pit: пасхалка Чики «Susie?» и семейное фото",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/itp_findings.md; сборка 1.0.11.7, класс SusieEasterEggNoise и клип Chica VO - Susie"
  }
 }
