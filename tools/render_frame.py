@@ -12,7 +12,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-EXTRACT = Path("extract")
+# дамп игр лежит рядом с атласом: fnaf-lore/extract
+EXTRACT = Path(__file__).resolve().parents[2] / "extract"
 
 
 def resolve_image(item: dict) -> int | None:

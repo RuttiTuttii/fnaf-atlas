@@ -8,3 +8,6 @@ docs/media/*/cv-*
 docs/media/*/fa-*
 __pycache__/
 .venv/
+
+# сырые ответы агентов-рецензентов
+research/review_*.json
