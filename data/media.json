@@ -1191,5 +1191,315 @@
   "public": true,
   "pixel": true,
   "fit": "contain"
+ },
+ "card-springtrap": {
+  "path": "media/game/cards/springtrap.png",
+  "title": "FNAF3: Springtrap (картинка 225 из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-puppet-charlie": {
+  "path": "media/game/cards/puppet-charlie.png",
+  "title": "FNAF2: Марионетка (картинка 65)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-springtrap-william": {
+  "path": "media/game/cards/springtrap-william.png",
+  "title": "FNAF3: Springtrap крупно (картинка 228)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-midnight-motorist": {
+  "path": "media/game/cards/midnight-motorist.png",
+  "title": "Midnight Motorist: JR's (картинка 1167)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-old-man-consequences": {
+  "path": "media/game/cards/old-man-consequences.png",
+  "title": "UCN: Old Man Consequences",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-fnaf2-take-cake": {
+  "path": "media/game/cards/mg-fnaf2-take-cake.png",
+  "title": "FNAF2, Take Cake to the Children: ребёнок за стеной и фиолетовый человек (сцена собрана из дампа)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-fnaf2-give-gifts": {
+  "path": "media/game/cards/mg-fnaf2-give-gifts.png",
+  "title": "FNAF2: маска Марионетки (картинка 73)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-fnaf2-savethem": {
+  "path": "media/game/cards/mg-fnaf2-savethem.png",
+  "title": "FNAF3: маска Марионетки крупно (картинка 216)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-fnaf2-foxy-gogogo": {
+  "path": "media/game/cards/mg-fnaf2-foxy-gogogo.png",
+  "title": "FNAF2, Foxy Go! Go! Go!: дети в комнате (сцена собрана из дампа)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-sl-girl-voice": {
+  "path": "media/game/cards/mg-sl-girl-voice.png",
+  "title": "Sister Location: маленькая Baby из 8-битной сцены (картинка 1760)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-ffps-fruity-maze": {
+  "path": "media/game/cards/mg-ffps-fruity-maze.png",
+  "title": "FFPS, Fruity Maze: девочка (картинка 1295)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-ffps-security-puppet": {
+  "path": "media/game/cards/mg-ffps-security-puppet.png",
+  "title": "FFPS, Security Puppet: Марионетка (картинка 2366)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-ucn-omc": {
+  "path": "media/game/cards/mg-ucn-omc.png",
+  "title": "UCN, кадр «your own»: Old Man Consequences у озера (сцена собрана из дампа)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-world-clock-ending": {
+  "path": "media/game/cards/mg-world-clock-ending.png",
+  "title": "FNAF World: часы (картинка 2675)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-world-omc-lake": {
+  "path": "media/game/cards/mg-world-omc-lake.png",
+  "title": "UCN, кадр «your own»: тот же Old Man Consequences у озера",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mg-world-halloween-update2": {
+  "path": "media/game/cards/mg-world-halloween-update2.png",
+  "title": "FNAF World, кадр «ending»: Desk Man за столом (сцена собрана из дампа)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q0": {
+  "path": "media/game/cards/mm-q0.png",
+  "title": "Midnight Motorist: фиолетовая машина (картинка 1144)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q1": {
+  "path": "media/game/cards/mm-q1.png",
+  "title": "Midnight Motorist: водитель в доме (картинка 1160)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q2": {
+  "path": "media/game/cards/mm-q2.png",
+  "title": "Midnight Motorist: разбитое окно и следы от него (сцена собрана из дампа)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q3": {
+  "path": "media/game/cards/mm-q3.png",
+  "title": "Midnight Motorist: человек в кресле (картинка 1199)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q4": {
+  "path": "media/game/cards/mm-q4.png",
+  "title": "Midnight Motorist: водитель снаружи (картинка 1154)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q5": {
+  "path": "media/game/cards/mm-q5.png",
+  "title": "Midnight Motorist: дом в лесу (картинка 1178)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q6": {
+  "path": "media/game/cards/mm-q6.png",
+  "title": "Midnight Motorist: телевизор (картинка 1200)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q7": {
+  "path": "media/game/cards/mm-q7.png",
+  "title": "Midnight Motorist: запертая дверь (картинка 1198)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q8": {
+  "path": "media/game/cards/mm-q8.png",
+  "title": "Midnight Motorist: машина из аркады (картинка 1083)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q9": {
+  "path": "media/game/cards/mm-q9.png",
+  "title": "Midnight Motorist: насыпь на поляне (картинка 1182)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-mm-q10": {
+  "path": "media/game/cards/mm-q10.png",
+  "title": "Midnight Motorist: неиспользуемый [big man] (картинка 1187)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-ev-fnaf2": {
+  "path": "media/game/cards/ev-fnaf2.png",
+  "title": "FNAF2: toy-аниматроники на Show Stage (картинка 118)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-ev-bite87": {
+  "path": "media/game/cards/ev-bite87.png",
+  "title": "FNAF2: Mangle, главный кандидат на укус 87 (картинка 121). Иллюстрация эпохи, кадра самого укуса в играх нет",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-ev-fnaf1": {
+  "path": "media/game/cards/ev-fnaf1.png",
+  "title": "FNAF1: Show Stage с Бонни, Чикой и Фредди (картинка 2)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "card-ev-sl": {
+  "path": "media/game/cards/ev-sl.png",
+  "title": "Sister Location: Ennard (картинка 1772)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
  }
 }

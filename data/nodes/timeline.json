@@ -671,7 +671,8 @@
     "note": "Записка Fritz Smith: «GREAT!! (Now get out.) First day on the job? Really?!?!» саркастическая реакция на первый день сотрудника. Говорит: записка для Fritz Smith (по вики).",
     "g": "B"
    }
-  ]
+  ],
+  "img": "card-ev-fnaf2"
  },
  {
   "id": "ev-bite87",
@@ -714,7 +715,8 @@
     "kind": "see",
     "label": "миф"
    }
-  ]
+  ],
+  "img": "card-ev-bite87"
  },
  {
   "id": "ev-fnaf1",
@@ -769,7 +771,8 @@
     "note": "Косвенная привязка датировки: если HRY223 в FFPS означает 2023 год, а Fazbear's Fright (FNAF3) открывается через 30 лет после закрытия Freddy Fazbear's Pizza, то закрытие FNAF1 приходится на 1993 год.",
     "g": "B"
    }
-  ]
+  ],
+  "img": "card-ev-fnaf1"
  },
  {
   "id": "ev-springlock-death",
@@ -883,7 +886,8 @@
     "note": "HandUnit представляется как персональный гид модели 5 из Handyman's Robotics: первая реплика работы в Pizza World. Говорит: HandUnit.",
     "g": "B"
    }
-  ]
+  ],
+  "img": "card-ev-sl"
  },
  {
   "id": "ev-fnaf3",

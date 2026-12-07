@@ -1253,7 +1253,8 @@
   "gallery": [
    "fa-springtrap-1",
    "fa-springtrap-2"
-  ]
+  ],
+  "img": "card-springtrap"
  },
  {
   "id": "glitchtrap",

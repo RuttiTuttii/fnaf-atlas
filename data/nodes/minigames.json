@@ -37,7 +37,8 @@
    "ev-charlie-death",
    "charlie-emily",
    "puppet-charlie"
-  ]
+  ],
+  "img": "card-mg-fnaf2-take-cake"
  },
  {
   "id": "mg-fnaf2-give-gifts",
@@ -69,7 +70,8 @@
   "links": [
    "ev-mci",
    "puppet-charlie"
-  ]
+  ],
+  "img": "card-mg-fnaf2-give-gifts"
  },
  {
   "id": "mg-fnaf2-savethem",
@@ -101,7 +103,8 @@
   "links": [
    "ev-mci",
    "william-afton"
-  ]
+  ],
+  "img": "card-mg-fnaf2-savethem"
  },
  {
   "id": "mg-fnaf2-foxy-gogogo",
@@ -133,7 +136,8 @@
   "links": [
    "ev-mci",
    "william-afton"
-  ]
+  ],
+  "img": "card-mg-fnaf2-foxy-gogogo"
  },
  {
   "id": "mg-fnaf3-follow-me",
@@ -565,7 +569,8 @@
   "links": [
    "ev-elizabeth",
    "elizabeth-afton"
-  ]
+  ],
+  "img": "card-mg-sl-girl-voice"
  },
  {
   "id": "mg-sl-ennard-private-room",
@@ -678,7 +683,8 @@
   "links": [
    "fruity-maze-susie",
    "ev-mci"
-  ]
+  ],
+  "img": "card-mg-ffps-fruity-maze"
  },
  {
   "id": "mg-ffps-security-puppet",
@@ -711,7 +717,8 @@
    "ev-charlie-death",
    "charlie-emily",
    "puppet-charlie"
-  ]
+  ],
+  "img": "card-mg-ffps-security-puppet"
  },
  {
   "id": "mg-ucn-omc",
@@ -742,7 +749,8 @@
   ],
   "links": [
    "old-man-consequences"
-  ]
+  ],
+  "img": "card-mg-ucn-omc"
  },
  {
   "id": "mg-ucn-golden-freddy-final",
@@ -805,7 +813,8 @@
   ],
   "links": [
    "fnaf-world-story-clock"
-  ]
+  ],
+  "img": "card-mg-world-clock-ending"
  },
  {
   "id": "mg-world-omc-lake",
@@ -829,7 +838,8 @@
   ],
   "links": [
    "old-man-consequences"
-  ]
+  ],
+  "img": "card-mg-world-omc-lake"
  },
  {
   "id": "mg-world-halloween-update2",
@@ -858,7 +868,8 @@
     "q": "\"Her name is Baby. It's too late to deactivate her.\"; [Active].ForceAnimation(13); beatgame7=1"
    }
   ],
-  "links": []
+  "links": [],
+  "img": "card-mg-world-halloween-update2"
  },
  {
   "id": "mg-ffps-mm",
@@ -990,7 +1001,8 @@
    "william-afton",
    "crying-child",
    "ev-bite83"
-  ]
+  ],
+  "img": "card-mm-q0"
  },
  {
   "id": "mm-q1",
@@ -1027,7 +1039,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q1"
  },
  {
   "id": "mm-q2",
@@ -1057,7 +1070,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q2"
  },
  {
   "id": "mm-q3",
@@ -1094,7 +1108,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q3"
  },
  {
   "id": "mm-q4",
@@ -1124,7 +1139,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q4"
  },
  {
   "id": "mm-q5",
@@ -1154,7 +1170,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q5"
  },
  {
   "id": "mm-q6",
@@ -1177,7 +1194,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q6"
  },
  {
   "id": "mm-q7",
@@ -1200,7 +1218,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q7"
  },
  {
   "id": "mm-q8",
@@ -1230,7 +1249,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q8"
  },
  {
   "id": "mm-q9",
@@ -1260,7 +1280,8 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q9"
  },
  {
   "id": "mm-q10",
@@ -1290,6 +1311,7 @@
   ],
   "links": [
    "mg-ffps-mm"
-  ]
+  ],
+  "img": "card-mm-q10"
  }
 ]

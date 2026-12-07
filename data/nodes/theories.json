@@ -500,7 +500,8 @@
    "golden-freddy",
    "charlie-emily",
    "ev-charlie-death"
-  ]
+  ],
+  "img": "card-puppet-charlie"
  },
  {
   "id": "lefty-is-puppet-trap",
@@ -972,7 +973,8 @@
    "springtrap",
    "ev-springlock-death"
   ],
-  "verdict": "Тождество Springtrap и William Afton подтверждено первоисточниками как в игровой, так и в книжной континуальностях. Афтон погибает в пружинном костюме Spring Bonnie в FNaF 3, указан как William Afton в титрах FFPS и списке UCN, а в The Twisted Ones сам провозглашает себя Springtrap. Старая теория Miketrap была опровергнута титрами FFPS и Скоттом Коутоном, а путаница в эпоху Steel Wool касается лишь Glitchtrap и Burntrap (связанных с Mimic), но не оригинального Springtrap."
+  "verdict": "Тождество Springtrap и William Afton подтверждено первоисточниками как в игровой, так и в книжной континуальностях. Афтон погибает в пружинном костюме Spring Bonnie в FNaF 3, указан как William Afton в титрах FFPS и списке UCN, а в The Twisted Ones сам провозглашает себя Springtrap. Старая теория Miketrap была опровергнута титрами FFPS и Скоттом Коутоном, а путаница в эпоху Steel Wool касается лишь Glitchtrap и Burntrap (связанных с Mimic), но не оригинального Springtrap.",
+  "img": "card-springtrap-william"
  },
  {
   "id": "tt-glitchtrap",
@@ -2783,7 +2785,8 @@
   "links": [
    "william-afton"
   ],
-  "verdict": "Смысл секретной секции мини-игры Midnight Motorist в FFPS остаётся открытым вопросом, несмотря на сильные аргументы в пользу дома Афтонов (теория AftonMM). Имя кадра Later that night, проливной дождь, фиолетовая машина и более поздняя отсылка в демо Five Laps at Freddy's (антенна Спринг Бонни на Midnight Motor) связывают Жёлтого человека с Уильямом Афтоном. Однако жёлтый цвет спрайта, отсутствие Элизабет, альтернативная версия с отцом похищенного ребёнка, а также нераскрытые детали JR's, холма в лесу и аниматронных следов под дождём не дают окончательного подтверждения."
+  "verdict": "Смысл секретной секции мини-игры Midnight Motorist в FFPS остаётся открытым вопросом, несмотря на сильные аргументы в пользу дома Афтонов (теория AftonMM). Имя кадра Later that night, проливной дождь, фиолетовая машина и более поздняя отсылка в демо Five Laps at Freddy's (антенна Спринг Бонни на Midnight Motor) связывают Жёлтого человека с Уильямом Афтоном. Однако жёлтый цвет спрайта, отсутствие Элизабет, альтернативная версия с отцом похищенного ребёнка, а также нераскрытые детали JR's, холма в лесу и аниматронных следов под дождём не дают окончательного подтверждения.",
+  "img": "card-midnight-motorist"
  },
  {
   "id": "old-man-consequences",
@@ -2855,7 +2858,8 @@
   "links": [
    "william-afton"
   ],
-  "verdict": "Old Man Consequences дебютировал не в FFPS, а в FNAF World, затем вернулся в Ultimate Custom Night, а позже в образе Красного Старика в мини-играх Princess Quest (Security Breach и Help Wanted 2, где в локализации он прямо помечен ключами OMC и ачивкой CONSEQUENCES). Код UCN и FNAF World напрямую связан: сцена озера в UCN записывает в файл info тот же флаг beatgame4 = 1, что и концовка в FNAF World. Его роль проводника, призывающего оставить месть и обрести покой, подтверждена первоисточниками, но личность персонажа (Генри Эмили, Phone Guy или абстрактная сущность) остаётся нераскрытой."
+  "verdict": "Old Man Consequences дебютировал не в FFPS, а в FNAF World, затем вернулся в Ultimate Custom Night, а позже в образе Красного Старика в мини-играх Princess Quest (Security Breach и Help Wanted 2, где в локализации он прямо помечен ключами OMC и ачивкой CONSEQUENCES). Код UCN и FNAF World напрямую связан: сцена озера в UCN записывает в файл info тот же флаг beatgame4 = 1, что и концовка в FNAF World. Его роль проводника, призывающего оставить месть и обрести покой, подтверждена первоисточниками, но личность персонажа (Генри Эмили, Phone Guy или абстрактная сущность) остаётся нераскрытой.",
+  "img": "card-old-man-consequences"
  },
  {
   "id": "ennard-in-michael",
