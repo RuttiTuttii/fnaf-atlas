@@ -2572,8 +2572,8 @@
  {
   "id": "fnaf-world-story-clock",
   "kind": "theory",
-  "zone": "z-theories",
-  "cluster": "t-meta",
+  "zone": "z-games",
+  "cluster": "g-ffps",
   "title": "FNAF World: сюжет и Clock",
   "status": "mixed",
   "short": "Сюжет FNAF World, трофей Crying Child при поиске часов.",
@@ -2644,8 +2644,8 @@
  {
   "id": "fruity-maze-susie",
   "kind": "theory",
-  "zone": "z-theories",
-  "cluster": "t-afton",
+  "zone": "z-games",
+  "cluster": "g-ffps",
   "title": "Fruity Maze / Susie",
   "status": "confirmed",
   "short": "Девочка в минигре и судьба.",
@@ -2724,8 +2724,8 @@
  {
   "id": "midnight-motorist",
   "kind": "theory",
-  "zone": "z-theories",
-  "cluster": "t-afton",
+  "zone": "z-games",
+  "cluster": "g-mm",
   "title": "Midnight Motorist",
   "status": "open",
   "short": "Дом Afton и старший брат.",
@@ -2788,11 +2788,11 @@
  {
   "id": "old-man-consequences",
   "kind": "theory",
-  "zone": "z-theories",
-  "cluster": "t-afton",
+  "zone": "z-games",
+  "cluster": "g-ffps",
   "title": "Old Man Consequences",
   "status": "open",
-  "short": "Минигра FFPS.",
+  "short": "Пасхалка UCN, тот же старик есть в FNAF World: «Leave the demon to his demons».",
   "body": "Минигра FFPS.\n\n**кто популяризировал:**\n* Wiki (—) [ссылка](https://freddy-fazbears-pizza.fandom.com/wiki/Old_Man_Consequences)\n\n**что закрывает:** \n\nНе проработана; требуется отдельное исследование. Ничего не утверждаю сверх того, что видно по названию страницы.",
   "ev": [
    {

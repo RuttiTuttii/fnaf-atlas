@@ -28,7 +28,7 @@ GRADES = {
 
 # размеры карточек по типу
 WIDTH = {"character": 380, "event": 420, "source": 320, "theory": 460, "myth": 620, "note": 400, "place": 380,
-         "object": 360, "concept": 400}
+         "object": 360, "concept": 400, "minigame": 440}
 GAP = 46
 
 

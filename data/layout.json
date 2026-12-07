@@ -183,9 +183,60 @@
    ]
   },
   {
-   "id": "z-theories",
+   "id": "z-games",
    "after": {
     "zone": "z-time",
+    "dir": "below",
+    "gap": 1000
+   },
+   "title": "мини-игры",
+   "sub": "пиксельные сцены, где Скотт прячет сюжет; у каждой место в файлах игры",
+   "layout": "clusters",
+   "per_row": 3,
+   "clusters": [
+    {
+     "id": "g-mm",
+     "title": "Midnight Motorist",
+     "sub": "полуночный гонщик, FFPS",
+     "cols": 3,
+     "color": "#a173d6"
+    },
+    {
+     "id": "g-fnaf2",
+     "title": "FNAF2",
+     "cols": 2,
+     "color": "#5a9bd8"
+    },
+    {
+     "id": "g-fnaf3",
+     "title": "FNAF3",
+     "cols": 2,
+     "color": "#5fb86a"
+    },
+    {
+     "id": "g-fnaf4",
+     "title": "FNAF4",
+     "cols": 2,
+     "color": "#e0b54a"
+    },
+    {
+     "id": "g-sl",
+     "title": "Sister Location",
+     "cols": 2,
+     "color": "#d4473f"
+    },
+    {
+     "id": "g-ffps",
+     "title": "FFPS и дальше",
+     "cols": 2,
+     "color": "#3fb8b0"
+    }
+   ]
+  },
+  {
+   "id": "z-theories",
+   "after": {
+    "zone": "z-games",
     "dir": "below",
     "gap": 1000
    },

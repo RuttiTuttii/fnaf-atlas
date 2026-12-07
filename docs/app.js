@@ -12,8 +12,8 @@ const byId = new Map(A.nodes.map(n => [n.id, n]));
 const threadById = new Map(A.threads.map(t => [t.id, t]));
 const media = A.media || {};
 const sources = A.sources || {};
-const STATUS = {confirmed:'подтверждено', debunked:'опровергнуто', open:'открыто', mixed:'смешано', canon:'канон', 'not-canon':'вне канона'};
-const KIND = {character:'персонаж', event:'событие', source:'источник', theory:'теория', myth:'миф', note:'пометка', place:'место', object:'предмет', concept:'понятие'};
+const STATUS = {confirmed:'подтверждено', debunked:'опровергнуто', open:'открыто', mixed:'смешано', likely:'вероятно', canon:'канон', 'not-canon':'вне канона'};
+const KIND = {character:'персонаж', event:'событие', source:'источник', theory:'теория', myth:'миф', note:'пометка', place:'место', object:'предмет', concept:'понятие', minigame:'мини-игра'};
 
 // view state
 let view = {x: 0, y: 0, s: 0.1};
@@ -80,7 +80,7 @@ for (const t of (A.ticks || [])) {
 }
 const nodeEls = new Map();
 let camNo = 0;
-const STAMP = {debunked: 'опровергнуто', confirmed: 'подтверждено', open: 'открыто', mixed: 'смешано'};
+const STAMP = {debunked: 'опровергнуто', confirmed: 'подтверждено', open: 'открыто', mixed: 'смешано', likely: 'вероятно'};
 for (const n of A.nodes) {
   const d = el('div', 'node ' + n.kind + (n.status ? ' ' + n.status : ''));
   d.dataset.id = n.id;

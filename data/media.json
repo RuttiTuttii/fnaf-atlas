@@ -931,5 +931,265 @@
   "public": true,
   "pixel": true,
   "fit": "contain"
+ },
+ "mg-fnaf3-follow-me": {
+  "path": "media/game/minigames/mg-fnaf3-follow-me.png",
+  "title": "FNAF3: Follow Me (5 мини-игр после ночей) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-bb-air-adventure": {
+  "path": "media/game/minigames/mg-fnaf3-bb-air-adventure.png",
+  "title": "FNAF3: BB's Air Adventure (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-mangles-quest": {
+  "path": "media/game/minigames/mg-fnaf3-mangles-quest.png",
+  "title": "FNAF3: Mangle's Quest (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-chicas-party": {
+  "path": "media/game/minigames/mg-fnaf3-chicas-party.png",
+  "title": "FNAF3: Chica's Party (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-stage01": {
+  "path": "media/game/minigames/mg-fnaf3-stage01.png",
+  "title": "FNAF3: Stage01 (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-rwqfsfasxc": {
+  "path": "media/game/minigames/mg-fnaf3-rwqfsfasxc.png",
+  "title": "FNAF3: RWQFSFASXC (Shadow Bonnie Glitch) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf3-happiest-day": {
+  "path": "media/game/minigames/mg-fnaf3-happiest-day.png",
+  "title": "FNAF3: Happiest Day (Cake / Good Ending) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf4-cutscenes": {
+  "path": "media/game/minigames/mg-fnaf4-cutscenes.png",
+  "title": "FNAF4: Кат-сцены между ночами FNAF4 (Nights 0-5) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf4-plushtrap": {
+  "path": "media/game/minigames/mg-fnaf4-plushtrap.png",
+  "title": "FNAF4: Fun with Plushtrap (и Fun with Balloon Boy) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-fnaf4-ending": {
+  "path": "media/game/minigames/mg-fnaf4-ending.png",
+  "title": "FNAF4: Финал 6-й ночи с Фредбером (и Сундук) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-sl-baby-minigame": {
+  "path": "media/game/minigames/mg-sl-baby-minigame.png",
+  "title": "Sister Location: Circus Baby 8-bit Minigame (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-sl-ennard-private-room": {
+  "path": "media/game/minigames/mg-sl-ennard-private-room.png",
+  "title": "Sister Location: Ennard: Private Room и Fake Ending (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mg-sl-real-ending-and-custom-night": {
+  "path": "media/game/minigames/mg-sl-real-ending-and-custom-night.png",
+  "title": "Sister Location: Зеркало, 8-битные кат-сцены и Final Cutscene (Michael / Ennard) (спрайт из файлов игры)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-purple-car-right": {
+  "path": "media/game/ffps_mm/f10_purple_car_right.png",
+  "title": "Midnight Motorist: frame_10 Active dir 0 (H=539, img 01144): фиолетовая машина игрока (#584058), вид вправо",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f08-player-car": {
+  "path": "media/game/ffps_mm/f08_player_car.png",
+  "title": "Midnight Motorist: frame_08 car 2 (H=514, img 01083): машина игрока с неоновым розово-фиолетовым контуром",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f08-turn-down-gap": {
+  "path": "media/game/ffps_mm/f08_turn_down_gap.png",
+  "title": "Midnight Motorist: frame_08 turn down (H=525, img 01121): чёрный проём-съезд на 4-м круге",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-orange-guy-big-right": {
+  "path": "media/game/ffps_mm/f10_orange_guy_big_right.png",
+  "title": "Midnight Motorist: frame_10 person anim 12 dir 0 (H=549, img 01160): крупный сгорбленный оранжевый человек в доме (#906000), вправо",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-house-exterior": {
+  "path": "media/game/ffps_mm/f10_house_exterior.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 11 (H=565, img 01178): дом в лесу на карте мира",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-couch-person": {
+  "path": "media/game/ffps_mm/f10_couch_person.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 26 (H=587, img 01199): человек в сером в кресле перед телевизором",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-locked-door": {
+  "path": "media/game/ffps_mm/f10_locked_door.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 25 (H=586, img 01198): закрытая коричневая дверь комнаты ребёнка",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-window-broken": {
+  "path": "media/game/ffps_mm/f10_window_broken.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 22 (H=583, img 01195): разбитое окно на северной стене дома",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-footprint-animatronic-left": {
+  "path": "media/game/ffps_mm/f10_footprint_animatronic_left.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 28 (H=596, img 01342): левый трёхпалый след аниматроника у кустов",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-jrs-building": {
+  "path": "media/game/ffps_mm/f10_jrs_building.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 4 (H=553, img 01167): здание JR's",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-green-guy-jrs": {
+  "path": "media/game/ffps_mm/f10_green_guy_jrs.png",
+  "title": "Midnight Motorist: frame_10 person 2 (H=561, img 01176): зелёный человек у входа в JR's (#589800)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-mound": {
+  "path": "media/game/ffps_mm/f10_mound.png",
+  "title": "Midnight Motorist: frame_10 Backdrop 14 (H=569, img 01182): земляная насыпь / курган на скрытой лесной поляне",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
+ },
+ "mm-f10-unused-big-man": {
+  "path": "media/game/ffps_mm/f10_unused_big_man.png",
+  "title": "Midnight Motorist: frame_10 big man dir 16 (H=575, img 01187): неиспользуемый спрайт за экраном (-365, -306)",
+  "author": "Scott Cawthon (файлы игры)",
+  "license": "официальный материал игры",
+  "kind": "sprite",
+  "public": true,
+  "pixel": true,
+  "fit": "contain"
  }
 }

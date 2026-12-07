@@ -1,0 +1,372 @@
+{
+  "logic": [
+    {
+      "step": 1,
+      "frame": "frame_04 (catalog mode) / frame_05 (blueprint mode)",
+      "events": "frame_04 [64]; frame_05 [651], [7]",
+      "detail": "Покупка автомата «Midnight Motorist Arcade» (ID 205, цена 170, Entertainment 4) и запуск плейтеста кликом по [coin slot 2]: [exit to] = 2 -> Frame.JumpToFrame(8) -> frame_08."
+    },
+    {
+      "step": 2,
+      "frame": "frame_08 (Midnight Driver Arcade)",
+      "events": "[1]-[8], [14]-[15], [30], [42], [44]",
+      "detail": "Отсчёт [GO] 1..5 с шагом 1000ms (спрайты 3, 2, 1, GO). На [GO] = 4 включается управление WASD, звук двигателя drive2 (vol 25), HUD ([LAP] = 'LAP 1', [mph], [mph 2]); на [GO] = 5 стартует музыка '240 Bits Per Mile draft 2' и разблокируется выход по Esc ([0])."
+    },
+    {
+      "step": 3,
+      "frame": "frame_08 (Midnight Driver Arcade)",
+      "events": "[9]-[13], [18]-[29], [31], [34]-[37], [49]",
+      "detail": "Езда по 4-полосной трассе: [scroll] ускоряется до 150 (+1/50ms) и до 200 (+1/200ms); при [mph] > 150 начисляются очки [mph 2] -> глобальный [bonus CS]; столкновение с [right car]/[left car] сбрасывает скорость до 5 и запускает вращение [car 2] anim 12; пересечение [lap 2] (x=18170) при [lap] < 4 переносит [scroll].X на 950 и увеличивает [lap] на +1."
+    },
+    {
+      "step": 4,
+      "frame": "frame_08 (Midnight Driver Arcade) [обычный финал]",
+      "events": "[32]-[33], [40]-[41], [43], [45]-[48]",
+      "detail": "На 4-м круге через 1000ms ставится [car].alt0 = 1 ([33]). Пересечение [lap 2] при [lap] >= 4 и [car].alt0 = 1 показывает [goal] ('GOAL'), блокирует управление ([car].alt0 = 2), скрывает HUD, и через 3000ms затемняет экран и вызывает Frame.JumpToFrame(1) -> frame_05 (blueprint mode, frameHandles['1'] = 5)."
+    },
+    {
+      "step": 5,
+      "frame": "frame_08 (Midnight Driver Arcade) [тайный путь]",
+      "events": "[38]-[39]",
+      "detail": "При [lap] = 4 становится видимым чёрный проём [turn down] @ (14044, 1086) в нижней границе дороги ([38]). Касание [car] с [turn down] при зажатой клавише S (Key 83) вызывает Frame.NextFrame() -> frame_09 ([39]). Иных условий (скорость, очки, отсутствие аварий) нет."
+    },
+    {
+      "step": 6,
+      "frame": "frame_09 (car black)",
+      "events": "[0]-[1]",
+      "detail": "Остановка всех звуков ([0]), чёрный экран 1000ms, затем Frame.NextFrame() -> frame_10 ('Later that night') ([1])."
+    },
+    {
+      "step": 7,
+      "frame": "frame_10 (Later that night) [дорога, курган, JR's]",
+      "events": "[1]-[2], [4]-[29], [32]-[33]",
+      "detail": "Езда на фиолетовой машине [Active] ([in car?] = 0, шаг 50px/100ms). Проезд 10 триггеров [vol] снижает музыку 'Smashing Windshields v2' (90->0) и усиливает дождь 'rain2' (10->100) ([25]). В 3 зонах [get out] клавиша A высаживает [person] ([in car?] = 1, шаг 20px/100ms), клавиша D возвращает в машину: (1) скрытая поляна с курганом Backdrop 14 через проходимый Backdrop 12 (без событий), (2) парковка JR's с 1-разовым диалогом [person 2] ([32]-[33]), (3) дом в лесу Backdrop 11."
+    },
+    {
+      "step": 8,
+      "frame": "frame_10 (Later that night) [дом и цикл progression]",
+      "events": "[3], [30]-[31], [34], [36]-[57]",
+      "detail": "На триггере [enter] @ (4263, 8994) клавиша W телепортирует игрока в (16344, 10586) и ставит [in car?] = 2 (шаг 40px/100ms, крупный спрайт [person] anim 12, [48]). Вход через [hide rain] глушит уличный дождь и включает rain3 ([43]), барьер [block] запирает выход вниз ([45]). Опциональный [talk 2] запускает диалог человека в кресле ([49], [34]). Обязательный цикл у закрытой двери [open up] / [open up 2]: progression 0->3 (knock1, [50]-[51]) -> 4 ([52]-[53]) -> 5 (knock3, [54]-[55]) -> 6 ([56]-[57], убирает [block] на (16500, 11450))."
+    },
+    {
+      "step": 9,
+      "frame": "frame_10 (Later that night) [задний двор и флаг lo2]",
+      "events": "[42], [59]-[65]",
+      "detail": "Выход на улицу ([show rain] возвращает визуальный дождь и rain2), обход дома к разбитому окну Backdrop 22 и следам (11 человеческих Backdrop 21 + 2 трёхпалых Backdrop 28/29). Касание триггера [lats] @ (15763, 6579) при progression = 6 ([59]) записывает INI FNAF6 'lo2' = 1 и запускает финальную реплику ([60], progression = 8). Закрытие диалога ([61]) запускает затемнение и Frame.JumpToFrame(1) -> frame_05 ([65])."
+    },
+    {
+      "step": 10,
+      "frame": "frame_05 (blueprint mode) / frame_24 (completion ending) / frame_35 (credits)",
+      "events": "frame_05 [794]; frame_24 [24]",
+      "detail": "При lo1 = 1 (Fruity Maze), lo2 = 1 (Midnight Motorist) и lo3 = 1 (Security Puppet) в INI CERT записывается '6th' = 1, открывающий сертификат Lorekeeper и экран шести могил (img 01808) в frame_35 (credits)."
+    }
+  ],
+  "lines": [
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[33] (trigger [32])",
+      "speaker": "Зелёный человек у входа в JR's ([person 2])",
+      "color": "0, 192, 0",
+      "text": "Come on, you know you can't be here. Don't make this more difficult than it has to be."
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[34] (trigger [49])",
+      "speaker": "Человек в сером в кресле у ТВ (Backdrop 26)",
+      "color": "180, 180, 180",
+      "text": "Leave him alone tonight. He had a rough day."
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[51] (trigger [50], knock1)",
+      "speaker": "Жёлто-оранжевый человек ([person])",
+      "color": "192, 192, 0",
+      "text": "I told you not to close your door."
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[53] (trigger [52])",
+      "speaker": "Жёлто-оранжевый человек ([person])",
+      "color": "192, 192, 0",
+      "text": "This is my house. He can't ignore me like that."
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[55] (trigger [54], knock3)",
+      "speaker": "Жёлто-оранжевый человек ([person])",
+      "color": "192, 192, 0",
+      "text": "OPEN THE DOOR!"
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[57] (trigger [56])",
+      "speaker": "Жёлто-оранжевый человек ([person])",
+      "color": "192, 192, 0",
+      "text": "I'll find a way in from outside..."
+    },
+    {
+      "frame": "frame_10 (Later that night)",
+      "event": "[60] (trigger [59], lo2=1)",
+      "speaker": "Жёлто-оранжевый человек ([person])",
+      "color": "192, 192, 0",
+      "text": "Ran off to that place again. He will be sorry when he gets back."
+    },
+    {
+      "frame": "frame_08 (Midnight Driver Arcade)",
+      "event": "[15], [23]",
+      "speaker": "HUD ([LAP])",
+      "color": "255, 255, 255",
+      "text": "LAP 1 / LAP 2 / LAP 3 / LAP 4"
+    },
+    {
+      "frame": "frame_08 (Midnight Driver Arcade)",
+      "event": "unused object [LAP 2] (H=516)",
+      "speaker": "Неиспользуемая подсказка",
+      "color": "255, 255, 255",
+      "text": "W\r\nASD"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Кто водитель в Midnight Motorist (Уильям Афтон, Генри или кто-то ещё)?",
+      "verdict": "Вероятнее всего Уильям Афтон (AftonMM): имя кадра 'Later that night', фиолетовая машина, идентичные звуки дождя с Security Puppet, жёлтый текст Уильяма в Fruity Maze и антенна Spring Bonnie на машине Midnight Motor в Five Laps at Freddy's. Прямого имени в коде FFPS нет.",
+      "status": "likely",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.txt L1; events [24], [42]-[43]",
+          "q": "# frame frame_10: Later that night (19200x10800)",
+          "note": "Название кадра и звуки дождя rain2/rain3 совпадают с мини-игрой Security Puppet (frame_50 L51, frame_51 L149), где показана ночь убийства Чарли.",
+          "g": "A"
+        },
+        {
+          "loc": "extract/ffps/frameitems.json H=539 [Active], images 01144..01147",
+          "q": "dominant RGB #584058 / #382838",
+          "note": "Машина игрока в frame_10 фиолетовая, что повторяет фирменную машину Уильяма из FNAF2 Take Cake (frame_23).",
+          "g": "A"
+        },
+        {
+          "loc": "extract/ffps/frame_11 (Fruity Maze), H=630 [great] anim 13 img 01319",
+          "q": "He is over here.",
+          "note": "В соседней мини-игре FFPS Уильям Афтон в костюме Спринг Бонни говорит жёлтым текстом (#f8f000), как и водитель в frame_10 (RGB 192, 192, 0).",
+          "g": "A"
+        },
+        {
+          "loc": "Five Laps at Freddy's (Clickteam, demo 2024)",
+          "q": "Midnight Motor kart with Spring Bonnie antenna topper",
+          "note": "Официально лицензированный спин-офф напрямую связал фиолетовую машину Midnight Motorist со Спринг Бонни (Уильямом Афтоном).",
+          "g": "B"
+        }
+      ]
+    },
+    {
+      "q": "Кого запирают в комнате / кто сбежал через окно (Майкл, Crying Child, Чарли, семья Генри)?",
+      "verdict": "В тексте прямо указан мальчик ('him'/'he'), что исключает Чарли и Элизабет; дверь он запер сам изнутри и сбежал через разбитое окно. Конкретная личность (Crying Child vs Michael Afton vs другой ребёнок) в дампе не задана.",
+      "status": "disputed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.txt events [34], [51], [53], [60]",
+          "q": "Leave him alone tonight. He had a rough day. / I told you not to close your door. / He can't ignore me like that. / Ran off to that place again. He will be sorry when he gets back.",
+          "note": "Мужской род подтверждён дословно; ребёнок сам закрыл дверь от отца и сбежал через разбитое окно Backdrop 22.",
+          "g": "A"
+        },
+        {
+          "loc": "FNAF community (BVRunaway vs MikeRunaway)",
+          "q": "Crying Child vs Michael Afton as the Runaway",
+          "note": "Обе основные ветки AftonMM опираются на интерпретацию таймлайна (до или после 1983) и личности человека в кресле.",
+          "g": "C"
+        }
+      ]
+    },
+    {
+      "q": "Кто сидит в кресле перед телевизором (Майкл или миссис Афтон)?",
+      "verdict": "Имя персонажа в дампе не указано. Серый цвет текста и одежды плюс просмотр ТВ сильно перекликаются с Майклом Афтоном (FNAF4 + SL), но спокойная защитная реплика оставляет популярной альтернативу с миссис Афтон.",
+      "status": "disputed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.txt event [34]; frameitems.json H=587 [Backdrop 26] img 01199",
+          "q": "Leave him alone tonight. He had a rough day. (SetTextColor 180, 180, 180)",
+          "note": "Фигура в кресле одета в серое (#606060) и говорит серым текстом перед телевизором (Backdrop 27, Active 5).",
+          "g": "A"
+        },
+        {
+          "loc": "extract/fnaf4/frame_12.txt L931-943; frame_13.txt L113-122; extract/sl/frame_24.txt",
+          "q": "SetTextColor(\"120, 120, 120\") / tv show",
+          "note": "Старший брат в FNAF4 говорит серым текстом, а Майкл в SL регулярно сидит перед телевизором.",
+          "g": "A"
+        },
+        {
+          "loc": "FNAF Wiki: Midnight Motorist (Couch Person)",
+          "q": "Michael Afton vs Mrs. Afton",
+          "note": "Обе интерпретации остаются недоказанными напрямую из-за отсутствия имени персонажа в файлах.",
+          "g": "C"
+        }
+      ]
+    },
+    {
+      "q": "Почему водитель жёлто-оранжевый, а машина фиолетовая, и есть ли кровь?",
+      "verdict": "Крови в спрайтах frame_08..10 нет. Фиолетовый цвет остался на машине (#584058), а жёлто-оранжевый цвет персонажа (#c09800/#906000) и жёлтый текст (192,192,0) вероятнее всего отделяют Уильяма от фиолетового Майкла из SL и перекликаются с жёлтым текстом Уильяма в Fruity Maze.",
+      "status": "likely",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_08.json & frame_10.json (43 visual sprites)",
+          "q": "Active #584058; person anim0 #c09800, anim12 #906000; no blood sprites",
+          "note": "Красные прямоугольники в дампе: скрытые технические хитбоксы и триггеры, следов крови на спрайтах нет.",
+          "g": "A"
+        },
+        {
+          "loc": "extract/ffps/frame_11 H=630 [great] img 01319; extract/sl/frame_34",
+          "q": "Yellow William text in Fruity Maze vs purple Michael in SL",
+          "note": "Объяснение смены палитры персонажа на жёлто-оранжевую при сохранении фиолетовой машины.",
+          "g": "C"
+        }
+      ]
+    },
+    {
+      "q": "Тот же ли это дом, что в FNAF4 (планировка, мебель, плитка, обои)?",
+      "verdict": "С домом мини-игр FNAF4 (frame_12) планировка, окружение и интерьер не совпадают; в frame_10 дом стоит один в лесу, со сплошным серым полом и синими стенами без обоев и плитки. Однако изолированный дом среди деревьев перекликается с титульным экраном FNAF4 (frame_01).",
+      "status": "disputed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.json (Backdrop 11, 16-18, 22-27; bg 40,40,40)",
+          "q": "Изолированный дом в лесу: 1 гостиная с ТВ и креслом, коридор вверх, 1 запертая дверь, серый пол, синие стены",
+          "note": "Никакой плитки, обоев, комнаты девочки с игрушкой Мангл или городской улицы нет.",
+          "g": "A"
+        },
+        {
+          "loc": "extract/fnaf4/frame_12.txt & frame_01.txt (img 00626)",
+          "q": "Городской дом мини-игр рядом с Fredbear's vs уединённый дом на холме на титульном экране FNAF4",
+          "note": "Внутри самой FNAF4 / SL (Breaker Room) локации дома мини-игр и дома спальни/титульника разведены.",
+          "g": "A"
+        }
+      ]
+    },
+    {
+      "q": "Есть ли связь Midnight Motorist с Sister Location и Майклом?",
+      "verdict": "Прямой программной ссылки нет, но визуальный мотив человека в сером перед мерцающим телевизором (Backdrop 26/27, Active 5) прямо перекликается со сценами просмотра ТВ Майклом в SL (frame_24).",
+      "status": "likely",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.txt (Backdrop 26, 27, Active 5) & extract/sl/frame_24.txt (tv show)",
+          "q": "Человек в кресле перед телевизором с мигающим светом экрана",
+          "note": "Повторяющийся визуальный образ просмотра ТВ дома ночью.",
+          "g": "A"
+        }
+      ]
+    },
+    {
+      "q": "Что означают строки 'I think you've had enough' и 'I'll be back' в Midnight Motorist?",
+      "verdict": "Опровергнуто: обеих строк в frame_08..10 и во всём текстовом дампе FFPS нет. Это смешение с реальными репликами у JR's, у следов и голосовой репликой Scraptrap.",
+      "status": "debunked",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_*.txt (full grep)",
+          "q": "0 matches for 'had enough' and 'I'll be back'",
+          "note": "В frame_10 [33] звучит 'Come on, you know you can't be here. Don't make this more difficult than it has to be.'; в [60]: 'Ran off to that place again. He will be sorry when he gets back.'; в sounds.json H=207: голосовой файл 'Ialwayscomeback'.",
+          "g": "A"
+        }
+      ]
+    },
+    {
+      "q": "Как Midnight Motorist связана с Fruity Maze (Сюзи) и Security Puppet (Чарли)?",
+      "verdict": "Прямо подтверждено кодом игры: три мини-игры образуют обязательную тройку флагов Lorekeeper (lo1, lo2, lo3), а Midnight Motorist разделяет с Security Puppet те же звуки дождя (rain2, rain3) и с Fruity Maze: жёлтый цвет текста Уильяма.",
+      "status": "confirmed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_05.txt [794]; frame_24.txt [24]; frame_11.txt [142]; frame_10.txt [59]; frame_51.txt [53]",
+          "q": "if [lo1]=1 & [lo2]=1 & [lo3]=1 -> Ini CERT '6th' = 1",
+          "note": "lo1 = Fruity Maze (Сюзи), lo2 = Later that night (Midnight Motorist), lo3 = puppet 3 (Security Puppet / Чарли); все три открывают экран 6 могил в frame_35 (credits).",
+          "g": "A"
+        },
+        {
+          "loc": "extract/ffps/frame_10.txt [24], [42]-[43]; frame_50.txt L51; frame_51.txt L149",
+          "q": "sound:rain2 & sound:rain3",
+          "note": "Обе мини-игры используют один и тот же дуэт звуков уличного и приглушённого комнатного дождя.",
+          "g": "A"
+        }
+      ]
+    },
+    {
+      "q": "Что такое JR's, земляная насыпь в лесу и трёхпалые следы за домом?",
+      "verdict": "В дампе нет текстовых или программных объяснений: JR's имеет лишь реплику охранника/знакомого, насыпь вообще не связана с событиями, а два трёхпалых следа статичны у кустов.",
+      "status": "disputed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_10.json (Backdrop 4, 14, 28, 29; Active 4)",
+          "q": "Backdrop 14 (img 01182) @ (4420,1371); Backdrop 28/29 (img 01342/01571) @ (15520,6935)/(15576,6878)",
+          "note": "Ни курган, ни трёхпалые следы не имеют ссылок в событиях; JR's не названо баром или пиццерией в коде.",
+          "g": "A"
+        },
+        {
+          "loc": "FNAF Wiki / community theories",
+          "q": "JR's = bar vs FNAF2; Mound = grave vs Twisted vs SL entrance; Footprints = Shadow Freddy / Golden Freddy / Spring Bonnie",
+          "note": "Остаётся предметом фанатских теорий без прямого подтверждения в FFPS.",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "q": "Есть ли непосещаемые или неиспользуемые объекты, строки и события в frame_08..10?",
+      "verdict": "Подтверждено: найдены неиспользуемый текстовый объект [LAP 2] ('W\\r\\nASD'), неиспользуемый спрайт [big man] с 3 уникальными кадрами, недостижимое событие [35] ([mph] > 200) и ряд отладочных/остаточных объектов.",
+      "status": "confirmed",
+      "evidence": [
+        {
+          "loc": "extract/ffps/frame_08.json & frame_08.txt ([15], [28], [35], [44])",
+          "q": "H=516 [LAP 2] = 'W\\r\\nASD'; H=508 [Active]; H=515 [max speed]; H=51 [music 2]; event [35] [mph] > 200 unreachable",
+          "note": "Скорость [scroll] ограничена < 200 в [28], поэтому [35] никогда не срабатывает; [LAP 2] заменён спрайтом [wasd].",
+          "g": "A"
+        },
+        {
+          "loc": "extract/ffps/frame_09.json & frame_10.json",
+          "q": "H=528 [Active 3] (img 00032); H=575 [big man] @ (-365,-306) frames 01187..01189; H=538 [Counter] @ (231,-383)",
+          "note": "[big man] не вызывается событиями и содержит черновые дубликаты ходьбы большого оранжевого человека; [Counter] пишет X камеры за экраном.",
+          "g": "A"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {"file": "atlas/media/game/ffps_mm/f08_road_bg.png", "what": "frame_08 Quick Backdrop (H=498, img 01057): фон 4-полосной дороги аркады"},
+    {"file": "atlas/media/game/ffps_mm/f08_finish_checker.png", "what": "frame_08 Quick Backdrop 3 (H=506, img 01076): клетчатый тайл финишной черты"},
+    {"file": "atlas/media/game/ffps_mm/f08_player_car.png", "what": "frame_08 car 2 (H=514, img 01083): машина игрока с неоновым розово-фиолетовым контуром"},
+    {"file": "atlas/media/game/ffps_mm/f08_player_car_spin.png", "what": "frame_08 car 2 anim 12 (H=514, img 01086): кадр вращения машины после аварии"},
+    {"file": "atlas/media/game/ffps_mm/f08_traffic_car_right.png", "what": "frame_08 right car (H=510, img 01080): попутная машина трафика"},
+    {"file": "atlas/media/game/ffps_mm/f08_traffic_car_left.png", "what": "frame_08 left car (H=511, img 01081): встречная машина трафика"},
+    {"file": "atlas/media/game/ffps_mm/f08_countdown_3.png", "what": "frame_08 3 anim 0 (H=504, img 01072): отсчёт «3»"},
+    {"file": "atlas/media/game/ffps_mm/f08_countdown_go.png", "what": "frame_08 3 anim 14 (H=504, img 01075): надпись старта «GO»"},
+    {"file": "atlas/media/game/ffps_mm/f08_lap_banner.png", "what": "frame_08 lap 3 (H=509, img 01078): баннер нового круга «LAP»"},
+    {"file": "atlas/media/game/ffps_mm/f08_goal_banner.png", "what": "frame_08 goal (H=519, img 01118): финальный баннер «GOAL»"},
+    {"file": "atlas/media/game/ffps_mm/f08_hud_mph.png", "what": "frame_08 Active 3 (H=517, img 01103): надпись HUD «MPH»"},
+    {"file": "atlas/media/game/ffps_mm/f08_wasd_hint.png", "what": "frame_08 wasd (H=526, img 01122): стартовая подсказка управления WASD"},
+    {"file": "atlas/media/game/ffps_mm/f08_turn_down_gap.png", "what": "frame_08 turn down (H=525, img 01121): чёрный проём-съезд на 4-м круге"},
+    {"file": "atlas/media/game/ffps_mm/f10_purple_car_right.png", "what": "frame_10 Active dir 0 (H=539, img 01144): фиолетовая машина игрока (#584058), вид вправо"},
+    {"file": "atlas/media/game/ffps_mm/f10_purple_car_down.png", "what": "frame_10 Active dir 24 (H=539, img 01147): фиолетовая машина игрока, вид вниз"},
+    {"file": "atlas/media/game/ffps_mm/f10_orange_guy_small_walk1.png", "what": "frame_10 person anim 0 (H=549, img 01154): маленький жёлто-оранжевый силуэт водителя снаружи (#c09800), кадр 1"},
+    {"file": "atlas/media/game/ffps_mm/f10_orange_guy_small_walk2.png", "what": "frame_10 person anim 0 (H=549, img 01155): маленький жёлто-оранжевый силуэт водителя снаружи, кадр 2"},
+    {"file": "atlas/media/game/ffps_mm/f10_orange_guy_big_right.png", "what": "frame_10 person anim 12 dir 0 (H=549, img 01160): крупный сгорбленный оранжевый человек в доме (#906000), вправо"},
+    {"file": "atlas/media/game/ffps_mm/f10_orange_guy_big_left.png", "what": "frame_10 person anim 12 dir 16 (H=549, img 01163): крупный сгорбленный оранжевый человек в доме, влево"},
+    {"file": "atlas/media/game/ffps_mm/f10_unused_big_man.png", "what": "frame_10 big man dir 16 (H=575, img 01187): неиспользуемый спрайт за экраном (-365, -306)"},
+    {"file": "atlas/media/game/ffps_mm/f10_green_guy_jrs.png", "what": "frame_10 person 2 (H=561, img 01176): зелёный человек у входа в JR's (#589800)"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_building.png", "what": "frame_10 Backdrop 4 (H=553, img 01167): здание JR's"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_sign_lit.png", "what": "frame_10 Active 4 frame 0 (H=560, img 01174): мигающая вывеска JR's, светлый кадр"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_sign_dim.png", "what": "frame_10 Active 4 frame 1 (H=560, img 01175): мигающая вывеска JR's, тёмный кадр"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_parked_car_blue.png", "what": "frame_10 Backdrop 7 (H=556, img 01170): синяя припаркованная машина у JR's"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_parked_car_teal.png", "what": "frame_10 Backdrop 8 (H=557, img 01171): бирюзовая припаркованная машина у JR's"},
+    {"file": "atlas/media/game/ffps_mm/f10_jrs_parked_car_red.png", "what": "frame_10 Backdrop 9 (H=558, img 01172): тёмно-красная припаркованная машина у JR's"},
+    {"file": "atlas/media/game/ffps_mm/f10_mound.png", "what": "frame_10 Backdrop 14 (H=569, img 01182): земляная насыпь / курган на скрытой лесной поляне"},
+    {"file": "atlas/media/game/ffps_mm/f10_pine_tree.png", "what": "frame_10 Quick Backdrop 3..8 (H=540, img 01148): хвойное дерево леса"},
+    {"file": "atlas/media/game/ffps_mm/f10_house_exterior.png", "what": "frame_10 Backdrop 11 (H=565, img 01178): дом в лесу на карте мира"},
+    {"file": "atlas/media/game/ffps_mm/f10_couch_person.png", "what": "frame_10 Backdrop 26 (H=587, img 01199): человек в сером в кресле перед телевизором"},
+    {"file": "atlas/media/game/ffps_mm/f10_tv.png", "what": "frame_10 Backdrop 27 (H=588, img 01200): телевизор на тумбочке"},
+    {"file": "atlas/media/game/ffps_mm/f10_tv_glow.png", "what": "frame_10 Active 5 frame 1 (H=590, img 01203): мигающий отсвет от телевизора на полу"},
+    {"file": "atlas/media/game/ffps_mm/f10_locked_door.png", "what": "frame_10 Backdrop 25 (H=586, img 01198): закрытая коричневая дверь комнаты ребёнка"},
+    {"file": "atlas/media/game/ffps_mm/f10_window_broken.png", "what": "frame_10 Backdrop 22 (H=583, img 01195): разбитое окно на северной стене дома"},
+    {"file": "atlas/media/game/ffps_mm/f10_window_intact.png", "what": "frame_10 Backdrop 23 (H=584, img 01196): целое окно на северной стене дома"},
+    {"file": "atlas/media/game/ffps_mm/f10_window_side.png", "what": "frame_10 Backdrop 24 (H=585, img 01197): вертикальное окно на западной стене дома"},
+    {"file": "atlas/media/game/ffps_mm/f10_footprint_human.png", "what": "frame_10 Backdrop 21 (H=582, img 01194): маленький человеческий след от разбитого окна (11 шт.)"},
+    {"file": "atlas/media/game/ffps_mm/f10_footprint_animatronic_left.png", "what": "frame_10 Backdrop 28 (H=596, img 01342): левый трёхпалый след аниматроника у кустов"},
+    {"file": "atlas/media/game/ffps_mm/f10_footprint_animatronic_right.png", "what": "frame_10 Backdrop 29 (H=597, img 01571): правый трёхпалый след аниматроника у кустов"},
+    {"file": "atlas/media/game/ffps_mm/f10_trash_can.png", "what": "frame_10 Backdrop 19 (H=578, img 01192): мусорный бак у восточной стены дома (3 шт.)"},
+    {"file": "atlas/media/game/ffps_mm/f10_bush.png", "what": "frame_10 bush (H=577, img 01191): куст по периметру дома (22 шт.)"},
+    {"file": "atlas/media/game/ffps_mm/f10_rain_frame.png", "what": "frame_10 Active 2 frame 0 (H=546, img 01149): спрайт уличного дождя на слое 2"}
+  ]
+}

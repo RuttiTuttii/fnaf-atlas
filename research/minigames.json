@@ -1,0 +1,991 @@
+[
+  {
+    "id": "mg-fnaf2-take-cake",
+    "game": "fnaf2",
+    "title": "Take Cake to the Children",
+    "where": "extract/fnaf2/frame_23.txt (\"minigame 1\", 1024x768); запуск: frame_04.txt [3] (1/10 после смерти -> JumpToFrame(22) -> frame_21 [1] при turn=2)",
+    "what": "Игрок управляет [bear] (Фредди/Фредбер) в небольшой комнате с шестью [kid], которых нужно кормить тортом (у детей таймер меняет анимацию 0 -> 12 -> 13). Снаружи здания стоит [kid 2]. На 20-й секунде [9] скорость передвижения игрока падает ([add to timer] растёт), подъезжает фиолетовый [car] [16], из него выходит [man] (Purple Guy) [18], а [kid 2] переключается на анимацию 14 (плач) [18]. Через 18 секунд [man] исчезает [20], начинаются помехи [start fading]=1 и на экране появляется скример Марионетки ([attack animation] ForceAnimation(20), звук Xscream2) [41]-[43]. Фоном голос по буквам произносит S-A-V-E-H-I-M [31]-[38].",
+    "lines": [
+      "Take cake to the children.",
+      "S-A-V-E-H-I-M"
+    ],
+    "meaning": "Первое каноническое убийство Уильяма Афтона за пределами заведения, жертва снаружи (Charlie Emily, позже подтверждено в FFPS Security Puppet: frame_51 + голос Henry в frame_39) даёт начало одержимости Марионетки. Переход в FNAF2 [attack animation] ForceAnimation(20) прямо связывает [kid 2] с Марионеткой.",
+    "disputes": [
+      {
+        "q": "Локация: Fredbear's Family Diner или первая Freddy Fazbear's Pizza?",
+        "verdict": "В дампе [bear] не имеет фиолетовой шляпы, а [Backdrop] не называет заведение. Одна комната с одним бурым медведем совместима с ранним Fredbear's или малой локацией; в FFPS (Security Puppet) сцену расширили и перенесли к Freddy's/боковому переулку.",
+        "status": "disputed"
+      },
+      {
+        "q": "Пол жертвы: звук говорит SAVEHIM, а в FFPS/книгах это девочка (Charlotte)",
+        "verdict": "Буквенный спеллинг в frame_23 [31]-[37] буквально S-A-V-E-H-I-M (A), но позже FFPS (frame_51 + концовка Henry) закрепил эту жертву как дочь Henry (Charlotte). Реткон.",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf2/frame_23.txt [15]-[20], [31]-[43]",
+        "q": "sound:S2, A2, V2, E2, H2, I2, M2; [kid 2].ForceAnimation(14); [attack animation].ForceAnimation(20)",
+        "note": "Подъезд [car], появление [man], плач [kid 2] и скример Марионетки",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf2/frameitems.json #378 (String в frame_23)",
+        "q": "Take cake to the children.",
+        "note": "Строковый объект в кадре frame_23",
+        "g": "A"
+      },
+      {
+        "loc": "extract/ffps/frame_51.txt [53]",
+        "q": "[Ini].kcini.action87(\"lo3\", 1)",
+        "note": "Расширение той же сцены в FFPS Security Puppet (тело у переулка и Марионетка)",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-fnaf2-give-gifts",
+    "game": "fnaf2",
+    "title": "Give Gifts, Give Life",
+    "where": "extract/fnaf2/frame_24.txt (\"minigame 2\", 1024x768); запуск: frame_21.txt [2] (turn=3 -> JumpToFrame(24))",
+    "what": "Игрок управляет [bear] (Марионеткой) в комнате с четырьмя телами детей, расположенными рядом с объектами [chica head], [bonnie head], [freddy head], [freddy head 2]. Сначала при касании каждого ребёнка спавнится подарок [Active 4] и играет cake2 [46]-[49] (фаза \"Give gifts\"). После 4 подарков при возврате в [center] [bear] получает флаг alt15=1, подарки удаляются, [Active] переключается на анимацию 12 (\"Give life\") [50]. При повторном касании каждого из 4 детей показывается соответствующая маска аниматроника, а при 4-м надевании [child 5].AlterableValue(0) становится >= 4: в центре появляется 5-й ребёнок [child 5] [39], счётчики [score 1..4] начинают мелькать случайными цифрами [45], а касание [child 5] (или достижение >= 4) мгновенно запускает [attack animation] ForceAnimation(21) (скример Golden Freddy) [32]-[33], [43]-[44]. Голос произносит H-E-L-P-T-H-E-M [21]-[29].",
+    "lines": [
+      "Give Life.",
+      "H-E-L-P-T-H-E-M"
+    ],
+    "meaning": "Показывает, как Марионетка связывает души четырёх жертв MCI (Freddy, Bonnie, Chica, Foxy, где второй [freddy head 2] соответствует Foxy по фанатским спрайтам) с костюмами, тогда как 5-я жертва ([child 5]) появляется без подаренной маски прямо перед скримером Golden Freddy.",
+    "disputes": [
+      {
+        "q": "Является ли сцена буквальным засовыванием трупов в костюмы или символическим пробуждением душ?",
+        "verdict": "В коде сначала кладутся подарки [Active 4], затем показываются головы [chica/bonnie/freddy head] (A). Вместе с газетами FNAF1 о крови и слизи из костюмов и словами Phone Guy чаще трактуется как физическое сокрытие тел (Уильямом или Марионеткой) или передача жизни/одержимости Марионеткой, при этом 5-й ребёнок (Golden Freddy) остаётся отдельным.",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf2/frame_24.txt [21]-[29], [35]-[50]",
+        "q": "sound:H2, E2, L2, P2, T2, H2, E2, M2; [chica head], [bonnie head], [freddy head], [freddy head 2]; [child 5]; [attack animation].ForceAnimation(21)",
+        "note": "Две фазы: подарки и маски; появление [child 5] и скример Golden Freddy",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf2/frameitems.json #407 (String в frame_24)",
+        "q": "Give Life.",
+        "note": "Строковый объект в кадре frame_24",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-fnaf2-savethem",
+    "game": "fnaf2",
+    "title": "SAVETHEM",
+    "where": "extract/fnaf2/frame_19.txt (\"8bit\", 1024x768); запуск: frame_21.txt [0],[3] (turn<=1 или turn=4 -> JumpToFrame(20)) или frame_06.txt [5]-[6] (gameover 1/1000 -> JumpToFrame(19))",
+    "what": "Игрок управляет [Active] (Withered Freddy) в сетке комнат [vertical]x[horizontal] (карта пиццерии FNAF2). На старте [spawn] случайно выбирает точку появления 0..3 [76],[81]-[83]; Марионетка ([phantom right]/[phantom down]/[phantomup]) движется по коридорам в сторону комнаты с подарком [gift] ([vertical]=3, [horizontal]=5) [89]-[101]. По комнатам разбросаны лужи крови [blood 1..4] и пять тел (на одном кадре с [dead chica], [dead bonnie], [Active 3] и в др. точках, см. [17]-[30], [47]). В одной из комнат ([vertical]=4, [horizontal]=4) ходит [he was here] (Mangle, [65]-[69]). В каждой комнате с шансом 4/100 может заспавниться [gf] (Golden Freddy) [39],[77]-[80]. Голос по буквам произносит S-A-V-E-T-H-E-M [1]-[9]. При входе вправо с шансом 1/100 [31],[104] появляется [man] (Фиолетовый человек с бейджем), бежит влево [105] и при столкновении [106] вызывает JumpToFrame(17) (синий/ошибочный экран \"you can't\", в других версиях/объектах [you cant] ведёт на JumpToFrame(21) [102]).",
+    "lines": [
+      "S-A-V-E-T-H-E-M"
+    ],
+    "meaning": "Подтверждает второе массовое убийство (DCI, Dead Children Incident) уже в здании FNAF2 1987 года: на полу уже лежат Mangle ([he was here]), Toy Chica/Toy Bonnie ([dead chica]/[dead bonnie]) или детали в Parts & Service, а 5 новых тел разбросаны по залу. Марионетка пытается позвать Withered Freddy, но Purple Guy останавливает его.",
+    "disputes": [
+      {
+        "q": "Кто убит в SAVETHEM и вселились ли они в Toy-аниматроников?",
+        "verdict": "Пять тел лежат прямо в локации FNAF2 с Toy-аниматрониками (A). Сюжетная роль этих 5 жертв спорна: классическая теория (C) связывает их с Toy-линейкой (как минимум Mangle/Toy Freddy/Toy Bonnie/Toy Chica/BB), альтернативные версии (D) считают их забытым/неразрешённым сюжетом.",
+        "status": "likely"
+      },
+      {
+        "q": "Что именно держит Purple Guy в SAVETHEM?",
+        "verdict": "В дампе fnaf2/images отсутствует, но сам объект назван [man] [104]-[106], а столкновение вызывает JumpToFrame(17) (завершение с экраном ошибки).",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf2/frame_19.txt [1]-[9], [17]-[30], [47], [65]-[80], [95]-[106]",
+        "q": "sound:S2, A2, V2, E2, T2, H2, E2, M2; [he was here]; [gf]; [you cant]; [man] -> JumpToFrame(17)",
+        "note": "Сетка пиццерии FNAF2, Mangle, редкий Golden Freddy, бегущий Purple Guy",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf2/rare.json (8bit [77]-[80], [104]; gameover [5]-[6])",
+        "q": "p=0.01 ([gf], [man]), p=0.001 (gameover -> JumpToFrame(19))",
+        "note": "Шансы появления Golden Freddy, Purple Guy и редкого запуска из Game Over",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-fnaf2-foxy-gogogo",
+    "game": "fnaf2",
+    "title": "Foxy Go! Go! Go!",
+    "where": "extract/fnaf2/frame_25.txt (\"minigame 3\", 2048x768); запуск: frame_21.txt [4] (turn=5 -> JumpToFrame(25))",
+    "what": "Игрок управляет [bear] (Фокси) в Pirate Cove (левый экран, занавески [Active 3]). После 5 секунд ожидания [46]-[47] появляется стрелка [arrow] [47] и разрешается идти вправо [3]-[6] в комнату праздника с 5 детьми [Active 7]. Дважды ([cycles] < 2) при входе в [trigger party] запускается праздник с фейерверками [pop] [48]-[55], затем мини-игра откатывается в начало [55]. На третий раз ([cycles] >= 2) в левом углу Pirate Cove стоит улыбающийся [man] (Purple Guy), а все 5 детей [Active 7] переключены на анимацию 12 (мёртвые) [56]. При входе вправо и касании [trigger party 2] запускается скример Фокси ([attack animation] ForceAnimation(15), Xscream2) [24],[57]. Заметен баг/остаток шаблона: события [19]-[22] крутят счётчик [voice] 1..8, но звук букв не проигрывается.",
+    "lines": [
+      "Hurray!"
+    ],
+    "meaning": "Иллюстрирует раннее убийство 5 детей (MCI) в пиццерии с Pirate Cove: Purple Guy использует Фокси / шоу, а на третий раз дети уже мертвы, что соотносится с инцидентом пропавших детей и изоляцией Фокси.",
+    "disputes": [
+      {
+        "q": "Относится ли Foxy Go Go Go к MCI (5 детей) или к отдельному инциденту?",
+        "verdict": "Пять детей в ресторане с работающим Фокси в Pirate Cove и улыбающийся Purple Guy на фоне (A) с высокой вероятностью изображают MCI в первой Freddy Fazbear's Pizza до закрытия Пиратской бухты (C), хотя прямая привязка к дате в дампе отсутствует.",
+        "status": "likely"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf2/frame_25.txt [24], [48]-[58]",
+        "q": "[cycles] >= 2 -> [man].Show(), [Active 7].ForceAnimation(12); [trigger party 2] -> [attack animation].ForceAnimation(15)",
+        "note": "Два цикла праздника и третий цикл с Purple Guy и 5 мёртвыми детьми",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf2/frameitems.json #429 (String в frame_25)",
+        "q": "Hurray!",
+        "note": "Строковый объект в кадре frame_25",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-fnaf3-follow-me",
+    "game": "fnaf3",
+    "title": "Follow Me (5 мини-игр после ночей)",
+    "where": "extract/fnaf3/frame_16.txt (\"cutscenes\", 1024x768); переход после ночей 1..5 из frame_05.txt [4]-[8] -> frame_18.txt (\"load\") -> JumpToFrame(12) (handle 12 = frame_16 по meta.json)",
+    "what": "Пять эпизодов ([cutscene]=1..5) в заброшенной пиццерии FNAF1 с дождём ([raindrop]/[drop fall]) и крысами ([rat]). В ночах 1-4 игрок управляет Freddy ([Active]), Bonnie ([bonnie walk]), Chica ([chica walk]) и Foxy ([foxy walk]), следуя за тенью [shadow right/up/down] (Shadow Freddy), пока мигает [follow me] [95]-[106]. Попытка войти в верхнюю правую комнату ([vertical]=2, [horizontal]=5) блокируется барьером с красной надписью [ERR] [75]-[77] (Safe Room, невидимая для аниматроников). На обратном пути из безопасной комнаты выскакивает [man 1] (William Afton) [108], играет crazy garble [109] и разбирает аниматроника ([take apart] и [f parts]/[bonnie parts]/[Active 3]/[foxy parts]) [114]-[117]; обломки остаются лежать в центре [120]-[123] в следующих эпизодах. На 5-ю ночь ([cutscene]=5) игрок управляет духом ребёнка [child] [130], заходит в заблокированную ранее Safe Room, где стоят ещё 4 духа [child 2], 3 автомата [arcade] и костюм [Active 4] (Spring Bonnie) [156]. Загнанный в угол [man] (4 пробежки [count trips]=4, звук run/scare) [141]-[162] забирается в костюм [Active 4] [164], смеётся [178], срабатывают пружинные замки (sound:crush, брызги крови [brud], [Active 4] anim 15..17) [165]-[183], и William Afton остаётся умирать как Springtrap.",
+    "lines": [
+      "f\ni\nn\nd\n\nm\ne"
+    ],
+    "meaning": "Ключевая связка между FNAF1 и FNAF3: объясняет уничтожение классических аниматроников, освобождение их душ в Safe Room, происхождение Springtrap и физическую гибель William Afton в пружинном костюме.",
+    "disputes": [
+      {
+        "q": "Кто такой Shadow Freddy в Follow Me и зачем он ведёт аниматроников к Уильяму?",
+        "verdict": "По коду объект использует спрайт фиолетового Фредди и плакат [follow me] [95]-[106], заманивая всех четверых ровно к двери Safe Room, откуда выходит [man 1]. Мотив (помощник Уильяма из его злобы/агонии или попытка душ/тени навести аниматроников на убийцу, чтобы освободиться) прямо в коде не раскрыт.",
+        "status": "disputed"
+      },
+      {
+        "q": "Почему в frame_16 у аниматроников-классики есть пуговицы и узор (как в FNAF1+FNAF2)?",
+        "verdict": "Деталь 8-битных спрайтов (A); в комьюнити спорили о таймлайне (до FNAF1 или после FNAF1), но наличие заколоченной комнаты с аркадами, протекающей крыши, крыс и финального закрытия FNAF1 локации (на сцене классические Freddy/Bonnie/Chica, Pirate Cove закрыта [curtain]) указывает на период после закрытия пиццерии FNAF1 (B/C).",
+        "status": "likely"
+      },
+      {
+        "q": "Слова Скотта: \"Follow Me\" и отсылка в FNAF2/FNAF3",
+        "verdict": "События [156]-[183] в frame_16 однозначно показывают смерть Уильяма Афтона в Spring Bonnie и переход в FNAF3 через frame_17 (\"end\") в плохую/хорошую концовку.",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_16.txt [75]-[77], [95]-[123], [156]-[183]",
+        "q": "[ERR]; [follow me]; [man 1] -> [take apart]; [man run] -> [Active 4] (sound:crush, [brud])",
+        "note": "Блокировка Safe Room, разбор четвёрки и спринглок Уильяма Афтона",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frameitems.json (String в frame_16)",
+        "q": "f\\r\\ni\\r\\nn\\r\\nd\\r\\n\\r\\nm\\r\\ne",
+        "note": "Скрытый/заэкранный String \"find me\" в frame_16",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_05.txt [0], [4]-[8] и frame_18.txt [1]-[2]",
+        "q": "[cutscene] = [night number] - 1; JumpToFrame(13) -> frame_18 -> JumpToFrame(12)",
+        "note": "Маршрут запуска Follow Me после ночей 1-5 через meta.json frameHandles",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00471.png"
+  },
+  {
+    "id": "mg-fnaf3-bb-air-adventure",
+    "game": "fnaf3",
+    "title": "BB's Air Adventure",
+    "where": "extract/fnaf3/frame_19.txt (\"BB\", 3072x2304); запуск: frame_03.txt [701] (двойной клик по рисунку BB [bb double] на CAM 08, [08]=1 -> JumpToFrame(15), handle 15 = frame_19)",
+    "what": "Платформер-побочная мини-игра за Balloon Boy ([Active]). В первой комнате нужно собрать 7 шариков ([collect]) и войти в [exit] (обычное прохождение [29]-[30]). Для секретного пути нужно пройти/выпасть через левую стену ([watch screen] сдвигается [13]-[16]), спуститься в нижнюю правую комнату (2048,1536) и подобрать голубой шар [get this] [21]: это выставляет в ini \"bb\"=1, активируя скрытые шары [balloons] во всех остальных секретных мини-играх [27]. Позже, если уже собран торт в Mangle's Quest ([cake]=1 [26]), нужно вернуться в BB's Air Adventure и пройти к плачущему ребёнку [Active 6] в правой комнате (2484,1106) и [big cake] [31]-[34], что выставляет ini \"k1\"=1 (освобождение первого ребёнка для Happiest Day).",
+    "lines": [
+      "exit"
+    ],
+    "meaning": "Первый обязательный шаг цепочки Good Ending / Happiest Day: открывает платформенные шары для прохождения остальных мини-игр и позволяет накормить тортом первого из 4 скрытых детей (k1).",
+    "disputes": [
+      {
+        "q": "Кого символизирует ребёнок [Active 6] в комнате с тремя грустными Balloon Boy?",
+        "verdict": "В Happiest Day (frame_24 [20]) ключ \"k1\" открывает [Active 8], одного из четырёх детей классической четвёрки (вместе с k2, k3, k4). Тройка тёмных фигур [Active 4] внизу (1284..1840, 2212) породила теории о тенях/плачущих, но в коде это просто двигающиеся спрайты.",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [701]",
+        "q": "Input.ObjectClicked({\"IsDouble\": 1}, [bb double]), [08]=1 -> Frame.JumpToFrame(15)",
+        "note": "Условие входа через CAM 08 (любая ночь)",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_19.txt [21], [26]-[27], [31]",
+        "q": "[Ini].kcini.action87(\"bb\", 1); [Ini].kcini.action87(\"k1\", 1)",
+        "note": "Разблокировка шаров (bb) и освобождение первого ребёнка (k1 при cake=1)",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00716.png"
+  },
+  {
+    "id": "mg-fnaf3-mangles-quest",
+    "game": "fnaf3",
+    "title": "Mangle's Quest",
+    "where": "extract/fnaf3/frame_20.txt (\"Mangle\", 3072x2304); запуск: frame_03.txt [694]-[700] (ночь 2, CAM 07, нажатие кнопок автомата [arcade button] -> 3 -> 2 -> 4 -> JumpToFrame(17), handle 17 = frame_20)",
+    "what": "Платформер за Mangle ([Active]): нужно собрать 4 недостающие детали ([Active 6..9]), избегая касания бегающего по полу ребёнка [kid] [24], после чего открывается дверь [exit] [42]. Для секретного пути (после получения \"bb\"=1 в BB's Air Adventure) нужно выйти за край экрана в право-нижней комнате с надписью [exit], пройти по скрытым шарам [balloons] влево мимо гигантской плачущей фигуры (фон [Backdrop 11]/[Backdrop 12]) к [get this] (413,1301) [22]. Подбор [get this] выставляет в ini \"cake\"=1 [22], без чего нельзя отдать торты детям в BB's Air Adventure, Chica's Party, Stage01 и RWQFSFASXC.",
+    "lines": [
+      "Mangle's quest"
+    ],
+    "meaning": "Второй обязательный шаг цепочки Good Ending: даёт \"cake\"=1 (способность передавать торт детям в других мини-играх). Отражает происхождение Mangle как игрушки \"take apart and put back together\" от детей.",
+    "disputes": [
+      {
+        "q": "Кого изображает гигантская плачущая фигура на заднем фоне (секретная комната Mangle's Quest)?",
+        "verdict": "Огромная чёрно-белая фигура со слезами (объект [Backdrop 11]/[Backdrop 12], не интерактивный) созвучна позе Puppet или Crying Child (C), но в файлах frame_20 подписи персонажа нет.",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [694]-[700]",
+        "q": "[night number]=2, [07]=1, клики [arcade button] -> [arcade button 3] -> [arcade button 2] -> [arcade button 4] -> JumpToFrame(17)",
+        "note": "Код на игровом автомате CAM 07 в Ночь 2",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_20.txt [22], [28], [38]-[42]",
+        "q": "[Ini].kcini.action87(\"cake\", 1); [Active 6..9]",
+        "note": "Сбор деталей Mangle и получение торта (cake=1)",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frameitems.json (String в frame_20)",
+        "q": "Mangle's quest",
+        "note": "Строковый объект с названием мини-игры",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00875.png"
+  },
+  {
+    "id": "mg-fnaf3-chicas-party",
+    "game": "fnaf3",
+    "title": "Chica's Party",
+    "where": "extract/fnaf3/frame_21.txt (\"Toy Chica\", 3072x2304); запуск: frame_03.txt [702], [706]-[718] (ночь 3, собрать 4 кекса [cupcake 1..4] на камерах 03, 06, 02, 04 -> JumpToFrame(20), handle 20 = frame_21)",
+    "what": "Платформер за Toy Chica ([Active]), где нужно собрать 4 кекса ([collect]) и раздать их 4 грустным детям [Active 8], после чего открывается дверь [exit] [30],[33]. По уровню также преследующе ходит чёрная фигура [Active 9] (Shadow Freddy/Cupcake?). Для секретного торта нужно спрыгнуть в левую нижнюю комнату через [balloons] (при [bb]=1) к [Active 4] и [get this 2] (402,984) [39]: при наличии [cake]=1 ребёнок получает торт, а ini записывает \"k2\"=1 [39].",
+    "lines": [
+      "Chica's party"
+    ],
+    "meaning": "Третий элемент цепочки Happiest Day (k2): освобождает второго ребёнка для финального праздника.",
+    "disputes": [
+      {
+        "q": "Почему в мини-игре Chica's Party дети на фоне Toy Chica выглядят грустными, пока не получат кекс?",
+        "verdict": "Дети [Active 8] (Anim 0 -> Anim 12 после sound:feed) визуализируют механику угощения на празднике и перекликаются с \"happiest day\" (A).",
+        "status": "likely"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [702], [706]-[718]",
+        "q": "[night number]=3, клики [cupcake 1..4] на CAM 03/06/02/04 -> JumpToFrame(20)",
+        "note": "Условие запуска в Ночь 3",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_21.txt [33], [39]",
+        "q": "[Ini].kcini.action87(\"k2\", 1); [Active 8].ForceAnimation(12)",
+        "note": "Кормление 4 детей кексами и передача торта k2",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frameitems.json (String в frame_21)",
+        "q": "Chica's party",
+        "note": "Строковый объект названия мини-игры",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00907.png"
+  },
+  {
+    "id": "mg-fnaf3-stage01",
+    "game": "fnaf3",
+    "title": "Stage01",
+    "where": "extract/fnaf3/frame_22.txt (\"GFreddy\", 3072x2304); запуск: frame_03.txt [647]-[655], [703] (ночь 4, плитки на стене офиса 3-9-5-2-4-8 -> JumpToFrame(21), handle 21 = frame_22)",
+    "what": "Платформер-глитч за Fredbear ([Active]), состоящий из сетки 3x3 комнат: в 8 комнатах повторяется сцена с Spring Bonnie ([Active 8]) и тройкой детей ([Active 9]), а в правой средней комнате детей только двое (координата x=2752 пуста, это расстановка в редакторе, а не исчезновение по коду: см. evidence/fnaf4_fnaf3_findings.md §4 и evidence/fnaf3_stage01_layout.png). Через глитч-триггеры [zip up]/[zip right] [38]-[39] игрок пробивается через стены до 9-й комнаты (верхней правой), где стоит плачущий ребёнок [Active 6] и [big cake] [30]. При [cake]=1 выставляется ini \"k3\"=1 [30]. Обратный код ввода плиток 395248: это 842593 (hex цвета фиолетового, как в FNAF World frame_28 [32]).",
+    "lines": [
+      "stage01"
+    ],
+    "meaning": "Показывает раннюю эпоху Fredbear's Family Diner (Fredbear и Spring Bonnie на одной сцене под названием \"Stage01\") и даёт четвёртого/третьего ключевого ребёнка (\"k3\"=1) для Happiest Day, в фанатской традиции ассоциируемого с Фрицем (Foxy).",
+    "disputes": [
+      {
+        "q": "Куда пропал третий ребёнок в средней правой комнате Stage01: похищение или случайность?",
+        "verdict": "Согласно аудиту в evidence/fnaf4_fnaf3_findings.md §4, экземпляры [Active 9] в средней правой комнате расставлены в редакторе на x=2646 и x=2858 с пустым слотом на x=2752; ни одно событие не удаляет и не создаёт [Active 9] во время игры (A). Поэтому пропуск заложен статически в сборке (намеренно как намёк на пропавшего ребёнка или ошибка копирования: по коду не установить).",
+        "status": "disputed"
+      },
+      {
+        "q": "Почему код входа 3-9-5-2-4-8 повторяется в FNAF World?",
+        "verdict": "В FNAF World frame_28 [32] (Clock 4) прямо фигурирует число 395248 (A), связывая квест часов с мини-игрой Stage01.",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [647]-[655], [703]",
+        "q": "[night number]=4, [key 1] values 3,9,5,2,4,8 -> JumpToFrame(21)",
+        "note": "Ввод кода 3-9-5-2-4-8 на стене офиса в Ночь 4",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_22.txt [30], [38]-[39]",
+        "q": "[Ini].kcini.action87(\"k3\", 1)",
+        "note": "Проход по [zip up]/[zip right] и передача торта k3",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/fnaf4_fnaf3_findings.md §4; evidence/fnaf3_stage01_layout.png",
+        "q": "в средней правой комнате детей двое: x=2646 и x=2858, место x=2752 пустое",
+        "note": "Подтверждённый дамп-аудит расстановки Active 9",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00931.png"
+  },
+  {
+    "id": "mg-fnaf3-rwqfsfasxc",
+    "game": "fnaf3",
+    "title": "RWQFSFASXC (Shadow Bonnie Glitch)",
+    "where": "extract/fnaf3/frame_23.txt (\"RWQFSFASXC\", 3072x2304); запуск: frame_03.txt [704]-[705] (ночь 5, двойной клик по тёмной фигурке [dark] на столе офиса -> JumpToFrame(22), handle 22 = frame_23)",
+    "what": "Игрок управляет глитчевым Shadow Bonnie ([Active], при движении/прыжке Animation 12). Удержание [Key: 83] ('S') переносит камеру ([watch screen]) между пятью комнатами предыдущих мини-игр ([view]=1..5: Stage01, BB's Air Adventure, Mangle's Quest, Chica's Party, 5-я комната) [40]-[45]. Выйдя за границы заблокированной комнаты (влево/вниз через барьеры [block] или глитч-коридор) в фиолетовую локацию слева внизу, игрок находит последнего плачущего ребёнка [Active 6] (1084,1474) и при [cake]=1 отдаёт торт, выставляя ini \"k4\"=1 [26]. (Любопытно, что за кадром в frame_23.json остался [String] со значением \"stage01\" от шаблона).",
+    "lines": [
+      "stage01 (остаточный String за кадром в frame_23.json)"
+    ],
+    "meaning": "Последний (4-й) ключ \"k4\"=1 для Happiest Day; также показывает способность Shadow Bonnie перемещаться сквозь воспоминания/пространства мини-игр (связано с темой агонии/проекций и с аналогичной ролью Shadow Bonnie в FNAF World frame_28).",
+    "disputes": [
+      {
+        "q": "Кто такой RWQFSFASXC и почему он помогает освободить ребёнка?",
+        "verdict": "В коде frame_23 он свободно телепортируется между сценами мини-игр [40]-[45] и отдаёт торт [Active 6] [26]. Происхождение (душа жертвы спринглоков, проявление агонии/тени) остаётся предметом фанатских теорий (C/D).",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [704]-[705]",
+        "q": "Input.ObjectClicked({\"IsDouble\": 1}, [dark]), [night number]=5 -> Frame.JumpToFrame(22)",
+        "note": "Двойной клик по фигурке Shadow Bonnie в Ночь 5",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_23.txt [26], [40]-[45]",
+        "q": "[Ini].kcini.action87(\"k4\", 1); [view]=1..5 при KeyDown(83)",
+        "note": "Телепортация между комнатами по клавише S и запись k4=1",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00944.png"
+  },
+  {
+    "id": "mg-fnaf3-happiest-day",
+    "game": "fnaf3",
+    "title": "Happiest Day (Cake / Good Ending)",
+    "where": "extract/fnaf3/frame_24.txt (\"Marion\", 3072x2304); запуск: frame_03.txt [719] (двойной клик по рисунку Марионетки [puppet double] на CAM 03, [03]=1 -> JumpToFrame(23), handle 23 = frame_24)",
+    "what": "Игрок управляет Марионеткой ([Active]), идущей вправо через банкетный зал мимо 5 столов с разноцветными детьми в масках ([Active 9..12, 16]). В конце зала сидит 5-й плачущий ребёнок ([Active 6]) у стола, где стоят 4 души ([Active 8, 13, 14, 15]), видимые только при наличии флагов \"k1\"..\"k4\"=1 из предыдущих мини-игр [20],[50]-[53]. Если ВСЕ четверо видимы ([Active 8, 13, 14, 15] ObjectVisible), пересечение [trigger] [25] открывает большой торт [big cake], записывает ini \"goodend\"=1, дети надевают маски (Golden Freddy, Freddy, Bonnie, Chica, Foxy), а затем все 6 фигур (включая Марионетку) исчезают, оставляя маски на полу [29], пока цветные шары [collect 3] улетают вверх [46]-[48]. После завершения ночи 5 кадр frame_17.txt (\"end\") [2]-[3] проверяет \"goodend\": при 0 ведёт на JumpToFrame(11) (frame_09 \"bad end\", горящие пустые маски), при 1 ведёт на JumpToFrame(9) (frame_10 \"good end\", потухшие 4 маски и музыка ending).",
+    "lines": [
+      "HAPPIEST DAY"
+    ],
+    "meaning": "Кульминация классической трилогии (FNAF1-3): освобождение душ детей MCI и Марионетки. В то же время наличие концовки в UCN и FFPS (MoltenMCI) породило спор, когда именно хронологически происходит Happiest Day (сразу после FNAF3 или после пожара FFPS).",
+    "disputes": [
+      {
+        "q": "Кто сидит в конце стола и кто остальные дети за промежуточными столами?",
+        "verdict": "Четыре друга с k1..k4 + [Active 6] в маске Golden Freddy + Марионетка (A). Пятеро детей за промежуточными столами [Active 9..12, 16] в цветных масках в коде просто статические спрайты (C: в эпоху FFPS/UCN их сопоставляли с Mediocre Melodies: Happy Frog, Mr. Hippo, Pigpatch, Nedd Bear, Orville).",
+        "status": "disputed"
+      },
+      {
+        "q": "Когда хронологически сбывается Happiest Day: после FNAF3 или после FFPS?",
+        "verdict": "В FNAF3 (frame_17) goodend=1 открывает \"good end\" сразу после ночи 5, но по словам Скотта в интервью Dawko (B) ответ на \"какая концовка FNAF3 канон\" \"очень сложный\". Позже FFPS и UCN (души/остаток в Molten Freddy и слова Henry в FFPS) сместили консенсус к тому, что души окончательно упокоились лишь после FFPS.",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf3/frame_03.txt [719]",
+        "q": "Input.ObjectClicked({\"IsDouble\": 1}, [puppet double]), [03]=1 -> Frame.JumpToFrame(23)",
+        "note": "Триггер запуска на CAM 03 (в коде нет ограничения по ночи)",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_24.txt [20], [25]-[29], [46]-[53]",
+        "q": "[Active 8,13,14,15] от k1..k4; [big cake].Show(); [Ini].kcini.action87(\"goodend\", 1); ForceAnimation(12)",
+        "note": "Условие goodend=1 и исчезновение масок с улетающими шарами",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frame_17.txt [2]-[3] и frame_09.txt / frame_10.txt",
+        "q": "[good end]=0 -> JumpToFrame(11) (bad end); [good end]=1 -> JumpToFrame(9) (good end)",
+        "note": "Развилка плохой и хорошей концовки после Follow Me ночи 5",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf3/frameitems.json (String в frame_24)",
+        "q": "HAPPIEST DAY",
+        "note": "Строка заголовка в кадре frame_24",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf3/images/00969.png"
+  },
+  {
+    "id": "mg-fnaf4-cutscenes",
+    "game": "fnaf4",
+    "title": "Кат-сцены между ночами FNAF4 (Nights 0-5)",
+    "where": "extract/fnaf4/frame_12.txt (\"Cutscenes\", 5120x3840); запуск: до ночи 1 (через titlescreen [first scene]=1 -> scene=0) и после ночей 1..5 через frame_05.txt [11] -> JumpToFrame(12)",
+    "what": "Шесть последовательных эпизодов ([scene]=0..5), отсчитывающих дни до вечеринки ([days left] = 5 - [scene] [35]). Scene 0 (5 days): мальчик [boy] заперт в спальне с плюшевым Фредбером [Active 2], брат стучит в дверь [69]-[73]. Scene 1 (4 days): поход по дому, в гостиной игрушка Фокси без головы [Active 14], старший брат пугает маской Фокси [99]. Scene 2 (3 days): мальчик брошен в Fredbear's Family Diner; Фредбер-плюш направляет к выходу, тени [SF 3]/[SF 4] пугают, а при [text]=43 [121] в левой двери на мгновение виден [Active 12] (фиолетовый человек надевает голову костюма на сотрудника [198]-[201]). Scene 3 (2 days): выход на улицу, встреча 5 детей (мальчик с плюшевым Spring Bonnie [kid1], девочка с игрушками [kid 3], смеющийся мальчик [kid 5], мальчик с шариком [kid 4], девочка с рыжими косичками [kid 2]), возврат домой и скример брата из-под кровати [100]. Scene 4 (1 day, [days until text] anim 12): заперт в Parts & Service среди запчастей/костюмов [SF 5..12], кричит \"Please let me out.\" [139]-[141]. Scene 5 (0 days): Укус '83: четверо хулиганов в масках [Active 9,19,20,21] несут [bullies carry] мальчика к сцене с [SF] (Fredbear) и [SB] (Spring Bonnie), засовывают голову в пасть Фредбера; на [kid stuck] >= 200 [184] срабатывает sound:bite, челюсть сжимается [SF].ForceAnimation(13).",
+    "lines": [
+      "What did he do this time?",
+      "He locked you in your room again.",
+      "Don't be scared. I am here with you.",
+      "Tomorrow is another day.",
+      "You know he is hiding again.",
+      "He won't stop until you find him.",
+      "Over there.",
+      "He left without you.",
+      "He knows that you hate it here.",
+      "You are right beside the exit. If you run, you can make it.",
+      "Hurry, run toward the exit.",
+      "Be careful.",
+      "NO! Don't you remember what you saw? The exit is the other way! Hurry and leave.",
+      "It's too late. Hurry the other way and find someone who will help! You know what will happen if he catches you!",
+      "You can find help if you can get past them. You have to be strong.",
+      "He hates you.",
+      "You have to get up.",
+      "You can get out this time, but you have to hurry.",
+      "Where is your plush toy? Mine is Spring Bonnie.",
+      "My Daddy says I have to be careful with him or I will pinch my finger.",
+      "He is a finger trap, he says.",
+      "Why are you crying? Don't you like my toy collection?",
+      "Aren't you the kid who always hides under the table and cries?",
+      "Hahaha! No one else is scared! Why are you? Stop being such a baby!",
+      "Are you going to the party? Everyone is going to the party.",
+      "Oh wait, you have to go! It's YOUR birthday! Haha!",
+      "You'd better watch out! I hear they come to life at night.",
+      "And if you die, they hide your body and never tell anyone.",
+      "Why do you look so worried? See you at the party! Ha ha ha!",
+      "Please let me out.",
+      "PLEASE!",
+      "...please let me out....",
+      "Wow, your brother is kind of a baby isn't he?",
+      "It's hilarious.",
+      "Why don't we help him get a closer look! He will love it!",
+      "No! Please!",
+      "Come on guys, let's give this little man a lift. He wants to get up close and personal!",
+      "No! I don't want to go!",
+      "You heard the little man! He wants to get even closer! Ha ha ha!",
+      "Hey guys, I think the little man said he wants to give Fredbear a big kiss!",
+      "On THREE! One.... two.....",
+      "These are my friends."
+    ],
+    "meaning": "Раскрывает трагедию 1983 года: травлю Плачущего Ребёнка (Crying Child) старшим братом, его страх перед аниматрониками (вызванный увиденным, по-видимому, инцидентом или надеванием пружинного костюма), существование Fredbear's Family Diner и саму трагедию Укуса '83.",
+    "disputes": [
+      {
+        "q": "Укус '83 или Укус '87?",
+        "verdict": "Укус '83 (Fredbear & Friends 1983 на ТВ в доме, подтверждено Скоттом в Reddit-посте 2017 г. (B) и репликами/оформлением Fredbear's Family Diner в дампе).",
+        "status": "confirmed"
+      },
+      {
+        "q": "Является ли Плачущий Ребёнок или его старший брат протагонистом ночей FNAF4?",
+        "verdict": "В мини-играх (frame_12) показан младший брат (Укус '83), но в ночах (frame_03) присутствуют больничные пасхалки (капельница/цветы/таблетки у кровати) и звонок Phone Guy FNAF1, а в Logbook Майкл Афтон (старший брат) рисует Nightmare Fredbear (B). Код frame_12 сам по себе не определяет, кто спит в frame_03.",
+        "status": "disputed"
+      },
+      {
+        "q": "Что \"видел\" Плачущий Ребёнок (\"Don't you remember what you saw?\")?",
+        "verdict": "В коде frame_12 точного ответа нет: реплика [116] звучит перед тенями костюмов на стене, а единственная скрытая сцена в здании это [Active 12] (Purple Guy помогает сотруднику влезть в Spring Bonnie, [121],[198]-[201]).",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf4/frame_12.txt [48]-[52], [80]-[97], [104]-[158], [184], [198]-[201]",
+        "q": "SetString + SetTextColor у [talk box]; sound:bite в [184]; [Active 12] в [198]-[201]",
+        "note": "Все диалоги по цветам RGB, Укус '83 и камео Purple Guy",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/fnaf4_fnaf3_findings.md §1",
+        "q": "255,255,87 (плюшевый Фредбер); 120,120,120 (старший брат); 255,255,160 (девочка с косичками)",
+        "note": "Полная таблица цветов RGB реплик FNAF4",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf4/images/01054.png"
+  },
+  {
+    "id": "mg-fnaf4-plushtrap",
+    "game": "fnaf4",
+    "title": "Fun with Plushtrap (и Fun with Balloon Boy)",
+    "where": "extract/fnaf4/frame_06.txt + frame_07.txt (\"plushtrap game\", 1024x768) и frame_17.txt + frame_18.txt (\"BB game\", Halloween-обновление / Update 1.1)",
+    "what": "Мини-игра между ночами (после ночей 1-4 и из меню Extras): нужно по звуку шагов ([quickwalk1..3], [right to left fastb], [left to right fastb]) отслеживать движение [plushtrap] из кресла [in chair] через 4 боковые комнаты и 3 позиции коридора [hall stage 1..3] и включать фонарик (Ctrl, Key: 17) ровно в момент, когда он находится на крестике [hall stage 3] [32],[38]. Если поймать его на [hall stage 3] до истечения таймера (90/60/45/30 с в зависимости от ночи [53]-[57]), появляется надпись [great!] и ставится [reward]=1 -> следующая ночь начинается с 2 AM вместо 12 AM. Если доходит до [got you] при включённом свете или время [Counter]<=0, происходит скример [45],[52]. В frame_18.txt (Fun with Balloon Boy) используется Nightmare BB и дополнительный счётчик [BB reward].",
+    "lines": [],
+    "meaning": "Игровой мост между кошмарами и образом Spring Bonnie / плюшевой игрушки (связывается с \"finger trap\" Spring Bonnie из frame_12 [94]-[96]). Выигрыш буквально даёт \"фору\" в 2 часа на следующей ночи; сюжетного лора помимо символизма Плюштрапа (и включения Nightmare BB в канон в Halloween update по словам Скотта) немного.",
+    "disputes": [
+      {
+        "q": "Является ли Fun with Plushtrap/BB реальным тестом (как камеры SL 1983) или сном?",
+        "verdict": "В коде SL frame_27 [77]-[87] на мониторах по коду 1983 показаны спальня, кровать и сам коридор Plushtrap со стулом (image 1907, см. evidence/rare_and_codes_findings.md), что связывает коридор Плюштрапа с реальным физическим наблюдением дома Афтона.",
+        "status": "likely"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf4/frame_07.txt [32], [38], [45], [50]-[57]",
+        "q": "KeyDown(17) + [hall stage 3] -> Animation 20 -> [reward]=1; [got you] -> Animation 23 (sound:scream3)",
+        "note": "Механика поимки Плюштрапа на крестике и таймеры по ночам",
+        "g": "A"
+      },
+      {
+        "loc": "extract/fnaf4/frame_18.txt и extract/fnaf4_halloween/frame_18.txt",
+        "q": "[BB reward], Nightmare BB (image 01225.png)",
+        "note": "Вариант Fun with Balloon Boy в Halloween Update",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/rare_and_codes_findings.md (SL код 1983)",
+        "q": "картинки 1906-1908: спальня, коридор со стулом, кровать из дома FNAF4",
+        "note": "Подтверждение коридора Plushtrap на камерах наблюдения SL",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf4/images/00879.png"
+  },
+  {
+    "id": "mg-fnaf4-ending",
+    "game": "fnaf4",
+    "title": "Финал 6-й ночи с Фредбером (и Сундук)",
+    "where": "extract/fnaf4/frame_13.txt (\"ending\", 1024x768), запуск: frame_05.txt [19] (после ночи 6 -> JumpToFrame(13)); связан с frame_09.txt (\"lockbox\", после ночи 7 при challenge mode=0, [20])",
+    "what": "После победы на 6-й ночи плачущий мальчик [Active] (01172.png) стоит на коленях в свете прожектора, позади него плюшевые Фредбер [Active 3], Фредди [Active 2], Бонни [Active 4], Чика [Active 5] и безголовый Фокси [Active 24]. Старший брат (цвет 120,120,120) извиняется [20]-[22]. Начинает играть музыка [23] (sound:ending), и неизвестный голос поочерёдно говорит 5 реплик цветом \"255, 255, 160\" [24],[28],[30],[32],[34], пока игрушки одна за другой исчезают ([Active 5], [Active 4], [Active 2], [Active 24], затем [Active 3]). После \"I will put you back together.\" на 21-й секунде мальчик начинает плакать сильнее ([Active].ForceAnimation(12) [17]), на 25-й секунде исчезает под непрерывный звук кардиомонитора (sound:tone3 [18]), и на 30-й секунде происходит переход на титры/главный экран [19]. Отдельный финал 7-й ночи (frame_09 \"lockbox\") показывает закрытый сундук с двумя замками: при клике замки сдвигаются и уничтожаются, но события открытия крышки в игре нет (см. evidence/fnaf4_fnaf3_findings.md §2).",
+    "lines": [
+      "Can you hear me?",
+      "I don't know if you can hear me.",
+      "....I'm sorry.",
+      "You're broken.",
+      "We are still your friends.",
+      "Do you still believe that?",
+      "I'm still here.",
+      "I will put you back together."
+    ],
+    "meaning": "Фиксирует смерть Плачущего Ребёнка в больнице (кардиомонитор sound:tone3) и обещание \"I will put you back together.\", вокруг которого строится связь FNAF4 с FNAF World (\"We are still your friends. Do you believe that?\" в world/frame_29) и последующими играми.",
+    "disputes": [
+      {
+        "q": "Кто произносит \"I will put you back together.\" в финале: Уильям Афтон, Чарли/Марионетка, Элизабет или сам Фредбер?",
+        "verdict": "По дампу (evidence/fnaf4_fnaf3_findings.md §1) все 5 строк финала [24]-[34] имеют единый цвет \"255, 255, 160\", который не совпадает с плюшевым Фредбером из frame_12 (\"255, 255, 87\"), но совпадает с девочкой с косичками из ночи 3 (\"255, 255, 160\"). Версия, что последнюю фразу говорит другой персонаж, кодом опровергается (цвет один на все 5 реплик); однако т.к. палитра не строго уникальна (192,255,160 делят двое детей), это сильная улика, но не 100% доказательство личности (Charlie/William/Pigtail Girl).",
+        "status": "disputed"
+      },
+      {
+        "q": "Можно ли открыть сундук (frame_09 lockbox)?",
+        "verdict": "Нет: в коде frame_09 событий открытия сундука не существует (A). Совпадает со словами Скотта о \"вещах, которые лучше оставить забытыми\" (B).",
+        "status": "debunked"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/fnaf4/frame_13.txt [17]-[35]",
+        "q": "SetTextColor(\"120, 120, 120\") (брат); SetTextColor(\"255, 255, 160\") (все 5 реплик до \"I will put you back together.\"); sound:tone3",
+        "note": "Точные цвета текста, исчезновение игрушек и звук плоской линии",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/fnaf4_fnaf3_findings.md §1-2",
+        "q": "весь финальный монолог, включая \"I will put you back together\", написан ровно цветом 255,255,160... события, которое открывало бы сундук, нет",
+        "note": "Подтверждённый аудит RGB-цветов и сундука",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/fnaf4/images/01172.png"
+  },
+  {
+    "id": "mg-sl-baby-minigame",
+    "game": "sl",
+    "title": "Circus Baby 8-bit Minigame",
+    "where": "extract/sl/frame_26.txt (\"8-bit Baby Game\", 12800x720); запуск: frame_14.txt [2],[4] (1/5 шанс после смерти, [random]=Random(5)+1=1 -> JumpToFrame(27), handle 27 = frame_26) или Extras frame_18.txt [110] (клик по [little Baby])",
+    "what": "Сайд-скроллер за Circus Baby ([Active]), где за ограниченное время [timer] нужно накормить кексами ([powerup] синий 10 шт., [powerup 2] розовый по 3 за выстрел, [powerup 3] зелёный самонаводящийся) всех детей [Active 6] на 10 экранах. Если дойти до цели [goal 2] без сбора мороженого, игра просто завершается [72]. Если набрать [score] >= 3600 (накормить всех детей), на последнем экране появляется [powerup 4] (мороженое) [70]. Подбор мороженого включает тревожную музыку Turtle CrusherC [49]; при возвращении влево на стартовый экран появляется [Active 8] (Elizabeth Afton: рыжие/светлые волосы, красный бант, зелёные глаза) [43],[75]. Baby стреляет мороженым, замирает, открывает живот ([Active].ForceAnimation(13)) и затягивает [Active 8] внутрь под крик scream op3-2 [77]-[81]. При контакте [Active 8] с [hit box] записывается ini \"keycard\"=1 [80], что открывает Private Room на 5-ю ночь (frame_10 [114]).",
+    "lines": [],
+    "meaning": "Показывает точную механику и момент гибели Элизабет Афтон (дочери Уильяма) внутри Circus Baby, а также объясняет происхождение зелёных глаз Circus Baby (ранее голубых) и открывает путь к Fake Ending с Эннардом.",
+    "disputes": [
+      {
+        "q": "Была ли гибель Элизабет случайностью или частью дизайна Circus Baby?",
+        "verdict": "Описанный самой Baby механизм подсчёта детей (игрок буквально должен \"накормить\" всех и остаться 1-на-1) плюс чертежи Фантайм-аниматроников в SL показывают, что захват ребёнка наедине: заложенная функция машины Уильяма Афтона (A).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/sl/frame_26.txt [49], [70], [75]-[81]",
+        "q": "[score] >= 3600 -> [powerup 4].Show(); [Active 8] + [Active].ForceAnimation(13) -> [Ini].kcini.action87(\"keycard\", 1)",
+        "note": "Условие спавна мороженого, захват Элизабет и выдача ключ-карты",
+        "g": "A"
+      },
+      {
+        "loc": "extract/sl/frame_10.txt [113]-[114]",
+        "q": "[have keycard]=1 -> sound:granted",
+        "note": "Использование keycard для входа в Private Room в Ночь 5",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/sl/images/01497.png"
+  },
+  {
+    "id": "mg-sl-girl-voice",
+    "game": "sl",
+    "title": "Кадр Elizabeth (Girl Voice)",
+    "where": "extract/sl/frame_25.txt (\"Girl Voice\", 1280x720); запуск: перед ночами 1-5 из frame_01 [56]-[57], frame_24 [18], frame_14 [3], а также после Scooping Room (frame_21 [2]-[3] с [end words]=1 -> frame_22)",
+    "what": "Чёрный экран с закадровыми аудиорепликами девочки (Elizabeth Afton): [night 2]=1..5 проигрывают sound:line_1..line_5 перед стартом ночей 1-5 [0]-[4], а при [end words]=1 (после удара Скупера в frame_21 \"red fade out\") звучит финальная реплика sound:line_6 [5] перед переходом в frame_22 \"bathroom\" [12]. Фоном в этом же кадре, как и во всей игре, работает рандомизатор шёпота цифр 1/5/7/8 на канале 31 громкостью 1% (см. evidence/sl_findings.md).",
+    "lines": [
+      "Аудиофайлы в sounds.json: line_1, line_2, line_3, line_4, line_5, line_6 (расшифровка речи только из аудио/вики C: \"Daddy, why won't you let me play with her?\" ... \"Didn't you make her just for me?\" ... \"I don't understand.\": в текстовых строках MFA не продублирована)"
+    ],
+    "meaning": "Прямо подтверждает (через диалог Элизабет с отцом), что Circus Baby была создана Уильямом и что он знал об её опасности, запрещая дочери приближаться к ней, а финальная line_6 перед зеркалом связывает голос Элизабет с действиями Baby/Ennard.",
+    "disputes": [
+      {
+        "q": "Связана ли пасхалка 1/5/7/8 на канале 31 в этом и других кадрах с датой или кодом?",
+        "verdict": "По аудиту evidence/sl_findings.md числа 5, 7, 1, 8 проигрываются случайно каждые 3 с на громкости 1% во всех 36 кадрах SL; порядок \"1578\" не задан кодом (A).",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/sl/frame_25.txt [0]-[12]",
+        "q": "sound:line_1..line_5 по [night 2]=1..5; [end words]=1 -> sound:line_6 -> JumpToFrame(19) (handle 19 = frame_22 bathroom)",
+        "note": "Условия проигрывания всех 6 голосовых реплик Элизабет",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/sl_findings.md",
+        "q": "каждые 3 с score = Random(5): 0 тишина, 1 звук \"5\", 2 звук \"7\", 3 звук \"1\", 4 звук \"8\", всё на канал 31",
+        "note": "Разбор фоновых голосов 1/5/7/8",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-sl-ennard-private-room",
+    "game": "sl",
+    "title": "Ennard: Private Room и Fake Ending",
+    "where": "extract/sl/frame_27.txt (\"Final Encounter\", 1900x800) + frame_24.txt (\"tv show\", при [night 2]=6) + frame_23.txt (\"credits\"); доступ: Ночь 5 Funtime Auditorium frame_10 [114] при ini \"keycard\"=1",
+    "what": "После подбора ключ-карты в мини-игре Baby (frame_26) в Ночь 5 можно свернуть вправо вместо Scooping Room и попасть в Private Room (frame_27). Там нужно отбиваться от [Ennard] через 3 двери до 6 AM [0]-[2],[202]-[206]. На клавиатуре в комнате скрыта пасхалка кода 1983 (frame_27 [77]-[87]): ввод 1-9-8-3 выводит на мониторах screen 2, 3, 4 комнаты дома FNAF4 (спальня, коридор Плюштрапа, кровать: см. evidence/rare_and_codes_findings.md). Выживание до 6 AM переводит через frame_12 (\"win night\") в frame_24 (\"tv show\") с [night 2]=6, где после 4-го эпизода The Immortal and the Restless и миски с Exotic Butters [butters] в тёмную гостиную заползает [Active 9] (Ennard, 02274.png) [40]-[48], после чего frame_23 (\"credits\") показывает плашку [bad ending] (\"Fake Ending\") [15].",
+    "lines": [],
+    "meaning": "Раскрывает сущность Ennard (сплав всех Фантайм-аниматроников), показывает наблюдение за домом FNAF4 через камеры (код 1983) и даёт неканоническую (Fake) концовку, где Ennard выслеживает протагониста дома.",
+    "disputes": [
+      {
+        "q": "Канонична ли концовка с Ennard в Private Room?",
+        "verdict": "Официально названа в интерфейсе игры [bad ending] / Fake Ending (frame_23 [15] при [night 2]=6), тогда как канон: Real Ending (frame_22 \"bathroom\" + Custom Night 8-bit cutscenes frame_34/35). При этом сам объект Private Room и камеры 1983 на его мониторах считаются реально существующими в локации (A/C).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/sl/frame_27.txt [77]-[87], [202]-[206]",
+        "q": "код 1-9-8-3 -> screen 2..4 (FNAF4); [hour]=6 -> JumpToFrame(6) (win night)",
+        "note": "Условие победы против Ennard и пасхалка 1983",
+        "g": "A"
+      },
+      {
+        "loc": "extract/sl/frame_24.txt [25], [40]-[48] и frame_23.txt [15]",
+        "q": "[night 2]=6 -> [butters].Show(), Create([Active 9]) (Ennard); credits -> [bad ending].Show()",
+        "note": "Сцена Эннарда в гостиной и титр Fake Ending",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/rare_and_codes_findings.md (sl: код 1983)",
+        "q": "невидимые зоны-кнопки \"1\", \"9\", \"8\", \"3\" на клавиатуре... картинки 1906-1908",
+        "note": "Подтверждение пасхалки 1983 и её переделки под Лолбита в Custom Night",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/sl/images/02274.png"
+  },
+  {
+    "id": "mg-sl-real-ending-and-custom-night",
+    "game": "sl",
+    "title": "Зеркало, 8-битные кат-сцены и Final Cutscene (Michael / Ennard)",
+    "where": "extract/sl/frame_22.txt (\"bathroom\", 2000x720) + frame_34.txt (\"custom 8-bit cutscene\", 3000x720) + frame_35.txt (\"Final Cutscene\", 2280x1220); запуск: Real Ending -> frame_21 [2] -> frame_25 [12] -> frame_22; Custom Night: frame_33.txt [24],[27] (режим Very Hard [custom difficulty]=4)",
+    "what": "В Real Ending (frame_22 \"bathroom\") силуэт [man] (00385.png) открывает глаза в зеркале, и в них загораются светящиеся фиолетовые глаза [face] (Anim 12) [5], после чего frame_23 [16] показывает [good ending]. В последующем обновлении Custom Night (frame_33 [24]) прохождение режимов на Very Hard ([custom difficulty]=4) по очереди открывает 6 эпизодов 8-битной кат-сцены (frame_34, [end scene no]=1..6 [16]): [Active] (Michael Afton) идёт по улице мимо радостных прохожих [Active 2/3], постепенно зеленеет и разлагается до фиолетового трупа (Anim 22 -> 12 -> 13 -> 14 -> 15) [23]-[27], а прохожие пугаются (Anim 12) и прячутся за дома [10]-[22],[28]. В 6-м эпизоде ([end scene no]=6) [Active] останавливается на [freak trigger] [30], корчится и выплёвывает [Active 4] (Ennard, 03254.png) в канализацию [36] (sound:puke2), остаётся пустой фиолетовой оболочкой, а в темноте звучит голос Baby \"You won't die\" (sound:youwontdie [40]-[45]) и Michael встаёт (Anim 21) [46], пока из решётки смотрят разноцветные глаза Ennard [Active 5] (03279.png) [47]. После прохождения Golden Freddy Very Hard ([GFVH mode?]=1 при [end scene check]>=7, frame_33 [27]) открывается frame_35 (\"Final Cutscene\"): под монолог sound:Michael_Afton_3 и тему Demolition inevitable_5 камера ползёт по руинам сгоревшего Fazbear's Fright [0]-[6],[10]-[11], где в конце появляется Springtrap [Active 6] (Anim 12, 03084.png) [7].",
+    "lines": [
+      "Аудиоречь в frame_34 [40]-[45]: sound:youwontdie (\"You won't die.\")",
+      "Монолог в frame_35 [10]: sound:Michael_Afton_3 (\"Father. It's me, Michael...\": текст не в String, только аудио B/C)"
+    ],
+    "meaning": "Раскрывает личность протагониста SL как Майкла Афтона (сына Уильяма), объясняет происхождение \"фиолетового\" цвета кожи Майкла (гниение после Скупера и одержимость Эннардом, в отличие от символического фиолетового Уильяма) и показывает выживание Springtrap после пожара FNAF3.",
+    "disputes": [
+      {
+        "q": "Кто говорит в финале frame_35 и кто изображён на картинке Springtrap?",
+        "verdict": "Аудиофайл назван прямо Michael_Afton_3 (A), а спрайт [Active 6] в конце сцены: Springtrap (Dark Springtrap), что подтвердил сам Скотт (B): речь идёт от лица Майкла, который ищет отца, а затем в кадре показан выживший Уильям-Springtrap.",
+        "status": "confirmed"
+      },
+      {
+        "q": "Был ли финал Miketrap (Майкл = Springtrap) опровергнут?",
+        "verdict": "Да, Скотт прямо подтвердил в посте на Reddit (2017, B), что в Springtrap сидит Уильям Афтон (Willtrap), а не Майкл.",
+        "status": "debunked"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/sl/frame_22.txt [5]-[7] и frame_23.txt [16]",
+        "q": "[face].ForceAnimation(12); [good ending].Show()",
+        "note": "Фиолетовые глаза в зеркале и пометка Real Ending",
+        "g": "A"
+      },
+      {
+        "loc": "extract/sl/frame_34.txt [16], [23]-[27], [36]-[47]",
+        "q": "[end scene no]=2..6; sound:puke2; Create([Active 4]); sound:youwontdie; Create([Active 5])",
+        "note": "Поэтапное разложение Майкла, выход Эннарда и воскрешение",
+        "g": "A"
+      },
+      {
+        "loc": "extract/sl/frame_35.txt [7], [10]-[11] и frame_33.txt [24], [27]",
+        "q": "sound:Michael_Afton_3; [Active 6].ForceAnimation(12) при [GFVH mode?]=1",
+        "note": "Финал Golden Freddy Very Hard и появление Springtrap",
+        "g": "A"
+      }
+    ],
+    "cover": "extract/sl/images/02670.png"
+  },
+  {
+    "id": "mg-ffps-fruity-maze",
+    "game": "ffps",
+    "title": "Fruity Maze",
+    "where": "extract/ffps/frame_11.txt (\"Fruity Maze\", 5760x5400); запуск из каталога пиццерии (аркадный автомат Fruity Maze Maze)",
+    "what": "Пакман-подобная аркада за девочку [girl 2], управляемую WASD, где прогресс [difficulty] читается из ini \"g2\" + 1 [139]. На 1-м заходе ([difficulty]=1) всё ярко (музыка Four Bits to the Left), в стекле экрана отражается улыбающаяся девочка [girl] (Anim 0). При сборе всех фруктов ставится \"g2\"=1 [96]. На 2-м заходе ([difficulty]=2) музыка замедлена/искажена (FourBitsV2 [113]), отражение [girl] плачет (Anim 12 [135]), часть фруктов заменена на анимации 14/18 (мёртвые собаки) [16],[23]. На 3-м заходе ([difficulty]=3, FourBitsV3 [114]) [girl] плачет сильнее (Anim 13 [136]), за девочкой тянутся кровавые следы [drop] и бегает кролик/помехи [FunBun] [104],[115]-[117], на экране лежат растерзанные собаки (Anim 15..19), а за 10 с до конца таймера начинает непрерывно гудеть клаксон [sound:horn] [124]. По истечении времени ([87]) экран плавно затемняется ([fade 3]), [great] по очереди показывает 3 текстовых кадра (Anim 12 -> 13 -> 14 [130]-[132]), а за спиной плачущей [girl] (Anim 13) проявляется Spring Bonnie (Уильям Афтон). Ставится ini \"lo1\"=1 [142] и \"g2\"=3 [140].",
+    "lines": [
+      "SCORE (String в frame_11.json)",
+      "Спрайтовые кадры [great] Anim 12/13/14 (нет в TEXT, в игре показаны строки жёлтым и синим текстом: \"He's not really dead.\", \"He is over here.\", \"Follow me.\": визуал/вики B/C)"
+    ],
+    "meaning": "Рассказывает историю убийства Susie (жертвы, ставшей Chica, чьё имя прямо указано на 3-м надгробии в Lorekeeper ending, см. evidence/ffps_graves_findings.md): Уильям в костюме Spring Bonnie заманил девочку обещанием, что её сбитая машиной собака (отсылка к звуку horn) всё ещё жива. Прохождение даёт 1-й из 3 флагов (lo1=1) для истинной концовки Lorekeeper.",
+    "disputes": [
+      {
+        "q": "Кого именно изображает девочка в Fruity Maze?",
+        "verdict": "Флаг lo1=1 из Fruity Maze вместе с lo2 (Midnight Motorist) и lo3 (Security Puppet) открывает могилы в frame_35 (Gabriel, Fritz, Susie, Jeremy), а в романе The Fourth Closet / графических романах и Ultimate Guide (B/C) девочка со сбитой собакой прямо названа Susie (Chica).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/ffps/frame_11.txt [87], [104], [113]-[117], [124], [130]-[142]",
+        "q": "[difficulty]=1..3; sound:FourBitsV2/V3/horn; [great].ForceAnimation(12/13/14); [Ini].kcini.action87(\"lo1\", 1)",
+        "note": "Три стадии искажения аркады, клаксон, 3 фразы Spring Bonnie и запись lo1=1",
+        "g": "A"
+      },
+      {
+        "loc": "evidence/ffps_graves_findings.md",
+        "q": "lo1 = lo2 = lo3 = 1 (концовка lorekeeper) -> \"6th\" = 1 -> image 1808 (Gabriel, Fritz, Susie, Jeremy)",
+        "note": "Связь флага lo1 с концовкой Lorekeeper",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-ffps-security-puppet",
+    "game": "ffps",
+    "title": "Security Puppet",
+    "where": "extract/ffps/frame_49.txt (\"puppet 1\"), frame_50.txt (\"puppet 2\"), frame_51.txt (\"puppet 3\"); запуск из каталога пиццерии (аркада Security Puppet)",
+    "what": "Аркада, в которой Security Puppet должен охранять ребёнка с зелёным браслетом (объект [String 2] = \"GREEN\"). Если выйти из коробки, подойти к ребёнку не того цвета ([kid] в frame_49 [25]), выдаётся экран [not your child] (\"This was not your assigned child.\"). При каждом запуске ini \"tries\" увеличивается [32]-[33]. На 4-ю попытку ([tries]=3 на старте в frame_49 [34]) игра сразу переходит на frame_50 (\"puppet 2\"): за окном льёт дождь (rain3), коробку зажимают трое хулиганов (объекты [kid]), когда они уходят [26], Puppet вылезает и выходит на улицу [34] -> frame_51 (\"puppet 3\"). Снаружи под дождём (rain2) Puppet ползёт по переулку (5760x1080), ломаясь на трёх триггерах [break] [22]-[25] (анимации 12/13/14 и замедление шага от 100 до 200 мс [3]-[18]), пока в конце не находит [Active 6] (тело девочки с зелёным браслетом в мусоре) и не ложится рядом с ней ([Active 7]/[Active 8] [53]). При этом ставится ini \"lo3\"=1 [53].",
+    "lines": [
+      "This was not your assigned child.",
+      "GREEN"
+    ],
+    "meaning": "Переосмысливает и детализирует сцену Take Cake из FNAF2: девочка в зелёном браслете (Charlotte Emily, дочь Henry) была заперта снаружи другими детьми, а Security Puppet сломался под дождём, обнял её тело и стал одержим её душой. Даёт 3-й флаг (lo3=1) для концовки Lorekeeper.",
+    "disputes": [
+      {
+        "q": "Зачем на четвёртую попытку в frame_49 событие [34] сразу перекидывает в frame_50?",
+        "verdict": "Именно так запрограммирован счётчик [tries] в frame_49 [31]-[34]: первые 3 захода дают поиграть в обычный режим и наращивают tries 0 -> 1 -> 2 -> 3, на 4-м заходе (tries=3) срабатывает Frame.NextFrame() (A).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/ffps/frame_49.txt [25], [31]-[34]; frameitems.json (frame_49 String/String 2)",
+        "q": "\"This was not your assigned child.\"; \"GREEN\"; [tries]=3 -> Frame.NextFrame()",
+        "note": "Механика 4-й попытки и текст зелёного браслета",
+        "g": "A"
+      },
+      {
+        "loc": "extract/ffps/frame_50.txt [26]-[34] и frame_51.txt [22]-[25], [53]",
+        "q": "[break] -> ForceAnimation(12..14); [hitbox] overlaps [Active 6] -> [Ini].kcini.action87(\"lo3\", 1)",
+        "note": "Выход под дождь, разрушение Puppet и фиксация флага lo3=1",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-ucn-omc",
+    "game": "ucn",
+    "title": "Old Man Consequences (Easter Egg)",
+    "where": "extract/ucn/frame_14.txt (\"lost 2\", 800x480) -> frame_15.txt (\"your own\", 800x480); запуск: frame_02.txt [335] (в офисе активен OMC [Active 25]>0, общий счёт [point value]=10, т.е. один OMC на AI 1, поймать рыбу клавишей C [Key: 67])",
+    "what": "При выполнении условия в [335] игра перебрасывает в копию 4-го субтуннеля из FNAF World (frame_14 \"lost 2\": красный мишка бесконечно падает более 100 циклов [1]-[2]), а затем в frame_15 (\"your own\"): красный экран с озером и Old Man Consequences ([chat 2]). При подходе к нему появляется текст [Active 6] (\"Leave the demon to his demons. Rest your own soul. There is nothing else.\"), фоном играет замедленный крик [sound:I]. Прыжок в озеро ([chat 3]) принудительно закрывает приложение [21] (Frame.EndApplication()), а при старте кадра записывается ключ \"beatgame4\"=1 в ini \"info\" [20] (идентично концовке утопления в FNAF World).",
+    "lines": [
+      "Leave the demon to his demons. Rest your own soul. There is nothing else."
+    ],
+    "meaning": "Ключевая сюжетная сцена UCN: ОМС призывает мстительного духа (\"the one you shouldn't have killed\" / Golden Freddy / Cassidy?) отпустить демона (Уильяма Афтона) к его демонам и упокоить собственную душу, а запись beatgame4=1 в ini FNAF World физически связывает личное чистилище UCN с \"флипсайдом\" FNAF World.",
+    "disputes": [
+      {
+        "q": "Кто кричит на фоне (sound:I) в озере ОМС: Уильям Афтон?",
+        "verdict": "Звуковой файл называется \"I\" (в фанатских разборах при ускорении слышат \"I hate you\" / \"Mike\" / \"Henry\"); в коде frame_15 [20] он лишь зациклен на канале 1 (A). Интерпретация голоса как крика Афтона в аду: фанатская реконструкция (C).",
+        "status": "disputed"
+      },
+      {
+        "q": "Является ли красный медведь игроком (душой) или Афтоном?",
+        "verdict": "Фраза прямо обращена к мстящей душе (\"Leave the demon to his demons. Rest your own soul.\", frame_15.json String): следовательно, медведь в озере символизирует именно мстительного духа, а не Афтона (A).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/ucn/frame_02.txt [335]; extract/ucn/frame_14.txt; extract/ucn/frame_15.txt [13]-[21]",
+        "q": "[point value]=10 + [Active 25]>0 + Key(67) -> JumpToFrame(14); [Ini].kcini.action87(\"beatgame4\", 1); Frame.EndApplication()",
+        "note": "Точное условие входа через AI=1, запись трофея FNAF World и выход из игры",
+        "g": "A"
+      },
+      {
+        "loc": "extract/ucn/frameitems.json (String в frame_15)",
+        "q": "Leave the demon to his demons. Rest your own soul. There is nothing else.",
+        "note": "Дословный текст ОМС в кадре your own",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-ucn-golden-freddy-final",
+    "game": "ucn",
+    "title": "Финал UCN (Golden Freddy Twitching) и Fredbear Death Coin",
+    "where": "extract/ucn/frame_12.txt (\"Final\", 1920x1080) и frame_03.txt (\"GF scare\", 1920x1080); запуск Final: frame_05.txt [6],[12] (набрать >= 14*700 = 9800 очков, т.е. 49/20) -> frame_07.txt [19] -> JumpToFrame(11); запуск GF scare: frame_02.txt [167] -> JumpToFrame(2)",
+    "what": "В UCN нет классических 8-битных мини-игр кроме ОМС, но есть два сюжетных секретных финала/скримера. (1) Каждые 700 очков в frame_05 [6] разблокируют через frame_07 (\"Director\") эпизоды аниме-вставок Toy Chica: The High School Years (frame_08/09) и Bear of Vengeance (frame_10/11), а на 14-м этапе (9800 очков, 49/20) событие frame_07 [19] открывает frame_12 (\"Final\"): Golden Freddy [Active] дёргается и медленно уходит в темноту (SetScale - 0.0003 [0]) под гул sound:Void [6] (50/20 при >9999 очков отдельно меняет кубок в frame_05 [49]). (2) Использование Death Coin на одном Golden Freddy (AI 1) в офисе (frame_02 [167]) вызывает frame_03 (\"GF scare\"): скример классического Фредбера с искажёнными фразами.",
+    "lines": [],
+    "meaning": "Показывает, что душа в Golden Freddy (\"the one you shouldn't have killed\") не находит покоя даже в конце UCN, продолжая удерживать мучение; появление классического Фредбера от Death Coin связывает Golden Freddy именно с Фредбером 1983 года.",
+    "disputes": [
+      {
+        "q": "Нужен ли режим 50/20 (10000 очков) для кат-сцены с дёргающимся Golden Freddy?",
+        "verdict": "По коду frame_05 [6] и frame_07 [19] порог равен 14 * 700 = 9800 очков (49/20, A), тогда как 50/20 (> 9999) меняет только анимацию трофея в окне победы frame_05 [49].",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/ucn/frame_05.txt [6], [12], [49]; frame_07.txt [19]; frame_12.txt [0]-[8]",
+        "q": "[point value] >= [what episode]*700 (14*700=9800) -> frame_07 -> frame_12 (sound:Void, SetScale - 0.0003)",
+        "note": "Условие разблокировки финала Golden Freddy",
+        "g": "A"
+      },
+      {
+        "loc": "extract/ucn/frame_02.txt [167] и frame_03.txt [0]-[1]",
+        "q": "[Active 21] alt4=1 -> JumpToFrame(2) (GF scare, sound:fnaf2scream)",
+        "note": "Скример Фредбера от Death Coin",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-world-clock-ending",
+    "game": "world",
+    "title": "Clock Ending (Квест часов FNAF World)",
+    "where": "extract/world/frame_28.txt (\"clock\", 800x480) + frame_05.txt [1908]-[1918] + frame_29.txt (\"ending 4\", 800x480)",
+    "what": "После диалогов с Glitch Fredbear в мире (frame_05) игрок находит 5 часов ([clock] alt0 = 1..5 [1910]-[1914]), каждый из которых переносит в frame_28 (\"clock\") с таймером [timer] и отдельным заданием [what game]=1..5 [12]-[16]: (1) подвинуть пиксельного BB [pixel bb] к [trigger point] -> \"g1\"=1 [19]; (2) нажать 4 кнопки [button 1..4] по порядку -> \"g2\"=1 [20]-[23]; (3) расставить 4 кекса [cupcake] на замки [cake lock] -> \"g3\"=1 [27]-[30]; (4) выбрать правильный код среди 153458, 395248 и 928746 ([numbers 2]=395248) и дождаться нуля таймера -> \"g4\"=1 [31]-[35]; (5) подвинуть Shadow Bonnie [SB] к [SB trigger] -> \"g5\"=1 [34]. Когда g1+g2+g3+g4+g5 >= 5, в frame_05 [1917]-[1918] появляется секретный портал [whirlpool 3], ведущий на JumpToFrame(29) (\"ending 4\"): глаза в темноте (Anim 0, 12..15 [8]-[12]) под статический шум, реплика String \"We are still your friends. Do you believe that?\" и запись ini \"beatgame5\"=1 [0].",
+    "lines": [
+      "I will put you back together. (frame_23 intro)",
+      "We are still your friends.\nDo you believe that? (frame_29 ending 4)"
+    ],
+    "meaning": "Все 5 мини-игр Clock напрямую воспроизводят 5 этапов освобождения душ из FNAF3 (BB, Mangle/кнопки, кексы Chica, код 395248 от Stage01 и Shadow Bonnie) и увязывают их с интро frame_23 (\"I will put you back together.\") и финалом FNAF4 (\"We are still your friends.\"): сюжетная подоплёка \"оставления хлебных крошек\" для Crying Child / Happiest Day.",
+    "disputes": [
+      {
+        "q": "Кто расставляет часы (\"breadcrumbs\") в Clock Ending: Glitch Fredbear или сам игрок помогает Плачущему Ребёнку?",
+        "verdict": "Реплики в frame_27 (\"There is a task for you to complete. You have to leave breadcrumbs for him, to help him find his way.\") и frame_23/29 связывают героя FNAF World с тем, кто \"собирает\" условия для Happiest Day, т.е. подсказок FNAF3 (A). Идентичность \"puppet-master\" и жёлтых глаз (Fredbear Plush / Charlie / Scott / William) остаётся спорной (C/D).",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/world/frame_28.txt [12]-[35]",
+        "q": "[what game]=1..5 -> g1..g5=1; [numbers 2] -> 395248",
+        "note": "Пять мини-игр часов с точным кодом 395248 от Stage01",
+        "g": "A"
+      },
+      {
+        "loc": "extract/world/frame_05.txt [1908]-[1918] и frame_29.txt [0]; frameitems.json (frame_29 String)",
+        "q": "g1+g2+g3+g4+g5>=5 -> [whirlpool 3] -> JumpToFrame(29); \"We are still your friends.\\r\\nDo you believe that?\" -> beatgame5=1",
+        "note": "Условие портала Clock Ending и текст концовки 4",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-world-omc-lake",
+    "game": "world",
+    "title": "Old Man Consequences / Subtunnel 4 (Drowning Ending)",
+    "where": "extract/world/frame_15.txt (\"lost world\", 800x480) + frame_16.txt + frame_17.txt",
+    "what": "Провалившись через четыре уровня глитч-субтуннелей (подсказка в frame_27: \"Just be sure to never go more than three glitches down!\"), игрок попадает в красное подземелье frame_15 (\"lost world\"). Поговорив с Old Man Consequences у озера, можно утопиться в озере [chat 3] [22], перейдя к экрану утопления (falling -> [the end]), а на старте кадра записывается ini \"beatgame4\"=1 [21]. Позже Скотт скопировал именно эти кадры и логику в UCN (ucn/frame_14 и ucn/frame_15).",
+    "lines": [
+      "the end (frame_15.json String)",
+      "Just be sure to never go more than three glitches down! I'm not sure if you would find your way back up! (frame_27)"
+    ],
+    "meaning": "Вводит персонажа Old Man Consequences и концепцию 4-го слоя \"без возврата\", которая в UCN становится местом успокоения души.",
+    "disputes": [
+      {
+        "q": "Является ли концовка утопления в FNAF World каноничным предзнаменованием UCN?",
+        "verdict": "Точный перенос кода ucn/frame_14-15 из world/frame_15-16 (вплоть до записи \"beatgame4\"=1 в info ini FNAF World из самой UCN!) прямо связывает две игры (A).",
+        "status": "confirmed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/world/frame_15.txt [21]-[22] и extract/world/frame_27.txt",
+        "q": "[Ini].kcini.action87(\"beatgame4\", 1); [center].IsOverlapping([chat 3]) -> JumpToFrame(13)",
+        "note": "Озеро ОМС, запись beatgame4 и предупреждение о 4-м глитче",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  },
+  {
+    "id": "mg-world-halloween-update2",
+    "game": "world",
+    "title": "Halloween Backstage (Update 2): мини-игры и Desk Man (Baby)",
+    "where": "extract/world/frame_34.txt (\"halloween land\", 2000x2000) -> frame_38 (FNaF 57), frame_40 (Foxy Fighters), frame_41 (FoxyEXE), frame_44 (Rainbow Adventure) -> frame_47.txt (\"ending\", 800x480)",
+    "what": "Секретный \"кладбищенский\" бэкстейдж Halloween Update 2 (frame_34 \"halloween land\") содержит порталы в 4 мини-игры для разблокировки персонажей Update 2 (Purpleguy прямо уточняет в [47]: \"Don't confuse me with the actual Purple Guy. I'm just a game sprite.\"): FNaF 57: Freddy in Space (frame_38, [30]), Foxy Fighters (frame_40, [31]), Foxy.EXE (frame_41, [32]) и Chica's Magic Rainbow (frame_44, [33]). После прохождения босса Chica's Magic Rainbow (или активации showend) открывается финальный кадр frame_47 (\"ending\"), переделка комнаты Desk Man из Update 1 (frame_32 \"room\"). Desk Man произносит монолог о том, что он создал нечто ужасное по имени Baby [4]-[11], гаснет свет, загораются жёлтые глаза Baby [Active 3] (звуки show / show2 [20]-[21]), и Desk Man падает головой на стол в луже крови ([Active].ForceAnimation(13) [22]), записывая \"beatgame7\"=1 [27].",
+    "lines": [
+      "Don't confuse me with the actual Purple Guy. I'm just a game sprite. Did you know there is a secret path that leads to this graveyard from the very beginning of the game? (frame_34 [47])",
+      "I'm impressed.",
+      "What are you doing here? Can't you see that I'm busy?",
+      "You deactivated my games?",
+      "I didn't know what else to do. I don't want to disappoint people.",
+      "But my mind isn't right. I've made something terrible.",
+      "Her name is Baby.",
+      "It's too late to deactivate her.",
+      "I'm sorry."
+    ],
+    "meaning": "Официальный внутриигровой тизер Sister Location: впервые называет Circus Baby по имени и показывает её смертоносность. Мета-уровень (Desk Man как \"создатель игр\" вроде Скотта, а в лоре: прообраз Henry/William) породил много споров.",
+    "disputes": [
+      {
+        "q": "Кого символизирует Desk Man: Henry, William Afton или самого Scott Cawthon?",
+        "verdict": "Desk Man говорит \"You deactivated my games?\" (как разработчик/аватар Скотта в Update 1/2, A), но фраза \"I've made something terrible. Her name is Baby.\" одновременно перекликается с создателем Baby (William Afton в SL или Henry в книжной трилогии Silver Eyes/Fourth Closet, B/C). Прямого имени персонажа в файлах нет.",
+        "status": "disputed"
+      }
+    ],
+    "evidence": [
+      {
+        "loc": "extract/world/frame_34.txt [30]-[33], [43]-[52]",
+        "q": "JumpToFrame(38), (40), (41), (44); \"Don't confuse me with the actual Purple Guy.\"",
+        "note": "Порталы мини-игр Update 2 и мета-реплика спрайта",
+        "g": "A"
+      },
+      {
+        "loc": "extract/world/frame_47.txt [4]-[11], [20]-[27]",
+        "q": "\"Her name is Baby. It's too late to deactivate her.\"; [Active].ForceAnimation(13); beatgame7=1",
+        "note": "Монолог Desk Man, гибель от Baby и запись трофея beatgame7",
+        "g": "A"
+      }
+    ],
+    "cover": null
+  }
+]
