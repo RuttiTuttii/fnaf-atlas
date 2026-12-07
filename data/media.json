@@ -390,5 +390,425 @@
   "license": "обложка книги, только локально",
   "kind": "cover",
   "public": false
+ },
+ "fa-william-afton-1": {
+  "path": "media/raw/fanart/fa-william-afton-1.jpg",
+  "title": "William Afton WIP",
+  "author": "itzqsposts",
+  "author_url": "https://www.tumblr.com/itzqsposts",
+  "src_url": "https://www.tumblr.com/itzqsposts/835187888014622721/william-afton-wip-trying-to-branch-out-artwise",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-william-afton-2": {
+  "path": "media/raw/fanart/fa-william-afton-2.jpg",
+  "title": "purple guy(s)",
+  "author": "noctysart",
+  "author_url": "https://noctysart.tumblr.com",
+  "src_url": "https://noctysart.tumblr.com/post/804392963372367872/purple-guys",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-springtrap-1": {
+  "path": "media/raw/fanart/fa-springtrap-1.webp",
+  "title": "Springtrap made with dry pastels",
+  "author": "Ulchthar",
+  "author_url": "https://bsky.app/profile/ulchthar.bsky.social",
+  "src_url": "https://bsky.app/profile/ulchthar.bsky.social/post/3n3znuhdeus2p",
+  "license": "фан-арт, Bluesky, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-springtrap-2": {
+  "path": "media/raw/fanart/fa-springtrap-2.jpg",
+  "title": "Got you! | Springtrap FNaF fanart",
+  "author": "hardnimation",
+  "author_url": "https://www.tumblr.com/hardnimation",
+  "src_url": "https://www.tumblr.com/hardnimation/815621799797735424/got-you-springtrap-fnaf-fanart",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-michael-afton-1": {
+  "path": "media/raw/fanart/fa-michael-afton-1.jpg",
+  "title": "\"how about a little smile?\"",
+  "author": "columbina-stellata",
+  "author_url": "https://www.tumblr.com/columbina-stellata",
+  "src_url": "https://www.tumblr.com/columbina-stellata/834938950903857152/how-about-a-little-smile",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-michael-afton-2": {
+  "path": "media/raw/fanart/fa-michael-afton-2.png",
+  "title": "Da Micheal Redraw",
+  "author": "eviethenut",
+  "author_url": "https://www.tumblr.com/eviethenut",
+  "src_url": "https://www.tumblr.com/eviethenut/771350883007135744/da-micheal-textiles-version-below-cut",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-crying-child-1": {
+  "path": "media/raw/fanart/fa-crying-child-1.jpg",
+  "title": "GoldenDuo",
+  "author": "funstarrr",
+  "author_url": "https://www.tumblr.com/funstarrr",
+  "src_url": "https://www.tumblr.com/funstarrr/834836145335582720/goldenduo",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-crying-child-2": {
+  "path": "media/raw/fanart/fa-crying-child-2.jpg",
+  "title": "The hands of death",
+  "author": "shadow-yato",
+  "author_url": "https://www.tumblr.com/shadow-yato",
+  "src_url": "https://www.tumblr.com/shadow-yato/824174657929445376/the-hands-of-death",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-elizabeth-afton-1": {
+  "path": "media/raw/fanart/fa-elizabeth-afton-1.jpg",
+  "title": "Circus Baby and Robo teen Elizabeth",
+  "author": "zilodak",
+  "author_url": "https://zilodak.tumblr.com",
+  "src_url": "https://zilodak.tumblr.com/post/765105091543973888/the-only-thing-i-miss-abt-fnaf-is-my",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-elizabeth-afton-2": {
+  "path": "media/raw/fanart/fa-elizabeth-afton-2.webp",
+  "title": "Circus Baby comfort drawing",
+  "author": "🎄🚂🐍 average multifandom hyperfixator 🐍🚂🎄",
+  "author_url": "https://bsky.app/profile/glitchydaflower.bsky.social",
+  "src_url": "https://bsky.app/profile/glitchydaflower.bsky.social/post/3n3wvmqvzds2h",
+  "license": "фан-арт, Bluesky, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-henry-emily-1": {
+  "path": "media/raw/fanart/fa-henry-emily-1.jpg",
+  "title": "Happy birthday, Mr Emily!",
+  "author": "raiden-fuku",
+  "author_url": "https://www.tumblr.com/raiden-fuku",
+  "src_url": "https://www.tumblr.com/raiden-fuku/835049327381659648/happy-birthday-mr-emily",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-henry-emily-2": {
+  "path": "media/raw/fanart/fa-henry-emily-2.jpg",
+  "title": "something about henry emily knowing where the bodys were",
+  "author": "b0nk9",
+  "author_url": "https://www.tumblr.com/b0nk9",
+  "src_url": "https://www.tumblr.com/b0nk9/835067374708391936/something-about-henry-emily-knowing-where-the",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-charlie-puppet-1": {
+  "path": "media/raw/fanart/fa-charlie-puppet-1.jpg",
+  "title": "stages of grief",
+  "author": "frosted-co0kies",
+  "author_url": "https://www.tumblr.com/frosted-co0kies",
+  "src_url": "https://www.tumblr.com/frosted-co0kies/807091962737983488/stages-of-grief",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-charlie-puppet-2": {
+  "path": "media/raw/fanart/fa-charlie-puppet-2.jpg",
+  "title": "the agony that comes from inside (happy birthday charlie)",
+  "author": "psiirockin",
+  "author_url": "https://psiirockin.tumblr.com",
+  "src_url": "https://psiirockin.tumblr.com/post/750399597932904448/the-agony-that-comes-from-inside-happy-birthday",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-golden-freddy-1": {
+  "path": "media/raw/fanart/fa-golden-freddy-1.jpg",
+  "title": "Golden Freddy fanart",
+  "author": "mkzk989",
+  "author_url": "https://mkzk989.tumblr.com",
+  "src_url": "https://mkzk989.tumblr.com/post/796295232802193408",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-golden-freddy-2": {
+  "path": "media/raw/fanart/fa-golden-freddy-2.jpg",
+  "title": "The one u shouldn't kill...",
+  "author": "shockpinkrosary",
+  "author_url": "https://shockpinkrosary.tumblr.com",
+  "src_url": "https://shockpinkrosary.tumblr.com/post/733743906229977088/the-one-u-shouldnt-kill",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fredbear-1": {
+  "path": "media/raw/fanart/fa-fredbear-1.jpg",
+  "title": "Fredbear fanart",
+  "author": "puppettewoes",
+  "author_url": "https://puppettewoes.tumblr.com",
+  "src_url": "https://puppettewoes.tumblr.com/post/830991715757342720",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fredbear-2": {
+  "path": "media/raw/fanart/fa-fredbear-2.jpg",
+  "title": "The Goldies and their aftermath",
+  "author": "stalkerzmimic",
+  "author_url": "https://www.tumblr.com/stalkerzmimic",
+  "src_url": "https://www.tumblr.com/stalkerzmimic/816053482104782849/the-goldies-and-their-aftermath",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-phone-guy-1": {
+  "path": "media/raw/fanart/fa-phone-guy-1.jpg",
+  "title": "phone guy phone guy phone guy",
+  "author": "svitomustdie",
+  "author_url": "https://www.tumblr.com/svitomustdie",
+  "src_url": "https://www.tumblr.com/svitomustdie/834630598684524544/phone-guy-phone-guy-phone-guy",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-phone-guy-2": {
+  "path": "media/raw/fanart/fa-phone-guy-2.jpg",
+  "title": "Mr dispatch himself (ft. phone guy)",
+  "author": "arlin-potato2",
+  "author_url": "https://arlin-potato2.tumblr.com",
+  "src_url": "https://arlin-potato2.tumblr.com/post/795510373799313408/mr-dispatch-himself-ft-phone-guy",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-glitchtrap-1": {
+  "path": "media/raw/fanart/fa-glitchtrap-1.jpg",
+  "title": "Glitchtrap & Springtrap doodles",
+  "author": "shqrkdud",
+  "author_url": "https://shqrkdud.tumblr.com",
+  "src_url": "https://shqrkdud.tumblr.com/post/834731299279405056/bunch-of-messy-doodles-and-stuff-i-wont-finish",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-glitchtrap-2": {
+  "path": "media/raw/fanart/fa-glitchtrap-2.jpg",
+  "title": "Glitchtrap.EXE",
+  "author": "mrcowboyreturnsagain",
+  "author_url": "https://www.tumblr.com/mrcowboyreturnsagain",
+  "src_url": "https://www.tumblr.com/mrcowboyreturnsagain/832402919455424512/glitchtrapexe",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-vanny-1": {
+  "path": "media/raw/fanart/fa-vanny-1.jpg",
+  "title": "Vanny. yeah",
+  "author": "wataruky",
+  "author_url": "https://wataruky.tumblr.com",
+  "src_url": "https://wataruky.tumblr.com/post/834665645052428288/vanny-yeah",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-vanny-2": {
+  "path": "media/raw/fanart/fa-vanny-2.webp",
+  "title": "Vanny holiday fanart",
+  "author": "retroMetalBUNNY",
+  "author_url": "https://bsky.app/profile/retrometalbunny.bsky.social",
+  "src_url": "https://bsky.app/profile/retrometalbunny.bsky.social/post/3n3xeo6vb322k",
+  "license": "фан-арт, Bluesky, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-gregory-1": {
+  "path": "media/raw/fanart/fa-gregory-1.jpg",
+  "title": "An old piece I remade (Gregory)",
+  "author": "snappl3",
+  "author_url": "https://www.tumblr.com/snappl3",
+  "src_url": "https://www.tumblr.com/snappl3/820118111086919680/an-old-piece-i-remade",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-gregory-2": {
+  "path": "media/raw/fanart/fa-gregory-2.jpg",
+  "title": "careful gregory your GGY is showing",
+  "author": "abylou",
+  "author_url": "https://abylou.tumblr.com",
+  "src_url": "https://abylou.tumblr.com/post/775498959260106752/careful-gregory-your-ggy-is-showing",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-cassie-1": {
+  "path": "media/raw/fanart/fa-cassie-1.gif",
+  "title": "Who are you, really?",
+  "author": "someartistguy",
+  "author_url": "https://www.tumblr.com/someartistguy",
+  "src_url": "https://www.tumblr.com/someartistguy/835131210806263808/who-are-you-really",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-cassie-2": {
+  "path": "media/raw/fanart/fa-cassie-2.jpg",
+  "title": "Cassie (Ruin) fanart",
+  "author": "grimembraced",
+  "author_url": "https://www.tumblr.com/grimembraced",
+  "src_url": "https://www.tumblr.com/grimembraced/783986613077295104",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-the-mimic-1": {
+  "path": "media/raw/fanart/fa-the-mimic-1.jpg",
+  "title": "experimental mimic art",
+  "author": "mesm3r-8",
+  "author_url": "https://www.tumblr.com/mesm3r-8",
+  "src_url": "https://www.tumblr.com/mesm3r-8/832217579443699712/experimental-mimic-art-i-made-in-a-few-hours-used",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-the-mimic-2": {
+  "path": "media/raw/fanart/fa-the-mimic-2.jpg",
+  "title": "THE MIMIC!!",
+  "author": "gamigross",
+  "author_url": "https://www.tumblr.com/gamigross",
+  "src_url": "https://www.tumblr.com/gamigross/817202474360422400/the-mimic-tried-to-be-a-bit-looser-with-this",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-edwin-murray-1": {
+  "path": "media/raw/fanart/fa-edwin-murray-1.jpg",
+  "title": "Edwin Murray Redraw (2026 vs 2025)",
+  "author": "lord-eden",
+  "author_url": "https://lord-eden.tumblr.com",
+  "src_url": "https://lord-eden.tumblr.com/post/835029781558034432/redraw-2026-vs-2025",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-edwin-murray-2": {
+  "path": "media/raw/fanart/fa-edwin-murray-2.png",
+  "title": "Edwin Murray fanart",
+  "author": "lostincave",
+  "author_url": "https://lostincave.tumblr.com",
+  "src_url": "https://lostincave.tumblr.com/post/815653562641170432",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-stitchwraith-1": {
+  "path": "media/raw/fanart/fa-stitchwraith-1.jpg",
+  "title": "Stitchwraith fanart",
+  "author": "messlforsure",
+  "author_url": "https://www.tumblr.com/messlforsure",
+  "src_url": "https://www.tumblr.com/messlforsure/834622937550225408",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-stitchwraith-2": {
+  "path": "media/raw/fanart/fa-stitchwraith-2.jpg",
+  "title": "Stitchwraith fanart",
+  "author": "dktrbatz",
+  "author_url": "https://dktrbatz.tumblr.com",
+  "src_url": "https://dktrbatz.tumblr.com/post/818698190755872768",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fnaf4-bedroom-1": {
+  "path": "media/raw/fanart/fa-fnaf4-bedroom-1.jpg",
+  "title": "FNAF 4 Nightmare teasers redraw",
+  "author": "raccoon-in-a-dumpster",
+  "author_url": "https://raccoon-in-a-dumpster.tumblr.com",
+  "src_url": "https://raccoon-in-a-dumpster.tumblr.com/post/745397532058894336/drew-the-fnaf-4-teasers-because-i-wanted-to-work",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fnaf4-bedroom-2": {
+  "path": "media/raw/fanart/fa-fnaf4-bedroom-2.jpg",
+  "title": "Where the Wild Things Are (Nightmare animatronics)",
+  "author": "ominous-arcade",
+  "author_url": "https://ominous-arcade.tumblr.com",
+  "src_url": "https://ominous-arcade.tumblr.com/post/776319300704354304/where-the-wild-things-are",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fazbears-fright-1": {
+  "path": "media/raw/fanart/fa-fazbears-fright-1.jpg",
+  "title": "FAZBEAR'S FRIGHT!!",
+  "author": "isopodder",
+  "author_url": "https://www.tumblr.com/isopodder",
+  "src_url": "https://www.tumblr.com/isopodder/824537323677106176/fazbears-fright",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-fazbears-fright-2": {
+  "path": "media/raw/fanart/fa-fazbears-fright-2.jpg",
+  "title": "By the third time, you stop calling it an accident",
+  "author": "thomas-farrelly-2004",
+  "author_url": "https://www.tumblr.com/thomas-farrelly-2004",
+  "src_url": "https://www.tumblr.com/thomas-farrelly-2004/806664654049935360/by-the-third-time-you-stop-calling-it-an-accident",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-pizzeria-sim-fire-1": {
+  "path": "media/raw/fanart/fa-pizzeria-sim-fire-1.png",
+  "title": "I'm sorry that in that day, the day you were shut out and left to die",
+  "author": "noviecore",
+  "author_url": "https://noviecore.tumblr.com",
+  "src_url": "https://noviecore.tumblr.com/post/801707097948667904/im-sorry-that-in-that-day-the-day-you-were-shut",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-pizzeria-sim-fire-2": {
+  "path": "media/raw/fanart/fa-pizzeria-sim-fire-2.jpg",
+  "title": "And to you monsters trapped in the corridors: be still",
+  "author": "afton-inc",
+  "author_url": "https://afton-inc.tumblr.com",
+  "src_url": "https://afton-inc.tumblr.com/post/168279789661/and-to-you-monsters-trapped-in-the-corridors-be",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-ucn-1": {
+  "path": "media/raw/fanart/fa-ucn-1.jpg",
+  "title": "Ultimate Custom Night fanart",
+  "author": "aftonhater",
+  "author_url": "https://aftonhater.tumblr.com",
+  "src_url": "https://aftonhater.tumblr.com/post/637489940514717696",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
+ },
+ "fa-ucn-2": {
+  "path": "media/raw/fanart/fa-ucn-2.jpg",
+  "title": "leave the demons to his demons",
+  "author": "nefarious-vex",
+  "author_url": "https://nefarious-vex.tumblr.com",
+  "src_url": "https://nefarious-vex.tumblr.com/post/758245432111562752/can-you-believe-the-funny-jumpscare-bear-franchise",
+  "license": "фан-арт, Tumblr, разрешения на репост нет: только локально",
+  "kind": "fanart",
+  "public": false
  }
 }
