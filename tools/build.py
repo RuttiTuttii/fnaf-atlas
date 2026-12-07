@@ -125,7 +125,7 @@ def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:
                 for ci in range(len(cols)):
                     stack = cells.get((ci, ri), [])
                     hs.append(sum(_stack_h(stack, cw - pad * 2)))
-                row_h.append(max(max(hs), z.get("min_row_h", 300)) + 120)
+                row_h.append(max(max(hs), z.get("min_row_h", 300)) + 230)
             y = oy + 200
             row_y = []
             for ri, r in enumerate(rows):
@@ -134,7 +134,7 @@ def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:
             total_h = y - oy + 60
             for (ci, ri), stack in cells.items():
                 x0 = ox + ci * cw + pad
-                yy = row_y[ri] + 40
+                yy = row_y[ri] + 150
                 stack.sort(key=lambda n: (n.get("order", 50), n["id"]))
                 for n in _pack(stack, cw - pad * 2):
                     n["x"], n["y"] = x0 + n["_dx"], yy + n["_dy"]
@@ -352,6 +352,10 @@ def main() -> int:
         "sourcesIntro": (DATA / "sources_intro.md").read_text() if (DATA / "sources_intro.md").exists() else "",
         "start": at.layout.get("start"),
     }
+    for r in regions:
+        # заголовок региона не шире самого региона: около 0.62 em на символ
+        size = 120 if not r.get("lane") else 90
+        r["fs"] = int(max(40, min(size, (r["w"] - 120) / (0.62 * max(1, len(r["title"]))))))
     (DOCS / "data.js").write_text("window.ATLAS = " + json.dumps(payload, ensure_ascii=False) + ";\n")
     print(f"узлов {len(nodes)}, связей {len(edges)}, регионов {len(regions)}, картинок {len(media)}, "
           f"статей {len(at.articles)}, источников {len(at.sources)}")

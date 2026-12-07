@@ -18,6 +18,9 @@ a{color:var(--accent)}
   background:
    radial-gradient(ellipse at 50% 40%, #1a1622 0%, #0b0a0e 70%)}
 #viewport.drag{cursor:grabbing}
+/* на карте текст не выделяется, только в досье и библиотеке */
+#viewport,#bar,#minimap,#zoomlvl{user-select:none;-webkit-user-select:none}
+#panel,#library,#sources,#help,.unote textarea{user-select:text;-webkit-user-select:text}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #world.moving{will-change:transform}
 #edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
@@ -35,7 +38,9 @@ a{color:var(--accent)}
   background-size:160px 160px;background-position:0 0,80px 80px}
 .region>h2{position:absolute;left:48px;top:-6px;transform:translateY(-100%);margin:0;
   font:800 120px/1 var(--serif);letter-spacing:-2px;color:#ffffff2a;text-transform:lowercase;white-space:nowrap}
-.region>p{position:absolute;left:52px;top:18px;margin:0;font:400 34px/1.3 var(--sans);color:#ffffff40;max-width:2400px}
+.region>p{position:absolute;left:52px;top:18px;right:52px;margin:0;font:400 34px/1.3 var(--sans);color:#ffffff40}
+.region.lane>h2{top:22px;transform:none;color:#ffffff20}
+.region.lane>p{top:auto;bottom:16px}
 .lod0 .region>h2{color:#ffffff66}
 
 /* шкала времени */

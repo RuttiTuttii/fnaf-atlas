@@ -96,7 +96,7 @@
     "g": "B"
    }
   ],
-  "img": "wk-william-afton",
+  "img": "sp-william",
   "gallery": [
    "fa-william-afton-1",
    "fa-william-afton-2"
@@ -200,7 +200,7 @@
     "g": "B"
    }
   ],
-  "img": "wk-michael-afton",
+  "img": "sp-michael",
   "gallery": [
    "fa-michael-afton-1",
    "fa-michael-afton-2"
@@ -298,7 +298,7 @@
     "g": "A"
    }
   ],
-  "img": "wk-crying-child",
+  "img": "sp-crying-child",
   "gallery": [
    "dm-fnaf4-kids",
    "fa-crying-child-1",
@@ -1139,7 +1139,7 @@
     "g": "A"
    }
   ],
-  "img": "wk-golden-freddy",
+  "img": "sp-golden",
   "gallery": [
    "fa-golden-freddy-1",
    "fa-golden-freddy-2"
@@ -1191,8 +1191,7 @@
   "gallery": [
    "fa-springtrap-1",
    "fa-springtrap-2"
-  ],
-  "img": "fa-springtrap-1"
+  ]
  },
  {
   "id": "glitchtrap",

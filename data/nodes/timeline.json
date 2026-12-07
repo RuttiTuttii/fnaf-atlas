@@ -227,7 +227,7 @@
     "g": "A"
    }
   ],
-  "img": "wk-ev-bite83",
+  "img": "sp-bullies",
   "gallery": [
    "fa-fredbear-1",
    "fa-fredbear-2"
@@ -271,7 +271,7 @@
    "fa-fnaf4-bedroom-1",
    "fa-fnaf4-bedroom-2"
   ],
-  "img": "dm-fnaf4-star"
+  "img": "sp-boy"
  },
  {
   "id": "ev-elizabeth",
@@ -294,7 +294,7 @@
     "g": "B"
    }
   ],
-  "img": "wk-ev-elizabeth"
+  "img": "sp-baby"
  },
  {
   "id": "ev-mci",
@@ -325,7 +325,7 @@
   "gallery": [
    "dm-fnaf3-stage"
   ],
-  "img": "dm-fnaf3-stage"
+  "img": "sp-kid-fnaf3"
  },
  {
   "id": "ev-itp-1985",
@@ -552,7 +552,8 @@
     "loc": "мини-игра после 5-й ночи",
     "g": "A"
    }
-  ]
+  ],
+  "img": "sp-purple-run"
  },
  {
   "id": "ev-sl",
@@ -754,8 +755,7 @@
   "gallery": [
    "fa-pizzeria-sim-fire-1",
    "fa-pizzeria-sim-fire-2"
-  ],
-  "img": "fa-pizzeria-sim-fire-1"
+  ]
  },
  {
   "id": "ev-ucn",
@@ -827,8 +827,7 @@
   "gallery": [
    "fa-ucn-1",
    "fa-ucn-2"
-  ],
-  "img": "fa-ucn-1"
+  ]
  },
  {
   "id": "ev-hw",

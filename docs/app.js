@@ -67,10 +67,11 @@ function credit(md) {
 // ---------- build map DOM ----------
 const regionsEl = $('#regions'), nodesEl = $('#nodes');
 for (const r of A.regions) {
-  const d = el('div', 'region'); Object.assign(d.style, {left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px'});
+  const d = el('div', 'region' + (r.lane ? ' lane' : '')); Object.assign(d.style, {left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px'});
   if (r.color) d.style.borderColor = r.color + '55';
-  d.append(el('h2', null, esc(r.title)));
-  if (r.sub) d.append(el('p', null, esc(r.sub)));
+  const h2 = el('h2', null, esc(r.title)); if (r.fs) h2.style.fontSize = r.fs + 'px'; d.append(h2);
+  if (r.sub) { const p = el('p', null, esc(r.sub)); if (r.fs) p.style.fontSize = Math.max(22, Math.round(r.fs * 0.3)) + 'px'; d.append(p); }
+  d.dataset.rid = r.id;
   regionsEl.append(d);
 }
 for (const t of (A.ticks || [])) {
@@ -138,7 +139,7 @@ function apply() {
   world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.s + ')';
   const lod = view.s < 0.12 ? 0 : view.s < 0.3 ? 1 : view.s < 0.7 ? 2 : 3;
   vp.className = 'lod' + lod;
-  $('#zoomlvl').textContent = Math.round(view.s * 100) + '%';
+  $('#zoomlvl').textContent = 'масштаб ' + Math.round(view.s * 100) + '% · 0 показывает всю карту';
   scheduleLazy(); drawMini();
 }
 function fit(x0, y0, w, h, pad = 60) {
@@ -240,7 +241,7 @@ function evHTML(ev, con) {
   const g = ev.g || s.grade || 'C';
   const link = ev.url || s.url;
   return '<div class="ev ' + g + (con ? ' con' : '') + '">' +
-    '<div class="where"><span class="badge g-' + g + '" title="' + esc((A.grades[g] || {}).label) + '">' + g + '</span> ' +
+    '<div class="where"><span class="badge g-' + g + '" title="' + esc((A.grades[g] || {}).desc) + '">достоверность ' + g + ': ' + esc((A.grades[g] || {}).label) + '</span> ' +
     (link ? '<a href="' + esc(link) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) + (ev.loc ? ' · ' + esc(ev.loc) : '') + '</div>' +
     (ev.q ? '<q>' + esc(ev.q) + '</q>' : '') + (ev.note ? '<div>' + inline(ev.note) + '</div>' : '') + '</div>';
 }
@@ -408,7 +409,14 @@ requestAnimationFrame(() => {
     const over = [];
     for (let i = 0; i < r.length; i++) for (let j = i + 1; j < r.length; j++) { const a = r[i], b = r[j]; if (a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h) over.push(a.id + '~' + b.id); }
     const under = A.nodes.filter(n => nodeEls.get(n.id).offsetHeight > n.h + 4).map(n => n.id + ':' + n.h + '<' + nodeEls.get(n.id).offsetHeight);
-    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, overlaps: over.slice(0, 40), overlapN: over.length, underestimated: under.slice(0, 40), underN: under.length, bounds});
+    // region titles: overflow of own region, overlap with other titles and with cards
+    const titles = [...regionsEl.querySelectorAll('.region')].map(d => { const h = d.querySelector('h2'); const r0 = A.regions.find(x => x.id === d.dataset.rid); const top = d.classList.contains('lane') ? r0.y + h.offsetTop : r0.y - h.offsetHeight; return {id: r0.id, x: r0.x + h.offsetLeft, y: top, w: h.scrollWidth, h: h.offsetHeight, rw: r0.w}; });
+    const tOver = [], tSpill = [], tHit = [];
+    for (const t of titles) { if (t.w > t.rw - 60) tSpill.push(t.id + ':' + t.w + '>' + t.rw); }
+    const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    for (let i = 0; i < titles.length; i++) { for (let j = i + 1; j < titles.length; j++) if (hit(titles[i], titles[j])) tOver.push(titles[i].id + '~' + titles[j].id); for (const n of r) if (hit(titles[i], n)) tHit.push(titles[i].id + '~' + n.id); }
+    const textSpill = A.nodes.filter(n => { const d = nodeEls.get(n.id); return [...d.querySelectorAll('.t,.s,.k')].some(e => e.scrollWidth > e.clientWidth + 1); }).map(n => n.id);
+    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
   }
 });
 })();
