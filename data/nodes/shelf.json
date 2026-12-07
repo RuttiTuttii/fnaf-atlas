@@ -237,7 +237,8 @@
    "charlie-emily",
    "remnant",
    "charlie-books"
-  ]
+  ],
+  "img": "cv-b-se"
  },
  {
   "id": "src-b-tto",
@@ -252,7 +253,8 @@
   "year": "2017",
   "links": [
    "springtrap"
-  ]
+  ],
+  "img": "cv-b-tto"
  },
  {
   "id": "src-b-tfc",
@@ -267,7 +269,8 @@
   "year": "2018",
   "links": [
    "elizabeth-afton"
-  ]
+  ],
+  "img": "cv-b-tfc"
  },
  {
   "id": "src-b-logbook",
@@ -280,7 +283,8 @@
   "short": "логбук к SL, вики считает его каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "body": "логбук к SL, вики считает его каноном игр. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "year": "2017",
-  "links": []
+  "links": [],
+  "img": "cv-b-logbook"
  },
  {
   "id": "src-b-ff1",
@@ -295,7 +299,8 @@
   "year": "2019",
   "links": [
    "ev-itp-1985"
-  ]
+  ],
+  "img": "cv-b-ff1"
  },
  {
   "id": "src-b-ff7",
@@ -311,7 +316,8 @@
   "links": [
    "remnant",
    "stitchwraith"
-  ]
+  ],
+  "img": "cv-b-ff7"
  },
  {
   "id": "src-b-ff11",
@@ -324,7 +330,8 @@
   "short": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "body": "Fazbear Frights. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "year": "2021",
-  "links": []
+  "links": [],
+  "img": "cv-b-ff11"
  },
  {
   "id": "src-b-tftp1",
@@ -337,7 +344,8 @@
   "short": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "body": "Tales from the Pizzaplex. Текст книги первоисточник для самой книги; канон игр не автоматически",
   "year": "2022",
-  "links": []
+  "links": [],
+  "img": "cv-b-tftp1"
  },
  {
   "id": "src-b-tftp6",
@@ -352,7 +360,8 @@
   "year": "2023",
   "links": [
    "ev-mimic-tftp"
-  ]
+  ],
+  "img": "cv-b-tftp6"
  },
  {
   "id": "src-b-ultimate",
@@ -372,7 +381,8 @@
    "glitchtrap",
    "stitchwraith",
    "ev-ffps"
-  ]
+  ],
+  "img": "cv-b-ultimate"
  },
  {
   "id": "src-b-encyc",
@@ -392,7 +402,8 @@
    "glitchtrap",
    "remnant",
    "stitchwraith"
-  ]
+  ],
+  "img": "cv-b-encyc"
  },
  {
   "id": "src-b-twb",

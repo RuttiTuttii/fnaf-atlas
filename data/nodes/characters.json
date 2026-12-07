@@ -157,7 +157,10 @@
     "note": "Укус: брат и друзья суют голову Crying Child в пасть Fredbear на дне рождения."
    }
   ],
-  "img": "wk-crying-child"
+  "img": "wk-crying-child",
+  "gallery": [
+   "dm-fnaf4-kids"
+  ]
  },
  {
   "id": "elizabeth-afton",
@@ -363,7 +366,10 @@
     "note": "чек Mike Schmidt $120; увольнение только за 7-ю ночь"
    }
   ],
-  "img": "wk-mike-schmidt"
+  "img": "wk-mike-schmidt",
+  "gallery": [
+   "dm-fnaf1-slip"
+  ]
  },
  {
   "id": "jeremy-fitzgerald",
@@ -389,7 +395,11 @@
     "note": "надгробия Gabriel, Fritz, Susie, Jeremy"
    }
   ],
-  "img": "wk-jeremy-fitzgerald"
+  "img": "wk-jeremy-fitzgerald",
+  "gallery": [
+   "dm-ffps-graves",
+   "dm-fnaf2-slip"
+  ]
  },
  {
   "id": "vanessa",

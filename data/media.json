@@ -248,5 +248,147 @@
   "kind": "official",
   "public": true,
   "pixel": false
+ },
+ "dm-fnaf4-kids": {
+  "path": "media/game/dm-fnaf4-kids.png",
+  "title": "FNAF4: дети из мини-игр (лист спрайтов)",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "dm-ffps-graves": {
+  "path": "media/game/dm-ffps-graves.png",
+  "title": "FFPS: могилы в титрах (image 1808)",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "dm-fnaf1-slip": {
+  "path": "media/game/dm-fnaf1-slip.png",
+  "title": "FNAF1: увольнение (image 523)",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "dm-fnaf2-slip": {
+  "path": "media/game/dm-fnaf2-slip.png",
+  "title": "FNAF2: pink slip Fritz Smith (image 622)",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "dm-fnaf3-stage": {
+  "path": "media/game/dm-fnaf3-stage.png",
+  "title": "FNAF3: Stage01, мини-игра",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "dm-fnaf4-star": {
+  "path": "media/game/dm-fnaf4-star.png",
+  "title": "FNAF4: неиспользуемая анимация звезды",
+  "author": "Scott Cawthon (кадр из файлов игры, наш датамайн)",
+  "license": "официальный материал игры",
+  "kind": "datamine",
+  "public": true,
+  "pixel": true
+ },
+ "cv-b-se": {
+  "path": "media/raw/covers/b-se-001.jpg",
+  "title": "обложка: The Silver Eyes",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-tto": {
+  "path": "media/raw/covers/b-tto-001.jpg",
+  "title": "обложка: The Twisted Ones",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-tfc": {
+  "path": "media/raw/covers/b-tfc-001.jpg",
+  "title": "обложка: The Fourth Closet",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-ff1": {
+  "path": "media/raw/covers/b-ff1-001.jpg",
+  "title": "обложка: Fazbear Frights #1: Into the Pit",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-ff7": {
+  "path": "media/raw/covers/b-ff7-001.jpg",
+  "title": "обложка: Fazbear Frights #7: The Cliffs",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-tftp6": {
+  "path": "media/raw/covers/b-tftp6-001.jpg",
+  "title": "обложка: Tales from the Pizzaplex #6: Nexie",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-tftp1": {
+  "path": "media/raw/covers/b-tftp1-001.jpg",
+  "title": "обложка: Tales from the Pizzaplex #1: Lally's Game",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-ff11": {
+  "path": "media/raw/covers/b-ff11-001.jpg",
+  "title": "обложка: Fazbear Frights #11: Prankster",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-logbook": {
+  "path": "media/raw/covers/b-logbook-01.jpg",
+  "title": "обложка: Survival Logbook",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-ultimate": {
+  "path": "media/raw/covers/b-ultimate-001.jpg",
+  "title": "обложка: The Ultimate Guide",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
+ },
+ "cv-b-encyc": {
+  "path": "media/raw/covers/b-encyc-001.jpg",
+  "title": "обложка: Character Encyclopedia",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, только локально",
+  "kind": "cover",
+  "public": false
  }
 }

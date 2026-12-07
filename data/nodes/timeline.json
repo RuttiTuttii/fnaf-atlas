@@ -156,7 +156,11 @@
     "loc": "frame lockbox",
     "note": "событие открытия сундука в коде отсутствует, при Night >= 8 сдвигается только замок"
    }
-  ]
+  ],
+  "gallery": [
+   "dm-fnaf4-star"
+  ],
+  "img": "dm-fnaf4-star"
  },
  {
   "id": "ev-elizabeth",
@@ -206,7 +210,11 @@
     "loc": "мини-игры (пятеро детей)",
     "g": "A"
    }
-  ]
+  ],
+  "gallery": [
+   "dm-fnaf3-stage"
+  ],
+  "img": "dm-fnaf3-stage"
  },
  {
   "id": "ev-itp-1985",
