@@ -6,6 +6,12 @@
   "file": "a-full-story.md"
  },
  {
+  "id": "a-who-when",
+  "title": "кто что делает и когда",
+  "group": "обзор",
+  "file": "a-who-when.md"
+ },
+ {
   "id": "a-true-plot",
   "title": "версии истинного сюжета",
   "group": "обзор",

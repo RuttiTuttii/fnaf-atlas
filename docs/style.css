@@ -77,7 +77,8 @@ a{color:var(--accent)}
   box-shadow:0 8px 20px #0009}
 .node.note .k,.node.note .s{color:#6a5a20}.node.note .b{color:#3a3214}.node.note .t{font-family:var(--serif)}
 .badge{display:inline-block;font:700 11px var(--mono);padding:1px 6px;border-radius:5px;border:1px solid currentColor}
-.st-confirmed{color:var(--green)}.st-debunked{color:var(--red)}.st-open{color:var(--accent)}.st-mixed{color:var(--violet)}.st-likely{color:#8fc96a}
+.st-confirmed{color:var(--green)}.st-debunked{color:var(--red)}.st-open{color:var(--accent)}.st-mixed{color:var(--violet)}.st-likely{color:#8fc96a}.st-abandoned{color:#9a93a6}
+.node.hole{background:#17141b;border:2px dashed #6a6274}
 .node.theory.likely{border-color:#8fc96a88}
 .g-A{color:var(--gA)}.g-B{color:var(--gB)}.g-C{color:var(--gC)}.g-D{color:var(--gD)}
 

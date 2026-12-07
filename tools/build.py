@@ -28,7 +28,7 @@ GRADES = {
 
 # размеры карточек по типу
 WIDTH = {"character": 380, "event": 420, "source": 320, "theory": 460, "myth": 620, "note": 400, "place": 380,
-         "object": 360, "concept": 400, "minigame": 440}
+         "object": 360, "concept": 400, "minigame": 440, "hole": 520}
 GAP = 46
 
 
@@ -86,7 +86,8 @@ def estimate_height(n: dict, media: dict) -> int:
         h += 19 * math.ceil(len(n["sub"]) / max(1, int((w - 28) / 7.2)))
     if n.get("short"):
         h += 6 + 19 * math.ceil(len(n["short"]) / max(1, int((w - 28) / 7.0)))
-    return h + 64
+    # запас 10%: шрифты на карточках шире, чем грубая оценка по символам
+    return int(h * 1.1) + 72
 
 
 def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:

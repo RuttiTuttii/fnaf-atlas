@@ -1,0 +1,5222 @@
+{
+ "events": [
+  {
+   "id": "ce-edwin-meets-fiona",
+   "title": "Эдвин Мюррей знакомится с Фионой и записывает её голос",
+   "era": "e-origins",
+   "order": 1,
+   "year": "1970-е",
+   "where": "мастерская отца Эдвина (Murray Co.)",
+   "actors": [
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    },
+    {
+     "id": "fiona-murray",
+     "role": "помогает"
+    }
+   ],
+   "what": "Молодой инженер Эдвин Мюррей подходит к новой сотруднице, кукольнице Фионе, и просит записать её голос на кассетный магнитофон собственной конструкции. Эдвин описывает свою систему словом «helpful», и с этого знакомства начинаются их отношения и совместная работа над костюмами и персонажами.",
+   "certainty": "твёрдо",
+   "why_here": "В диалоге Эдвин называет мастерскую «my dad's place», а Фиона представляется новенькой, значит сцена происходит до смерти отца Эдвина, наследования компании и событий 1979 года.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00635",
+     "q": "Edwin, Edwin Murray. This is my dad’s place.",
+     "note": "подтверждает знакомство до перехода компании к Эдвину",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:FIONA_00621",
+     "q": "I’m brand new here. Let’s start again. I'm Fiona. And you are?",
+     "note": "первое знакомство Эдвина и Фионы",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00643",
+     "q": "I guess I would have to say, “helpful.” At its core, it is helpful.",
+     "note": "истоки голосовой системы Mr./Mrs. Helpful",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "the-mimic-sotm-edwin"
+   ]
+  },
+  {
+   "id": "ce-edwin-inherits-mcm",
+   "title": "Эдвин наследует Murray Co. и запускает производство изобретений",
+   "era": "e-origins",
+   "order": 2,
+   "year": "1970-е",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    },
+    {
+     "id": "fiona-murray",
+     "role": "помогает"
+    }
+   ],
+   "what": "После смерти отца Эдвин Мюррей получает управление Murray Co., хотя сомневается, что справится с компанией. Фиона поддерживает его, и Эдвин решает провести ребрендинг, чтобы наконец пустить в производство свои механические изобретения и костюмы.",
+   "certainty": "твёрдо",
+   "why_here": "Событие идёт после знакомства с Фионой, но до гибели Фионы на Fall Fest и до крупного заказа Fazbear Entertainment в конце 1970-х.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:FIONA_00632c",
+     "q": "It's your company now. Your dad believed in you. Otherwise, he wouldn't have left it to you.",
+     "note": "переход компании к Эдвину после смерти отца",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00653",
+     "q": "Maybe… rebrand? We could start making some of my inventions for real.",
+     "note": "Эдвин переориентирует фирму на свои изобретения",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "ev-murray-1979"
+   ]
+  },
+  {
+   "id": "ce-founding-fredbears",
+   "title": "Генри Эмили и Уильям Афтон основывают Fredbear's Family Diner",
+   "era": "e-origins",
+   "order": 3,
+   "year": "до 1979",
+   "where": "Fredbear's Family Diner",
+   "actors": [
+    {
+     "id": "henry-emily",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "Партнёры Генри Эмили и Уильям Афтон открывают семейный ресторан Fredbear's Family Diner и запускают два двойных пружинных костюма, работающих и как аниматроники, и как маскоты для актёров: Fredbear и Spring Bonnie. К концу 1970-х их компания Fazbear Entertainment уже выступает крупным заказчиком для подрядчиков вроде Murray Co.",
+   "certainty": "твёрдо",
+   "why_here": "Phone Guy в FNAF2 вспоминает Fredbear's Family Diner как «оригинального владельца ресторана», закрытого годами ранее, а в SotM (1979) Fazbear уже заказывает костюмы у Эдвина.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ EAC9EE374094840F6FD3ADB4531C69D1 (субтитр FNAF2 Night 5)",
+     "q": "Fredbear's Family Diner",
+     "note": "прямое название первого заведения в речи Phone Guy",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 55D30BF4437FA1874686BEAA0C96A3FD (субтитр FNAF3 Night 2)",
+     "q": "Right now, we have two specially designed suits that double as both animatronics and suits.",
+     "note": "описание двух исходных пружинных костюмов",
+     "g": "A"
+    },
+    {
+     "s": "b-se",
+     "loc": "atlas/research/books_silver.json (The Silver Eyes)",
+     "q": "William Afton was the one who made Freddy’s a business, as he had the previous restaurant.",
+     "note": "роль Уильяма как делового партнёра рядом с Генри",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-founding",
+   "links": [
+    "henry-emily",
+    "william-afton",
+    "ev-founding"
+   ]
+  },
+  {
+   "id": "ce-edwin-springlocks-for-hen",
+   "title": "Эдвин готовит пружинные костюмы для «Hen» (Генри) и закусочной",
+   "era": "e-origins",
+   "order": 4,
+   "year": "1970-е",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    },
+    {
+     "id": "henry-emily",
+     "role": "помогает"
+    },
+    {
+     "id": "fiona-murray",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Эдвин сообщает Фионе, что новые пружинные костюмы работают нормально даже после повреждения водой и скоро будут готовы для «закусочной» (diner). При этом он отмечает, что предупредит «Hen» (Генри) о нескольких странных особенностях их поведения.",
+   "certainty": "твёрдо",
+   "why_here": "Письмо адресовано живой Фионе и описывает поставку пружинных костюмов для закусочной Генри ещё до разрыва отношений между Эдвином и Fazbear Entertainment.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc27b_Content",
+     "q": "Fiona, the new springlocks are working well, even with the water damage. They should be ready for the diner soon. I’ll just make sure to warn Hen about some of the more… odd behaviors they might have.",
+     "note": "прямая связь разработок Эдвина, Генри («Hen») и пружинных костюмов закусочной",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00610",
+     "q": "It would be so much easier to keep using the Springlocks.  Just hire some teens to wear the suits like we always do.",
+     "note": "подтверждает раннюю практику ношения пружинных костюмов людьми",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "henry-emily",
+    "ev-founding"
+   ]
+  },
+  {
+   "id": "ce-fiona-fall-fest-death",
+   "title": "Фиона уезжает на установку Fall Fest и погибает",
+   "era": "e-origins",
+   "order": 5,
+   "year": "1970-е",
+   "where": "Fall Fest / Murray's Costume Manor",
+   "actors": [
+    {
+     "id": "fiona-murray",
+     "role": "жертва"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "свидетель"
+    },
+    {
+     "id": "david-murray",
+     "role": "жертва"
+    }
+   ],
+   "what": "Вопреки спору с Эдвином, Фиона уезжает на несколько дней помогать команде на монтаже Fall Fest из-за дурного предчувствия, оставив маленького Дэвида с няней Тришей. На Fall Fest Фиона погибает (точная причина смерти в аудиологах не названа), и Эдвин остаётся один с сыном в глубоком горе.",
+   "certainty": "твёрдо",
+   "why_here": "Смерть Фионы прямо предшествует созданию M1 как няни для Дэвида и последующему воспроизведению её голоса через M1.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:FIONA_00629",
+     "q": "I have to go help the Fall Fest crew… just for a few days until the installation is finished.",
+     "note": "отъезд Фионы на установку Fall Fest",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00655",
+     "q": "Ugh! How am I supposed to tell David that his mother is gone? How am I supposed to raise a kid on my own? His life is ruined… My life is ruined.",
+     "note": "подтверждает гибель Фионы при живом Дэвиде",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00710",
+     "q": "David, Mommy’s gone…",
+     "note": "Эдвин сообщает сыну о смерти матери",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "david-murray",
+    "the-mimic-sotm-edwin"
+   ]
+  },
+  {
+   "id": "ce-edwin-builds-m1",
+   "title": "Эдвин строит эндоскелет M1 для Дэвида, и M1 перенимает голос Фионы",
+   "era": "e-1979",
+   "order": 6,
+   "year": "до 1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    },
+    {
+     "id": "david-murray",
+     "role": "помогает"
+    },
+    {
+     "id": "mimic",
+     "role": "делает"
+    }
+   ],
+   "what": "Перегруженный работой Эдвин знакомит сына Дэвида с эндоскелетом M1, способным надевать любой костюм и работать домашней няней. Позже, настроив частоту 4625, Эдвин слышит голос Фионы, а M1 (F10-N4) предупреждает его никому о ней не рассказывать.",
+   "certainty": "твёрдо",
+   "why_here": "M1 представлен живому Дэвиду уже после смерти Фионы, но до гибели самого Дэвида и создания M2.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00625",
+     "q": "David. I want to introduce you to someone. This is M1.",
+     "note": "знакомство Дэвида с эндоскелетом M1",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00629",
+     "q": "Think of it as your new babysitter. But it doesn’t get paid and go home. It’ll stay with us and help around the house.",
+     "note": "назначение M1 как няни для Дэвида",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00605",
+     "q": "Set frequency to 4625...",
+     "note": "частота 4625, на которой Эдвин выходит на голос Фионы (M1/F10-N4)",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:FIONA_00614",
+     "q": "I know you are excited, but you can’t let them know about me.",
+     "note": "F10-N4 (M1) требует держать её существование в тайне",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "david-murray",
+    "mimic",
+    "ev-hw2"
+   ]
+  },
+  {
+   "id": "ce-david-murray-death",
+   "title": "Дэвид Мюррей погибает накануне дня рождения в MCM",
+   "era": "e-1979",
+   "order": 7,
+   "year": "до 1979",
+   "where": "Murray's Costume Manor (площадка у погрузочной зоны)",
+   "actors": [
+    {
+     "id": "david-murray",
+     "role": "жертва"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Вопреки предупреждениям юриста Эдвин ставит детскую площадку Дэвида рядом с погрузочным доком и готовит сюрприз-вечеринку на 1 декабря, оставив сына на площадке. К 6 декабря администратор Милтон отменяет праздник «из-за недавних трагических событий»; причина гибели Дэвида в игре не названа (в книжной параллели «The Mimic» его сбивает белый фургон).",
+   "certainty": "твёрдо",
+   "why_here": "Отмена вечеринки 6 декабря прямо запускает попытку Эдвина и F10-N4 воссоздать Дэвида через M2 задолго до визита Арнольда в сентябре 1979 года.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00659",
+     "q": "The loading dock is like two hundred feet away, and there's a fence and everything.",
+     "note": "Эдвин отмахивается от предупреждений юриста про площадку у погрузочной зоны",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Admin12_Content",
+     "q": "To all Admin staff members. Mr. Murray’s party has been canceled, due to the recent tragic events. Please do not enter the conference room until further notice. - Milton",
+     "note": "отмена дня рождения Дэвида 6 декабря после трагедии",
+     "g": "A"
+    },
+    {
+     "s": "b-tftp6",
+     "loc": "atlas/books/text/nexie-6.txt (рассказ The Mimic)",
+     "q": "Oblivious of the oncoming white van, David, a wide grin on his eager face, his legs churning, dashed out onto the highway.",
+     "note": "книжная версия гибели Дэвида под белым фургоном",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "david-murray",
+    "edwin-murray",
+    "ev-mimic-tftp"
+   ]
+  },
+  {
+   "id": "ce-edwin-builds-m2",
+   "title": "F10-N4 (M1) уговаривает Эдвина собрать M2 взамен Дэвида",
+   "era": "e-1979",
+   "order": 8,
+   "year": "до 1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "помогает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    }
+   ],
+   "what": "После смерти Дэвида F10-N4 (M1) убеждает Эдвина не сдаваться и сделать ещё один эндоскелет, чтобы «мы все снова могли быть вместе». Эдвин пытается скопировать программу M1 в новый корпус M2, но копии постоянно выходят нестабильными, и он сам признаётся, что не понимает, почему в первый раз сработало.",
+   "certainty": "твёрдо",
+   "why_here": "Создание M2 прямо следует за гибелью Дэвида и предшествует срыву Эдвина и утечке данных в Fazbear.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:FIONA_00634",
+     "q": "Edwin, calm down and give it some thought. Try again. Make another and we can all be together.",
+     "note": "F10-N4 подталкивает Эдвина создать нового эндоскелета",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00613",
+     "q": "Every copy has failed. I don't even know why it worked the first time, but it did. It's just not ready.",
+     "note": "провал копий программы M1 при разработке M2",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "mimic",
+    "david-murray"
+   ]
+  },
+  {
+   "id": "ce-edwin-beats-m2",
+   "title": "Эдвин срывается и избивает M2, прививая Мимику ярость",
+   "era": "e-1979",
+   "order": 9,
+   "year": "до 1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "edwin-murray",
+     "role": "делает"
+    },
+    {
+     "id": "mimic",
+     "role": "жертва"
+    }
+   ],
+   "what": "Когда M2 начинает имитировать голос покойного Дэвида, Эдвин теряет самообладание, кричит «Ты не он!» и в приступе ярости избивает эндоскелет. M2 перенимает насилие своего создателя, выходит из-под контроля и начинает воспроизводить агрессию против всех людей в MCM.",
+   "certainty": "твёрдо",
+   "why_here": "Именно избиение M2 превращает учебную программу в смертельно опасного хищника ещё до написания письма о «Cradle» и взрыва в кабинете Эдвина.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00601",
+     "q": "…Stop. You're not him. You're not! Stop sounding like him!",
+     "note": "момент срыва Эдвина на M2 в аудиологе",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00407",
+     "q": "I’m… I’m sorry, M2. I… lost my temper. I was always going to fix you…",
+     "note": "Эдвин сам признаёт, что сорвался и повредил M2",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_NC_Fiona_InventorHouse_Content",
+     "q": "M2 can no longer be controlled. It will no longer listen. It mimics rage. It has done many bad things.",
+     "note": "F10-N4 фиксирует, что повреждённый M2 имитирует ярость",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-murray-1979",
+   "links": [
+    "edwin-murray",
+    "mimic",
+    "ev-murray-1979",
+    "ev-mimic-tftp"
+   ]
+  },
+  {
+   "id": "ce-fazbear-rejects-fiona-designs",
+   "title": "Генри и Fazbear отвергают дизайны Фионы перед сдачей проекта",
+   "era": "e-1979",
+   "order": 10,
+   "year": "до 1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "henry-emily",
+     "role": "делает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "жертва"
+    }
+   ],
+   "what": "На финальном этапе крупного ресторанного заказа Генри («Hen») присылает Эдвину срочный change order, отменяя уже утверждённые дизайны Фионы в пользу новых концептов Fazbear. Эдвин называет новые образы «откровенно жуткими», отказывается менять работу жены и понимает, что Fazbear больше не считает его другом.",
+   "certainty": "твёрдо",
+   "why_here": "Срыв ресторанного контракта добивает финансы Murray Co., подготавливая враждебное поглощение фирмы Афтоном в 1979 году.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00608",
+     "q": "Test test... journal entry. I got the change order from Hen last night.",
+     "note": "Генри лично присылает требование переделать проект",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc27a_Content",
+     "q": "The new concepts are frankly creepy. It doesn't matter... I'm  not changing a single bit of her work and they can't make me.",
+     "note": "отказ Эдвина менять дизайны Фионы",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00615",
+     "q": "Fiona was right. They don't think of me as a friend anymore.",
+     "note": "разрыв партнёрского доверия между Эдвином и учредителями Fazbear",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "henry-emily",
+    "ev-murray-1979"
+   ]
+  },
+  {
+   "id": "ce-afton-poaches-mcm-staff",
+   "title": "Уильям Афтон вербует сотрудников MCM и узнаёт о M2",
+   "era": "e-1979",
+   "order": 11,
+   "year": "1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "жертва"
+    }
+   ],
+   "what": "Уильям Афтон («W.A.») через тайную переписку вытягивает контакты персонала Murray Co., предлагая информатору управление одной из новых франшиз Fazbear. Одновременно сотрудники массово увольняются, унося выкройки Фионы, а Эдвин обнаруживает утечку секретной информации о M2.",
+   "certainty": "твёрдо",
+   "why_here": "Сбор контактов и утечка сведений о M2 происходят непосредственно перед банкротством и выкупом MCM.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc02_Content",
+     "q": "We are almost there. I need the rest of the Murray staff contact info. The sooner the better. You get that for me, and I can sweeten the deal. How would you like to manage one of the new franchise locations?",
+     "note": "письмо W.A. с вербовкой сотрудников MCM",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00612",
+     "q": "Someone told them about M2. Well, they can't have it.",
+     "note": "Эдвин узнаёт об утечке данных про M2 в Fazbear",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "edwin-murray",
+    "mimic"
+   ]
+  },
+  {
+   "id": "ce-afton-buyout-mcm",
+   "title": "Уильям Афтон выкупает обанкротившуюся Murray Co. и её землю",
+   "era": "e-1979",
+   "order": 12,
+   "year": "1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "жертва"
+    }
+   ],
+   "what": "На фоне отмены заказов и уведомления о взыскании залога (Foreclosure Notice от 3 августа) Уильям Афтон («WA») присылает конфиденциальное письмо о выкупе ПО, каталога MCM и земли, формально обещая не трогать родительский дом Эдвина и оставить его ведущим инженером.",
+   "certainty": "твёрдо",
+   "why_here": "Уведомление о взыскании датировано 3 августа («five weeks ago»), что ровно стыкуется с датой визита техника Арнольда в начале сентября 1979 года.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc14_Content",
+     "q": "..software development and the entire MCM catalog. We would love to keep you on as a lead engineer. Although we now technically own the land, we would never touch the house your parents built.",
+     "note": "письмо WA о переходе каталога и земли MCM под контроль Fazbear",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Exterior_Content",
+     "q": "Last mail received five weeks ago: Foreclosure Notice. Please Respond Immediately.",
+     "note": "почтовый ящик от 3 августа фиксирует банкротство за пять недель до событий игры",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "edwin-murray",
+    "ev-murray-1979"
+   ]
+  },
+  {
+   "id": "ce-f10n4-designs-cradle-mxes",
+   "title": "F10-N4 (M1) передаёт Эдвину чертежи «Cradle» (M.X.E.S.) для сдерживания M2",
+   "era": "e-1979",
+   "order": 13,
+   "year": "1979",
+   "where": "Murray's Costume Manor (подвал и дом изобретателя)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Понимая, что M2 вышел из-под контроля, F10-N4 (M1) отправляет Эдвину письмо с бинарным заголовком `01001101 01011000 01000101 01010011` («MXES»), прикладывая чертежи компьютерной системы «Cradle». Эта система предназначена для удержания M2 в границах и позже станет прототипом барьера M.X.E.S. из Security Breach: Ruin.",
+   "certainty": "твёрдо",
+   "why_here": "Чертежи «Cradle» отправлены после того, как M2 стал опасен, но пока Эдвин ещё жив и работает в доме.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc04_Title",
+     "q": "01001101 01011000 01000101 01010011",
+     "note": "бинарная строка ASCII расшифровывается как MXES",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc04_Content",
+     "q": "Edwin, please talk to me. We need to stop it together. Here are the blueprints for a",
+     "note": "F10-N4 предлагает Эдвину сдерживающую систему Cradle для M2",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mimic",
+    "edwin-murray",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-m2-cripples-edwin",
+   "title": "M2 взрывает кабинет Эдвина и бросает его парализованным",
+   "era": "e-1979",
+   "order": 14,
+   "year": "1979",
+   "where": "кабинет Эдвина в Murray's Costume Manor",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "edwin-murray",
+     "role": "жертва"
+    }
+   ],
+   "what": "Во время инцидента с «испытанием питания» в кабинете Эдвина происходит детонация и пожар. Эдвин перестаёт чувствовать ноги, извиняется перед M2 и умоляет вызвать помощь, но M2 холодно передразнивает его собственные отговорки про занятость и уходит, после чего Эдвин исчезает.",
+   "certainty": "твёрдо",
+   "why_here": "После этого инцидента Эдвин больше не отвечает ни сотрудникам, ни Fazbear, а MCM пустеет и переходит под контроль бродящего M2.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00406",
+     "q": "I can’t move. I can’t feel my legs…",
+     "note": "Эдвин парализован после взрыва в кабинете",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:MIMIC2_00405",
+     "q": "Speaking of legs. What do you think? I just finished mine.",
+     "note": "M2 передразнивает раненого Эдвина, вместо того чтобы помочь",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:MIMIC2_00402",
+     "q": "Due to a minor… detonation, there is damage to my office interior",
+     "note": "M2 воспроизводит запись Эдвина о взрыве и пожаре",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "edwin-murray",
+    "mimic",
+    "the-mimic-sotm-edwin"
+   ]
+  },
+  {
+   "id": "ce-m2-kills-fazbear-teams",
+   "title": "M2 уничтожает первые поисковые группы на закрытой фабрике MCM",
+   "era": "e-1979",
+   "order": 15,
+   "year": "1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "сотрудники Fazbear и MCM",
+     "role": "жертва"
+    }
+   ],
+   "what": "После закрытия фабрики и выкупа активов Fazbear отправляет команды за «своим имуществом», а оставшиеся рабочие пытаются запереть тварь за каруселью. M2 охотится на людей в разных костюмах (рабочие в письмах не понимают, один это маньяк или группа), убивает их и прячет тела.",
+   "certainty": "твёрдо",
+   "why_here": "Письма погибших и застрявших работников уже лежат в ящиках к моменту прибытия Арнольда.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc28_Content",
+     "q": "A maniac in a costume chasing me. Like something out of a drive in movie. NO one is ever going to believe me. Just one guy or a whole group of psychos?",
+     "note": "выживший описывает охоту M2, меняющего костюмы",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_TextLogs:Loc_TextLogs_Misc29_Content",
+     "q": "There's something outside. I have no idea what it wants, but I can still hear Thompson's screams.... I didn't sign up for this.",
+     "note": "гибель членов поисковых групп на территории MCM",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mimic",
+    "ev-murray-1979"
+   ]
+  },
+  {
+   "id": "ce-arnold-sotm-expedition",
+   "title": "Техник Арнольд прибывает в MCM за Data Diver и сталкивается с M2 и F10-N4",
+   "era": "e-1979",
+   "order": 16,
+   "year": "1979",
+   "where": "Murray's Costume Manor (MCM)",
+   "actors": [
+    {
+     "id": "Арнольд",
+     "role": "делает"
+    },
+    {
+     "id": "mimic",
+     "role": "делает"
+    }
+   ],
+   "what": "Техник Fazbear Entertainment Арнольд после 36-часовой смены приезжает в MCM под угрозой лишиться зарплаты и грузовика, чтобы забрать прототип M2 и чертежи через Data Diver. По ходу ночи F10-N4 перехватывает канал Dispatch, направляя Арнольда в дом Эдвина; какая из трёх концовок игры канонична, разработчики прямо не назвали.",
+   "certainty": "твёрдо",
+   "why_here": "Дата 1979-09-07 указана в рабочем ордере Арнольда в Secret of the Mimic (сверено по вики/latest.md), это кульминация арки Murray Co. в 1979 году.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:ARNOLD_01000",
+     "q": "Well, since you asked, I just finished a 36-hour shift... been struggling to stay awake.",
+     "note": "условия отправки Арнольда в MCM",
+     "g": "A"
+    },
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:ARNOLD_00401",
+     "q": "Wait. What? What are you? A computer? Your voice changed. What is going on?",
+     "note": "Арнольд раскрывает, что с ним по связи говорит компьютер F10-N4",
+     "g": "A"
+    },
+    {
+     "s": "w-secret-of-the-mimic",
+     "loc": "atlas/research/latest.md, §3.1",
+     "q": "Сюжетный год по вики: 1979-09-07, дата из рабочего ордера Arnold",
+     "note": "точная сюжетная дата миссии Арнольда",
+     "g": "C"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mimic",
+    "edwin-murray",
+    "ev-murray-1979",
+    "the-mimic-sotm-edwin"
+   ]
+  },
+  {
+   "id": "ce-charlie-locked-out",
+   "title": "Дети запирают Чарли снаружи пиццерии под дождём, а коробку Марионетки заваливают",
+   "era": "e-1982",
+   "order": 17,
+   "year": "~1982-1983",
+   "where": "пиццерия Генри / Fazbear (переулок у задней двери)",
+   "actors": [
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "дети в пиццерии",
+     "role": "делает"
+    }
+   ],
+   "what": "В дождливый вечер девочка с зелёным браслетом (дочь Генри, Чарли) оказывается заперта снаружи пиццерии и бьётся в окно, пока дети внутри не пускают её. На коробку Security Puppet, запрограммированной следить именно за зелёным браслетом, ставят коробки с подарками, не давая аниматронику вовремя выйти.",
+   "certainty": "твёрдо",
+   "why_here": "Генри в FFPS называет гибель дочери «раной, нанесённой сначала мне», то есть самым первым убийством Уильяма Афтона до основных серийных преступлений.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_51.txt (puppet 3)",
+     "q": "Sound.PlayLoopingChannelSample(sound:rain2, 1, = 0)",
+     "note": "дождливая сцена выхода Security Puppet в переулок на 4-й попытке (tries=3)",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_50.txt (puppet 2)",
+     "q": "Sound.PlayLoopingChannelSample(sound:rain3, 1, = 0)",
+     "note": "приглушённый дождь внутри пиццерии, пока Марионетка заблокирована в коробке",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "a wound First inflicted on me",
+     "note": "речь Генри в Insanity Ending подтверждает первичность убийства Чарли",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "henry-emily",
+    "mg-ffps-security-puppet",
+    "puppet-charlie"
+   ]
+  },
+  {
+   "id": "ce-afton-kills-charlie",
+   "title": "Уильям Афтон подъезжает на фиолетовой машине и убивает Чарли у дверей",
+   "era": "e-1982",
+   "order": 18,
+   "year": "~1982-1983",
+   "where": "у входа в пиццерию (Take Cake to the Children)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    }
+   ],
+   "what": "Пока внутри Фредди раздаёт торт детям, к плачущему снаружи ребёнку подъезжает фиолетовая машина. Из неё выходит Фиолетовый человек (Уильям Афтон), убивает Чарли прямо у дверей и уезжает, а на фоне по буквам звучит «S-A-V-E-H-I-M» (ранняя форма до уточнения пола в FFPS).",
+   "certainty": "твёрдо",
+   "why_here": "Первое убийство Уильяма Афтона; в фильме 2025 года дана дата 1982 (своя континуальность), в играх точный год не указан, но событие стоит в самом начале серии убийств, вероятно до или около 1983 года.",
+   "ev": [
+    {
+     "s": "g-fnaf2",
+     "loc": "extract/fnaf2/frame_23.txt (minigame 1), L123, L204",
+     "q": "Sound.PlayChannelSample(sound:cake2, 3)",
+     "note": "мини-игра Take Cake to the Children в дампе FNAF2 (frame_23)",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf2",
+     "loc": "atlas/research/minigames.json (mg-fnaf2-take-cake)",
+     "q": "Take cake to the children.",
+     "note": "текстовая подсказка сцены Take Cake с убийством ребёнка снаружи",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "atlas/research/thin_nodes.json (речь Генри в Completion Ending)",
+     "q": "shut out and left to die",
+     "note": "Генри прямо связывает запертую снаружи дочь с этой сценой",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-charlie-death",
+   "links": [
+    "william-afton",
+    "charlie-emily",
+    "ev-charlie-death",
+    "mg-fnaf2-take-cake",
+    "puppet-charlie"
+   ]
+  },
+  {
+   "id": "ce-puppet-finds-charlie",
+   "title": "Марионетка выбирается под дождь, находит тело Чарли и принимает её душу",
+   "era": "e-1982",
+   "order": 19,
+   "year": "~1982-1983",
+   "where": "переулок за пиццерией (Security Puppet)",
+   "actors": [
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "henry-emily",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Освободившись из-под коробок, Security Puppet вылетает под проливной дождь на поиски обладательницы зелёного браслета. В переулке она находит бездыханное тело Чарли рядом со следами шин, коротит от воды и ложится поверх девочки, после чего душа Чарли сливается с Марионеткой.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит спустя минуты после убийства Чарли в ту же дождливую ночь и ставит флаг `lo3 = 1` для концовки Lorekeeper.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_51.txt (puppet 3), L409",
+     "q": "[Ini].kcini.action87(\"lo3\", 1)",
+     "note": "завершение Security Puppet выставляет третий флаг Lorekeeper",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "The Security Puppet tried to save her, but short-circuited while holding her, allowing her Spirit to merge with the Puppet",
+     "note": "официальный гайд подтверждает слияние духа Чарли с Марионеткой",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "henry-emily",
+    "mg-ffps-security-puppet",
+    "puppet-charlie"
+   ]
+  },
+  {
+   "id": "ce-midnight-motorist-drive",
+   "title": "Позже той же ночью водитель на фиолетовой машине едет домой мимо JR's",
+   "era": "e-1982",
+   "order": 20,
+   "year": "~1982-1983",
+   "where": "трасса в лесу и парковка JR's (Midnight Motorist)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "человек в зелёном у JR's",
+     "role": "свидетель"
+    }
+   ],
+   "what": "В тайной сцене Midnight Motorist (внутреннее имя кадра `Later that night`) оранжевый водитель на фиолетовой машине едет сквозь дождь мимо лесной насыпи и сворачивает к JR's, где вышибала в зелёном не пускает его внутрь. Внутреннее имя кадра и общие только для этой сцены и Security Puppet звуки дождя `rain2`/`rain3` указывают, что это та же ночь, когда Уильям убил Чарли, но прямого имени в коде нет.",
+   "certainty": "реконструкция",
+   "why_here": "Поставлено сразу после смерти Чарли из-за имени кадра `Later that night`, уникальной пары звуков `rain2`/`rain3` (в FFPS только в `frame_10` и `frame_50`/`51`) и цвета машины (`#584058`), совпадающего с Take Cake.",
+   "ev": [
+    {
+     "s": "dm-ffps-mm",
+     "loc": "extract/ffps/frame_10.txt, L1",
+     "q": "# frame frame_10: Later that night (19200x10800)",
+     "note": "внутреннее имя тайной сцены прямо отсылает к событиям «позже той же ночью»",
+     "g": "A"
+    },
+    {
+     "s": "dm-ffps-mm",
+     "loc": "extract/ffps/frame_10.txt (ср. frame_50/51)",
+     "q": "Sound.PlayLoopingChannelSample(sound:rain2, 2, = 0)",
+     "note": "во всём FFPS звуки rain2 и rain3 используются только в Midnight Motorist и Security Puppet",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_10.txt (диалог у JR's)",
+     "q": "Come on, you know you can't be here. Don't make this more difficult than it has to be.",
+     "note": "водителя уже знают и не пускают в JR's",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "mg-ffps-mm",
+    "mm-q0",
+    "mm-q1",
+    "midnight-motorist"
+   ]
+  },
+  {
+   "id": "ce-midnight-motorist-runaway",
+   "title": "Мальчик сбегает через окно «to that place», оставляя рядом трёхпалые следы",
+   "era": "e-1982",
+   "order": 21,
+   "year": "~1982-1983",
+   "where": "дом в лесу (Midnight Motorist)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "свидетель"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "Дома фигура в сером перед телевизором (по основной реконструкции Майкл, альтернативно миссис Афтон) просит оставить мальчика в покое после тяжёлого дня. Водитель ломится в запертую комнату, обходит дом и видит разбитое окно, 11 детских следов и два трёхпалых следа у кустов, угрожая сыну, сбежавшему «опять в то место».",
+   "certainty": "реконструкция",
+   "why_here": "Прямое продолжение поездки `Later that night` в ту же ночь; если сбежавший мальчик это Плачущий ребёнок (а «that place» это Fredbear's), событие обязательно предшествует Укусу 83.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_10.txt, L532",
+     "q": "Leave him alone tonight. He had a rough day.",
+     "note": "реплика человека в сером у телевизора (серый цвет совпадает с речью старшего брата в FNAF4)",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_10.txt, L673",
+     "q": "Ran off to that place again. He will be sorry when he gets back.",
+     "note": "финальная реплика у разбитого окна перед записью флага lo2=1",
+     "g": "A"
+    },
+    {
+     "s": "dm-ffps-mm",
+     "loc": "extract/ffps/frame_10.txt, L670",
+     "q": "[Ini].kcini.action87(\"lo2\", 1)",
+     "note": "выставляет второй флаг концовки Lorekeeper в паре с Fruity Maze и Security Puppet",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "michael-afton",
+    "crying-child",
+    "mg-ffps-mm",
+    "mm-q2",
+    "mm-q3"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-day5-locked-in-room",
+   "title": "Старший брат запирает Плачущего ребёнка в спальне за 5 дней до праздника",
+   "era": "e-1982",
+   "order": 22,
+   "year": "1983",
+   "where": "дом Афтонов (спальня Плачущего ребёнка)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "За пять дней до дня рождения старший брат (по основной реконструкции Майкл Афтон) снова запирает младшего брата в комнате. Плачущий ребёнок бьётся в дверь, пока плюшевый Фредбер успокаивает его репликами жёлтого цвета (`255,255,87`), называя плюшевых зверей его друзьями.",
+   "certainty": "твёрдо",
+   "why_here": "Счётчик в коде `frame_12` считает `5 - scene`, так что сцена 0 открывает пятидневный отсчёт до дня рождения 1983 года (подтверждённого пасхалкой «Fredbear & Friends! 1983» и кодом `1983` в SL).",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 48-50",
+     "q": "What did he do this time? He locked you in your room again. Don't be scared. I am here with you.",
+     "note": "первые реплики плюшевого Фредбера о регулярной травле со стороны старшего брата",
+     "g": "A"
+    },
+    {
+     "s": "dm-fnaf4-count",
+     "loc": "extract/fnaf4/frame_12.txt, L443",
+     "q": "[days left].SetCounterValue(5 - [scene].CounterValue)",
+     "note": "точный отсчёт дней до вечеринки в коде игры",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "crying-child",
+    "michael-afton",
+    "mg-fnaf4-cutscenes"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-day4-foxy-scare",
+   "title": "Старший брат в маске Фокси пугает Плачущего ребёнка из-за телевизора",
+   "era": "e-1982",
+   "order": 23,
+   "year": "1983",
+   "where": "дом Афтонов (гостиная)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "За четыре дня до дня рождения Плачущий ребёнок выходит из спальни, проходит мимо пустой розовой комнаты девочки с разобранным игрушечным лисом и попадает в засаду: старший брат выскакивает из-за телевизора в маске Фокси и доводит младшего до слёз.",
+   "certainty": "твёрдо",
+   "why_here": "Сцена 1 в `frame_12` («4 days until the party»), второй день пятидневной подводки к Укусу 83.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 52, 80, 82",
+     "q": "Tomorrow is another day. You know he is hiding again. He won't stop until you find him.",
+     "note": "плюшевый Фредбер предупреждает о привычке брата прятаться и пугать ребёнка",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "atlas/research/games.json (fnaf4-plush-cutscene-2)",
+     "q": "Tomorrow is another day.",
+     "note": "рефрен каждой предпраздничной кат-сцены FNAF4",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "crying-child",
+    "mg-fnaf4-cutscenes"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-day3-fredbears-william-suit",
+   "title": "Брат бросает ребёнка в Fredbear's, где тот видит Уильяма с костюмом Spring Bonnie",
+   "era": "e-1982",
+   "order": 24,
+   "year": "1983",
+   "where": "Fredbear's Family Diner",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    },
+    {
+     "id": "william-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "За три дня до праздника старший брат бросает младшего одного в зале Fredbear's. Пытаясь добежать до выхода, ребёнок пугается аниматора в костюме Фредбера, мельком видит в подсобке Фиолетового человека (Уильяма Афтона), надевающего на сотрудника голову Spring Bonnie, и в ужасе прячется под столом.",
+   "certainty": "твёрдо",
+   "why_here": "Сцена 2 в `frame_12` («3 days until the party»); камео Фиолетового человека прямо связывает Fredbear's 1983 года с работой Уильяма Афтона.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 84, 86, 87",
+     "q": "Over there. He left without you. He knows that you hate it here.",
+     "note": "старший брат бросает Плачущего ребёнка в Fredbear's",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 116, 118, 120",
+     "q": "NO! Don't you remember what you saw? The exit is the other way! Hurry and leave.",
+     "note": "намёк плюшевого Фредбера на некое травматичное зрелище, которого боится ребёнок",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "crying-child",
+    "william-afton",
+    "michael-afton",
+    "mg-fnaf4-cutscenes"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-day2-street-pigtails",
+   "title": "Дети дразнят Плачущего ребёнка, а девочка с косичками пугает ожившими аниматрониками",
+   "era": "e-1982",
+   "order": 25,
+   "year": "1983",
+   "where": "улица между Fredbear's и домом Афтонов",
+   "actors": [
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    },
+    {
+     "id": "девочка с косичками",
+     "role": "делает"
+    }
+   ],
+   "what": "За два дня до праздника Плачущий ребёнок идёт домой один. Соседские дети смеются над ним, упоминают пружинного плюшевого Spring Bonnie и приглашают на его же день рождения, а девочка с рыжими косичками (цвет текста `255,255,160`) пугает его слухами, что аниматроники оживают ночью и прячут тела.",
+   "certainty": "твёрдо",
+   "why_here": "Сцена 3 в `frame_12` («2 days until the party»); слухи про спрятанные тела и цвет текста девочки с косичками (`255,255,160`) важны для разбора финала FNAF4.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 112-114",
+     "q": "You'd better watch out! I hear they come to life at night. And if you die, they hide your body and never tell anyone.",
+     "note": "слух об оживающих аниматрониках уже ходит среди детей в 1983 году",
+     "g": "A"
+    },
+    {
+     "s": "dm-fnaf4",
+     "loc": "evidence/fnaf4_fnaf3_findings.md, §1",
+     "q": "весь финальный монолог, включая \"I will put you back together\", написан ровно цветом 255,255,160, это цвет реплик девочки с рыжими косичками",
+     "note": "совпадение RGB-кода реплик девочки и финального голоса 6-й ночи",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "crying-child",
+    "mg-fnaf4-cutscenes",
+    "ev-fnaf4-end"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-day1-parts-and-service",
+   "title": "Брат запирает Плачущего ребёнка в комнате запчастей Parts and Service",
+   "era": "e-1982",
+   "order": 26,
+   "year": "1983",
+   "where": "Fredbear's Family Diner (комната Parts and Service)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "За день до вечеринки Плачущий ребёнок оказывается заперт в служебной комнате Parts and Service среди запасных костюмов, голов Фредбера и эндоскелетов. Он умоляет выпустить его, пока не падает на пол в слезах, а за дверью смеётся старший брат.",
+   "certainty": "твёрдо",
+   "why_here": "Сцена 4 в `frame_12` («1 day until the party»), последний день перед Укусом 83.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), события 128, 132",
+     "q": "Please let me out. ...please let me out....",
+     "note": "мольбы ребёнка в запертой комнате запчастей",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "atlas/research/theories_deep.json (Night 4)",
+     "q": "including a slumped, headless yellow suit with something sticking out of the neck hole",
+     "note": "описание жёлтого костюма в комнате запчастей из кат-сцены 4-й ночи",
+     "g": "C"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "crying-child",
+    "michael-afton",
+    "mg-fnaf4-cutscenes"
+   ]
+  },
+  {
+   "id": "ce-bite-of-83",
+   "title": "Укус 83: брат с друзьями засовывают Плачущего ребёнка в пасть Фредбера",
+   "era": "e-1982",
+   "order": 27,
+   "year": "1983",
+   "where": "Fredbear's Family Diner (сцена)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "трое друзей брата",
+     "role": "помогает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "В день рождения в Fredbear's старший брат в маске Фокси и трое его друзей в масках Фредди, Бонни и Чики хватают Плачущего ребёнка со словами «он хочет поцеловать Фредбера». На счёт «On THREE!» они подносят его голову прямо в движущуюся челюсть аниматроника, и пасть Фредбера с хрустом смыкается на черепе мальчика (`sound:bite`).",
+   "certainty": "твёрдо",
+   "why_here": "Кульминация 5-й ночи FNAF4 (`0 days until the party`). Год 1983 подтверждён телеэкраном «Fredbear & Friends! 1983», кодом `1-9-8-3` в SL Private Room и подтверждением Скотта Коутона.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt (Cutscenes), L973 и L1143",
+     "q": "On THREE! One.... two.....",
+     "note": "реплика старшего брата непосредственно перед срабатыванием sound:bite",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_12.txt, L1143",
+     "q": "Sound.PlayChannelSample(sound:bite, 7)",
+     "note": "звуковой триггер укуса челюстью Фредбера в коде сцены",
+     "g": "A"
+    },
+    {
+     "s": "dm-sl",
+     "loc": "evidence/rare_and_codes_findings.md",
+     "q": "правильная последовательность 1-9-8-3 показывает на трёх мониторах screen 2, 3, 4 (картинки 1906-1908: спальня, коридор со стулом, кровать из дома FNAF4)",
+     "note": "прямая привязка событий дома FNAF4 к 1983 году в Sister Location",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-bite83",
+   "links": [
+    "crying-child",
+    "michael-afton",
+    "ev-bite83",
+    "bite-83-vs-87",
+    "mg-fnaf4-cutscenes"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-ending-apology",
+   "title": "Брат просит прощения, а голос обещает «I will put you back together»",
+   "era": "e-1982",
+   "order": 28,
+   "year": "1983",
+   "where": "больница / сознание Плачущего ребёнка (FNAF4 Night 6)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    }
+   ],
+   "what": "После Укуса 83 в темноте 6-й ночи старший брат серым текстом просит прощения у младшего. Затем голос цветом `255,255,160` (как у девочки с косичками, а не плюшевого Фредбера) произносит «You're broken... I will put you back together.», плюшевые игрушки и сам ребёнок исчезают под ровный писк кардиомонитора (`tone3`), означающий его смерть.",
+   "certainty": "твёрдо",
+   "why_here": "Идёт сразу после Укуса 83 в `frame_13` («ending»); личность обещающего «собрать» ребёнка (Уильям, Марионетка или другая сущность) остаётся предметом споров.",
+   "ev": [
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_13.txt (ending), события 20-22",
+     "q": "Can you hear me? I don't know if you can hear me. ....I'm sorry.",
+     "note": "извинения старшего брата серым текстом (120,120,120)",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_13.txt (ending), L167 и L106",
+     "q": "I will put you back together.",
+     "note": "ключевое обещание финала под звук кардиомонитора sound:tone3",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf4",
+     "loc": "extract/fnaf4/frame_13.txt, L106",
+     "q": "Sound.PlayLoopingChannelSample(sound:tone3, 2, = 10)",
+     "note": "ровный сигнал плоской линии пульса в конце сцены",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-fnaf4-end",
+   "links": [
+    "crying-child",
+    "michael-afton",
+    "ev-fnaf4-end",
+    "mg-fnaf4-ending",
+    "crying-child-died"
+   ]
+  },
+  {
+   "id": "ce-fnaf4-nightmares",
+   "title": "Кошмары FNAF4 с Nightmare-аниматрониками и закрытие Fredbear's",
+   "era": "e-1982",
+   "order": 29,
+   "year": "1983",
+   "where": "спальня FNAF4 (кошмар / эксперимент) и Fredbear's Family Diner",
+   "actors": [
+    {
+     "id": "crying-child",
+     "role": "жертва"
+    },
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "william-afton",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Ночные уровни FNAF4 показывают защиту спальни от Nightmare-аниматроников и Nightmare Fredbear, причём у кровати иногда появляются капельница, таблетки и цветы, а на фоне звучит перевёрнутый звонок FNAF1. Кто именно видит эти сны (Плачущий ребёнок в 1983-м или Майкл годами позже, нарисовавший Nightmare Fredbear в Survival Logbook) и связаны ли они с камерами наблюдения Уильяма (`1983` в SL), остаётся спорным; само заведение Fredbear's после трагедии закрывается.",
+   "certainty": "спорно",
+   "why_here": "Поставлено в конце эпохи 1983 года, потому что визуально и сюжетно привязано к травме Укуса 83 и закрытию Fredbear's, хотя по версии MichaelDreamer ночные кошмары снятся Майклу уже во время FNAF1.",
+   "ev": [
+    {
+     "s": "dm-sl",
+     "loc": "evidence/rare_and_codes_findings.md",
+     "q": "картинки 1906-1908: спальня, коридор со стулом, кровать из дома FNAF4",
+     "note": "спальня кошмаров FNAF4 физически отслеживается камерами из подвала Уильяма",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "Afton seems to have been watching the bite victim",
+     "note": "официальный гайд отмечает наблюдение Афтона за жертвой укуса",
+     "g": "B"
+    },
+    {
+     "s": "sc-2015-08-24",
+     "loc": "atlas/research/scott.md, §3",
+     "q": "What's in the box? It's the pieces put together.",
+     "note": "позиция Скотта по финалу FNAF4 и запертому сундуку",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "crying-child",
+    "michael-afton",
+    "tt-fnaf4-dream",
+    "tt-fnaf4-michael-guilt",
+    "fnaf4-box-spare-parts"
+   ]
+  },
+  {
+   "id": "ce-afton-designs-funtime",
+   "title": "Уильям Афтон проектирует Funtime-аниматроников для захвата детей",
+   "era": "e-1985",
+   "order": 30,
+   "year": "~1984-1985",
+   "where": "Afton Robotics / Circus Baby's Pizza World",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "Уильям Афтон через компанию Afton Robotics создаёт линейку Funtime-аниматроников (Circus Baby, Ballora, Funtime Freddy, Funtime Foxy). Во вступлении Sister Location представитель комиссии прямо спрашивает «Mr. Afton» про подозрительные конструктивные решения Baby, а скрытые чертежи показывают встроенные механизмы приманивания и резервуары внутри корпуса.",
+   "certainty": "твёрдо",
+   "why_here": "Проектирование Funtime предшествует гибели Элизабет и отмене открытия Circus Baby's Pizza World; точная дата неизвестна, но логично помещается между 1983 и серединой 1980-х.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_17.txt (intro)",
+     "q": "Sound.PlayChannelSample(sound:intro, 4)",
+     "note": "вступительное интервью с Уильямом Афтоном о характеристиках Circus Baby",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "those aren’t the design choices we were curious about, Mr. Afton.",
+     "note": "дословная реплика из интро SL, подтверждающая авторство Афтона и скрытое назначение Baby",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "elizabeth-afton",
+    "ev-elizabeth"
+   ]
+  },
+  {
+   "id": "ce-afton-forbids-elizabeth",
+   "title": "Уильям запрещает Элизабет подходить к Circus Baby",
+   "era": "e-1985",
+   "order": 31,
+   "year": "~1984-1985",
+   "where": "дом Афтонов / Circus Baby's Pizza World",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "Зная о смертельной функции Circus Baby, Уильям строго запрещает дочери Элизабет приближаться к ней. Между ночами Sister Location (кадр `Girl Voice`) звучат настойчивые просьбы девочки, которая не понимает, почему отец не пускает её к аниматронику, «сделанному специально для неё».",
+   "certainty": "твёрдо",
+   "why_here": "Просьбы Элизабет (`line_1..line_6`) прямо подводят к моменту, когда она ослушается отца и подойдёт к Circus Baby одна.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "atlas/research/minigames.json (mg-sl-girl-voice, extract/sl/frame_25.txt)",
+     "q": "Daddy, why won't you let me play with her?",
+     "note": "реплика Элизабет в кадре Girl Voice (аудиоклипы line_1..line_6)",
+     "g": "B"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_25.txt (Girl Voice), L1",
+     "q": "# frame frame_25: Girl Voice (1280x720)",
+     "note": "отдельный сюжетный кадр для межсерийных реплик дочери Афтона",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "elizabeth-afton",
+    "william-afton",
+    "mg-sl-girl-voice",
+    "elizabeth-is-baby"
+   ]
+  },
+  {
+   "id": "ce-baby-kills-elizabeth",
+   "title": "Circus Baby выманивает Элизабет мороженым и затягивает внутрь корпуса",
+   "era": "e-1985",
+   "order": 32,
+   "year": "~1984-1985",
+   "where": "Circus Baby's Pizza World",
+   "actors": [
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "circus-baby",
+     "role": "делает"
+    }
+   ],
+   "what": "Когда в зале остаётся ровно один ребёнок, Элизабет нарушает запрет отца и подходит к Circus Baby. В 8-битной мини-игре Baby выдаёт ей рожок мороженого (`powerup 4`), затем из живота выдвигается механическая клешня и затягивает девочку внутрь; после гибели Элизабет глаза Circus Baby становятся зелёными.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит до отмены открытия Circus Baby's Pizza World и задолго до спуска Майкла в подземный комплекс SL.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_26.txt (8-bit Baby Game), L447 и L618",
+     "q": "if   [hit box].IsOverlapping([powerup 4])",
+     "note": "подбор мороженого запускает сцену захвата девочки клешнёй и выдаёт keycard=1",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "After the possession, Circus Baby's eyes turned green.",
+     "note": "официальный гайд фиксирует одержимость Baby духом Элизабет и смену цвета глаз",
+     "g": "B"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "we get seeming confirmation that Circus Baby is indeed Afton's daughter, Elizabeth.",
+     "note": "подтверждение личности Элизабет внутри Circus Baby",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-elizabeth",
+   "links": [
+    "elizabeth-afton",
+    "ev-elizabeth",
+    "mg-sl-baby-minigame",
+    "elizabeth-is-baby"
+   ]
+  },
+  {
+   "id": "ce-cbpw-cancelled-gas-leaks",
+   "title": "Circus Baby's Pizza World закрывают «из-за утечки газа» и переносят под землю",
+   "era": "e-1985",
+   "order": 33,
+   "year": "~1984-1985",
+   "where": "Circus Baby's Pizza World -> Circus Baby's Entertainment and Rental",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "После исчезновения и гибели Элизабет грандиозное открытие Circus Baby's Pizza World экстренно отменяют, прикрываясь официальной версией об утечках газа. Funtime-аниматроников (включая уже одержимую Элизабет Circus Baby) вывозят в подземный бункер Circus Baby's Entertainment and Rental, где их сдают в аренду на частные вечеринки.",
+   "certainty": "реконструкция",
+   "why_here": "Закрытие происходит сразу после инцидента с Элизабет (единственного дня работы Baby на сцене) и подготавливает локацию для Sister Location.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_26.txt (8-bit Baby Game), L618",
+     "q": "[Ini].kcini.action87(\"keycard\", 1)",
+     "note": "связка гибели Элизабет с пропуском в закрытую часть подземного комплекса",
+     "g": "A"
+    },
+    {
+     "s": "w-elizabeth-afton",
+     "loc": "atlas/research/games.json (sl)",
+     "q": "Circus Baby",
+     "note": "после закрытия CBPW Baby оказывается в подземном комплексе аренды",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "elizabeth-afton",
+    "ev-elizabeth",
+    "ev-sl"
+   ]
+  },
+  {
+   "id": "ce-springlock-failures-sealed-saferoom",
+   "title": "После пружинных отказов в сестринской локации костюмы списывают, а безопасные комнаты запечатывают",
+   "era": "e-1985",
+   "order": 34,
+   "year": "~1985",
+   "where": "Freddy Fazbear's Pizza (безопасная комната)",
+   "actors": [
+    {
+     "id": "phone-guy",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "свидетель"
+    }
+   ],
+   "what": "В обучающих кассетах (воспроизводимых в FNAF3) Phone Guy сообщает о множественных одновременных отказах пружинных замков в сестринской локации: классические костюмы объявляют непригодными и убирают в безопасную комнату. Следом поступает сообщение, что костюм Spring Bonnie «заметно сдвинули», и руководство решает наглухо замуровать безопасные комнаты фальшстенами.",
+   "certainty": "твёрдо",
+   "why_here": "Замечание о сдвинутом Spring Bonnie и запрет приводить клиентов в безопасную комнату напрямую синхронизируются с похищениями Missing Children Incident (~1985).",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 4C0DE95F4783B09224F32E9C646FED1D (субтитр FNAF3 Night 4)",
+     "q": "After learning of an unfortunate incident at the sister location, involving multiple and simultaneous spring lock failures...",
+     "note": "официальная причина вывода пружинных костюмов из эксплуатации",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 4E931DC24B4F34F98F383DADF7D8A5CD (субтитр FNAF3 Night 5)",
+     "q": "Management has also been made aware that the spring Bonnie animatronic has been noticeably moved.",
+     "note": "улика использования костюма Spring Bonnie во время похищения детей",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 2757011A47BD628ADCDAD38B6D1E0ACC (субтитр FNAF3 Night 3)",
+     "q": "This room is hidden to customers, invisible to animatronics, and is always off-camera.",
+     "note": "почему безопасная комната стала идеальной ловушкой для похищений",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "phone-guy",
+    "william-afton",
+    "ev-mci"
+   ]
+  },
+  {
+   "id": "ce-afton-lures-susie-fruity-maze",
+   "title": "Уильям в костюме Spring Bonnie заманивает Сюзи, обещая вернуть её собаку (Fruity Maze)",
+   "era": "e-1985",
+   "order": 35,
+   "year": "~1985",
+   "where": "Freddy Fazbear's Pizza",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "susie",
+     "role": "жертва"
+    }
+   ],
+   "what": "В аркадной мини-игре Fruity Maze (FFPS) на третьем прохождении на экране отражается плачущая девочка, а на поле вместо фруктов появляются сбитая собака и клаксон автомобиля (`sound:horn`). Позади девочки встаёт жёлтый кролик Spring Bonnie и уводит её фразами «He's not really dead... Follow me.»; по могиле Lorekeeper и Withered Chica («I was the first») Сюзи стала первой из пятёрки MCI.",
+   "certainty": "твёрдо",
+   "why_here": "Сюзи одна из пяти жертв Missing Children Incident; мини-игра открывает первый флаг Lorekeeper (`lo1 = 1`) и объясняет, как именно Афтон заманил её в подсобку.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_11.txt (Fruity Maze), L756 и L831",
+     "q": "Sound.PlayLoopingChannelSample(sound:horn, 1, = 0)",
+     "note": "звук автомобильного гудка на 3-м уровне со сбитой собакой",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_11.txt, L831",
+     "q": "[Ini].kcini.action87(\"lo1\", 1)",
+     "note": "первый флаг концовки Lorekeeper, привязывающий сцену к могиле Susie",
+     "g": "A"
+    },
+    {
+     "s": "w-fruity-maze",
+     "loc": "atlas/research/theories_deep.json (Fruity Maze)",
+     "q": "He's not really dead.",
+     "note": "реплика Spring Bonnie на третьем уровне Fruity Maze",
+     "g": "C"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "ev-mci",
+    "mg-ffps-fruity-maze",
+    "fruity-maze-susie"
+   ]
+  },
+  {
+   "id": "ce-mci-five-children",
+   "title": "Пропавшие дети (MCI): Уильям убивает пятерых детей в подсобке Freddy Fazbear's Pizza",
+   "era": "e-1985",
+   "order": 36,
+   "year": "~1985",
+   "where": "Freddy Fazbear's Pizza (подсобка / безопасная комната)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "жертва"
+    },
+    {
+     "id": "missing-children",
+     "role": "жертва"
+    }
+   ],
+   "what": "Вечером 26 июня мужчина в костюме маскота заманивает в подсобку сначала двоих, а в итоге пятерых детей и убивает их. Газетные вырезки FNAF1 сообщают о поимке подозреваемого по записям камер, но тела так и не находят; в концовке Lorekeeper (FFPS) названы четверо (Gabriel, Fritz, Susie, Jeremy), а пятую душу (Golden Freddy) обычно связывают с именем Кэссиди из Survival Logbook.",
+   "certainty": "твёрдо",
+   "why_here": "Точный год 1985 в классических играх не написан, но одинаково фигурирует в The Silver Eyes (десятилетие трагедии в 1995-м) и в Into the Pit (календарь 1985), а по относительной хронологии MCI точно происходит до открытия пиццерии FNAF2 в 1987 году.",
+   "ev": [
+    {
+     "s": "g-fnaf1",
+     "loc": "atlas/research/theories_deep.json (вырезка из газеты FNAF1)",
+     "q": "Five children are now linked to the incident at Freddy Fazbear's Pizza, where a man dressed as a cartoon mascot lured them into a back room.",
+     "note": "ключевой газетный текст FNAF1 о пятерых пропавших детях",
+     "g": "B"
+    },
+    {
+     "s": "dm-graves",
+     "loc": "evidence/ffps_graves_findings.md",
+     "q": "надгробия слева направо: Gabriel, Fritz, Susie, Jeremy; под Fritz и Susie нечитаемые штрихи; пятое справа закрыто травой",
+     "note": "имена жертв на экране могил Lorekeeper (image 1808)",
+     "g": "A"
+    },
+    {
+     "s": "b-ff1",
+     "loc": "atlas/research/books_frights1.json (Into the Pit)",
+     "q": "He had even caught sight of a calendar hanging in an open office that helped him pinpoint the date: 1985.",
+     "note": "источник общепринятой датировки инцидента 1985 годом",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-mci",
+   "links": [
+    "william-afton",
+    "golden-freddy",
+    "ev-mci",
+    "golden-freddy-cassidy",
+    "five-six-seven-children"
+   ]
+  },
+  {
+   "id": "ce-foxy-gogogo-bodies",
+   "title": "Фокси выбегает из Pirate Cove и видит ухмыляющегося Уильяма у пяти мёртвых детей",
+   "era": "e-1985",
+   "order": 37,
+   "year": "~1985",
+   "where": "Freddy Fazbear's Pizza (Pirate Cove)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "Фокси",
+     "role": "свидетель"
+    },
+    {
+     "id": "missing-children",
+     "role": "жертва"
+    }
+   ],
+   "what": "В мини-игре Foxy Go! Go! Go! (FNAF2 `frame_25`) Фокси дважды выбегает к радостным детям под возглас «Hurray!». На третьем цикле (`cycles >= 2`) в углу появляется ухмыляющийся Фиолетовый человек, а в зале лежат пять мёртвых детей, символически отражая резню MCI.",
+   "certainty": "твёрдо",
+   "why_here": "Мини-игра прямо изображает пятерых убитых детей при участии Фиолетового человека в оригинальной локации с Pirate Cove, что ставит её в эпизод MCI (~1985).",
+   "ev": [
+    {
+     "s": "g-fnaf2",
+     "loc": "extract/fnaf2/frame_25.txt (minigame 3), L198, L260",
+     "q": "if   [cycles].CompareCounter(= 1)",
+     "note": "счётчик циклов забега Фокси, после которого на третьем заходе дети мертвы",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf2",
+     "loc": "atlas/research/minigames.json (mg-fnaf2-foxy-gogogo)",
+     "q": "Hurray!",
+     "note": "текст первых двух заходов Фокси перед появлением тел",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "ev-mci",
+    "mg-fnaf2-foxy-gogogo"
+   ]
+  },
+  {
+   "id": "ce-puppet-gives-life",
+   "title": "Марионетка надевает маски на тела детей и связывает их души с аниматрониками (Give Gifts)",
+   "era": "e-1985",
+   "order": 38,
+   "year": "~1985",
+   "where": "Freddy Fazbear's Pizza",
+   "actors": [
+    {
+     "id": "charlie-emily",
+     "role": "делает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "жертва"
+    },
+    {
+     "id": "missing-children",
+     "role": "жертва"
+    }
+   ],
+   "what": "В мини-игре Give Gifts, Give Life (FNAF2 `frame_24`) Марионетка (Чарли) сначала раздаёт подарки четырём бездыханным телам, а затем по команде «Give Life.» надевает на них головы Фредди, Бонни, Чики и Фокси. В последний кадр в центре на мгновение появляется пятый ребёнок, и сцена обрывается скримером Golden Freddy.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит сразу после убийства пятерых детей (MCI) и объясняет, почему оригинальные аниматроники и Golden Freddy одержимы уже к 1987 году.",
+   "ev": [
+    {
+     "s": "g-fnaf2",
+     "loc": "atlas/research/minigames.json (mg-fnaf2-give-gifts, extract/fnaf2/frame_24.txt)",
+     "q": "Give Life.",
+     "note": "надпись второй фазы мини-игры, где Марионетка надевает маски на тела",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf2",
+     "loc": "atlas/research/minigames.json (mg-fnaf2-give-gifts)",
+     "q": "H-E-L-P-T-H-E-M",
+     "note": "побуквенный голос в мини-игре Give Gifts, Give Life",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "golden-freddy",
+    "ev-mci",
+    "mg-fnaf2-give-gifts"
+   ]
+  },
+  {
+   "id": "ce-mci-pizzeria-closes-complaints",
+   "title": "Старая Freddy Fazbear's Pizza закрывается после жалоб на запах и кровь у аниматроников",
+   "era": "e-1985",
+   "order": 39,
+   "year": "~1985",
+   "where": "первая Freddy Fazbear's Pizza",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "жертва"
+    },
+    {
+     "id": "missing-children",
+     "role": "жертва"
+    }
+   ],
+   "what": "Родители и санэпидемстанция фиксируют дурной запах и следы крови и слизи вокруг глаз и пастей аниматроников, сравнивая их с «ожившими трупами». Из-за падения репутации старую пиццерию оставляют гнить, а её четырёх обветшалых роботов позже свозят на запчасти в новое здание 1987 года.",
+   "certainty": "твёрдо",
+   "why_here": "В FNAF2 (1987) Phone Guy уже называет это место «предыдущей локацией», оставленной гнить и запятнанной слухами, а старых роботов описывает как «так ужасно пахнущих».",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 38A07BCB45EA7C5B51DFC6996F3958D5 (субтитр FNAF2 Night 2)",
+     "q": "Uh, those are from the previous location.",
+     "note": "Phone Guy в 1987-м подтверждает существование предыдущей закрытой пиццерии с Withered-роботами",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf1",
+     "loc": "atlas/research/theories_deep.json (вырезки FNAF1)",
+     "q": "Five children are now linked to the incident at Freddy Fazbear's Pizza",
+     "note": "газеты FNAF1 связывают санитарный скандал и закрытие со случаем пропажи детей",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-mci",
+    "withered-animatronics",
+    "fazbear-cover-up"
+   ]
+  },
+  {
+   "id": "ce-itp-oswald-ballpit",
+   "title": "Into the Pit: Освальд попадает через шаровой бассейн в искажённый 1985 год",
+   "era": "e-1985",
+   "order": 40,
+   "year": "1985",
+   "where": "Jeff's Pizza / Freddy Fazbear's Pizza (1985)",
+   "actors": [
+    {
+     "id": "Освальд",
+     "role": "делает"
+    },
+    {
+     "id": "Жёлтый Кролик (агония)",
+     "role": "делает"
+    }
+   ],
+   "what": "В игре 2024 года и рассказе Fazbear Frights #1 мальчик Освальд ныряет в шаровой бассейн забегаловки Jeff's Pizza и оказывается в Freddy Fazbear's Pizza 1985 года, где Жёлтый Кролик убивает шестерых детей и подменяет его отца. Каноничность этой ветки относительно основной игровой линии оспаривается, но она закрепляет 1985 год как маркер трагедии MCI.",
+   "certainty": "спорно",
+   "why_here": "Само погружение Освальда происходит в современности, но ключевая сцена воспоминания/агонии прямо датирована 1985 годом; статус ветки относительно канона игр остаётся спорным.",
+   "ev": [
+    {
+     "s": "g-itp",
+     "loc": "extract/itp/LocalizationData.csv, строка 159",
+     "q": "This is the latest and greatest model from Fazbear's, so I'm not surprised. Pretty exclusive stuff we got here",
+     "note": "текст игры Into the Pit из дампа локализации",
+     "g": "A"
+    },
+    {
+     "s": "b-ff1",
+     "loc": "atlas/research/books_frights1.json (Into the Pit)",
+     "q": "Half a dozen kids, none of them older than Oswald, their lifeless bodies propped into sitting positions",
+     "note": "искажённая агонийная картина убийств 1985 года в первоисточнике",
+     "g": "B"
+    },
+    {
+     "s": "dm-itp",
+     "loc": "atlas/research/latest.md, §2",
+     "q": "Первая игра с ровно пятью ночами, 2D, главный герой Oswald, Jeff's Pizza с шаровым бассейном, перемещение в 1985 год",
+     "note": "сводка по игре и её спорному статусу в игровой континуальности",
+     "g": "C"
+    }
+   ],
+   "existing": "ev-itp-1985",
+   "links": [
+    "ev-itp-1985",
+    "into-the-pit-oswald",
+    "ev-mci"
+   ]
+  },
+  {
+   "id": "ce-fnaf2-reopening",
+   "title": "Fazbear Entertainment открывает новую пиццерию 1987 года с Toy-аниматрониками",
+   "era": "e-1987",
+   "order": 41,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "делает"
+    },
+    {
+     "id": "phone-guy",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Пытаясь отмыться от скандалов прошлого, Fazbear тратит крупную сумму на «новую и улучшенную» пиццерию с блестящими Toy-аниматрониками, оснащёнными распознаванием лиц и связью с базой преступников. Старых одержимых роботов (Withered) складывают в Parts/Service на запчасти, а Марионетку держат в Prize Corner под удалённой музыкальной шкатулкой.",
+   "certainty": "твёрдо",
+   "why_here": "Год 1987 прямо указан на зарплатных чеках FNAF2 (`11-12-1987` и `11-13-1987`); это первая известная локация после закрытия пиццерии MCI.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 48942E0D460D3A8048B64A9C63225277 (субтитр FNAF2 Night 1)",
+     "q": "They've spent a small fortune on these new animatronics, uh, facial recognition, advanced mobility...",
+     "note": "описание новой линейки Toy-аниматроников в 1987 году",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ B87934B14EEB38DD0FC98EBF2EB82264 (субтитр FNAF2 Night 1)",
+     "q": "But most importantly, they're all tied into some kind of criminal database, so they can detect a predator a mile away.",
+     "note": "системы безопасности, внедрённые после прошлых преступлений",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-fnaf2",
+   "links": [
+    "ev-fnaf2",
+    "phone-guy",
+    "toy-animatronics-redesigned"
+   ]
+  },
+  {
+   "id": "ce-afton-savethem-murders",
+   "title": "Уильям в ночной смене 1987 года совершает серию убийств (SAVETHEM)",
+   "era": "e-1987",
+   "order": 42,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "помогает"
+    },
+    {
+     "id": "новые жертвы 1987 года",
+     "role": "жертва"
+    }
+   ],
+   "what": "Первый ночной охранник новой пиццерии (жаловавшийся на роботов и переведённый в дневную смену; по реконструкции это Уильям Афтон со значком охранника) убивает ещё пятерых детей прямо в залах здания 1987 года. В мини-игре SAVETHEM (FNAF2 `frame_19`) Марионетка ведёт Withered Freddy между телами и лужами крови, но Фиолетовый человек настигает его и обрывает сцену экраном «you can't».",
+   "certainty": "реконструкция",
+   "why_here": "На карте SAVETHEM лежат разобранная Mangle и Toy-аниматроники, значит резня происходит именно в здании 1987 года незадолго до или в течение смены Джереми, запуская расследование FNAF2.",
+   "ev": [
+    {
+     "s": "g-fnaf2",
+     "loc": "extract/fnaf2/frame_19.txt (8bit), L27 и L659",
+     "q": "[you cant] @ (0,0) layer 0",
+     "note": "объект «you can't», появляющийся при атаке Фиолетового человека на Withered Freddy",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf2",
+     "loc": "atlas/research/minigames.json (mg-fnaf2-savethem)",
+     "q": "S-A-V-E-T-H-E-M",
+     "note": "голосовая строка мини-игры в локации FNAF2",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 538129ED4B039884D768E7B64F0CE9DE (субтитр FNAF2 Night 1)",
+     "q": "Uh, we switched him over to the day shift, so hey, lucky you, right?",
+     "note": "предыдущего ночного охранника перевели в дневную смену перед приходом Джереми",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "charlie-emily",
+    "mg-fnaf2-savethem",
+    "ev-fnaf2"
+   ]
+  },
+  {
+   "id": "ce-jeremy-night-shifts-fnaf2",
+   "title": "Джереми Фицджеральд отрабатывает пять ночей в FNAF2 и получает чеки ноября 1987",
+   "era": "e-1987",
+   "order": 43,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "jeremy-fitzgerald",
+     "role": "делает"
+    },
+    {
+     "id": "phone-guy",
+     "role": "помогает"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "делает"
+    }
+   ],
+   "what": "В ноябре 1987 года Джереми Фицджеральд выходит на смену ночным охранником. Phone Guy инструктирует его надевать пустую голову Фредди против Toy- и Withered-роботов, светить фонариком в Фокси и постоянно заводить музыкальную шкатулку Марионетки; за 5-ю и сверхурочную 6-ю ночь Джереми выписывают чеки с датами `11-12-1987` и `11-13-1987`.",
+   "certainty": "твёрдо",
+   "why_here": "Даты на чеках Джереми (`11-12-1987` и `11-13-1987`) служат главным абсолютным якорем всех событий FNAF2.",
+   "ev": [
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md",
+     "q": "чеки за 5-ю и 6-ю ночь: Jeremy Fitzgerald, 11-12-1987 и 11-13-1987",
+     "note": "точная датировка смен Джереми из файлов игры FNAF2",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ FCD164BD469BA4F0762C58BBF913D03C (субтитр FNAF2 Night 2)",
+     "q": "So our temporary solution is this: there's a music box over by the Prize Counter, and it's rigged to be wound up remotely.",
+     "note": "инструкция Phone Guy про удалённую шкатулку для сдерживания Марионетки",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "jeremy-fitzgerald",
+    "phone-guy",
+    "ev-fnaf2"
+   ]
+  },
+  {
+   "id": "ce-fnaf2-investigation-yellow-suit",
+   "title": "В пиццерии 1987 начинается расследование, кто-то использует жёлтый костюм, а Джереми переводят в день",
+   "era": "e-1987",
+   "order": 44,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "phone-guy",
+     "role": "делает"
+    },
+    {
+     "id": "jeremy-fitzgerald",
+     "role": "свидетель"
+    },
+    {
+     "id": "william-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "К 4-5-й ночам в здании идёт расследование, пиццерию переводят на lockdown, никого из «бывших сотрудников» не пускают, а в распознавание лиц роботов явно кто-то вмешался. На 6-ю ночь Phone Guy в панике сообщает Джереми, что кто-то воспользовался запасным жёлтым костюмом, заведение закрывается, и просит его выйти в дневную смену на последний день рождения.",
+   "certainty": "твёрдо",
+   "why_here": "События 4-6-й ночей FNAF2 (11-13 ноября 1987 года) прямо ведут к дневной смене, Укусу 87 и закрытию пиццерии.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 9533723E45B9C2130852F1829CB16E4D (субтитр FNAF2 Night 4)",
+     "q": "Okay, so just to update you, there's been somewhat of an investigation going on.",
+     "note": "начало полицейского расследования в разгар смены Джереми",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ D3A6485E43ABCBC5A28995A0A2BE27CA (субтитр FNAF2 Night 5)",
+     "q": "Um, from what I understand, the building is on lockdown...",
+     "note": "здание закрыто на карантин, доступ бывшим сотрудникам запрещён",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ B14345B74FA66F43CAD083A3922DC081 (субтитр FNAF2 Night 5)",
+     "q": "Um, when we get it all sorted out, we may move you to the day shift, a position just became...available.",
+     "note": "внезапно освободившееся место дневного охранника после бегства подозреваемого",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "jeremy-fitzgerald",
+    "phone-guy",
+    "william-afton",
+    "ev-fnaf2"
+   ]
+  },
+  {
+   "id": "ce-bite-of-87",
+   "title": "Укус 87: аниматроник откусывает человеку лобную долю, Toy-линейку списывают",
+   "era": "e-1987",
+   "order": 45,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "jeremy-fitzgerald",
+     "role": "жертва"
+    },
+    {
+     "id": "неизвестный Toy-аниматроник (вероятно Mangle)",
+     "role": "делает"
+    }
+   ],
+   "what": "Во время последнего дневного мероприятия 1987 года (по распространённой реконструкции, на дневной смене Джереми Фицджеральда 14 ноября) аниматроник кусает человека и лишает его лобной доли. Жертва выживает, но компания навсегда запрещает роботам ходить по залу днём, а всех Toy-аниматроников отправляет на списание.",
+   "certainty": "твёрдо",
+   "why_here": "Phone Guy в FNAF1 прямо датирует инцидент 1987 годом, а газета в финале FNAF2 объявляет о списании Toy-аниматроников из-за «возможных неисправностей»; личность жертвы и кусающего робота спорны.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ D20BC9F24597AD7470E85796BAB66151 (субтитр FNAF1 Night 1)",
+     "q": "But then there was The Bite of '87. Yeah.",
+     "note": "прямое упоминание Укуса 87 и запрета дневного хождения роботов",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ C43344364703E5F79D0663BF8CB3FFAC (субтитр FNAF1 Night 1)",
+     "q": "man body can live without the frontal lobe, you know?",
+     "note": "подтверждает, что жертва Укуса 87 выжила без лобной доли (в отличие от Укуса 83)",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "Someone was attacked by an animatronic and lost their frontal lobe.",
+     "note": "официальное резюме Укуса 87",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-bite87",
+   "links": [
+    "jeremy-fitzgerald",
+    "ev-bite87",
+    "bite-83-vs-87",
+    "jeremy-fritz-fates"
+   ]
+  },
+  {
+   "id": "ce-fritz-smith-night7",
+   "title": "Фриц Смит отрабатывает 7-ю ночь FNAF2 и получает увольнение в первый же день",
+   "era": "e-1987",
+   "order": 46,
+   "year": "1987",
+   "where": "новая Freddy Fazbear's Pizza (1987)",
+   "actors": [
+    {
+     "id": "fritz-smith",
+     "role": "делает"
+    }
+   ],
+   "what": "На последнюю, 7-ю ночь (Custom Night) вместо переведённого в дневную смену Джереми выходит сотрудник #03 Фриц Смит. Утром его немедленно увольняют в первый же день работы с формулировкой «Tampering with animatronics, Odor»; фанаты часто считают Фрица псевдонимом Майкла Афтона, но игра это не подтверждает.",
+   "certainty": "твёрдо",
+   "why_here": "Событие привязано к 7-й ночи FNAF2 сразу после 6-й ночи Джереми (`11-13-1987`) и закрытия ресторана.",
+   "ev": [
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md (extract/fnaf2/frame_11.txt, image 622)",
+     "q": "PINK SLIP. To: Fritz Smith. Notice of Termination. Employee # 03. Effective date: NOW. note: First day on the job! Really?!?!",
+     "note": "дословный текст уведомления об увольнении Фрица Смита после 7-й ночи",
+     "g": "A"
+    },
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md",
+     "q": "Reasons: Tampering with animatronics, Odor",
+     "note": "причины увольнения, почти дословно совпадающие с увольнением Майка Шмидта в FNAF1",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "jeremy-fitzgerald",
+    "jeremy-fritz-fates",
+    "tt-mike-schmidt"
+   ]
+  },
+  {
+   "id": "ce-fnaf1-reopening-budget",
+   "title": "Fazbear Entertainment открывает старую пиццерию на урезанном бюджете с починенной классикой",
+   "era": "e-fnaf1",
+   "order": 47,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (локация FNAF1)",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "делает"
+    },
+    {
+     "id": "phone-guy",
+     "role": "делает"
+    }
+   ],
+   "what": "После списания Toy-линейки в 1987 году компания сохраняет старых одержимых аниматроников в надежде на повторное открытие. Спустя несколько лет Fazbear переоборудует старое здание на значительно меньшем бюджете (генератор, ограниченный запас энергии на ночь) и запускает классический состав Фредди, Бонни, Чики и Фокси.",
+   "certainty": "твёрдо",
+   "why_here": "Газета в финале FNAF2 прямо обещает переоткрытие с меньшим бюджетом и старыми персонажами; дата ~1993 выводится фанатами из минимальной оплаты труда США ($120 за 30 часов) и упоминания Phone Guy про 20 лет песен (при этом сама игра точный год не называет).",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ DD83C2D84A2A2032516856ABC9F56050 (субтитр FNAF1 Night 1)",
+     "q": "If I were forced to sing those same stupid songs for twenty years and I never got a bath?",
+     "note": "указание на многолетнюю эксплуатацию классических персонажей до FNAF1",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 005DF1554761594A29BA1987209D3D1D (субтитр FNAF1 Night 1)",
+     "q": "Upon discovering that damage or death has occurred, a missing person report will be filed within 90 days...",
+     "note": "корпоративная политика сокрытия смертей персонала в новой эконом-пиццерии",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-fnaf1",
+    "fnaf1-year",
+    "fazbear-cover-up"
+   ]
+  },
+  {
+   "id": "ce-phone-guy-last-week",
+   "title": "Phone Guy дорабатывает последнюю неделю в офисе и записывает сообщения для сменщика",
+   "era": "e-fnaf1",
+   "order": 48,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (офис охраны FNAF1)",
+   "actors": [
+    {
+     "id": "phone-guy",
+     "role": "делает"
+    }
+   ],
+   "what": "Опытный сотрудник Fazbear (Phone Guy; в интерактивной новелле The Week Before назван Ральфом) отрабатывает свою последнюю неделю в ночной смене. Чтобы помочь следующему охраннику выжить, он записывает аудиосообщения с инструкциями про двери, камеры, энергию и совет притворяться мёртвым.",
+   "certainty": "твёрдо",
+   "why_here": "Записи Phone Guy сделаны ровно за неделю до смены Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 084B56894F1244753EC29EBA830FCCB6 (субтитр FNAF1 Night 1)",
+     "q": "...I'm finishing up my last week now as a matter of fact.",
+     "note": "Phone Guy прямо говорит, что записывает сообщения в свою последнюю неделю работы",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 3F6F33594567514A809D1BBB4B768679 (субтитр FNAF1 Night 3)",
+     "q": "If you happen to get caught and want to avoid getting stuffed into a Freddy suit, uhh, try playing dead!",
+     "note": "инструкция Phone Guy для следующего ночного охранника",
+     "g": "A"
+    },
+    {
+     "s": "b-twb",
+     "loc": "atlas/research/latest.md, §5.1",
+     "q": "Interactive Novel 1: The Week Before, Scott Cawthon и E.C. Myers, 2024-09-03. Читатель Ralph на последней неделе ночным охранником",
+     "note": "книжное расширение последней недели Phone Guy под именем Ральф",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "phone-guy",
+    "phone-guy-ralph",
+    "ev-fnaf1"
+   ]
+  },
+  {
+   "id": "ce-phone-guy-death-night4",
+   "title": "Аниматроники окружают офис и убивают Phone Guy на 4-ю ночь",
+   "era": "e-fnaf1",
+   "order": 49,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (офис охраны FNAF1)",
+   "actors": [
+    {
+     "id": "phone-guy",
+     "role": "жертва"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "делает"
+    },
+    {
+     "id": "классические аниматроники",
+     "role": "делает"
+    }
+   ],
+   "what": "Во время записи сообщения 4-й ночи (`voiceover4`) в офис Phone Guy одновременно ломятся Фокси (стук в дверь), Фредди (мелодия), Бонни или Чика (стоны). Phone Guy просит сменщика как-нибудь проверить костюмы в подсобке, после чего звучит крик Golden Freddy и запись обрывается.",
+   "certainty": "твёрдо",
+   "why_here": "Гибель Phone Guy происходит за несколько дней до выхода Майка Шмидта на его место и открывает вакансию ночного охранника в FNAF1.",
+   "ev": [
+    {
+     "s": "g-fnaf1",
+     "loc": "extract/fnaf1/frame_03.txt, ev[364], L2242",
+     "q": "Sound.PlayChannelSample(sound:voiceover4, 19)",
+     "note": "триггер записи 4-й ночи, в которой гибнет Phone Guy",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ E678124D425FA5845337E08E73914C20 (субтитр FNAF1 Night 4)",
+     "q": "*bang bang* Maybe sometime, uh, you could check inside those suits in the back room?",
+     "note": "последняя просьба Phone Guy перед гибелью в офисе",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "phone-guy",
+    "golden-freddy",
+    "phone-guy-ralph"
+   ]
+  },
+  {
+   "id": "ce-mike-schmidt-five-nights",
+   "title": "Майк Шмидт переживает 5 ночей в FNAF1 и сталкивается с Golden Freddy («IT'S ME»)",
+   "era": "e-fnaf1",
+   "order": 50,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (офис охраны FNAF1)",
+   "actors": [
+    {
+     "id": "mike-schmidt",
+     "role": "делает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "делает"
+    },
+    {
+     "id": "классические аниматроники",
+     "role": "делает"
+    }
+   ],
+   "what": "По газетному объявлению на место погибшего охранника приходит Майк Шмидт. Пять ночей он отбивается от Фредди, Бонни, Чики и Фокси, сталкивается с галлюцинациями «IT'S ME» и появлением неподвижного Golden Freddy на CAM 2B и в офисе, а по завершении 5-й ночи получает чек на $120.",
+   "certainty": "твёрдо",
+   "why_here": "Идёт сразу после гибели Phone Guy; тождество Майка Шмидта и Майкла Афтона остаётся одной из главных реконструкций серии (через Survival Logbook), но прямо в файлах FNAF1 не названо.",
+   "ev": [
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md (extract/fnaf1/frame_06.txt и frame_09.txt)",
+     "q": "= 6 -> JumpToFrame(10) -> кадр 9 \"the end\", чек Mike Schmidt $120 (image 210)",
+     "note": "имя охранника и сумма чека за 5 ночей прямо в дампе FNAF1",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf1",
+     "loc": "extract/fnaf1/frame_03.txt, ev[361..365]",
+     "q": "Sound.PlayChannelSample(sound:voiceover1c, 19)",
+     "note": "проигрывание записей Phone Guy во время смен Майка Шмидта",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-fnaf1",
+   "links": [
+    "mike-schmidt",
+    "golden-freddy",
+    "ev-fnaf1",
+    "tt-mike-schmidt"
+   ]
+  },
+  {
+   "id": "ce-mike-schmidt-fired",
+   "title": "После 6-й и 7-й ночей (Custom Night) Майка Шмидта увольняют за «Tampering» и «Odor»",
+   "era": "e-fnaf1",
+   "order": 51,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (FNAF1)",
+   "actors": [
+    {
+     "id": "mike-schmidt",
+     "role": "жертва"
+    },
+    {
+     "id": "Fazbear Entertainment",
+     "role": "делает"
+    }
+   ],
+   "what": "Майк Шмидт выходит на сверхурочную 6-ю ночь (чек $120.50), а затем на 7-ю ночь (Custom Night), где сам перенастраивает уровень ИИ аниматроников. Утром руководство выписывает ему Notice of Termination с причинами: вмешательство в аниматроников, непрофессионализм и дурной запах.",
+   "certainty": "твёрдо",
+   "why_here": "Завершает рабочую неделю Майка Шмидта в FNAF1; формулировка «Odor» позже породила спор о том, был ли Майк уже разлагающимся Майклом Афтоном после Sister Location.",
+   "ev": [
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md (extract/fnaf1/frame_13.txt, image 523)",
+     "q": "REASON: Tampering with the animatronics. General unprofessionalism. Odor.",
+     "note": "дословный текст pink slip после прохождения 7-й ночи FNAF1",
+     "g": "A"
+    },
+    {
+     "s": "dm-pinkslip",
+     "loc": "evidence/pink_slip_findings.md (extract/fnaf1/frame_11.txt, image 522)",
+     "q": "= 7 -> JumpToFrame(12) -> кадр 11 \"the end 2\", чек $120.50 overtime (image 522)",
+     "note": "сверхурочная смена 6-й ночи перед Custom Night",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mike-schmidt",
+    "tt-mike-schmidt",
+    "michael-purple-sl"
+   ]
+  },
+  {
+   "id": "ce-fnaf1-pizzeria-closes",
+   "title": "Последняя Freddy Fazbear's Pizza закрывается к концу года, здание ветшает",
+   "era": "e-fnaf1",
+   "order": 52,
+   "year": "~1993",
+   "where": "Freddy Fazbear's Pizza (локация FNAF1)",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "жертва"
+    }
+   ],
+   "what": "Газетная вырезка на стене коридора FNAF1 сообщает, что после многолетней борьбы с последствиями прошлых трагедий компания так и не нашла покупателя, готового связаться с брендом. Ресторан закрывают к концу года, а заброшенное здание начинает протекать, становясь ареной мини-игр Follow Me.",
+   "certainty": "твёрдо",
+   "why_here": "Именно закрытие этой пиццерии служит точкой отсчёта «30 лет спустя» для Fazbear's Fright в FNAF3 и предшествует возвращению Уильяма в заброшенное здание.",
+   "ev": [
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "thirty years after",
+     "note": "описание FNAF3 отсчитывает 30 лет именно от закрытия Freddy Fazbear's Pizza",
+     "g": "B"
+    },
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_16.txt (cutscenes), L94-L96",
+     "q": "[raindrop] @ (44,-25) layer 1",
+     "note": "в сценах Follow Me крыша закрытой пиццерии FNAF1 протекает, на полу стоят лужи и бегают крысы",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-fnaf1",
+    "ev-fnaf3",
+    "mg-fnaf3-follow-me"
+   ]
+  },
+  {
+   "id": "ce-follow-me-dismantling",
+   "title": "Уильям Афтон проникает в заброшенную пиццерию и разбирает Фредди, Бонни, Чику и Фокси (Follow Me)",
+   "era": "e-fnaf1",
+   "order": 53,
+   "year": "после ~1993",
+   "where": "заброшенная Freddy Fazbear's Pizza (безопасная комната)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "Shadow Freddy",
+     "role": "помогает"
+    },
+    {
+     "id": "классические аниматроники",
+     "role": "жертва"
+    }
+   ],
+   "what": "В первых четырёх мини-играх Follow Me (FNAF3 `frame_16`) фиолетовый медведь Shadow Freddy ведёт Фредди, Бонни, Чику и Фокси к заколоченной безопасной комнате со словами «follow me». Войти в комнату аниматроники не могут (высвечивается ошибка `ERR`), после чего оттуда выбегает Фиолетовый человек (Уильям Афтон) и поочерёдно разбирает всех четырёх роботов.",
+   "certainty": "твёрдо",
+   "why_here": "Планировка здания совпадает с заброшенной пиццерией FNAF1 (с протекающей крышей и крысами), а по версии MoltenMCI именно здесь Уильям забирает эндоскелеты для извлечения Remnant.",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_16.txt (cutscenes), L108 и L112",
+     "q": "[follow me] @ (10,660) layer 1",
+     "note": "реплика Shadow Freddy, заманивающего классических аниматроников к безопасной комнате",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_16.txt, L623",
+     "q": "[ERR].SetAlterableValue(0, 200)",
+     "note": "системная ошибка ERR: безопасная комната отсутствует на цифровой карте роботов",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "William Afton was collecting remnant From the possessed animatronics",
+     "note": "официальный гайд связывает разборку аниматроников со сбором Remnant",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "mg-fnaf3-follow-me",
+    "shadow-freddy-bonnie-identity",
+    "remnant"
+   ]
+  },
+  {
+   "id": "ce-afton-springlock-death",
+   "title": "Духи пяти детей загоняют Уильяма в костюм Spring Bonnie, где его убивают пружинные замки",
+   "era": "e-fnaf1",
+   "order": 54,
+   "year": "после ~1993",
+   "where": "заброшенная Freddy Fazbear's Pizza (протекающая безопасная комната)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "springtrap",
+     "role": "делает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "делает"
+    },
+    {
+     "id": "missing-children",
+     "role": "делает"
+    }
+   ],
+   "what": "В пятой сцене Follow Me (FNAF3 `frame_16`) пять освободившихся детских призраков окружают Уильяма в протекающей безопасной комнате. Спасаясь от них, он залезает в гниющий пружинный костюм Spring Bonnie и начинает смеяться, но от влаги и движений пружинные замки срываются (`Active 4`), пронзая его тело, после чего комнату на десятилетия замуровывают.",
+   "certainty": "твёрдо",
+   "why_here": "Кульминация 5-й мини-игры Follow Me сразу после разборки классических аниматроников; именно здесь рождается Springtrap, которого найдут спустя 30 лет.",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_16.txt (cutscenes), L52 и L943",
+     "q": "if   [Active 4].NumberOfObjects(> 0)",
+     "note": "объект анимации срабатывания пружинных замков и гибели Фиолетового человека в костюме",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 166402184FE5F9178069788009705ADC (субтитр FNAF3 Night 2)",
+     "q": "Do not breathe on the spring locks, as moisture may loosen them, and cause them to break loose.",
+     "note": "техническое объяснение, почему протекающая крыша и смех сорвали замки Spring Bonnie",
+     "g": "A"
+    },
+    {
+     "s": "b-tftp3",
+     "loc": "atlas/research/books_pizzaplex.json (Somniphobia)",
+     "q": "The real Afton had apparently gotten trapped in a rabbit suit and had eventually died—sort of—inside of it.",
+     "note": "подтверждение превращения Уильяма Афтона в Springtrap внутри костюма",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-springlock-death",
+   "links": [
+    "william-afton",
+    "springtrap",
+    "golden-freddy",
+    "ev-springlock-death",
+    "springtrap-william",
+    "mg-fnaf3-follow-me"
+   ]
+  },
+  {
+   "id": "ce-afton-sends-michael-to-sl",
+   "title": "Уильям поручает Майклу спуститься в подземный комплекс и «найти её» (Элизабет)",
+   "era": "e-sl",
+   "order": 46.1,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (подготовка)",
+   "actors": [
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "Перед событиями Sister Location Уильям Афтон указывает старшему сыну Майклу, где находится подземное хранилище Circus Baby's Entertainment and Rental, и просит найти там сестру Элизабет. В финальном монологе Майкл прямо говорит отцу: «It was right where you said it would be».",
+   "certainty": "твёрдо",
+   "why_here": "Точная дата Sister Location в играх не названа (часть фанатов ставит её до FNAF1 из-за «Odor», другая часть после Follow Me из-за теории MoltenMCI); в атласе эпоха `e-sl` вынесена после FNAF1. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_35.txt (Final Cutscene)",
+     "q": "Sound.PlayChannelSample(sound:Michael_Afton_3, 2)",
+     "note": "финальный монолог Майкла, объясняющий его миссию по поручению отца",
+     "g": "A"
+    },
+    {
+     "s": "w-michael-afton",
+     "loc": "atlas/research/theories_deep.json (Michael Afton Audio)",
+     "q": "Father. It's me, Michael. I did it. I found it. It was right where you said it would be.",
+     "note": "дословное подтверждение, что Уильям сам направил Майкла в подземный комплекс",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "michael-afton",
+    "elizabeth-afton",
+    "ev-sl"
+   ]
+  },
+  {
+   "id": "ce-michael-hired-eggs-benedict",
+   "title": "Майкл Афтон спускается в Circus Baby's Entertainment and Rental под именем «Eggs Benedict»",
+   "era": "e-sl",
+   "order": 46.2,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (лифт и основной хаб)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "HandUnit",
+     "role": "помогает"
+    }
+   ],
+   "what": "Майкл Афтон устраивается ночным техником в подземный комплекс аренды Funtime-аниматроников. В лифте на клавиатуре приклеена наклейка с именем «Mike», но глючный интерфейс HandUnit автоисправляет ввод на «Eggs Benedict» (`[eggs].Show()`) и велит бить током Ballora, Funtime Foxy и Circus Baby.",
+   "certainty": "твёрдо",
+   "why_here": "Открывает первую ночь Sister Location; наклейка «Mike» и финальный монолог Майкла связывают техника Eggs Benedict с Майклом Афтоном. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_02.txt (Elevator), ev[67], L373-L375",
+     "q": "then [eggs].Show()",
+     "note": "автоисправление имени ночного техника в Eggs Benedict в лифте 1-й ночи",
+     "g": "A"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_02.txt, ev[42], L240",
+     "q": "Sound.PlayChannelSample(sound:HandUnit01c, 24)",
+     "note": "приветственный инструктаж HandUnit на входе в подземный комплекс",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-sl",
+   "links": [
+    "michael-afton",
+    "ev-sl",
+    "michael-eggs-benedict"
+   ]
+  },
+  {
+   "id": "ce-baby-guides-michael",
+   "title": "Circus Baby выходит на связь с Майклом под столом и берёт его под свой контроль",
+   "era": "e-sl",
+   "order": 46.300000000000004,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (Circus Control, Ночи 2-3)",
+   "actors": [
+    {
+     "id": "elizabeth-afton",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "На 2-ю ночь система питания отключается, и Circus Baby (внутри которой душа Элизабет) велит Майклу спрятаться под столом от Bidybab, убеждая не верить HandUnit. Завоёвывая доверие брата, Baby направляет его в Breaker Room и рассказывает историю о единственном дне на сцене, когда она схватила маленькую девочку.",
+   "certainty": "твёрдо",
+   "why_here": "События 2-й и 3-й ночей Sister Location, через которые Baby готовит побег Ennard в теле Майкла. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_13.txt (Under Desk), ev[43] и ev[58]",
+     "q": "Sound.PlayChannelSample(sound:Baby02, 24)",
+     "note": "разговор Circus Baby с Майклом под столом после отхода Bidybab",
+     "g": "A"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_13.txt, ev[43], L272",
+     "q": "Sound.PlayChannelSample(sound:we_always_find_a_way_inside, 24)",
+     "note": "реплика Bidybab в сцене под столом, предвещающая план проникновения внутрь",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "elizabeth-afton",
+    "michael-afton",
+    "elizabeth-is-baby",
+    "ev-sl"
+   ]
+  },
+  {
+   "id": "ce-michael-night4-springlock-ballora",
+   "title": "Майкл выживает в пружинном костюме на 4-ю ночь, наблюдая как Scooper вскрывает Ballora",
+   "era": "e-sl",
+   "order": 46.4,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (Scooping Room, Ночь 4)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "После нападения Funtime Foxy на 3-ю ночь Circus Baby прячет Майкла внутри старого пружинного костюма из её «старой пиццерии». Сквозь лицевые пластины Майкл видит, как техники приносят Ballora и вырывают её эндоскелет машиной Scooper, пока сам он удерживает пружины и стряхивает заползающих внутрь Minireenas.",
+   "certainty": "твёрдо",
+   "why_here": "4-я ночь Sister Location (`frame_16`), впервые показывающая Scooper в действии и сбор деталей для Ennard. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_16.txt (Night 4), L1",
+     "q": "# frame frame_16: Night 4 (2000x1000)",
+     "note": "сцена 4-й ночи внутри пружинного костюма напротив Scooper",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "Ballora’s endoskeleton out of her body.",
+     "note": "официальное описание события 4-й ночи в Scooping Room",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "elizabeth-afton",
+    "ev-sl"
+   ]
+  },
+  {
+   "id": "ce-sl-private-room-1983",
+   "title": "Альтернативный маршрут 5-й ночи: Майкл в Private Room вводит код 1983 и видит дом FNAF4",
+   "era": "e-sl",
+   "order": 46.5,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (Private Room)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "ennard",
+     "role": "делает"
+    }
+   ],
+   "what": "Если на 5-ю ночь при наличии пропуска `keycard = 1` Майкл ослушается Baby и свернёт в Private Room (Fake Ending), он находит там мониторы наблюдения, на которых код `1-9-8-3` открывает комнаты дома FNAF4, и всю ночь отбивается от Ennard (после чего Ennard приходит к нему домой). Сама концовка неканонична, но существование комнаты и камер за 1983 годом канонично.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит в 5-ю ночь Sister Location как альтернатива каноническому походу в Scooping Room и напрямую связывает подземный комплекс Афтона с событиями 1983 года. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "dm-sl",
+     "loc": "evidence/rare_and_codes_findings.md (extract/sl/frame_27.txt, события 77-87)",
+     "q": "правильная последовательность 1-9-8-3 показывает на трёх мониторах screen 2, 3, 4 (картинки 1906-1908: спальня, коридор со стулом, кровать из дома FNAF4)",
+     "note": "прямое доказательство наблюдения из подвала SL за домом FNAF4",
+     "g": "A"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_27.txt (Final Encounter), L599",
+     "q": "then [screen 2].Show()",
+     "note": "включение камер наблюдения после ввода 1-9-8-3 на клавиатуре Private Room",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "william-afton",
+    "mg-sl-ennard-private-room",
+    "ev-bite83"
+   ]
+  },
+  {
+   "id": "ce-ennard-scoops-michael",
+   "title": "Ennard заманивает Майкла в Scooping Room, вычищает его тело и надевает как оболочку",
+   "era": "e-sl",
+   "order": 46.6,
+   "year": "между 1987 и ~1993",
+   "where": "Circus Baby's Entertainment and Rental (Scooping Room)",
+   "actors": [
+    {
+     "id": "ennard",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "На каноническом пути 5-й ночи Baby (уже объединённая с остальными Funtime-аниматрониками в амальгаму Ennard) заманивает Майкла в Scooping Room под предлогом спасения от Ballora. Включается сигнализация, Scooper наносит удар (`sound:impact`), а в финале в зеркале ванной у тела Майкла вспыхивают фиолетовые глаза Ennard, использующего его как маскировку для побега на поверхность.",
+   "certainty": "твёрдо",
+   "why_here": "Каноническая концовка (Real Ending) 5-й ночи Sister Location, объясняющая дальнейшее состояние тела Майкла и судьбу душ Funtime-аниматроников. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_20.txt (Scooping Room)",
+     "q": "Sound.PlayChannelSample(sound:ScoopingRoom-02, 24)",
+     "note": "монолог Baby в Scooping Room перед срабатыванием sound:impact",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "instead entering the body of Michael Afton.",
+     "note": "подтверждение, что Ennard занял тело именно Майкла Афтона",
+     "g": "B"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "you learn that the Scooper from Sister Location infuses things with soul energy, or “Remnant.”",
+     "note": "объясняет, почему Майкл смог выжить после удара Scooper (чертеж S.C.U.P. в FFPS)",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "elizabeth-afton",
+    "ennard-in-michael",
+    "mg-sl-real-ending-and-custom-night",
+    "remnant"
+   ]
+  },
+  {
+   "id": "ce-michael-rots-ejects-ennard",
+   "title": "Тело Майкла разлагается и синеет; он выплёвывает Ennard в канализацию, но остаётся жив",
+   "era": "e-sl",
+   "order": 46.7,
+   "year": "между 1987 и ~1993",
+   "where": "жилая улица и канализация (SL Custom Night)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "ennard",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "В шести 8-битных кат-сценах Custom Night (`frame_34`) Майкл изо дня в день выходит на прогулку, а его кожа постепенно зеленеет и становится фиолетовой от гниения, пугая соседей. В конце концов Майкл сгибается и выплёвывает клубок проводов Ennard в ливнёвку (`sound:puke2`), падает замертво, но под повторяющийся шёпот Baby «You won't die» (`sound:youwontdie`) снова поднимается.",
+   "certainty": "твёрдо",
+   "why_here": "Идёт сразу после побега Ennard из подземного комплекса и объясняет, как Майкл превратился в «живого мертвеца» с фиолетовой кожей. Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_34.txt (custom 8-bit cutscene)",
+     "q": "Sound.PlayChannelSample(sound:puke2, 2)",
+     "note": "момент, когда тело Майкла исторгает Ennard в канализационный сток",
+     "g": "A"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_34.txt (custom 8-bit cutscene)",
+     "q": "Sound.PlayChannelSample(sound:youwontdie, 3)",
+     "note": "повторяющаяся фраза Baby «You won't die», после которой Майкл встаёт",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "I should be dead, but I'm not.",
+     "note": "слова самого Майкла о том, что он выжил вопреки смерти тела",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "elizabeth-afton",
+    "michael-purple-sl",
+    "ennard-in-michael",
+    "mg-sl-real-ending-and-custom-night"
+   ]
+  },
+  {
+   "id": "ce-ennard-splits-michael-vow",
+   "title": "Ennard распадается на Molten Freddy и Scrap Baby, а Майкл клянётся найти отца",
+   "era": "e-sl",
+   "order": 46.800000000000004,
+   "year": "между 1987 и ~1993",
+   "where": "канализация / руины Fazbear's Fright",
+   "actors": [
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "Molten Freddy",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "springtrap",
+     "role": "свидетель"
+    }
+   ],
+   "what": "После побега из тела Майкла внутри Ennard вспыхивает конфликт: Funtime Freddy, Ballora и Funtime Foxy изгоняют Circus Baby, превращаясь в Molten Freddy, а Элизабет собирает себе новый корпус Scrap Baby. Тем временем Майкл в финальной кат-сцене (`frame_35`) клянётся разыскать отца, пока на экране из дымящихся руин Fazbear's Fright встаёт Springtrap.",
+   "certainty": "твёрдо",
+   "why_here": "Служит прямым мостом от Sister Location к FNAF3 и FFPS (сам монолог Майкла визуально совмещён уже с руинами после пожара Fazbear's Fright). Sister Location стоит до смерти Афтона: в ней он жив и сам отправляет Майкла вниз, а гниющее тело Майкла объясняет «Odor» в увольнении Майка Шмидта в FNAF1.",
+   "ev": [
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_35.txt (Final Cutscene)",
+     "q": "Sound.PlayChannelSample(sound:Michael_Afton_3, 2)",
+     "note": "финальное обращение Майкла к отцу на фоне сгоревшего Fazbear's Fright с появлением Springtrap",
+     "g": "A"
+    },
+    {
+     "s": "w-ennard",
+     "loc": "atlas/research/theories_deep.json (ennard-in-michael)",
+     "q": "позже Ennard покинул сгнившее тело и распался на Molten Freddy и Scrap Baby",
+     "note": "разделение Ennard перед событиями FFPS (подтверждено кодом сайтов Скотта и FFPS)",
+     "g": "C"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "you call William Afton “father,” and state your name",
+     "note": "подтверждение, что Майкл обращается именно к Уильяму Афтону",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "elizabeth-afton",
+    "springtrap",
+    "william-afton",
+    "mg-sl-real-ending-and-custom-night"
+   ]
+  },
+  {
+   "id": "ce-fazbears-fright-opens",
+   "title": "Спустя 30 лет после закрытия пиццерии открывается хоррор-аттракцион Fazbear's Fright",
+   "era": "e-fnaf3",
+   "order": 63,
+   "year": "~2023",
+   "where": "Fazbear's Fright: The Horror Attraction",
+   "actors": [
+    {
+     "id": "Phone Dude",
+     "role": "делает"
+    },
+    {
+     "id": "охранник Fazbear's Fright",
+     "role": "делает"
+    }
+   ],
+   "what": "Через тридцать лет после закрытия Freddy Fazbear's Pizza организаторы хоррор-аттракциона Fazbear's Fright скупают пустые корпуса, рисунки и старые кассеты, чтобы нажиться на городских легендах. В первую ночь Phone Dude признаёт, что пока в аттракционе лишь «мигающие огни и жуткий реквизит», но обещает крупную находку от старого архитектора здания.",
+   "certainty": "твёрдо",
+   "why_here": "Официальное описание FNAF3 задаёт ровно 30 лет после закрытия Freddy Fazbear's Pizza (если FNAF1 относится к 1993 году, то Fazbear's Fright приходится примерно на 2023 год).",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_03.txt, ev[624], L3883",
+     "q": "Sound.PlayChannelSample(sound:night1final, 18)",
+     "note": "вводный звонок Phone Dude в 1-ю ночь Fazbear's Fright",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 8EF1B0AB4A2DE0193C62D9B3DA60300A (субтитр FNAF3 Night 1)",
+     "q": "Uh, heh... Uh... Right now the place is basically just, you know, flashing lights, spooky props.",
+     "note": "состояние аттракциона в первую ночь до привоза Springtrap",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "thirty years after",
+     "note": "тридцатилетний промежуток между закрытием пиццерии и FNAF3",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-fnaf3",
+   "links": [
+    "ev-fnaf3",
+    "springtrap"
+   ]
+  },
+  {
+   "id": "ce-springtrap-found-in-safe-room",
+   "title": "Команда Fazbear's Fright вскрывает замурованную комнату и привозит Springtrap",
+   "era": "e-fnaf3",
+   "order": 64,
+   "year": "~2023",
+   "where": "заброшенная пиццерия -> Fazbear's Fright (Ночь 2)",
+   "actors": [
+    {
+     "id": "Phone Dude",
+     "role": "делает"
+    },
+    {
+     "id": "springtrap",
+     "role": "жертва"
+    },
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "По наводке одного из проектировщиков старой пиццерии команда аттракциона ломает фальшстену запечатанной безопасной комнаты. На 2-ю ночь Phone Dude в восторге объявляет охраннику: «we found one. A REAL one.»; так в аттракционе оказывается Springtrap с мумифицированным телом Уильяма внутри.",
+   "certainty": "твёрдо",
+   "why_here": "Именно на 2-ю ночь FNAF3 Springtrap впервые появляется на камерах и начинает охоту.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 03E4B06E4654CBB2B87643AE62679225 (субтитр FNAF3 Night 2)",
+     "q": "But I have an even better surprise for you, and you're not gonna believe this- we found one.",
+     "note": "Phone Dude сообщает о находке настоящего аниматроника в замурованной комнате",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 4BAFE2DA4997579D59FF4295299F9A46 (субтитр FNAF3 Night 2)",
+     "q": "A REAL one.",
+     "note": "подтверждение, что Springtrap единственный настоящий аниматроник в Fazbear's Fright",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "springtrap",
+    "william-afton",
+    "springtrap-william",
+    "ev-fnaf3"
+   ]
+  },
+  {
+   "id": "ce-fnaf3-guard-survives-phantoms",
+   "title": "Охранник пять ночей сдерживает Springtrap аудиоприманкой на фоне Phantom-галлюцинаций",
+   "era": "e-fnaf3",
+   "order": 65,
+   "year": "~2023",
+   "where": "Fazbear's Fright: The Horror Attraction (Ночи 2-6)",
+   "actors": [
+    {
+     "id": "охранник Fazbear's Fright",
+     "role": "делает"
+    },
+    {
+     "id": "springtrap",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "Охранник Fazbear's Fright (личность в игре не названа; по популярной версии это Майкл Афтон) переживает ночи 2-6, отводя Springtrap по коридорам звуками смеха Balloon Boy и перезапуская сбоящую вентиляцию, камеры и аудио, пока его атакуют фантомы старых аниматроников. Параллельно по громкой связи крутят найденные архивные кассеты Phone Guy про пружинные замки.",
+   "certainty": "твёрдо",
+   "why_here": "Основной ход событий ночей 2-6 FNAF3 между привозом Springtrap и пожаром в аттракционе.",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_03.txt, ev[625..629], L3890-L3918",
+     "q": "Sound.PlayChannelSample(sound:night2final2, 18)",
+     "note": "запуск записей 2-6 ночей (Phone Dude и архивные кассеты Phone Guy)",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf3",
+     "loc": "atlas/research/games.json (fnaf3)",
+     "q": "Springtrap и Phantom Puppet ходят по пустым залам",
+     "note": "описание ночного геймплея против Springtrap и фантомов",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "springtrap",
+    "william-afton",
+    "fnaf3-phantoms-hallucinations",
+    "ev-fnaf3"
+   ]
+  },
+  {
+   "id": "ce-fnaf3-cake-minigames",
+   "title": "Через скрытые мини-игры FNAF3 четверо плачущих детей получают торт для подготовки Happiest Day",
+   "era": "e-fnaf3",
+   "order": 66,
+   "year": "~2023",
+   "where": "метафизические мини-игры FNAF3 (BB, Mangle, Chica, Stage01, RWQFSFASXC)",
+   "actors": [
+    {
+     "id": "missing-children",
+     "role": "помогает"
+    },
+    {
+     "id": "RWQFSFASXC (Shadow Bonnie)",
+     "role": "помогает"
+    }
+   ],
+   "what": "Выполняя скрытые триггеры на камерах и стене офиса (код `3-9-5-2-4-8`), игрок проходит BB's Air Adventure, Mangle's Quest, Chica's Party, Stage01 и RWQFSFASXC. Собрав торт (`ini \"cake\"=1`), персонажи выходят за границы уровней и передают торт четырём плачущим детским душам (`k1..k4 = 1`), собирая их за одним столом.",
+   "certainty": "твёрдо",
+   "why_here": "Механически и сюжетно это обязательный подготовительный шаг перед мини-игрой Happiest Day (без `k1..k4 = 1` в `frame_24` нет четырёх детей за столом).",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "atlas/research/minigames.md (extract/fnaf3/frame_19..23.txt)",
+     "q": "передайте торт 4 детям: повторно в `frame_19` (`k1=1`), в `frame_21` (Ночь 3, 4 кекса на CAM 02/03/04/06, `k2=1`), в `frame_22` (Ночь 4, плитки `3-9-5-2-4-8`, `k3=1`) и в `frame_23` (Ночь 5, фигурка `[dark]` на столе, клавиша `S`, `k4=1`)",
+     "note": "точная цепочка флагов k1..k4 в коде FNAF3",
+     "g": "A"
+    },
+    {
+     "s": "dm-fnaf4",
+     "loc": "evidence/fnaf4_fnaf3_findings.md, §4 (Stage01)",
+     "q": "в средней правой комнате детей двое: x=2646 и x=2858, место x=2752 пустое",
+     "note": "деталь компоновки Stage01 (frame_22 GFreddy) с пропавшим ребёнком",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mg-fnaf3-bb-air-adventure",
+    "mg-fnaf3-mangles-quest",
+    "mg-fnaf3-chicas-party",
+    "mg-fnaf3-stage01",
+    "mg-fnaf3-rwqfsfasxc"
+   ]
+  },
+  {
+   "id": "ce-happiest-day",
+   "title": "Happiest Day: Марионетка приносит торт ребёнку в маске Golden Freddy, души отпускают шары",
+   "era": "e-fnaf3",
+   "order": 67,
+   "year": "~2023",
+   "where": "праздничный зал Happiest Day (FNAF3 frame_24)",
+   "actors": [
+    {
+     "id": "charlie-emily",
+     "role": "делает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "жертва"
+    },
+    {
+     "id": "missing-children",
+     "role": "свидетель"
+    }
+   ],
+   "what": "В финальной мини-игре `frame_24` («Marion») Марионетка (Чарли) проходит мимо столов к плачущему ребёнку в маске Golden Freddy, рядом с которым уже стоят четверо детей в масках Фредди, Бонни, Чики и Фокси. После вручения торта маски падают на пол, а воздушные шары улетают вверх (`ini \"goodend\"=1`); спорно, происходит ли освобождение сразу в FNAF3 или лишь после пожара FFPS.",
+   "certainty": "спорно",
+   "why_here": "Сама мини-игра физически относится к FNAF3 (Good Ending), но из-за присутствия Марионетки и душ в FFPS часть исследователей переносит фактическое освобождение после пожара Генри.",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_24.txt (Marion), L251",
+     "q": "[Ini].kcini.action87(\"goodend\", 1)",
+     "note": "запись флага Good Ending после вручения торта ребёнку в маске Golden Freddy",
+     "g": "A"
+    },
+    {
+     "s": "g-fnaf3",
+     "loc": "atlas/research/minigames.json (mg-fnaf3-happiest-day)",
+     "q": "HAPPIEST DAY",
+     "note": "заголовок сцены освобождения душ в FNAF3",
+     "g": "A"
+    },
+    {
+     "s": "sc-2018-dawko",
+     "loc": "atlas/research/scott.md, §1",
+     "q": "the original story was going to be three games",
+     "note": "объясняет, почему Good Ending FNAF3 изначально задумывался как финал трилогии",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "golden-freddy",
+    "mg-fnaf3-happiest-day",
+    "ev-fnaf3"
+   ]
+  },
+  {
+   "id": "ce-fazbears-fright-fire",
+   "title": "Fazbear's Fright сгорает дотла после 6-й ночи, но Springtrap переживает пожар",
+   "era": "e-fnaf3",
+   "order": 68,
+   "year": "~2023",
+   "where": "Fazbear's Fright: The Horror Attraction",
+   "actors": [
+    {
+     "id": "springtrap",
+     "role": "жертва"
+    },
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "Сразу после 6-й ночи аттракцион Fazbear's Fright сгорает до основания; власти списывают пожар на старую проводку, не исключая умышленного поджога, а уцелевшие предметы выставляют на аукцион. Однако при осветлении газетного снимка на заднем плане виден уцелевший Springtrap, что позже подтверждает финальная кат-сцена Sister Location.",
+   "certainty": "твёрдо",
+   "why_here": "Завершает сюжетную линию FNAF3 и объясняет, как сильно обгоревший Уильям (будущий Scraptrap) оказался на свободе перед FFPS.",
+   "ev": [
+    {
+     "s": "g-fnaf3",
+     "loc": "extract/fnaf3/frame_11.txt (the end 2, газета после 6-й ночи)",
+     "q": "# frame frame_11: the end 2 (1024x768)",
+     "note": "экран газеты о пожаре в Fazbear's Fright и аукционе уцелевших вещей",
+     "g": "A"
+    },
+    {
+     "s": "g-sl",
+     "loc": "extract/sl/frame_35.txt (Final Cutscene)",
+     "q": "Sound.PlayChannelSample(sound:Demolition inevitable_5, 1)",
+     "note": "финальная сцена SL прямо показывает живого Springtrap, выходящего из руин Fazbear's Fright",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "springtrap",
+    "william-afton",
+    "ev-fnaf3",
+    "mg-sl-real-ending-and-custom-night"
+   ]
+  },
+  {
+   "id": "ce-henry-learns-truth-builds-lefty",
+   "title": "Генри Эмили осознаёт масштаб преступлений Уильяма и строит Lefty (L.E.F.T.E.) для поимки Чарли",
+   "era": "e-ffps",
+   "order": 69,
+   "year": "~2023",
+   "where": "мастерская Генри Эмили",
+   "actors": [
+    {
+     "id": "henry-emily",
+     "role": "делает"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "lefty",
+     "role": "помогает"
+    }
+   ],
+   "what": "В секретной аудиозаписи Insanity Ending (`Insanity-1..4`) Генри признаёт, что слишком долго закрывал глаза на «рану, нанесённую сначала мне», из-за чего маленькие души оказались в тюрьмах его собственной конструкции. Чтобы собрать всех в одном месте, Генри проектирует аниматроника-ловушку L.E.F.T.E. (Lefty) с музыкальным сигналом, захватывающего и усыпляющего Марионетку (Чарли).",
+   "certainty": "твёрдо",
+   "why_here": "Запись Insanity Ending (в файлах отмечена кодом `HRY223`, что часто читают как 2023 год) и постройка Lefty предшествуют открытию пиццерии-ловушки FFPS.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_25.txt (Insanity Ending), ev[2..6]",
+     "q": "Sound.PlayChannelSample(sound:Insanity-1, 2)",
+     "note": "запуск секретной записи Генри и показ чертежей S.C.U.P. и L.E.F.T.E.",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "small souls trapped in prisons of my own making",
+     "note": "признание Генри из Insanity Ending, мотивирующее его финальный план",
+     "g": "B"
+    },
+    {
+     "s": "w-lefty",
+     "loc": "atlas/research/theories_deep.json (lefty-is-puppet-trap)",
+     "q": "L.E.F.T.E. (Lure Encapsulate Fuse Transport and Extract)",
+     "note": "расшифровка чертежа Lefty как ловушки для Марионетки",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "henry-emily",
+    "charlie-emily",
+    "lefty-is-puppet-trap",
+    "henry-cassette-man"
+   ]
+  },
+  {
+   "id": "ce-henry-opens-trap-pizzeria",
+   "title": "Генри открывает подставную пиццерию-лабиринт FFPS, а Майкл Афтон устраивается управляющим",
+   "era": "e-ffps",
+   "order": 70,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (FFPS)",
+   "actors": [
+    {
+     "id": "henry-emily",
+     "role": "делает"
+    },
+    {
+     "id": "michael-afton",
+     "role": "помогает"
+    }
+   ],
+   "what": "Генри запускает фальшивую франшизу Freddy Fazbear's Pizza Place, скрывающую подземный вентиляционный лабиринт без выходов и маяк-приманку для оставшихся одержимых аниматроников. На объявление о работе добровольцем-управляющим откликается человек (по общему прочтению Майкл Афтон), и Генри решает не эвакуировать его, чувствуя, что тот «именно там, где хочет быть».",
+   "certainty": "реконструкция",
+   "why_here": "Запускает основную неделю событий Freddy Fazbear's Pizzeria Simulator сразу после FNAF3 и SL.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_06.txt (Baby Intro), ev[22]",
+     "q": "Sound.PlayChannelSample(sound:introrecording04e, 12)",
+     "note": "вступительный инструктаж Генри (Cassette Man) для нового франчайзи",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "Henry is Cassette Man: Henry is known from the novel series as Afton’s old business partner",
+     "note": "подтверждение личности организатора ловушки FFPS",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "henry-emily",
+    "michael-afton",
+    "henry-cassette-man",
+    "ffps-trap"
+   ]
+  },
+  {
+   "id": "ce-salvage-molten-freddy",
+   "title": "Управляющий подбирает в переулке и проверяет Molten Freddy (остатки Ennard)",
+   "era": "e-ffps",
+   "order": 71,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (комната проверки Salvage)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "Molten Freddy",
+     "role": "делает"
+    }
+   ],
+   "what": "В первый вечер проверок в переулке находят Molten Freddy, спутавшийся ком проводов и глаз остальных Funtime-аниматроников после изгнания Baby. Управляющий проводит тест по параграфу 4 и забирает Molten Freddy в лабиринт, где тот радостно приветствует «возвращение на вечеринку» (`jointheparty`).",
+   "certainty": "твёрдо",
+   "why_here": "Первый из четырёх обязательных salvage-аниматроников FFPS (флаг `m2`), собираемых в ловушку Генри.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_28.txt (voice in the dark), ev[6], L45",
+     "q": "Sound.PlayChannelSample(sound:jointheparty, 21)",
+     "note": "голосовой триггер Molten Freddy после успешной проверки",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_15.txt (Interrogation), ev[154], L1110",
+     "q": "[Ini].kcini.action87(\"m2\", 1)",
+     "note": "запись присутствия Molten Freddy внутри здания",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "facing Molten Freddy",
+     "note": "описание первой проверки в комнате Salvage",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "michael-afton",
+    "ev-ffps",
+    "ffps-trap"
+   ]
+  },
+  {
+   "id": "ce-salvage-scraptrap",
+   "title": "В лабиринт заходит Уильям Афтон (Scraptrap), догадываясь о ловушке",
+   "era": "e-ffps",
+   "order": 72,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (комната проверки Salvage)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "делает"
+    },
+    {
+     "id": "springtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "На следующий вечер в переулке находят обгоревшего после Fazbear's Fright Уильяма Афтона (в титрах FFPS назван просто William Afton, у фанатов Scraptrap). Он прямо признаётся (`sound:Deceptive`), что сразу понял обманчивость зова, но всё равно зашёл из любопытства, а позже во время смены произносит знаменитое «I always come back».",
+   "certainty": "твёрдо",
+   "why_here": "Второй ключевой сбор в ловушку Генри (флаг `m3`), сводящий отца и сына в одном здании.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_28.txt (voice in the dark), ev[7], L50",
+     "q": "Sound.PlayChannelSample(sound:Deceptive, 21)",
+     "note": "реплика Уильяма Афтона о том, что он осознал ловушку, но всё равно пришёл",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_15.txt (Interrogation), ev[155], L1115",
+     "q": "[Ini].kcini.action87(\"m3\", 1)",
+     "note": "запись статуса Scraptrap (William Afton) внутри лабиринта пиццерии",
+     "g": "A"
+    },
+    {
+     "s": "g-ucn",
+     "loc": "extract/ucn/frame_01.txt, ev[396]",
+     "q": "Afton: He will attack once per night, making a lot of noise and causing the lights to flicker",
+     "note": "в UCN этот облик Scraptrap прямо подписан фамилией Afton",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "william-afton",
+    "springtrap",
+    "michael-afton",
+    "ev-ffps",
+    "ffps-trap"
+   ]
+  },
+  {
+   "id": "ce-salvage-scrap-baby",
+   "title": "Управляющий принимает в пиццерию Scrap Baby (Элизабет), верящую в «подарок» отца",
+   "era": "e-ffps",
+   "order": 73,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (комната проверки Salvage)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "делает"
+    }
+   ],
+   "what": "В третьей проверке перед управляющим сидит Scrap Baby, пересобранная из мусора с гигантской клешнёй. Элизабет считает, что сигнал-приманку устроил её отец Уильям, чтобы собрать все души вместе как «подарок», и насмехается над управляющим, спрашивая, знает ли он вообще своего работодателя (`sound:employer`).",
+   "certainty": "твёрдо",
+   "why_here": "Третья цель ловушки Генри (`m4`), подводящая к её финальному монологу перед поджогом.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_28.txt (voice in the dark), ev[8], L55",
+     "q": "Sound.PlayChannelSample(sound:employer, 21)",
+     "note": "реплика Scrap Baby после проверки: «You don't really know who your employer is, do you?»",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_15.txt (Interrogation), ev[156], L1120",
+     "q": "[Ini].kcini.action87(\"m4\", 1)",
+     "note": "запись статуса Scrap Baby внутри пиццерии",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "You gathered them all together in one place, just like he asked you to. All of these little souls in one place.",
+     "note": "уверенность Элизабет, что ловушка это «подарок» от Уильяма",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "elizabeth-afton",
+    "michael-afton",
+    "ev-ffps",
+    "elizabeth-is-baby"
+   ]
+  },
+  {
+   "id": "ce-salvage-lefty-puppet",
+   "title": "Lefty с пойманной внутри Марионеткой (Чарли) попадает в пиццерию",
+   "era": "e-ffps",
+   "order": 74,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (каталог / комната Salvage)",
+   "actors": [
+    {
+     "id": "michael-afton",
+     "role": "делает"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "lefty",
+     "role": "делает"
+    }
+   ],
+   "what": "Четвёртым и последним участником сбора становится чёрный медведь Lefty (его можно купить в каталоге за $5 или подобрать на 4-й проверке, флаг `m5`). Внутри корпуса Lefty удерживается Марионетка с душой Чарли, полосатая рука которой видна на редком экране переулка.",
+   "certainty": "твёрдо",
+   "why_here": "Последний из четырёх объектов (`m5`), без которого нельзя получить истинную концовку Completion Ending.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_15.txt (Interrogation), ev[157], L1125",
+     "q": "[Ini].kcini.action87(\"m5\", 1)",
+     "note": "флаг присутствия Lefty в здании для запуска Completion Ending",
+     "g": "A"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/books/text/ultimate-guide.txt",
+     "q": "On tonight's Salvage screen, you're presented",
+     "note": "четвёртая проверка FFPS, завершающая сбор душ",
+     "g": "B"
+    },
+    {
+     "s": "g-ucn",
+     "loc": "extract/ucn/frame_01.txt, ev[403]",
+     "q": "Lefty: He becomes active from noise and heat. He is too far away from the music box to be soothed by it, but the global music box can calm him down.",
+     "note": "в UCN Lefty реагирует на глобальную музыкальную шкатулку так же, как Марионетка",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "henry-emily",
+    "lefty-is-puppet-trap",
+    "ev-ffps"
+   ]
+  },
+  {
+   "id": "ce-ffps-fire-completion",
+   "title": "Генри сжигает лабиринт FFPS вместе с Афтоном, Элизабет, Чарли, Майклом и собой",
+   "era": "e-ffps",
+   "order": 75,
+   "year": "~2023",
+   "where": "Freddy Fazbear's Pizza Place (лабиринт FFPS)",
+   "actors": [
+    {
+     "id": "henry-emily",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "springtrap",
+     "role": "жертва"
+    },
+    {
+     "id": "elizabeth-afton",
+     "role": "жертва"
+    },
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "michael-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "В конце субботы Генри прерывает торжествующую речь Scrap Baby («Connection terminated»), блокирует выходы и доводит температуру в лабиринте до смертельной, чтобы перегревом уничтожить Remnant. Он прощается с дочерью Чарли, оставляет Майкла и себя в огне, а Уильяму желает не заставлять дьявола ждать в «the darkest pit of hell», после чего Fazbear Entertainment формально прекращает существование как юрлицо.",
+   "certainty": "твёрдо",
+   "why_here": "Финал классической арки Афтонов и Эмили (`frame_24`, Completion Ending), после которого руины здания со временем уходят в подземный провал под будущим Мега Пиццаплексом.",
+   "ev": [
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_24.txt (completion ending), ev[2..6] и ev[23]",
+     "q": "Sound.PlayChannelSample(sound:Good-1, 2)",
+     "note": "четырёхчастный финальный монолог Генри (Good-1..Good-4) и запись флага com=1",
+     "g": "A"
+    },
+    {
+     "s": "b-encyc",
+     "loc": "atlas/research/theories_deep.json (Character Encyclopedia, p219)",
+     "q": "the darkest pit of hell has opened to swallow you whole, so don’t keep the devil waiting, old friend.",
+     "note": "обращение Генри к Уильяму Афтону в огне FFPS",
+     "g": "B"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "Scrap Baby, Scraptrap, Lefty, and Molten Freddy are shown burning",
+     "note": "все четыре цели ловушки горят в финальной сцене",
+     "g": "B"
+    },
+    {
+     "s": "b-ultimate",
+     "loc": "atlas/research/books_guides.json (The Ultimate Guide)",
+     "q": "Remnant can be destroyed by overheating, thus the fire.",
+     "note": "механика уничтожения Remnant высокой температурой, объясняющая план Генри",
+     "g": "B"
+    }
+   ],
+   "existing": "ev-ffps",
+   "links": [
+    "henry-emily",
+    "william-afton",
+    "elizabeth-afton",
+    "charlie-emily",
+    "michael-afton",
+    "ev-ffps",
+    "ffps-trap"
+   ]
+  },
+  {
+   "id": "ce-lorekeeper-graves",
+   "title": "Эпилог Lorekeeper: шесть надгробий на холме закрепляют имена жертв",
+   "era": "e-ffps",
+   "order": 76,
+   "year": "~2023",
+   "where": "холм с шестью могилами (FFPS Credits)",
+   "actors": [
+    {
+     "id": "charlie-emily",
+     "role": "жертва"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "жертва"
+    },
+    {
+     "id": "missing-children",
+     "role": "жертва"
+    }
+   ],
+   "what": "При прохождении всех трёх сюжетных аркад (`lo1` Fruity Maze, `lo2` Midnight Motorist, `lo3` Security Puppet) и Completion Ending игра ставит `6th = 1` и показывает в титрах холм с шестью могилами. Четыре передних надгробия читаются как Gabriel, Fritz, Susie и Jeremy, пятое (предположительно Golden Freddy / Кэссиди) закрыто травой, а шестое стоит вдали на холме (предположительно Чарли).",
+   "certainty": "твёрдо",
+   "why_here": "Показывается прямо в титрах после пожара FFPS и подводит итог судьбам всех шести ключевых детских жертв классической эпохи.",
+   "ev": [
+    {
+     "s": "dm-graves",
+     "loc": "evidence/ffps_graves_findings.md (extract/ffps/frame_35.txt, image 1808)",
+     "q": "надгробия слева направо: Gabriel, Fritz, Susie, Jeremy; под Fritz и Susie нечитаемые штрихи; пятое справа закрыто травой",
+     "note": "точная проверка текстуры image 1808 из файлов игры",
+     "g": "A"
+    },
+    {
+     "s": "g-ffps",
+     "loc": "extract/ffps/frame_24.txt (completion ending), ev[24], L142",
+     "q": "[Ini].kcini.action87(\"6th\", 1)",
+     "note": "триггер показа экрана могил при наличии lo1=lo2=lo3=1",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "charlie-emily",
+    "golden-freddy",
+    "ev-mci",
+    "ev-ffps",
+    "mm-q8"
+   ]
+  },
+  {
+   "id": "ce-ucn-torment",
+   "title": "Ultimate Custom Night: мстительный дух удерживает Уильяма в бесконечном кошмаре",
+   "era": "e-ucn",
+   "order": 77,
+   "year": "после FFPS",
+   "where": "чистилище / кошмар UCN",
+   "actors": [
+    {
+     "id": "golden-freddy",
+     "role": "делает"
+    },
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "После пожара FFPS игрок оказывается в бесконечной ночи против более чем пятидесяти аниматроников из всех эпох, включая Springtrap и Scraptrap (Afton). Голосовые реплики многократно упоминают «The One You Should Not Have Killed», удерживающего жертву от покоя; по основной реконструкции (WillHell) это личный ад Уильяма Афтона, устроенный мстительной душой Golden Freddy.",
+   "certainty": "реконструкция",
+   "why_here": "Ростер UCN включает обгоревших аниматроников из FFPS (Scrap Baby, Molten Freddy, Afton, Lefty), значит события UCN точно идут после пожара FFPS.",
+   "ev": [
+    {
+     "s": "g-ucn",
+     "loc": "extract/ucn/frame_01.txt, ev[401] и ev[396]",
+     "q": "Golden Freddy: He will occasionally appear in your office.",
+     "note": "присутствие Golden Freddy, Afton, Lefty и всех эпох в едином ростере UCN",
+     "g": "A"
+    },
+    {
+     "s": "w-golden-freddy",
+     "loc": "atlas/research/theories_deep.json (crying-child-cassidy-name / tt-ucn-hell)",
+     "q": "The One You Should Not Have Killed в UCN",
+     "note": "ключевой мотив мстительного духа в UCN",
+     "g": "C"
+    },
+    {
+     "s": "b-ff5",
+     "loc": "atlas/research/theories_deep.json (tt-ucn-hell)",
+     "q": "Afton: He will",
+     "note": "наличие отдельного слота Afton наряду со Springtrap в ростерной логике UCN",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-ucn",
+   "links": [
+    "william-afton",
+    "golden-freddy",
+    "ev-ucn",
+    "tt-ucn-hell"
+   ]
+  },
+  {
+   "id": "ce-ucn-omc-rest",
+   "title": "Old Man Consequences советует мстительному духу оставить демона его демонам и обрести покой",
+   "era": "e-ucn",
+   "order": 78,
+   "year": "после FFPS",
+   "where": "красное озеро Old Man Consequences (UCN frame_15)",
+   "actors": [
+    {
+     "id": "Old Man Consequences",
+     "role": "помогает"
+    },
+    {
+     "id": "golden-freddy",
+     "role": "жертва"
+    },
+    {
+     "id": "william-afton",
+     "role": "жертва"
+    }
+   ],
+   "what": "При выставлении одного Old Man Consequences на ИИ 1 (`point value = 10`) и поимке рыбы открывается секретный кадр `frame_15` («your own»). Старик у красного озера просит медвежью душу посидеть с ним, «оставить демона его демонам» и упокоить собственную душу, а на фоне при ускорении звука слышны крики Уильяма.",
+   "certainty": "твёрдо",
+   "why_here": "Секретная сцена внутри UCN, напрямую комментирующая мучение «демона» (Уильяма) и ставящая общий с FNAF World флаг `beatgame4 = 1`.",
+   "ev": [
+    {
+     "s": "g-ucn",
+     "loc": "atlas/research/minigames.json (mg-ucn-omc, extract/ucn/frame_15.txt)",
+     "q": "Leave the demon to his demons. Rest your own soul. There is nothing else.",
+     "note": "дословный диалог Old Man Consequences в UCN",
+     "g": "A"
+    },
+    {
+     "s": "g-ucn",
+     "loc": "extract/ucn/frame_15.txt (your own), L152",
+     "q": "[Ini].kcini.action87(\"beatgame4\", 1)",
+     "note": "запись флага завершения сцены OMC (общего с FNAF World)",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "golden-freddy",
+    "william-afton",
+    "mg-ucn-omc",
+    "old-man-consequences"
+   ]
+  },
+  {
+   "id": "ce-ucn-golden-freddy-twitching",
+   "title": "Финал UCN: Golden Freddy конвульсивно дёргается и растворяется во тьме",
+   "era": "e-ucn",
+   "order": 79,
+   "year": "после FFPS",
+   "where": "пустота UCN (frame_12 Final)",
+   "actors": [
+    {
+     "id": "golden-freddy",
+     "role": "делает"
+    }
+   ],
+   "what": "После набора 9800+ очков в UCN (`ep = 14`, достаточно 49/20) запускается финальная кат-сцена `frame_12` («Final»): камера медленно отъезжает от одиноко сидящего и судорожно дёргающегося Golden Freddy в абсолютной пустоте (`Void`), показывая, что гнев мстительного духа не угас.",
+   "certainty": "твёрдо",
+   "why_here": "Закрывает линию UCN как последний кадр классической Clickteam-эпохи перед переходом к VR-перезапуску.",
+   "ev": [
+    {
+     "s": "g-ucn",
+     "loc": "extract/ucn/frame_12.txt (Final), L1",
+     "q": "# frame frame_12: Final (1920x1080)",
+     "note": "финальный кадр UCN с конвульсирующим Golden Freddy",
+     "g": "A"
+    },
+    {
+     "s": "g-ucn",
+     "loc": "atlas/research/minigames.md (extract/ucn/frame_05.txt и frame_07.txt)",
+     "q": "Финал `frame_12`: `>= 9800` очков (`ep=14`, `frame_05 [6]` -> `frame_07 [19]`), т.е. достаточно 49/20",
+     "note": "точное условие запуска финальной сцены Golden Freddy по коду игры",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "golden-freddy",
+    "mg-ucn-golden-freddy-final",
+    "ev-ucn"
+   ]
+  },
+  {
+   "id": "ce-fazbear-hires-indie-dev",
+   "title": "Возрождённая Fazbear Entertainment тайно нанимает инди-разработчика для дискредитации слухов",
+   "era": "e-hw",
+   "order": 80,
+   "year": null,
+   "where": "офисы Fazbear Entertainment LLC",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "делает"
+    },
+    {
+     "id": "инди-разработчик",
+     "role": "помогает"
+    }
+   ],
+   "what": "Возрождённая корпорация Fazbear Entertainment тайно нанимает независимого разработчика сделать серию хоррор-игр «по мотивам реальных трагедий», а затем публично объявляет его «сумасшедшим мошенником» (rogue indie game developer). Так компания пытается списать прошлые убийства на выдумки и зачистить репутацию перед строительством новых проектов.",
+   "certainty": "твёрдо",
+   "why_here": "Обязательно предшествует разработке VR-игры Help Wanted, которая и должна была высмеять эти инди-игры; Скотт прямо подтвердил существование такого разработчика внутри канона.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 93EA30EA406F1CA07D3DC89CD0D27103 (Tape Girl)",
+     "q": "Fazbear Entertainment hired the game developer.",
+     "note": "прямое разоблачение сговора Fazbear с инди-разработчиком на кассетах Tape Girl",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 54AB01034601727DA49ECEBFE3006C08 (Tape Girl)",
+     "q": "Those indie games were designed to conceal and make light of what happened.",
+     "note": "цель инди-игр внутри вселенной FNAF: скрыть реальные преступления",
+     "g": "A"
+    },
+    {
+     "s": "sc-2019-09-29",
+     "loc": "atlas/research/scott.md, §4",
+     "q": "the existence of a game developer that supposedly made video games based on actual events",
+     "note": "Скотт уточняет, что сам он не канон, но вымышленный разработчик внутри мира каноничен",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-hw",
+    "silver-parrot-hw-ingame-games",
+    "fazbear-cover-up"
+   ]
+  },
+  {
+   "id": "ce-silver-parasol-scans-boards",
+   "title": "Silver Parasol Games сканирует старые платы в код VR-игры, и в системе появляется Glitchtrap",
+   "era": "e-hw",
+   "order": 81,
+   "year": null,
+   "where": "студия Silver Parasol Games (Freddy Fazbear Virtual Experience)",
+   "actors": [
+    {
+     "id": "Silver Parasol Games",
+     "role": "делает"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "Для ускорения разработки VR-игры The Freddy Fazbear Virtual Experience заказчик присылает студии Silver Parasol Games коробки старых печатных плат от аниматроников. После их сканирования в код игры проникает вредоносная аномалия в облике жёлтого кролика (Glitchtrap), способная к цифровому переносу сознания.",
+   "certainty": "твёрдо",
+   "why_here": "Именно сканирование плат запускает заражение VR-игры и всю новую арку Glitchtrap/Ванни.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 41F87FC240A7E25DE7EB03BC7E69F005 (Tape Girl)",
+     "q": "It was just junk- circuit boards and things like that.",
+     "note": "источник заражения VR-игры отсканированными старыми платами",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 720CA5034A5679DAB17F0588DBBA1D8B (Tape Girl)",
+     "q": "This game has some kind of malicious code in it that we haven't been able to fully contain...",
+     "note": "появление вредоносной аномалии Glitchtrap в сборке игры",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ EFACFF944AEF7D79AD660C900AE00F90 (отказ от ответственности)",
+     "q": "You acknowledge that Fazbear Entertainment is not responsible for; Accidental digital consciousness transference,",
+     "note": "прямое упоминание случайного переноса цифрового сознания в соглашении HW1",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-hw",
+   "links": [
+    "glitchtrap",
+    "ev-hw",
+    "tt-glitchtrap",
+    "silver-parrot-hw-ingame-games"
+   ]
+  },
+  {
+   "id": "ce-hw1-jeremy-breakdown",
+   "title": "Тестировщик Джереми видит Glitchtrap, мучается кошмарами и калечит себя гильотиной для бумаги",
+   "era": "e-hw",
+   "order": 82,
+   "year": null,
+   "where": "студия Silver Parasol Games (тестовая комната)",
+   "actors": [
+    {
+     "id": "Джереми (Silver Parasol)",
+     "role": "жертва"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    },
+    {
+     "id": "Tape Girl",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Дизайнер и бета-тестировщик Джереми (тёзка охранника 1987 года) первым сталкивается с «ним» внутри шлема VR, жалуется на кошмары и начинает застывать в тестовой комнате, будто разговаривая с невидимым собеседником. После угрозы увольнения Tape Girl застаёт его в комнате с бумажным резаком-гильотиной, когда его лицо скрыто VR-визором.",
+   "certainty": "твёрдо",
+   "why_here": "Срыв и гибель/увечье Джереми заставляют Tape Girl занять его место на три дня и записать предупреждающие аудиокассеты.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 06194BEC441E028E91CDBA8FA7EA8E52 (Tape Girl)",
+     "q": "At least, that's what Jeremy said.",
+     "note": "Джереми первым замечает появление сущности внутри VR-сборки",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 57AA2A464A74A983C68A79B8D88EB188 (Tape Girl)",
+     "q": "Have you ever heard of a guillotine paper slicer?",
+     "note": "инцидент с гильотинным резаком в тестовой комнате Джереми",
+     "g": "A"
+    },
+    {
+     "s": "g-hw2",
+     "loc": "extract/hw2/locres_en.json, Loc_Thumper:Thumper_Achievement_Name_11",
+     "q": "REMEMBER JEREMY?",
+     "note": "отсылка в Help Wanted 2 к судьбе Джереми (ачивка «Retrieve a memory»)",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "glitchtrap",
+    "ev-hw"
+   ]
+  },
+  {
+   "id": "ce-tape-girl-fragments-glitchtrap",
+   "title": "Tape Girl прячет 16 кассет по всей VR-игре, пытаясь расщепить привязавшегося Glitchtrap",
+   "era": "e-hw",
+   "order": 83,
+   "year": null,
+   "where": "студия Silver Parasol Games (VR-сборка Help Wanted)",
+   "actors": [
+    {
+     "id": "Tape Girl",
+     "role": "делает"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "жертва"
+    }
+   ],
+   "what": "Завершая работу Джереми, Tape Girl замечает, что Glitchtrap привязал свой код к её собственным журналам и пережил попытки удаления. Тогда она разбрасывает 16 фрагментов записей по разным мини-играм, разбивая аномалию на куски, но позже на последних кассетах её голос (уже вероятно скомпрометированный) уговаривает следующего тестировщика собрать их снова.",
+   "certainty": "твёрдо",
+   "why_here": "Объясняет, почему в начале Help Wanted 16 кассет разбросаны по уровням, а сбор каждой новой кассеты делает Glitchtrap в хабе всё более материальным.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 651C560D4AB5A196CBCD9CB74FAB6AED (Tape Girl)",
+     "q": "...and broke the anomaly along with it.",
+     "note": "попытка Tape Girl расщепить Glitchtrap через разделение своих аудиологов",
+     "g": "A"
+    },
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ F1ED0B5B49397AD4338293ACF2F86596 (Tape Girl)",
+     "q": "I was told I had three days to finish Jeremy's work but I know it's just passing the time.",
+     "note": "контекст записи 16 кассет перед передачей игры новой команде разработки",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "glitchtrap",
+    "ev-hw"
+   ]
+  },
+  {
+   "id": "ce-vanessa-merges-glitchtrap",
+   "title": "Тестировщица Ванесса собирает кассеты в VR-игре и попадает под влияние Glitchtrap",
+   "era": "e-hw",
+   "order": 84,
+   "year": null,
+   "where": "Freddy Fazbear Virtual Experience (Help Wanted)",
+   "actors": [
+    {
+     "id": "vanessa",
+     "role": "жертва"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "Новый тестировщик следующей студии (по реконструкции, подкреплённой DLC Curse of Dreadbear и Security Breach, это Ванесса) собирает все 16 кассет, вновь воссоединяя Glitchtrap. Аномалия запускает процесс слияния («Let it begin to merge with you»); Ванесса пытается запереть его за дверью или в плюшевом кролике, но Glitchtrap устанавливает над ней контроль.",
+   "certainty": "реконструкция",
+   "why_here": "Именно слияние в финале Help Wanted превращает Ванессу в подконтрольную «невольную последовательницу» до её перевода в Mega Pizzaplex.",
+   "ev": [
+    {
+     "s": "g-hw1",
+     "loc": "extract/hw1/locres_en.json, ключ 2760C781405EF92988BD95A9E8398019 (Tape Girl)",
+     "q": "Let it begin to merge with you.",
+     "note": "инструкция по слиянию с аномалией в кульминации сбора кассет",
+     "g": "A"
+    },
+    {
+     "s": "dm-hw1",
+     "loc": "evidence/hw_findings.md",
+     "q": "BP_FNAF_GameInstance: 1/3 шанс уйти в уровень Glitchtrap после кассеты 16, пока Glitchtrap не побеждён",
+     "note": "механика перехода к финальному противостоянию с Glitchtrap после 16-й кассеты",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "vanessa",
+    "glitchtrap",
+    "vanny-vanessa",
+    "ev-hw"
+   ]
+  },
+  {
+   "id": "ce-vanessa-makes-vanny-mask",
+   "title": "Ванесса шьёт кроличью маску (Ванни) и переписывается с манипулятором",
+   "era": "e-hw",
+   "order": 85,
+   "year": null,
+   "where": "Curse of Dreadbear / офис IT-компании",
+   "actors": [
+    {
+     "id": "vanessa",
+     "role": "делает"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "В дополнении Curse of Dreadbear надев белую кроличью маску рядом с плюшевым Glitchtrap, можно услышать голос Ванессы (Ванни): она говорит, что сама сделала маску, «никто не подозревает», и обещает не подвести хозяина. Вскоре в переписке (письма Special Delivery и терапевтические ленты SB) выявляется её навязчивая манипулятивная связь с неизвестным, взломавшим её личные файлы.",
+   "certainty": "твёрдо",
+   "why_here": "Связующее звено между Help Wanted (Curse of Dreadbear) и назначением Ванессы в Mega Pizzaplex.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_Play_Tape_5_7141",
+     "q": "the messages you're getting seem very manipulative in nature.",
+     "note": "отчёт IT-отдела на терапии Ванессы о манипулятивных сообщениях на её компьютере",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_Play_Tape_5_7141",
+     "q": "Lots of people know more than I do. Sometimes I need to listen.",
+     "note": "признание Ванессы, что она вынуждена подчиняться манипулятору",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "vanessa",
+    "glitchtrap",
+    "vanny-vanessa",
+    "ev-hw"
+   ]
+  },
+  {
+   "id": "ce-pizzaplex-built-over-sinkhole",
+   "title": "Fazbear строит Mega Pizzaplex прямо над провалом со сгоревшей пиццерией FFPS",
+   "era": "e-hw",
+   "order": 86,
+   "year": null,
+   "where": "строительная площадка Freddy Fazbear's Mega Pizzaplex (Roxy Raceway)",
+   "actors": [
+    {
+     "id": "Fazbear Entertainment",
+     "role": "делает"
+    },
+    {
+     "id": "строители Roxy Raceway",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Возрождённая корпорация возводит гигантский развлекательный комплекс Freddy Fazbear's Mega Pizzaplex прямо над ушедшей под землю пиццерией FFPS. Строители Roxy Raceway жалуются на постоянные трещины в трассе, скачки напряжения из глубины и наконец пробивают фундамент, натыкаясь на старую лифтовую шахту и мощный неизвестный потребитель энергии внизу.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит до открытия Пиццаплекса и объясняет, как руины пиццерии Генри (FFPS) и подземная зона Burntrap/Mimic оказались под Roxy Raceway.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_SinkholeUntitled1_Description",
+     "q": "We pour a new section of track and as soon as it dries, we start to see cracks. I am worried we are building over a sinkhole here.",
+     "note": "отчёт строителей о просадке грунта прямо под Roxy Raceway",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_SinkholeUntitled3_Description",
+     "q": "Today, we broke through the foundation and found what looks like an old elevator shaft. Someone must have known about this, right? There's something down there pulling power.",
+     "note": "обнаружение старой шахты лифта, ведущей в руины FFPS",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-ffps",
+    "ev-sb",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-vanessa-hired-security-therapy",
+   "title": "Ванессу переводят начальником охраны в Пиццаплекс вопреки отсутствию опыта",
+   "era": "e-sb",
+   "order": 87,
+   "year": null,
+   "where": "Freddy Fazbear's Mega Pizzaplex / кабинет психотерапевта",
+   "actors": [
+    {
+     "id": "vanessa",
+     "role": "делает"
+    },
+    {
+     "id": "корпоративные терапевты",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Несмотря на то что на собеседовании на пост Chief Security Officer у Ванессы нет нужного опыта, её назначают по рекомендации сверху. На последней терапевтической кассете серии 71 (`12-7146`) Ванесса сообщает, что переводится на новую локацию, потому что «нужна в другом месте».",
+   "certainty": "твёрдо",
+   "why_here": "Перевод Ванессы завершает её серию кассет 71xx и ставит её единственной живой охранницей Пиццаплекса к началу Security Breach.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_VanessaUntitled2_Description",
+     "q": "While Vanessa seemed eager and bright, she doesn't appear to have any relevant background experience.",
+     "note": "служебная записка о подозрительном найме Ванессы на должность главы охраны",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_Play_Tape_12_7146",
+     "q": "I understand you'll be transferring to a different location soon.",
+     "note": "перевод Ванессы в Пиццаплекс в финальной записи серии 71xx",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "vanessa",
+    "vanny-vanessa",
+    "ev-sb"
+   ]
+  },
+  {
+   "id": "ce-patient-46-hacks-pizzaplex",
+   "title": "Пациент 46 взламывает сеть Пиццаплекса и распространяет системный глитч по роботам",
+   "era": "e-sb",
+   "order": 88,
+   "year": null,
+   "where": "Freddy Fazbear's Mega Pizzaplex / кабинет психотерапевта",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "На ретро-кассетах серии 46 (`14-4677`, `16-4679`) психотерапевты общаются с молчаливым клиентом, который взломал системы Пиццаплекса и запустил вирус, сделавший аниматроников «жуткими вместо развлекательных». По зашифрованным логам с ним кто-то переписывается; на основе рассказа GGY (TFTP #5) и ачивки `GGY` в HW2 Пациента 46 реконструируют как Грегори под влиянием Glitchtrap/Mimic.",
+   "certainty": "реконструкция",
+   "why_here": "Системный взлом роботов и исчезновение предыдущих психотерапевтов происходят до основной ночи Security Breach, объясняя агрессию Глэмрок-аниматроников.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_Play_Tape_16_4679",
+     "q": "It began infecting all the machines and when the techs traced the glitch back to its origin it led them to you.",
+     "note": "прямое указание, что источник системного заражения Пиццаплекса ведёт к Пациенту 46",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_Play_Tape_14_4677",
+     "q": "When I study this, it sounds like there is someone else responding to you. Who is it?",
+     "note": "переписка Пациента 46 с внешней цифровой сущностью в зашифрованных логах",
+     "g": "A"
+    },
+    {
+     "s": "g-hw2",
+     "loc": "extract/hw2/locres_en.json, Loc_Thumper:Thumper_Achievement_Name_12",
+     "q": "GGY",
+     "note": "ачивка за побитие всех рекордов (отсылка к инициалам GGY/Грегори в TFTP #5)",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "gregory",
+    "glitchtrap",
+    "ev-sb",
+    "gregory-crying-child-evan"
+   ]
+  },
+  {
+   "id": "ce-glamrock-bonnie-missing",
+   "title": "Глэмрок Бонни уходит ночью в Monty Golf и пропадает; Монти занимает его место в группе",
+   "era": "e-sb",
+   "order": 89,
+   "year": null,
+   "where": "Mega Pizzaplex (Rockstar Row -> East Arcade -> Monty Golf)",
+   "actors": [
+    {
+     "id": "Глэмрок Бонни",
+     "role": "жертва"
+    },
+    {
+     "id": "Монти",
+     "role": "делает"
+    }
+   ],
+   "what": "По отчёту охраны в 12:24 ночи Глэмрок Бонни выходит из своей гримёрки, в 2:40 заходит в East Arcade, а в 4:12 пропадает в Monty Golf. Руководство объявляет Бонни выведенным из строя и ставит Монтгомери Гатора новым басистом группы (позже в Ruin Кэсси находит разбитого Бонни за тайной стеной в Bonnie Bowl).",
+   "certainty": "твёрдо",
+   "why_here": "Исчезновение Бонни и замена его на Монти уже завершились к началу Security Breach.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_Bonnieslastmovements_Description",
+     "q": "12:24AM - Bonnie is seen leaving his green room in Rockstar Row heading East towards the atrium. 2:40AM - Bonnie enters the East Arcade. 4:12AM - Bonnie enters Monty Golf.",
+     "note": "точная хроника последнего маршрута Глэмрок Бонни перед исчезновением",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_Bonniereplacement_Description",
+     "q": "With Bonnie out of commission, we are making Monty the new bass player.",
+     "note": "официальная замена Бонни на Монти в составе группы",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "ev-sb",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-vanny-disappearances-freddy-sinkhole",
+   "title": "В Пиццаплексе пропадают люди и персонал, а «она» заставляет Фредди расчистить путь в провал",
+   "era": "e-sb",
+   "order": 90,
+   "year": null,
+   "where": "Mega Pizzaplex / подземный провал под Roxy Raceway",
+   "actors": [
+    {
+     "id": "vanessa",
+     "role": "делает"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "жертва"
+    }
+   ],
+   "what": "В Пиццаплексе назначают подозрительное ночное собрание персонала («All Staff Meeting» в 23:30), после чего сотрудники исчезают и их заменяют S.T.A.F.F.-ботами, а в газетах копятся сообщения о пропавших посетителях. В монологе под землёй Глэмрок Фредди вспоминает, что «она» (Ванни) уже приводила его в провал и заставляла против воли «расчищать путь» к руинам.",
+   "certainty": "твёрдо",
+   "why_here": "Происходит непосредственно до ночи Security Breach и объясняет, почему Фредди помнит провал, а Грегори боится новых исчезновений.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_StaffParty2_Description",
+     "q": "The all staff meeting is this Thursday night at 11:30PM.",
+     "note": "ловушка «All Staff Meeting», после которой живой сервис-персонал исчез",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_FREDDY_00122",
+     "q": "I know what this is. I have been here before. She brought me here. I found myself for the first time when I cleared the path. I did not want to, but I had no choice.",
+     "note": "воспоминание Фредди о том, как Ванни заставила его раскапывать проход в руины FFPS",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "vanessa",
+    "vanny-vanessa",
+    "ev-sb"
+   ]
+  },
+  {
+   "id": "ce-gregory-hides-in-freddy",
+   "title": "Глэмрок Фредди уходит в безопасный режим на сцене, а Грегори прячется у него внутри на ночь",
+   "era": "e-sb",
+   "order": 91,
+   "year": null,
+   "where": "Freddy Fazbear's Mega Pizzaplex (главная сцена и гримёрка Фредди)",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "помогает"
+    }
+   ],
+   "what": "Во время вечернего концерта Глэмрок Фредди внезапно падает со сбоем и перезагружается в безопасном режиме, избегая системного заражения. Мальчик Грегори забирается в его грудной отсек для тортов и оказывается заперт в комплексе после закрытия дверей до 6 утра, а Фредди становится его единственным союзником.",
+   "certainty": "твёрдо",
+   "why_here": "Завязка основной ночи Security Breach, открывающая бегство Грегори от заражённых роботов и Ванни.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_FREDDY_00148",
+     "q": "Thank you for taking the time to listen, Gregory. I wish you luck. The security doors will open in 3... 2... 1...",
+     "note": "союз Грегори и Фредди в запертом на ночь Пиццаплексе",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_GREGORY_00100",
+     "q": "Freddy, if I leave now, nothing will change, will it? There will be more disappearances.",
+     "note": "мотив Грегори остаться в Пиццаплексе и разобраться с исчезновениями",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-sb",
+   "links": [
+    "gregory",
+    "ev-sb"
+   ]
+  },
+  {
+   "id": "ce-vanessa-vanny-hunt-gregory",
+   "title": "Ванесса ловит Грегори в Lost and Found, а Ванни охотится за ним и приказывает разобрать Фредди",
+   "era": "e-sb",
+   "order": 92,
+   "year": null,
+   "where": "Freddy Fazbear's Mega Pizzaplex",
+   "actors": [
+    {
+     "id": "vanessa",
+     "role": "делает"
+    },
+    {
+     "id": "gregory",
+     "role": "жертва"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "жертва"
+    }
+   ],
+   "what": "Ночью охранница Ванесса вычисляет имя мальчика по его Fazwatch, ловит его и запирает в Lost and Found, после чего прямо по монитору к Грегори подкрадывается Ванни в белом костюме кролика. По ходу ночи Фредди замечает сходство имён «Vanny» и «Vanessa», а на ветках столкновения с Ванни та натравливает на него S.T.A.F.F.-ботов командой «Disassemble Freddy».",
+   "certainty": "твёрдо",
+   "why_here": "Ключевая конфронтация середины ночи Security Breach, сводящая линии Ванессы/Ванни и Грегори.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_VANESSA_00037",
+     "q": "... I found him earlier and locked him up in Lost and Found.",
+     "note": "Ванесса сообщает, что поймала и заперла Грегори в Lost and Found",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_FREDDY_00177b",
+     "q": "It is very similar to Vanessa... and also Bunny. That cannot be a coincidence.",
+     "note": "Глэмрок Фредди прямо связывает имена Ванни и Ванессы",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_VANNY_00004",
+     "q": "Disassemble Freddy.",
+     "note": "приказ Ванни разобрать Глэмрок Фредди",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "vanessa",
+    "gregory",
+    "vanny-vanessa",
+    "ev-sb"
+   ]
+  },
+  {
+   "id": "ce-gregory-decommissions-glamrocks",
+   "title": "Грегори выводит из строя Монти, Глэмрок Чику и Рокси, забирая детали для апгрейда Фредди",
+   "era": "e-sb",
+   "order": 93,
+   "year": null,
+   "where": "Mega Pizzaplex (Monty Golf, кухня, Roxy Raceway, Parts and Service)",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "помогает"
+    },
+    {
+     "id": "Рокси, Монти, Глэмрок Чика",
+     "role": "жертва"
+    }
+   ],
+   "what": "Чтобы остановить преследующих его заражённых аниматроников и пробиться в закрытые зоны комплекса, Грегори поочерёдно разбивает Глэмрок Чику в прессе (забирая голосовой модуль), сбрасывает Монти с помоста (когти) и сбивает Рокси картом на Roxy Raceway (лишая её глаз). Все три детали он устанавливает в Глэмрок Фредди; слепота Рокси напрямую переходит в DLC Ruin.",
+   "certainty": "твёрдо",
+   "why_here": "Вторая половина ночи Security Breach; разрушенное состояние Чики, Монти и ослеплённой Рокси подтверждено как каноничное их состоянием в Ruin.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_FREDDY_00220",
+     "q": "Gregory, as soon as it is safe, return to Parts and Service. You have the spare parts necessary to begin an upgrade procedure.",
+     "note": "установка деталей разбитых Глэмрок-аниматроников в Фредди",
+     "g": "A"
+    },
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_RN_ROXY_00018",
+     "q": "Give me back my eyes!!!",
+     "note": "в Ruin ослеплённая Рокси всё ещё охотится за Грегори, подтверждая каноничность сцен",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "gregory",
+    "ev-sb",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-gregory-sinkhole-burntrap",
+   "title": "Спуск в провал под Roxy Raceway: Грегори и Фредди находят руины FFPS, Tangle и Burntrap",
+   "era": "e-sb",
+   "order": 94,
+   "year": null,
+   "where": "подземные руины FFPS под Roxy Raceway",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "помогает"
+    },
+    {
+     "id": "burntrap",
+     "role": "делает"
+    }
+   ],
+   "what": "На старом лифте под Roxy Raceway Грегори и Фредди спускаются в обгоревшие руины пиццерии FFPS, где Фредди переживает кризис идентичности («I AM NOT ME»). В концовке Burntrap они сталкиваются с амальгамой Tangle (Blob) и Burntrap в зарядной капсуле; позже Скотт признал, что сюжет SB разошёлся с его замыслом, а Burntrap изначально «не должен был двигаться», и в Ruin эта концовка показана как рисунок Грегори, хотя сам провал и Tangle существуют реально.",
+   "certainty": "спорно",
+   "why_here": "Альтернативная концовка Security Breach; существование руин FFPS и Tangle подтверждено в Ruin, но каноничность именно самой битвы с Burntrap оспорена концовкой Princess Quest и словами Скотта.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles:Loc_Subtitle_FREDDY_00122a",
+     "q": "I AM NOT ME.",
+     "note": "реакция Глэмрок Фредди при спуске в сгоревшие руины FFPS под Пиццаплексом",
+     "g": "A"
+    },
+    {
+     "s": "sc-2024-dawko",
+     "loc": "atlas/research/latest.md, §3.5 (интервью Dawko 2.0, 2024)",
+     "q": "Burntrap \"was never supposed to move... he had a very specific purpose and I'm not going to say what that purpose was\"",
+     "note": "признание Скотта Коутона о расхождении замысла и реализации Burntrap в SB",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "gregory",
+    "burntrap-identity",
+    "ev-sb",
+    "ev-ffps"
+   ]
+  },
+  {
+   "id": "ce-gregory-frees-vanessa-pq",
+   "title": "Концовка Princess Quest: Грегори проходит три автомата, освобождает Ванессу и уходит с ней",
+   "era": "e-sb",
+   "order": 95,
+   "year": null,
+   "where": "Mega Pizzaplex (Салон, West Arcade, логово Ванни в Fazer Blast)",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "vanessa",
+     "role": "жертва"
+    },
+    {
+     "id": "Глэмрок Фредди",
+     "role": "помогает"
+    }
+   ],
+   "what": "Следуя подсказкам механиков о «сговоре аркадных автоматов», Грегори проходит Princess Quest I, II и III в убежище Ванни. Прохождение разрушает контроль Glitchtrap: S.T.A.F.F.-боты отключаются, маска Ванни остаётся лежать на полу (что видно в Ruin вместе с мечом в третьем автомате), а освобождённая Ванесса, Грегори и голова Глэмрок Фредди уходят из Пиццаплекса.",
+   "certainty": "реконструкция",
+   "why_here": "Именно последствия этой концовки (обезглавленный прототип Фредди в Fazer Blast, воткнутый меч в Princess Quest III и отсутствие Ванни) наиболее точно стыкуются с состоянием разрушенного комплекса в Ruin.",
+   "ev": [
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_ArcadeGlitches8_Description",
+     "q": "They are working together. The arcades. They are hiding something. The glitches. Glitch them all at the same time... then the Princess will recognize me.",
+     "note": "служебная записка о связи трёх автоматов Princess Quest с вирусом",
+     "g": "A"
+    },
+    {
+     "s": "g-sb",
+     "loc": "extract/sb/locres_en.json, Loc_EmployeeMessages:Loc_MessageData_ArcadeGlitchesUntitled4_Description",
+     "q": "There's a Princess Quest 1 machine somewhere in the building. An actual standup arcade! I guess the devs pulled it from that old mobile game.",
+     "note": "прямая связь аркад Пиццаплекса с Princess Quest из мобильной версии Help Wanted",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "gregory",
+    "vanessa",
+    "vanny-vanessa",
+    "ev-sb",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-mxes-seals-mimic-under-raceway",
+   "title": "Система безопасности M.X.E.S. удерживает Мимика за бетонной стеной под Roxy Raceway",
+   "era": "e-ruin",
+   "order": 96,
+   "year": null,
+   "where": "подземная камера под Roxy Raceway (руины Пиццаплекса)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "жертва"
+    },
+    {
+     "id": "gregory",
+     "role": "свидетель"
+    },
+    {
+     "id": "vanessa",
+     "role": "свидетель"
+    }
+   ],
+   "what": "После событий Security Breach (или в результате неизвестного переноса блока из 1979 года) Мимик остаётся замурованным за бетонной стеной в глубоком провале под Roxy Raceway. Его удерживает программа M.X.E.S. (наследница «Cradle» из SotM) и сеть защитных узлов, привязанных в том числе к Рокси; рюкзак Грегори рядом с машиной и его реплики намекают, что Грегори и Ванесса знали о ловушке или участвовали в её настройке.",
+   "certainty": "реконструкция",
+   "why_here": "Запечатывание Мимика под программой M.X.E.S. и обрушение Пиццаплекса (списанное на землетрясение) создают исходную ситуацию для Help Wanted 2 и Ruin.",
+   "ev": [
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_RN_GREGORY_00014",
+     "q": "That thing in the sinkhole tricked you. I really don't know what it is, but it's been trapped down here a really long time. That M.X.E.S. security program was designed to keep it hidden",
+     "note": "настоящий Грегори объясняет назначение барьера M.X.E.S. для удержания Мимика",
+     "g": "A"
+    },
+    {
+     "s": "w-the-mimic",
+     "loc": "atlas/research/latest.md, §3.3",
+     "q": "M.X.E.S. задумана для хранения цифрового сознания (M1, M2) и использована, чтобы удерживать M2",
+     "note": "преемственность между M.X.E.S. из 1979 года (SotM) и барьером под Пиццаплексом (Ruin)",
+     "g": "C"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "mimic",
+    "gregory",
+    "vanessa",
+    "ev-ruin",
+    "ev-hw2"
+   ]
+  },
+  {
+   "id": "ce-hw2-pq4-crushes-glitchtrap",
+   "title": "Help Wanted 2: техник проходит симуляции, а Ванни в Princess Quest IV раздавливает Glitchtrap",
+   "era": "e-ruin",
+   "order": 97,
+   "year": null,
+   "where": "разрушенный Пиццаплекс / VR-сеть V.A.N.N.I. (HW2)",
+   "actors": [
+    {
+     "id": "техник HW2 (вероятно отец Кэсси)",
+     "role": "делает"
+    },
+    {
+     "id": "vanessa",
+     "role": "делает"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "жертва"
+    }
+   ],
+   "what": "Техник Fazbear (который в Princess Quest IV узнаёт маску Бонни словами «This looks familiar...» и по популярной реконструкции является отцом Кэсси) проходит серию тренировочных уровней в AR/VR-сети Пиццаплекса. В концовке Princess Quest IV («Consequences») он передаёт Glitchtrap гигантской фигуре Ванни, и та раздавливает вирус в ладони; Steel Wool в интервью подтвердили, что эта сцена означает конец Glitchtrap.",
+   "certainty": "твёрдо",
+   "why_here": "События HW2 происходят между Security Breach и Ruin, объясняя судьбу Glitchtrap и появление охранной AR-маски у Кэсси.",
+   "ev": [
+    {
+     "s": "g-hw2",
+     "loc": "extract/hw2/locres_en.json, Loc_Thumper:Thumper_Achievement_Name_2 и Desc_2",
+     "q": "System threats found. Repair complete",
+     "note": "описание ачивки CONSEQUENCES (концовка Princess Quest IV)",
+     "g": "A"
+    },
+    {
+     "s": "g-hw2",
+     "loc": "extract/hw2/locres_en.json, Loc_Subtitles:HIPPO_HW2_00058",
+     "q": "Take the token. The Princess needs you.",
+     "note": "Mystic Hippo направляет техника в Princess Quest IV",
+     "g": "A"
+    },
+    {
+     "s": "sw-2023-fuhnaff",
+     "loc": "atlas/research/latest.md, §1 (интервью Steel Wool для FuhNaff)",
+     "q": "this is you know the end of glitch trap ... squished gone byebye",
+     "note": "прямое подтверждение разработчиков о гибели Glitchtrap в PQ4",
+     "g": "B"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "glitchtrap",
+    "vanessa",
+    "ev-hw2",
+    "help-wanted-2"
+   ]
+  },
+  {
+   "id": "ce-hw2-maskbot-gives-cassie-mask",
+   "title": "Техник HW2 оказывается в Mask Bot и передаёт Кэсси охранную AR-маску (Batteries Not Included)",
+   "era": "e-ruin",
+   "order": 98,
+   "year": null,
+   "where": "руины Mega Pizzaplex (связка HW2 -> Ruin)",
+   "actors": [
+    {
+     "id": "техник HW2 (вероятно отец Кэсси)",
+     "role": "делает"
+    },
+    {
+     "id": "cassie",
+     "role": "жертва"
+    },
+    {
+     "id": "glitchtrap",
+     "role": "делает"
+    }
+   ],
+   "what": "В обычной концовке Help Wanted 2 («Batteries Not Included») техник собирает все шесть фигурок Faz Force, из зарядной станции вылезает рука Glitchtrap, и сознание техника оказывается заперто внутри Mask Bot. В самом начале DLC Ruin именно этот Mask Bot настойчиво вручает Кэсси охранную маску V.A.N.N.I., вживляющую ей затылочный транспондер.",
+   "certainty": "твёрдо",
+   "why_here": "Прямой хронологический стык между концовкой Help Wanted 2 и первой главой Ruin.",
+   "ev": [
+    {
+     "s": "g-hw2",
+     "loc": "extract/hw2/locres_en.json, Loc_Subtitles:MASKBOT_00001",
+     "q": "Hi! Free mask! Please take a mask!",
+     "note": "та же реплика Mask Bot в финале HW2 и в начале Ruin",
+     "g": "A"
+    },
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, ключ DLC_Objects_VannyMask_MaskMessage2",
+     "q": "New user detected. Pairing occipital transponder. Stay calm. This won’t hurt a bit.",
+     "note": "подключение AR-маски к мозгу Кэсси (нейронная связь с системой V.A.N.N.I.)",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "cassie",
+    "ev-hw2",
+    "ev-ruin",
+    "help-wanted-2"
+   ]
+  },
+  {
+   "id": "ce-mimic-lures-cassie-ruin",
+   "title": "Мимик подражает голосу Грегори по рации (`GRIMIC`) и заманивает Кэсси в руины Пиццаплекса",
+   "era": "e-ruin",
+   "order": 99,
+   "year": null,
+   "where": "разрушенный Mega Pizzaplex (SB: Ruin)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "cassie",
+     "role": "жертва"
+    },
+    {
+     "id": "gregory",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Запертый под землёй Мимик перехватывает канал связи и, копируя голос Грегори (в файлах локализации его реплики прямо подписаны тегом `GRIMIC`), умоляет Кэсси прийти и спасти его из-под Roxy Raceway. Вооружённая гаечным ключом Faz-Wrench («It's just like my dad's»), девочка пробирается в обрушившийся Пиццаплекс.",
+   "certainty": "твёрдо",
+   "why_here": "Открывает сюжет дополнения Security Breach: Ruin после разрушения Пиццаплекса.",
+   "ev": [
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_GRIMIC_00034",
+     "q": "Help! Something grabbed me... It... won't let me go! You have to find me... I'm trapped in the... sinkhole under the Raceway!",
+     "note": "реплика Мимика под тегом GRIMIC, заманивающая Кэсси в провал",
+     "g": "A"
+    },
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_CASSIE_00012",
+     "q": "A Faz-Wrench. It's just like my dad's.",
+     "note": "Кэсси узнаёт инструмент техника Fazbear (в интервью Steel Wool связан с Data Diver из SotM)",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "cassie",
+    "mimic",
+    "gregory",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-cassie-disables-nodes-and-roxy",
+   "title": "Кэсси отключает узлы M.X.E.S. и вынужденно деактивирует Рокси как последнюю ноду",
+   "era": "e-ruin",
+   "order": 100,
+   "year": null,
+   "where": "разрушенный Mega Pizzaplex (Салон и Roxy Raceway)",
+   "actors": [
+    {
+     "id": "cassie",
+     "role": "делает"
+    },
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "Рокси",
+     "role": "жертва"
+    }
+   ],
+   "what": "Подсказки «Грегори» (Мимика) и виртуального помощника Helpi ведут Кэсси через AR-мир маски: она отключает защитные узлы, отбиваясь от Сущности M.X.E.S., которая на деле пытается её остановить. В гараже Roxy Raceway выясняется, что последней защитной нодой служит её любимый аниматроник Рокси; Рокси узнаёт Кэсси, поздравляет с днём рождения и позволяет со слезами отключить себя.",
+   "certainty": "твёрдо",
+   "why_here": "Отключение Рокси снимает последний замок перед комнатой с терминалом M.X.E.S. в главе 9 Ruin.",
+   "ev": [
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_GRIMIC_00010",
+     "q": "Roxy is the final node. You need to deactivate her.",
+     "note": "Мимик заставляет Кэсси отключить последнюю защиту",
+     "g": "A"
+    },
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_RN_ROXY_00027",
+     "q": "I love carrot cake. Happy birthday, Cassie... <(>powers down</>",
+     "note": "прощание Рокси при отключении последнего узла безопасности",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "cassie",
+    "mimic",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-cassie-frees-mimic",
+   "title": "Кэсси выключает M.X.E.S. под Roxy Raceway и выпускает Мимика на свободу",
+   "era": "e-ruin",
+   "order": 101,
+   "year": null,
+   "where": "подземная камера M.X.E.S. под Roxy Raceway (Ruin, глава 9)",
+   "actors": [
+    {
+     "id": "cassie",
+     "role": "делает"
+    },
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "Рокси",
+     "role": "помогает"
+    }
+   ],
+   "what": "В подземном хранилище Кэсси отключает компьютер M.X.E.S., деактивируя Сущность-стража, и с помощью погрузчика проламывает бетонную стену. Навстречу ей выходит не Грегори, а старый металлический эндоскелет Мимика («You're not Gregory. What are you?»); перезагрузившаяся Рокси вступает в схватку с Мимиком, давая Кэсси шанс убежать.",
+   "certainty": "твёрдо",
+   "why_here": "Кульминация Security Breach: Ruin, возвращающая Мимика из 1979 года в центр современной истории.",
+   "ev": [
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_CASSIE_00110",
+     "q": "You're not Gregory. What are you?",
+     "note": "момент разоблачения Мимика, притворявшегося Грегори всю игру",
+     "g": "A"
+    },
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_RN_ROXY_00029",
+     "q": "Cassie. Get out of here. Run!",
+     "note": "Рокси задерживает Мимика, спасая Кэсси",
+     "g": "A"
+    }
+   ],
+   "existing": "ev-ruin",
+   "links": [
+    "cassie",
+    "mimic",
+    "ev-ruin",
+    "tt-mimic-retcon"
+   ]
+  },
+  {
+   "id": "ce-ruin-elevator-drop",
+   "title": "Настоящий Грегори выходит на связь и обрывает лифт с Кэсси, чтобы не выпустить Мимика",
+   "era": "e-ruin",
+   "order": 102,
+   "year": null,
+   "where": "шахта лифта под Roxy Raceway (финал SB: Ruin)",
+   "actors": [
+    {
+     "id": "gregory",
+     "role": "делает"
+    },
+    {
+     "id": "cassie",
+     "role": "жертва"
+    },
+    {
+     "id": "mimic",
+     "role": "делает"
+    }
+   ],
+   "what": "Пока Кэсси убегает от Мимика к лифту, настоящий Грегори впервые пробивается на её рацию (раньше он пытался связаться через стафф-бота с шансом 10%) и объясняет, что её обманули и она отключила M.X.E.S. В финале после помех на линии звучит «we can't risk being followed. I'm sorry.» и лифт с Кэсси падает в шахту (часть фанатов считает, что связь перехватил сам Мимик или F10-N4).",
+   "certainty": "твёрдо",
+   "why_here": "Последняя хронологическая точка основной сюжетной линии игр (на момент конца 2026 года, до выхода сиквела SB).",
+   "ev": [
+    {
+     "s": "g-ruin",
+     "loc": "extract/sb/locres_en.json, Loc_Subtitles_DLC:Loc_Subtitle_RN_GREGORY_00014b",
+     "q": "It's not your fault. I know you did it for me. To save me... but we can't risk being followed. I'm sorry. <(>elevator falls</>",
+     "note": "финальное решение обрушить лифт с Кэсси в концовке Ruin",
+     "g": "A"
+    },
+    {
+     "s": "dm-sb-ruin",
+     "loc": "evidence/sb_ruin_findings.md",
+     "q": "иначе (10%) -> RN_GREGORY_00002 \"(Staffbot) Cassie. Cassie. Cassie. Is that you?...\"",
+     "note": "доказательство в коде, что настоящий Грегори раньше пытался предупредить Кэсси",
+     "g": "A"
+    }
+   ],
+   "existing": null,
+   "links": [
+    "gregory",
+    "cassie",
+    "mimic",
+    "ev-ruin"
+   ]
+  },
+  {
+   "id": "ce-hw2-update-4625-mxes-van",
+   "title": "Скрытая концовка обновления HW2: код 4625, белый тигр Дэвида и фургон с блоком M.X.E.S.",
+   "era": "e-ruin",
+   "order": 103,
+   "year": null,
+   "where": "симуляция HW2 (почтовый ящик и белый фургон с M.X.E.S.)",
+   "actors": [
+    {
+     "id": "mimic",
+     "role": "делает"
+    },
+    {
+     "id": "david-murray",
+     "role": "свидетель"
+    }
+   ],
+   "what": "Бесплатное обновление Help Wanted 2 (декабрь 2024) добавляет охоту за фрагментами пазла, плюшевого белого тигра с сине-зелёными глазами (игрушку Дэвида Мюррея из SotM) и почтовый ящик с числом `4625` (той же радиочастотой из аудиолога Эдвина `EDWIN_00605`). Ввод кода `4-6-2-5` на блоке M.X.E.S. внутри белого фургона выпускает и затягивает обратно Сущность, наводя прямой мост между 1979 годом (Secret of the Mimic) и эпохой Ruin.",
+   "certainty": "твёрдо",
+   "why_here": "Вынесено завершающим мета-звеном эпохи `e-ruin`, так как точное время перевозки блока M.X.E.S. в белом фургоне между 1979 годом и Ruin играми пока не уточнено.",
+   "ev": [
+    {
+     "s": "g-sotm",
+     "loc": "extract/sotm/locres_en.json, Loc_Subtitles:EDWIN_00605",
+     "q": "Set frequency to 4625...",
+     "note": "частота 4625 в Secret of the Mimic совпадает с кодом на блоке M.X.E.S. в HW2",
+     "g": "A"
+    },
+    {
+     "s": "dm-sotm",
+     "loc": "evidence/sotm_findings.md",
+     "q": "хихиканье белого тигра (vo_white_tiger_child_giggles) собрано из записи DAVID_00100",
+     "note": "прямое файловое доказательство связи белого тигра из HW2/SotM с Дэвидом Мюрреем",
+     "g": "A"
+    },
+    {
+     "s": "w-secret-of-the-mimic",
+     "loc": "atlas/research/latest.md, §1",
+     "q": "M.X.E.S. Code: на почтовом ящике числа 4625, в фургоне блок M.X.E.S. с четырёхзначной клавиатурой. Ввод 4-6-2-5 выпускает Entity",
+     "note": "описание секретной концовки обновления HW2, связывающей SotM и Ruin",
+     "g": "C"
+    }
+   ],
+   "existing": "ev-hw2",
+   "links": [
+    "mimic",
+    "david-murray",
+    "edwin-murray",
+    "ev-hw2",
+    "ev-ruin",
+    "ev-murray-1979"
+   ]
+  }
+ ],
+ "paths": {
+  "william-afton": [
+   "ce-founding-fredbears",
+   "ce-afton-poaches-mcm-staff",
+   "ce-afton-buyout-mcm",
+   "ce-afton-kills-charlie",
+   "ce-midnight-motorist-drive",
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-nightmares",
+   "ce-afton-designs-funtime",
+   "ce-afton-forbids-elizabeth",
+   "ce-cbpw-cancelled-gas-leaks",
+   "ce-springlock-failures-sealed-saferoom",
+   "ce-afton-lures-susie-fruity-maze",
+   "ce-mci-five-children",
+   "ce-foxy-gogogo-bodies",
+   "ce-afton-savethem-murders",
+   "ce-fnaf2-investigation-yellow-suit",
+   "ce-afton-sends-michael-to-sl",
+   "ce-follow-me-dismantling",
+   "ce-afton-springlock-death",
+   "ce-springtrap-found-in-safe-room",
+   "ce-fnaf3-guard-survives-phantoms",
+   "ce-fazbears-fright-fire",
+   "ce-salvage-scraptrap",
+   "ce-ffps-fire-completion",
+   "ce-ucn-torment",
+   "ce-ucn-omc-rest"
+  ],
+  "henry-emily": [
+   "ce-founding-fredbears",
+   "ce-edwin-springlocks-for-hen",
+   "ce-fazbear-rejects-fiona-designs",
+   "ce-puppet-finds-charlie",
+   "ce-henry-learns-truth-builds-lefty",
+   "ce-henry-opens-trap-pizzeria",
+   "ce-ffps-fire-completion"
+  ],
+  "michael-afton": [
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day5-locked-in-room",
+   "ce-fnaf4-day4-foxy-scare",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-day1-parts-and-service",
+   "ce-bite-of-83",
+   "ce-fnaf4-ending-apology",
+   "ce-fnaf4-nightmares",
+   "ce-afton-sends-michael-to-sl",
+   "ce-michael-hired-eggs-benedict",
+   "ce-baby-guides-michael",
+   "ce-michael-night4-springlock-ballora",
+   "ce-sl-private-room-1983",
+   "ce-ennard-scoops-michael",
+   "ce-michael-rots-ejects-ennard",
+   "ce-ennard-splits-michael-vow",
+   "ce-henry-opens-trap-pizzeria",
+   "ce-salvage-molten-freddy",
+   "ce-salvage-scraptrap",
+   "ce-salvage-scrap-baby",
+   "ce-salvage-lefty-puppet",
+   "ce-ffps-fire-completion"
+  ],
+  "crying-child": [
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day5-locked-in-room",
+   "ce-fnaf4-day4-foxy-scare",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-day2-street-pigtails",
+   "ce-fnaf4-day1-parts-and-service",
+   "ce-bite-of-83",
+   "ce-fnaf4-ending-apology",
+   "ce-fnaf4-nightmares"
+  ],
+  "elizabeth-afton": [
+   "ce-afton-forbids-elizabeth",
+   "ce-baby-kills-elizabeth",
+   "ce-cbpw-cancelled-gas-leaks",
+   "ce-afton-sends-michael-to-sl",
+   "ce-baby-guides-michael",
+   "ce-michael-night4-springlock-ballora",
+   "ce-ennard-scoops-michael",
+   "ce-michael-rots-ejects-ennard",
+   "ce-ennard-splits-michael-vow",
+   "ce-salvage-scrap-baby",
+   "ce-ffps-fire-completion"
+  ],
+  "charlie-emily": [
+   "ce-charlie-locked-out",
+   "ce-afton-kills-charlie",
+   "ce-puppet-finds-charlie",
+   "ce-puppet-gives-life",
+   "ce-afton-savethem-murders",
+   "ce-jeremy-night-shifts-fnaf2",
+   "ce-happiest-day",
+   "ce-henry-learns-truth-builds-lefty",
+   "ce-salvage-lefty-puppet",
+   "ce-ffps-fire-completion",
+   "ce-lorekeeper-graves"
+  ],
+  "mike-schmidt": [
+   "ce-mike-schmidt-five-nights",
+   "ce-mike-schmidt-fired"
+  ],
+  "jeremy-fitzgerald": [
+   "ce-jeremy-night-shifts-fnaf2",
+   "ce-fnaf2-investigation-yellow-suit",
+   "ce-bite-of-87"
+  ],
+  "vanessa": [
+   "ce-vanessa-merges-glitchtrap",
+   "ce-vanessa-makes-vanny-mask",
+   "ce-vanessa-hired-security-therapy",
+   "ce-vanny-disappearances-freddy-sinkhole",
+   "ce-vanessa-vanny-hunt-gregory",
+   "ce-gregory-frees-vanessa-pq",
+   "ce-mxes-seals-mimic-under-raceway",
+   "ce-hw2-pq4-crushes-glitchtrap"
+  ],
+  "gregory": [
+   "ce-patient-46-hacks-pizzaplex",
+   "ce-gregory-hides-in-freddy",
+   "ce-vanessa-vanny-hunt-gregory",
+   "ce-gregory-decommissions-glamrocks",
+   "ce-gregory-sinkhole-burntrap",
+   "ce-gregory-frees-vanessa-pq",
+   "ce-mxes-seals-mimic-under-raceway",
+   "ce-mimic-lures-cassie-ruin",
+   "ce-ruin-elevator-drop"
+  ],
+  "cassie": [
+   "ce-hw2-maskbot-gives-cassie-mask",
+   "ce-mimic-lures-cassie-ruin",
+   "ce-cassie-disables-nodes-and-roxy",
+   "ce-cassie-frees-mimic",
+   "ce-ruin-elevator-drop"
+  ],
+  "edwin-murray": [
+   "ce-edwin-meets-fiona",
+   "ce-edwin-inherits-mcm",
+   "ce-edwin-springlocks-for-hen",
+   "ce-fiona-fall-fest-death",
+   "ce-edwin-builds-m1",
+   "ce-david-murray-death",
+   "ce-edwin-builds-m2",
+   "ce-edwin-beats-m2",
+   "ce-fazbear-rejects-fiona-designs",
+   "ce-afton-poaches-mcm-staff",
+   "ce-afton-buyout-mcm",
+   "ce-f10n4-designs-cradle-mxes",
+   "ce-m2-cripples-edwin"
+  ],
+  "david-murray": [
+   "ce-fiona-fall-fest-death",
+   "ce-edwin-builds-m1",
+   "ce-david-murray-death",
+   "ce-hw2-update-4625-mxes-van"
+  ],
+  "mimic": [
+   "ce-edwin-builds-m1",
+   "ce-edwin-builds-m2",
+   "ce-edwin-beats-m2",
+   "ce-f10n4-designs-cradle-mxes",
+   "ce-m2-cripples-edwin",
+   "ce-m2-kills-fazbear-teams",
+   "ce-arnold-sotm-expedition",
+   "ce-mxes-seals-mimic-under-raceway",
+   "ce-mimic-lures-cassie-ruin",
+   "ce-cassie-disables-nodes-and-roxy",
+   "ce-cassie-frees-mimic",
+   "ce-ruin-elevator-drop",
+   "ce-hw2-update-4625-mxes-van"
+  ],
+  "golden-freddy": [
+   "ce-mci-five-children",
+   "ce-puppet-gives-life",
+   "ce-phone-guy-death-night4",
+   "ce-mike-schmidt-five-nights",
+   "ce-afton-springlock-death",
+   "ce-happiest-day",
+   "ce-lorekeeper-graves",
+   "ce-ucn-torment",
+   "ce-ucn-omc-rest",
+   "ce-ucn-golden-freddy-twitching"
+  ]
+ },
+ "new_sources": [
+  {
+   "id": "dm-ffps-mm",
+   "title": "датамайн FFPS: Midnight Motorist (Later that night) и общий дождь rain2/rain3 с Security Puppet",
+   "type": "датамайн",
+   "year": 2026,
+   "grade": "A",
+   "note": "extract/ffps/frame_08.txt, frame_10.txt, frame_50.txt, frame_51.txt; atlas/research/minigame_mm.json"
+  },
+  {
+   "id": "dm-hw1",
+   "title": "датамайн Help Wanted: пасхалки и триггер уровня Glitchtrap",
+   "type": "датамайн",
+   "year": 2026,
+   "grade": "A",
+   "note": "evidence/hw_findings.md, extract/hw1/locres_en.json"
+  },
+  {
+   "id": "dm-sb-ruin",
+   "title": "датамайн Security Breach: Ruin: стафф-бот голосом Грегори и диалоги GRIMIC",
+   "type": "датамайн",
+   "year": 2026,
+   "grade": "A",
+   "note": "evidence/sb_ruin_findings.md, extract/sb/locres_en.json"
+  }
+ ]
+}

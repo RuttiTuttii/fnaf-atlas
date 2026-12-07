@@ -7,15 +7,32 @@
   "chain": [
    "william-afton",
    "ev-founding",
-   "ev-murray-1979",
+   "ce-afton-poaches-mcm-staff",
+   "ce-afton-buyout-mcm",
    "ev-charlie-death",
+   "ce-midnight-motorist-drive",
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-nightmares",
+   "ce-afton-designs-funtime",
+   "ce-afton-forbids-elizabeth",
+   "ce-cbpw-cancelled-gas-leaks",
+   "ce-springlock-failures-sealed-saferoom",
+   "ce-afton-lures-susie-fruity-maze",
    "ev-mci",
+   "ce-foxy-gogogo-bodies",
+   "ce-afton-savethem-murders",
+   "ce-fnaf2-investigation-yellow-suit",
+   "ce-afton-sends-michael-to-sl",
+   "ce-follow-me-dismantling",
    "ev-springlock-death",
-   "ev-fnaf3",
+   "ce-springtrap-found-in-safe-room",
+   "ce-fnaf3-guard-survives-phantoms",
+   "ce-fazbears-fright-fire",
+   "ce-salvage-scraptrap",
    "ev-ffps",
    "ev-ucn",
-   "ev-hw",
-   "ev-sb"
+   "ce-ucn-omc-rest"
   ]
  },
  {
@@ -25,9 +42,27 @@
   "desc": "старший брат, Sister Location, искупление",
   "chain": [
    "michael-afton",
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day5-locked-in-room",
+   "ce-fnaf4-day4-foxy-scare",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-day1-parts-and-service",
    "ev-bite83",
    "ev-fnaf4-end",
+   "ce-fnaf4-nightmares",
+   "ce-afton-sends-michael-to-sl",
    "ev-sl",
+   "ce-baby-guides-michael",
+   "ce-michael-night4-springlock-ballora",
+   "ce-sl-private-room-1983",
+   "ce-ennard-scoops-michael",
+   "ce-michael-rots-ejects-ennard",
+   "ce-ennard-splits-michael-vow",
+   "ce-henry-opens-trap-pizzeria",
+   "ce-salvage-molten-freddy",
+   "ce-salvage-scraptrap",
+   "ce-salvage-scrap-baby",
+   "ce-salvage-lefty-puppet",
    "ev-ffps"
   ]
  },
@@ -38,9 +73,15 @@
   "desc": "FNAF4, укус 83, Golden Freddy",
   "chain": [
    "crying-child",
+   "ce-midnight-motorist-runaway",
+   "ce-fnaf4-day5-locked-in-room",
+   "ce-fnaf4-day4-foxy-scare",
+   "ce-fnaf4-day3-fredbears-william-suit",
+   "ce-fnaf4-day2-street-pigtails",
+   "ce-fnaf4-day1-parts-and-service",
    "ev-bite83",
    "ev-fnaf4-end",
-   "golden-freddy"
+   "ce-fnaf4-nightmares"
   ]
  },
  {
@@ -50,8 +91,16 @@
   "desc": "Circus Baby, Ennard, Scrap Baby",
   "chain": [
    "elizabeth-afton",
+   "ce-afton-forbids-elizabeth",
    "ev-elizabeth",
-   "ev-sl",
+   "ce-cbpw-cancelled-gas-leaks",
+   "ce-afton-sends-michael-to-sl",
+   "ce-baby-guides-michael",
+   "ce-michael-night4-springlock-ballora",
+   "ce-ennard-scoops-michael",
+   "ce-michael-rots-ejects-ennard",
+   "ce-ennard-splits-michael-vow",
+   "ce-salvage-scrap-baby",
    "ev-ffps"
   ]
  },
@@ -63,7 +112,11 @@
   "chain": [
    "henry-emily",
    "ev-founding",
-   "ev-charlie-death",
+   "ce-edwin-springlocks-for-hen",
+   "ce-fazbear-rejects-fiona-designs",
+   "ce-puppet-finds-charlie",
+   "ce-henry-learns-truth-builds-lefty",
+   "ce-henry-opens-trap-pizzeria",
    "ev-ffps"
   ]
  },
@@ -73,9 +126,19 @@
   "color": "#5fb86a",
   "desc": "Мюрреи, M1 и M2, M.X.E.S., Ruin",
   "chain": [
-   "edwin-murray",
+   "mimic",
+   "ce-edwin-builds-m1",
+   "ce-edwin-builds-m2",
    "ev-murray-1979",
+   "ce-f10n4-designs-cradle-mxes",
+   "ce-m2-cripples-edwin",
+   "ce-m2-kills-fazbear-teams",
+   "ce-arnold-sotm-expedition",
+   "ce-mxes-seals-mimic-under-raceway",
+   "ce-mimic-lures-cassie-ruin",
+   "ce-cassie-disables-nodes-and-roxy",
    "ev-ruin",
+   "ce-ruin-elevator-drop",
    "ev-hw2"
   ]
  },
@@ -100,10 +163,9 @@
   "color": "#b5b0bd",
   "desc": "Phone Guy, Джереми, Майк, Фриц",
   "chain": [
-   "phone-guy",
-   "ev-fnaf2",
-   "ev-bite87",
-   "ev-fnaf1"
+   "mike-schmidt",
+   "ev-fnaf1",
+   "ce-mike-schmidt-fired"
   ]
  },
  {
@@ -113,8 +175,14 @@
   "desc": "Ванесса, Грегори, Кэсси",
   "chain": [
    "vanessa",
-   "ev-sb",
-   "ev-ruin"
+   "ce-vanessa-merges-glitchtrap",
+   "ce-vanessa-makes-vanny-mask",
+   "ce-vanessa-hired-security-therapy",
+   "ce-vanny-disappearances-freddy-sinkhole",
+   "ce-vanessa-vanny-hunt-gregory",
+   "ce-gregory-frees-vanessa-pq",
+   "ce-mxes-seals-mimic-under-raceway",
+   "ce-hw2-pq4-crushes-glitchtrap"
   ]
  }
 ]

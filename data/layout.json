@@ -89,7 +89,7 @@
     "gap": 1000
    },
    "title": "хронология событий",
-   "sub": "внутриигровое время слева направо, линии по семьям; даты спорные помечены",
+   "sub": "время слева направо, по полосе на героя: кто что делает и когда; нити ведут каждого через его события",
    "layout": "grid2d",
    "col_key": "era",
    "row_key": "lane",
@@ -117,12 +117,12 @@
      "title": "1987"
     },
     {
-     "id": "e-fnaf1",
-     "title": "~1993"
+     "id": "e-sl",
+     "title": "SL (до смерти Афтона)"
     },
     {
-     "id": "e-sl",
-     "title": "SL"
+     "id": "e-fnaf1",
+     "title": "~1993"
     },
     {
      "id": "e-fnaf3",
@@ -151,24 +151,39 @@
    ],
    "rows": [
     {
-     "id": "l-afton",
-     "title": "Афтоны",
+     "id": "l-william",
+     "title": "Уильям Афтон",
      "color": "#d4473f"
     },
     {
-     "id": "l-emily",
-     "title": "Эмили",
+     "id": "l-henry",
+     "title": "Генри и Чарли",
      "color": "#5a9bd8"
     },
     {
-     "id": "l-company",
-     "title": "Fazbear Entertainment и здания",
+     "id": "l-michael",
+     "title": "Майкл Афтон",
+     "color": "#a173d6"
+    },
+    {
+     "id": "l-cc",
+     "title": "плачущий ребёнок",
      "color": "#e0b54a"
     },
     {
+     "id": "l-elizabeth",
+     "title": "Элизабет",
+     "color": "#f09ab8"
+    },
+    {
      "id": "l-victims",
-     "title": "жертвы и охранники",
+     "title": "жертвы и души",
      "color": "#9a93a6"
+    },
+    {
+     "id": "l-guards",
+     "title": "охранники",
+     "color": "#7f8c9a"
     },
     {
      "id": "l-murray",
@@ -179,6 +194,11 @@
      "id": "l-plex",
      "title": "Пиццаплекс",
      "color": "#3fb8b0"
+    },
+    {
+     "id": "l-company",
+     "title": "Fazbear Entertainment и здания",
+     "color": "#c08a4a"
     }
    ]
   },

@@ -2837,5 +2837,26 @@
   "year": 2026,
   "grade": "A",
   "note": "evidence/itp_findings.md; сборка 1.0.11.7, класс SusieEasterEggNoise и клип Chica VO - Susie"
+ },
+ "dm-ffps-mm": {
+  "title": "датамайн FFPS: Midnight Motorist (Later that night) и общий дождь rain2/rain3 с Security Puppet",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "extract/ffps/frame_08.txt, frame_10.txt, frame_50.txt, frame_51.txt; atlas/research/minigame_mm.json"
+ },
+ "dm-hw1": {
+  "title": "датамайн Help Wanted: пасхалки и триггер уровня Glitchtrap",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/hw_findings.md, extract/hw1/locres_en.json"
+ },
+ "dm-sb-ruin": {
+  "title": "датамайн Security Breach: Ruin: стафф-бот голосом Грегори и диалоги GRIMIC",
+  "type": "датамайн",
+  "year": 2026,
+  "grade": "A",
+  "note": "evidence/sb_ruin_findings.md, extract/sb/locres_en.json"
  }
 }

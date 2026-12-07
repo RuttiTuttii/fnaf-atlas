@@ -12,8 +12,8 @@ const byId = new Map(A.nodes.map(n => [n.id, n]));
 const threadById = new Map(A.threads.map(t => [t.id, t]));
 const media = A.media || {};
 const sources = A.sources || {};
-const STATUS = {confirmed:'подтверждено', debunked:'опровергнуто', open:'открыто', mixed:'смешано', likely:'вероятно', canon:'канон', 'not-canon':'вне канона'};
-const KIND = {character:'персонаж', event:'событие', source:'источник', theory:'теория', myth:'миф', note:'пометка', place:'место', object:'предмет', concept:'понятие', minigame:'мини-игра'};
+const STATUS = {confirmed:'подтверждено', debunked:'опровергнуто', open:'открыто', mixed:'смешано', likely:'вероятно', abandoned:'брошено автором', canon:'канон', 'not-canon':'вне канона'};
+const KIND = {character:'персонаж', event:'событие', source:'источник', theory:'теория', myth:'миф', note:'пометка', place:'место', object:'предмет', concept:'понятие', minigame:'мини-игра', hole:'дыра'};
 
 // view state
 let view = {x: 0, y: 0, s: 0.1};
@@ -80,7 +80,7 @@ for (const t of (A.ticks || [])) {
 }
 const nodeEls = new Map();
 let camNo = 0;
-const STAMP = {debunked: 'опровергнуто', confirmed: 'подтверждено', open: 'открыто', mixed: 'смешано', likely: 'вероятно'};
+const STAMP = {debunked: 'опровергнуто', confirmed: 'подтверждено', open: 'открыто', mixed: 'смешано', likely: 'вероятно', abandoned: 'брошено'};
 for (const n of A.nodes) {
   const d = el('div', 'node ' + n.kind + (n.status ? ' ' + n.status : ''));
   d.dataset.id = n.id;
@@ -90,7 +90,7 @@ for (const n of A.nodes) {
   if (thr.length) { const s = el('div', 'thr'); for (const t of thr) { const i = el('i'); i.style.background = threadById.get(t).color; s.append(i); } d.append(s); }
   const m = n.img && media[n.img];
   if (m) { const im = el('div', 'img' + (m.fit === 'contain' ? ' contain' : '')); im.dataset.src = m.thumb || m.file; if (m.ratio) im.style.aspectRatio = m.ratio; im.dataset.cam = 'CAM ' + String(++camNo).padStart(2, '0'); if (m.pixel) im.style.imageRendering = 'pixelated'; d.append(im); }
-  if ((n.kind === 'myth' || n.kind === 'theory') && n.status) d.append(el('div', 'stamp', esc(STAMP[n.status] || n.status)));
+  if ((n.kind === 'myth' || n.kind === 'theory' || n.kind === 'hole') && n.status) d.append(el('div', 'stamp', esc(STAMP[n.status] || n.status)));
   const tx = el('div', 'tx');
   const k = el('div', 'k'); k.innerHTML = esc(KIND[n.kind] || n.kind) + (n.status ? ' <span class="badge st-' + n.status + '">' + esc(STATUS[n.status] || n.status) + '</span>' : '') + (n.year ? '<span class="yr">' + esc(n.year) + '</span>' : '');
   tx.append(k, el('div', 't', esc(n.title)));
@@ -131,7 +131,8 @@ function applyEdgeVis() {
     const evidence = e.kind === 'supports' || e.kind === 'contradicts';
     const touch = selected && (e.a === selected || e.b === selected);
     const hiddenT = e.thread && hiddenThreads.has(e.thread);
-    p.style.display = (evidence && !touch) || hiddenT ? 'none' : '';
+    // always visible: character threads only; plain links and evidence show for the selected card
+    p.style.display = ((evidence || e.kind === 'see') && !touch) || hiddenT ? 'none' : '';
     p.classList.toggle('hl', !!touch);
     p.classList.toggle('dim', !!selected && !touch);
   }
