@@ -140,7 +140,8 @@ a{color:var(--accent)}
 .md a.nl{color:var(--accent);text-decoration:none;border-bottom:1px dotted}
 
 /* библиотека и источники */
-.overlay{position:fixed;inset:0;z-index:40;background:#0b0a0ef7;display:flex}
+.overlay{position:fixed;inset:0;z-index:40;background:#0b0a0e;display:flex}
+body.covered #viewport{visibility:hidden}
 .overlay.small{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,94vw);max-height:86vh;overflow:auto;border:1px solid var(--line);border-radius:14px;padding:20px 26px;display:block}
 .overlay .close,#panel .close,#lightbox .close{position:absolute;right:14px;top:10px;font-size:22px;line-height:1;padding:4px 10px;z-index:2}
 #lib-toc{width:320px;flex:none;overflow:auto;border-right:1px solid var(--line);padding:20px 12px}
@@ -158,7 +159,7 @@ a{color:var(--accent)}
 #src-doc td,#src-doc th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 
 /* лайтбокс */
-#lightbox{position:fixed;inset:0;z-index:50;background:#000e;display:flex;flex-direction:column}
+#lightbox{position:fixed;inset:0;z-index:50;background:#000;display:flex;flex-direction:column}
 #lb-stage{flex:1;overflow:hidden;position:relative;cursor:grab}
 #lb-img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;image-rendering:auto}
 #lb-cap{padding:10px 16px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}

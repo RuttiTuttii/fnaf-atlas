@@ -571,6 +571,11 @@ mini.addEventListener('click', e => { const r = mini.getBoundingClientRect(), k 
 
 // ---------- keys, buttons ----------
 function closeOverlays() { for (const id of ['library', 'sources', 'help', 'lightbox', 'threads']) $('#' + id).hidden = true; }
+// full-screen overlays hide the map: no paint/composite under them, DOM and layout stay cached
+const coverIds = ['library', 'sources', 'lightbox'];
+const syncCover = () => document.body.classList.toggle('covered', coverIds.some(id => !$('#' + id).hidden));
+const coverObs = new MutationObserver(syncCover);
+for (const id of coverIds) coverObs.observe($('#' + id), {attributes: true, attributeFilter: ['hidden']});
 document.addEventListener('keydown', e => {
   if (e.target.matches('input, textarea')) return;
   if (e.key === '/') { e.preventDefault(); q.focus(); }
