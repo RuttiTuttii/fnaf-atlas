@@ -557,7 +557,7 @@
   "era": "e-1985",
   "lane": "l-elizabeth",
   "title": "Circus Baby хватает Элизабет",
-  "year": "дата неизвестна",
+  "year": "после MCI и закрытия Freddy Fazbear's Pizza",
   "short": "Мини-игра 8-bit Baby Game в SL: мороженое, клешня.",
   "body": "Circus Baby's Pizza World. Девочка подходит к Baby, хотя отец запрещал. Baby выманивает её и хватает. Дальше в SL Baby говорит от своего лица, а голос девочки слышен только в отдельных вставках между ночами (кадр Girl Voice).\n\n### спор\nКогда погибла Элизабет: до 1983 (до Укуса 83) или после 1985 (после MCI). В пользу «до 1983» приводят пустую розовую комнату девочки со сломанной игрушкой Mangle в мини-игре FNAF4, где Элизабет нет на дне рождения брата. Против (в пользу «после 1985»): в Sister Location HandUnit прямо говорит, что Circus Baby's Entertainment and Rental открылся после «unfortunate closing of Freddy Fazbear's Pizza», а сама технология продвинутых Funtime-аниматроников выглядит значительно новее 1983 года. Прямой даты в играх нет.",
   "threads": [
@@ -625,18 +625,25 @@
     "q": "we get seeming confirmation that Circus Baby is indeed Afton's daughter, Elizabeth.",
     "note": "подтверждение личности Элизабет внутри Circus Baby",
     "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "extract/sl/sounds/048_HandUnit04A.wav (Ночь 1, вент к Primary Control Module), расшифровка whisper small.en",
+    "q": "Due to the massive success and even more so the unfortunate closing of Freddy Fazbear's Pizza, it was clear that the stage was set, no pun intended, for another contender in children's entertainment.",
+    "note": "HandUnit: компания Circus Baby появилась после закрытия Freddy Fazbear's Pizza. Какое именно закрытие (после MCI в 1985 или в 1987), не сказано; дальше в той же реплике речь про аренду роботов, то есть про Entertainment and Rental.",
+    "g": "A"
    }
   ],
   "img": "sp-baby",
-  "order": 32,
+  "order": 39,
   "links": [
    "elizabeth-afton",
    "mg-sl-baby-minigame",
    "elizabeth-is-baby"
   ],
   "w": 360,
-  "when": "реконструкция",
-  "sub": "дата неизвестна"
+  "when": "спорно",
+  "sub": "после MCI и закрытия Freddy Fazbear's Pizza"
  },
  {
   "id": "ev-mci",
@@ -645,9 +652,9 @@
   "era": "e-1985",
   "lane": "l-william",
   "title": "Пропавшие дети",
-  "year": "обычно 1985",
+  "year": "26 июня 1985",
   "short": "Человек в костюме уводит детей в подсобку Freddy Fazbear's Pizza.",
-  "body": "Газетные вырезки FNAF1: дети пропали, подозреваемый арестован, тела не найдены; позже жалобы на запах и кровь у глаз аниматроников. Мини-игры FNAF2/FNAF3 показывают пятерых детей. Год 1985 опирается на хронологию FNAF1-2 и книги (Into the Pit), это реконструкция.\n\n### спор\nДва спора: 1) Год инцидента. В играх FNAF1-FFPS год не назван (известна только дата 26 июня из газеты FNAF1); 1985 год пришёл из The Silver Eyes и Into the Pit (книги 2019 и игры 2024) и стал консенсусом, но формально в основной серии игр напрямую не подтверждён. 2) Число жертв: в газетах FNAF1, Give Gifts, Give Life и могилах FFPS жертв пять (плюс отдельно Чарли), тогда как в рассказе и игре Into the Pit упоминаются шесть детей, что чаще всего объясняют искажением памяти в шаровом бассейне или включением Чарли/дополнительной жертвы.",
+  "body": "Газетные вырезки FNAF1: дети пропали, подозреваемый арестован, тела не найдены; позже жалобы на запах и кровь у глаз аниматроников. Мини-игры FNAF2/FNAF3 показывают пятерых детей. Дата 26 июня стоит в газете FNAF1, год 1985 называет книга Into the Pit (стр. 22), на него же опирается The Silver Eyes и игра Into the Pit 2024 года.\n\n### спор\nДва спора: 1) Год инцидента. В играх FNAF1-FFPS год не назван (известна только дата 26 июня из газеты FNAF1); 1985 год пришёл из The Silver Eyes и Into the Pit (книги 2019 и игры 2024) и стал консенсусом, но формально в основной серии игр напрямую не подтверждён. 2) Число жертв: в газетах FNAF1, Give Gifts, Give Life и могилах FFPS жертв пять (плюс отдельно Чарли), тогда как в рассказе и игре Into the Pit упоминаются шесть детей, что чаще всего объясняют искажением памяти в шаровом бассейне или включением Чарли/дополнительной жертвы.",
   "threads": [
    "th-william",
    "th-company"
@@ -700,8 +707,8 @@
     "s": "b-ff1",
     "loc": "Fazbear Frights #1: Into the Pit, стр. 22",
     "q": "He had even caught sight of a calendar hanging in an open office that helped him pinpoint the date: 1985.",
-    "note": "Книга (как и The Silver Eyes) задаёт 1985 год для инцидента в Freddy Fazbear's Pizza, хотя в FNAF1-4 сам год ни разу не указан.",
-    "g": "B"
+    "note": "Текст книги (оценка A по правилам атласа) задаёт 1985 год для инцидента в Freddy Fazbear's Pizza; в играх FNAF1-4 сам год не указан.",
+    "g": "A"
    },
    {
     "s": "g-fnaf1",
@@ -729,7 +736,7 @@
    "dm-fnaf3-stage"
   ],
   "img": "sp-kid-fnaf3",
-  "order": 36,
+  "order": 32,
   "links": [
    "william-afton",
    "golden-freddy",
@@ -737,8 +744,8 @@
    "five-six-seven-children"
   ],
   "w": 360,
-  "when": "реконструкция",
-  "sub": "обычно 1985"
+  "when": "твёрдо",
+  "sub": "26 июня 1985"
  },
  {
   "id": "ev-itp-1985",
@@ -837,7 +844,7 @@
     "g": "C"
    }
   ],
-  "order": 40,
+  "order": 36,
   "links": [
    "into-the-pit-oswald",
    "ev-mci"
@@ -2959,11 +2966,11 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-william",
-  "order": 30,
+  "order": 37,
   "title": "Уильям Афтон проектирует Funtime-аниматроников для захвата детей",
-  "sub": "~1984-1985 · Afton Robotics / Circus Baby's Pizza World",
+  "sub": "после MCI и закрытия Freddy Fazbear's Pizza · Afton Robotics / Circus Baby's Pizza World",
   "short": "Уильям Афтон через компанию Afton Robotics создаёт линейку Funtime-аниматроников (Circus Baby, Ballora, Funtime Freddy, Funtime Foxy). Во вступлении Sister Location представитель…",
-  "body": "**[твёрдо]** Уильям Афтон через компанию Afton Robotics создаёт линейку Funtime-аниматроников (Circus Baby, Ballora, Funtime Freddy, Funtime Foxy). Во вступлении Sister Location представитель комиссии прямо спрашивает «Mr. Afton» про подозрительные конструктивные решения Baby, а скрытые чертежи показывают встроенные механизмы приманивания и резервуары внутри корпуса.\n\n**кто:** william-afton\n\n**почему здесь:** Проектирование Funtime предшествует гибели Элизабет и отмене открытия Circus Baby's Pizza World; точная дата неизвестна, но логично помещается между 1983 и серединой 1980-х.",
+  "body": "**[твёрдо]** Уильям Афтон через компанию Afton Robotics создаёт линейку Funtime-аниматроников (Circus Baby, Ballora, Funtime Freddy, Funtime Foxy). Во вступлении Sister Location представитель комиссии прямо спрашивает «Mr. Afton» про подозрительные конструктивные решения Baby, а скрытые чертежи показывают встроенные механизмы приманивания и резервуары внутри корпуса.\n\n**кто:** william-afton\n\n**почему здесь:** Проектирование Funtime предшествует гибели Элизабет и отмене открытия Circus Baby's Pizza World; точная дата неизвестна; по словам HandUnit, компания Circus Baby возникла уже после закрытия Freddy Fazbear's Pizza.\n\n### спор\nДата спорная. Вики ставит Circus Baby's Pizza World в 1984/1985, до MCI, но прямой улики под этим нет. HandUnit в Ночь 1 Sister Location говорит, что компания Circus Baby появилась после «unfortunate closing of Freddy Fazbear's Pizza». Первая Freddy Fazbear's Pizza закрывается после MCI (26 июня 1985), поэтому здесь карточка стоит после MCI. Какое закрытие имеет в виду HandUnit, 1985 или 1987, в игре не сказано.",
   "ev": [
    {
     "s": "g-sl",
@@ -2978,6 +2985,13 @@
     "q": "those aren’t the design choices we were curious about, Mr. Afton.",
     "note": "дословная реплика из интро SL, подтверждающая авторство Афтона и скрытое назначение Baby",
     "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "extract/sl/sounds/048_HandUnit04A.wav (Ночь 1, вент к Primary Control Module), расшифровка whisper small.en",
+    "q": "Due to the massive success and even more so the unfortunate closing of Freddy Fazbear's Pizza, it was clear that the stage was set, no pun intended, for another contender in children's entertainment.",
+    "note": "HandUnit: компания Circus Baby появилась после закрытия Freddy Fazbear's Pizza. Какое именно закрытие (после MCI в 1985 или в 1987), не сказано; дальше в той же реплике речь про аренду роботов, то есть про Entertainment and Rental.",
+    "g": "A"
    }
   ],
   "links": [
@@ -2986,11 +3000,11 @@
    "ev-elizabeth"
   ],
   "w": 360,
-  "year": "~1984-1985",
+  "year": "после MCI и закрытия Freddy Fazbear's Pizza",
   "img": "card-ce-afton-designs-funtime",
   "sure": "твёрдо",
   "place": "Afton Robotics / Circus Baby's Pizza World",
-  "when": "реконструкция"
+  "when": "спорно"
  },
  {
   "id": "ce-afton-forbids-elizabeth",
@@ -2998,11 +3012,11 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-william",
-  "order": 31,
+  "order": 38,
   "title": "Уильям запрещает Элизабет подходить к Circus Baby",
-  "sub": "~1984-1985 · дом Афтонов / Circus Baby's Pizza World",
+  "sub": "после MCI и закрытия Freddy Fazbear's Pizza · дом Афтонов / Circus Baby's Pizza World",
   "short": "Зная о смертельной функции Circus Baby, Уильям строго запрещает дочери Элизабет приближаться к ней. Между ночами Sister Location (кадр `Girl Voice`) звучат настойчивые просьбы…",
-  "body": "**[твёрдо]** Зная о смертельной функции Circus Baby, Уильям строго запрещает дочери Элизабет приближаться к ней. Между ночами Sister Location (кадр `Girl Voice`) звучат настойчивые просьбы девочки, которая не понимает, почему отец не пускает её к аниматронику, «сделанному специально для неё».\n\n**кто:** william-afton, elizabeth-afton\n\n**почему здесь:** Просьбы Элизабет (`line_1..line_6`) прямо подводят к моменту, когда она ослушается отца и подойдёт к Circus Baby одна.",
+  "body": "**[твёрдо]** Зная о смертельной функции Circus Baby, Уильям строго запрещает дочери Элизабет приближаться к ней. Между ночами Sister Location (кадр `Girl Voice`) звучат настойчивые просьбы девочки, которая не понимает, почему отец не пускает её к аниматронику, «сделанному специально для неё».\n\n**кто:** william-afton, elizabeth-afton\n\n**почему здесь:** Просьбы Элизабет (`line_1..line_6`) прямо подводят к моменту, когда она ослушается отца и подойдёт к Circus Baby одна.\n\n### спор\nДата спорная. Вики ставит Circus Baby's Pizza World в 1984/1985, до MCI, но прямой улики под этим нет. HandUnit в Ночь 1 Sister Location говорит, что компания Circus Baby появилась после «unfortunate closing of Freddy Fazbear's Pizza». Первая Freddy Fazbear's Pizza закрывается после MCI (26 июня 1985), поэтому здесь карточка стоит после MCI. Какое закрытие имеет в виду HandUnit, 1985 или 1987, в игре не сказано.",
   "ev": [
    {
     "s": "g-sl",
@@ -3017,6 +3031,13 @@
     "q": "# frame frame_25: Girl Voice (1280x720)",
     "note": "отдельный сюжетный кадр для межсерийных реплик дочери Афтона",
     "g": "A"
+   },
+   {
+    "s": "g-sl",
+    "loc": "extract/sl/sounds/048_HandUnit04A.wav (Ночь 1, вент к Primary Control Module), расшифровка whisper small.en",
+    "q": "Due to the massive success and even more so the unfortunate closing of Freddy Fazbear's Pizza, it was clear that the stage was set, no pun intended, for another contender in children's entertainment.",
+    "note": "HandUnit: компания Circus Baby появилась после закрытия Freddy Fazbear's Pizza. Какое именно закрытие (после MCI в 1985 или в 1987), не сказано; дальше в той же реплике речь про аренду роботов, то есть про Entertainment and Rental.",
+    "g": "A"
    }
   ],
   "links": [
@@ -3026,11 +3047,11 @@
    "elizabeth-is-baby"
   ],
   "w": 360,
-  "year": "~1984-1985",
+  "year": "после MCI и закрытия Freddy Fazbear's Pizza",
   "img": "card-ce-afton-forbids-elizabeth",
   "sure": "твёрдо",
   "place": "дом Афтонов / Circus Baby's Pizza World",
-  "when": "реконструкция"
+  "when": "спорно"
  },
  {
   "id": "ce-cbpw-cancelled-gas-leaks",
@@ -3038,11 +3059,11 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-william",
-  "order": 33,
+  "order": 40,
   "title": "Circus Baby's Pizza World закрывают «из-за утечки газа» и переносят под землю",
-  "sub": "~1984-1985 · Circus Baby's Pizza World -> Circus Baby's Entertainment and Rental",
+  "sub": "после MCI и закрытия Freddy Fazbear's Pizza · Circus Baby's Pizza World -> Circus Baby's Entertainment and Rental",
   "short": "После исчезновения и гибели Элизабет грандиозное открытие Circus Baby's Pizza World экстренно отменяют, прикрываясь официальной версией об утечках газа. Funtime-аниматроников…",
-  "body": "**[реконструкция]** После исчезновения и гибели Элизабет грандиозное открытие Circus Baby's Pizza World экстренно отменяют, прикрываясь официальной версией об утечках газа. Funtime-аниматроников (включая уже одержимую Элизабет Circus Baby) вывозят в подземный бункер Circus Baby's Entertainment and Rental, где их сдают в аренду на частные вечеринки.\n\n**кто:** william-afton, elizabeth-afton\n\n**почему здесь:** Закрытие происходит сразу после инцидента с Элизабет (единственного дня работы Baby на сцене) и подготавливает локацию для Sister Location.",
+  "body": "**[реконструкция]** После исчезновения и гибели Элизабет грандиозное открытие Circus Baby's Pizza World экстренно отменяют, прикрываясь официальной версией об утечках газа. Funtime-аниматроников (включая уже одержимую Элизабет Circus Baby) вывозят в подземный бункер Circus Baby's Entertainment and Rental, где их сдают в аренду на частные вечеринки.\n\n**кто:** william-afton, elizabeth-afton\n\n**почему здесь:** Закрытие происходит сразу после инцидента с Элизабет (единственного дня работы Baby на сцене) и подготавливает локацию для Sister Location.\n\n### спор\nДата спорная. Вики ставит Circus Baby's Pizza World в 1984/1985, до MCI, но прямой улики под этим нет. HandUnit в Ночь 1 Sister Location говорит, что компания Circus Baby появилась после «unfortunate closing of Freddy Fazbear's Pizza». Первая Freddy Fazbear's Pizza закрывается после MCI (26 июня 1985), поэтому здесь карточка стоит после MCI. Какое закрытие имеет в виду HandUnit, 1985 или 1987, в игре не сказано.",
   "ev": [
    {
     "s": "g-sl",
@@ -3057,6 +3078,13 @@
     "q": "Circus Baby",
     "note": "после закрытия CBPW Baby оказывается в подземном комплексе аренды",
     "g": "B"
+   },
+   {
+    "s": "g-sl",
+    "loc": "extract/sl/sounds/048_HandUnit04A.wav (Ночь 1, вент к Primary Control Module), расшифровка whisper small.en",
+    "q": "Due to the massive success and even more so the unfortunate closing of Freddy Fazbear's Pizza, it was clear that the stage was set, no pun intended, for another contender in children's entertainment.",
+    "note": "HandUnit: компания Circus Baby появилась после закрытия Freddy Fazbear's Pizza. Какое именно закрытие (после MCI в 1985 или в 1987), не сказано; дальше в той же реплике речь про аренду роботов, то есть про Entertainment and Rental.",
+    "g": "A"
    }
   ],
   "links": [
@@ -3066,11 +3094,11 @@
    "ev-sl"
   ],
   "w": 360,
-  "year": "~1984-1985",
+  "year": "после MCI и закрытия Freddy Fazbear's Pizza",
   "img": "card-ce-cbpw-cancelled-gas-leaks",
   "sure": "реконструкция",
   "place": "Circus Baby's Pizza World -> Circus Baby's Entertainment and Rental",
-  "when": "реконструкция"
+  "when": "спорно"
  },
  {
   "id": "ce-springlock-failures-sealed-saferoom",
@@ -3078,7 +3106,7 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-guards",
-  "order": 34,
+  "order": 30,
   "title": "После пружинных отказов в сестринской локации костюмы списывают, а безопасные комнаты запечатывают",
   "sub": "~1985 · Freddy Fazbear's Pizza (безопасная комната)",
   "short": "В обучающих кассетах (воспроизводимых в FNAF3) Phone Guy сообщает о множественных одновременных отказах пружинных замков в сестринской локации: классические костюмы объявляют…",
@@ -3124,7 +3152,7 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-william",
-  "order": 35,
+  "order": 31,
   "title": "Жёлтый кролик уводит девочку, у которой погибла собака (Fruity Maze)",
   "sub": "~1985 · Freddy Fazbear's Pizza",
   "short": "В мини-игре Fruity Maze (FFPS) к третьему раунду фрукты превращаются в мёртвую собаку, гробик и цветы, включается автомобильный гудок (sound:horn), а за девочкой по лабиринту…",
@@ -3171,7 +3199,7 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-william",
-  "order": 37,
+  "order": 33,
   "title": "Фокси выбегает из Pirate Cove и видит ухмыляющегося Уильяма у пяти мёртвых детей",
   "sub": "~1985 · Freddy Fazbear's Pizza (Pirate Cove)",
   "short": "В мини-игре Foxy Go! Go! Go! (FNAF2 `frame_25`) Фокси дважды выбегает к радостным детям под возглас «Hurray!». На третьем цикле (`cycles >= 2`) в углу появляется ухмыляющийся…",
@@ -3210,7 +3238,7 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-henry",
-  "order": 38,
+  "order": 34,
   "title": "Марионетка надевает маски на тела детей и связывает их души с аниматрониками (Give Gifts)",
   "sub": "~1985 · Freddy Fazbear's Pizza",
   "short": "В мини-игре Give Gifts, Give Life (FNAF2 `frame_24`) Марионетка (Чарли) сначала раздаёт подарки четырём бездыханным телам, а затем по команде «Give Life.» надевает на них головы…",
@@ -3250,7 +3278,7 @@
   "zone": "z-time",
   "era": "e-1985",
   "lane": "l-victims",
-  "order": 39,
+  "order": 35,
   "title": "Старая Freddy Fazbear's Pizza закрывается после жалоб на запах и кровь у аниматроников",
   "sub": "~1985 · первая Freddy Fazbear's Pizza",
   "short": "Родители и санэпидемстанция фиксируют дурной запах и следы крови и слизи вокруг глаз и пастей аниматроников, сравнивая их с «ожившими трупами». Из-за падения репутации старую…",
