@@ -199,6 +199,11 @@
      "id": "l-company",
      "title": "Fazbear Entertainment и здания",
      "color": "#c08a4a"
+    },
+    {
+     "id": "l-books",
+     "title": "книги: Fazbear Frights",
+     "color": "#c9a86a"
     }
    ]
   },

@@ -5409,5 +5409,405 @@
   "w": 360,
   "img": "card-ce-ruin-elevator-drop",
   "sure": "реконструкция"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-eleanor",
+  "order": 86.1,
+  "title": "To Be Beautiful: Элинор забирает лицо Сары",
+  "short": "Робот-девочка Элинор исполняет желание Сары стать красивой и уходит в её облике.",
+  "body": "Рассказ из Fazbear Frights #1. Сара находит на свалке девочку-робота **Элинор**, та обещает сделать её красивой в обмен на кулон, который нельзя снимать. Сара меняется, а потом её тело превращается в металлолом, и Элинор уходит с её лицом. С этого рассказа начинается линия Элинор, которая закрывается только в эпилоге #11.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff1",
+    "loc": "books/text/01-into-the-pit.txt, строка 1822",
+    "q": "young girl’s voice. “My name is Eleanor.”",
+    "note": "первое появление Элинор",
+    "g": "A"
+   },
+   {
+    "s": "b-ff1",
+    "loc": "books/text/01-into-the-pit.txt, строка 2807",
+    "q": "a heartshaped button just below Eleanor’s throat that was a double of Sarah’s",
+    "note": "кулон Элинор, двойник кулона Сары",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "bk-ff-eleanor-end"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #1, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-stitchwraith-born",
+  "order": 86.2,
+  "title": "Эпилоги 1-3: появление Stitchwraith",
+  "short": "Детектив Ларсон получает дело о фигуре в плаще; эпилог #3 показывает, как её собрал Финеас Таггарт.",
+  "body": "Сквозная история начинается в эпилогах. В #1 шеф передаёт Ларсону дело о **Stitchwraith**: фигура в плаще роется в мусоре, рядом находят тела с чёрными потёками из глаз. В #3 видно, откуда она взялась: бывший сотрудник Evergreen Laboratories **Финеас Таггарт** изучает агонию как энергию, собирает эндоскелет из «haunted» предметов и ставит ему «сердцем» батарею аниматроника-собаки. Существо его убивает, забирается в грузовик и надевает плащ.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff1",
+    "loc": "books/text/01-into-the-pit.txt, строка 4066",
+    "q": "“The Stitchwraith,” the chief said.",
+    "note": "название в деле Ларсона",
+    "g": "A"
+   },
+   {
+    "s": "b-ff3",
+    "loc": "books/text/03-1-35am.txt, строка 5632",
+    "q": "convinced that agony has a greater energetic radius and power than any",
+    "note": "Таггарт считает агонию источником энергии",
+    "g": "A"
+   },
+   {
+    "s": "b-ff3",
+    "loc": "books/text/03-1-35am.txt, строка 5667",
+    "q": "The item in the second box was an animatronic dog",
+    "note": "батарея собаки становится «сердцем»",
+    "g": "A"
+   },
+   {
+    "s": "b-ff3",
+    "loc": "books/text/03-1-35am.txt, строка 5729",
+    "q": "The being grabbed a cloak from the pile and slipped it on.",
+    "note": "существо надевает плащ",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #1-3, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-real-jake",
+  "order": 86.3,
+  "title": "The Real Jake: кто такой Джейк",
+  "short": "Мальчик Джейк умирает от опухоли мозга; его душа потом оказывается внутри Stitchwraith.",
+  "body": "Рассказ из Fazbear Frights #6. Джейк болен (пинеобластома), за ним смотрит няня Марджи, пока отец Эван служит за границей. Эван гибнет, Джейк умирает в хосписе, а в последней строке открыта дверца шкафчика. В эпилоге #5 сказано прямо: Джейк «покинул своё маленькое тело» и теперь в эндоскелете. Эпилог #2 приводит Ларсона в дом Марджи, где стены шкафа исписаны чёрными каракулями.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff6",
+    "loc": "books/text/06-blackbird.txt, строка 3610",
+    "q": "He’s passed on.",
+    "note": "смерть Джейка в хосписе",
+    "g": "A"
+   },
+   {
+    "s": "b-ff6",
+    "loc": "books/text/06-blackbird.txt, строка 3630",
+    "q": "And none of them noticed the little cabinet door was wide open.",
+    "note": "финал рассказа",
+    "g": "A"
+   },
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 5027",
+    "q": "he’d left his little-boy body.",
+    "note": "эпилог #5: Джейк вышел из своего тела",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "crying-child-evan-name"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #6, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-andrew",
+  "order": 86.4,
+  "title": "Эпилог 4: Джейк и Эндрю в одном каркасе",
+  "short": "Злой дух Эндрю признаётся, что прицепился к тому, кто причинил ему боль, и заражал всё, на что злился.",
+  "body": "Джейк приходит в себя внутри металлического тела в мусоровозе. Рядом **Эндрю**: он прицепился к тому, «кто причинил ему боль», и не давал тому умереть, когда тот должен был. Эндрю был внутри аниматронного пса Fetch и «заражал всё, на что выплёскивал гнев». Отсюда объяснение рассказов книг #1-5: проклятые вещи это следы Эндрю. Джейк решает их собрать.\n\nКто этот человек, эпилог не называет. Фанаты читают его как Афтона, опираясь на эпилоги #5-7, но это **версия**.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff4",
+    "loc": "books/text/04-step-closer.txt, строка 4797",
+    "q": "But I do remembering wanting to get back at someone who hurt me. I think I attached myself to him. I got into his soul, made sure he couldn’t move on when he shoulda died.",
+    "note": "Эндрю прицепился к своему убийце",
+    "g": "A"
+   },
+   {
+    "s": "b-ff4",
+    "loc": "books/text/04-step-closer.txt, строка 4872",
+    "q": "I infected everything I threw my anger at.",
+    "note": "заражал всё, на что злился",
+    "g": "A"
+   },
+   {
+    "s": "b-ff4",
+    "loc": "books/text/04-step-closer.txt, строка 4824",
+    "q": "So I think I was in Fetch, sort of.",
+    "note": "был внутри Fetch",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "bk-ff-room1280"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #4, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-room1280",
+  "order": 86.5,
+  "title": "The Man in Room 1280: обожжённый в больнице",
+  "short": "Обожжённое существо без имени просит отвезти его в Fazbear Distribution Center; рядом мальчик в маске аллигатора.",
+  "body": "Рассказ из Fazbear Frights #5. В палате 1280 лежит обожжённый человек без документов, ДНК ни с кем не совпадает, а по мозгу видно «две живые сущности». Медсёстры пытаются его убить, им мешают тень и **мальчик в маске аллигатора**. Священник отвозит его в Fazbear Entertainment Distribution Center, там тело разрывается, и от него уходят маленькие следы.\n\nИмени человека в тексте нет. Популярная версия: это Афтон, а мальчик это Эндрю из эпилога #4, который не отпускает того, кто причинил ему боль. Это **версия**, текст её прямо не подтверждает.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно. Связь с пожаром FFPS это тоже версия",
+  "ev": [
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 3738",
+    "q": "He wants to go to Fazbear Entertainment Distribution Center before he dies.",
+    "note": "хочет в Distribution Center",
+    "g": "A"
+   },
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 3395",
+    "q": "means two living things. Two",
+    "note": "две сущности в одном теле",
+    "g": "A"
+   },
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 4255",
+    "q": "a little dark-haired boy wearing an alligator",
+    "note": "мальчик в маске аллигатора",
+    "g": "A"
+   },
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 4807",
+    "q": "a trail of tiny footprints that were stamped",
+    "note": "маленькие следы от тела",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "bk-ff-andrew",
+   "bk-ff-afton-amalgam"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #5, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-afton-amalgam",
+  "order": 86.6,
+  "title": "Эпилоги 5-7: амальгама Афтона",
+  "short": "Ларсон связывает Stitchwraith с местом гибели Афтона; в #7 из мусора собирается Афтон и тонет в озере.",
+  "body": "В #5 Ларсон выясняет, что пожар связан с одним из основателей Fazbear Entertainment, и выходит на Freddy's murders. В #6 Эндрю вырывает из каркаса, а Ларсон диктует версию: мусор пришёл из Distribution Center и **с места гибели Уильяма Афтона**. Из кучи поднимается обгоревший скелет с кроличьими ушами. В #7 это прямо Афтон: Джейк останавливает его, монстр тонет в озере, последней уходит маска марионетки. Последняя строка: кроликом управляло что-то **хуже Афтона**. В #10 названо что: Элинор, это она давала силу монстру.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно. Эпилог #6 ставит эти события после гибели Афтона",
+  "ev": [
+   {
+    "s": "b-ff5",
+    "loc": "books/text/05-bunny-call.txt, строка 4917",
+    "q": "he did know the fire was connected to one of the founders of Fazbear Entertainment.",
+    "note": "пожар и основатель Fazbear",
+    "g": "A"
+   },
+   {
+    "s": "b-ff6",
+    "loc": "books/text/06-blackbird.txt, строка 5513",
+    "q": "I think the stuff in the compactor came from the Fazbear Entertainment Distribution Center and also from the site where the serial killer William Afton, the one notorious for wearing a rabbit costume, died.",
+    "note": "место гибели Афтона",
+    "g": "A"
+   },
+   {
+    "s": "b-ff6",
+    "loc": "books/text/06-blackbird.txt, строка 5456",
+    "q": "a burned skeletal man thrust upward",
+    "note": "обгоревший скелет из мусора",
+    "g": "A"
+   },
+   {
+    "s": "b-ff7",
+    "loc": "books/text/07-the-cliffs.txt, строка 3983",
+    "q": "The thing was Afton. Even though the rabbit was made up of disturbingly arranged animatronic parts and was twice a normal man’s size, it exuded William Afton’s unmistakable energy.",
+    "note": "прямо: это Афтон",
+    "g": "A"
+   },
+   {
+    "s": "b-ff7",
+    "loc": "books/text/07-the-cliffs.txt, строка 4307",
+    "q": "Something besides Afton had been controlling the trash rabbit. And whatever it was, it was worse.",
+    "note": "кем-то управлялся, хуже Афтона",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "bk-ff-pit-blood"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #5-7, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-pit-blood",
+  "order": 86.7,
+  "title": "Эпилоги 8-9: Stitchwraith не злой, кровь в яме",
+  "short": "Stitchwraith сопротивлялся амальгаме; в яме старой пиццерии кровь одного существа за десятилетия.",
+  "body": "В #8 Ларсон после операции понимает, что Stitchwraith, похоже, не злой: оно не дало втянуть себя в **Afton's Amalgamation** и выжгло из него заражение. Видения ведут его к заброшенной пиццерии, где шарики в яме в засохшей крови. В #9 лаборатория отвечает: тридцать образцов принадлежат **одному существу** и взяты в разные годы за несколько десятилетий. Параллельно Джейк помогает бездомной девушке Ренелль.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff8",
+    "loc": "books/text/08-gumdrop-angel.txt, строка 5434",
+    "q": "the Stitchwraith had appeared to resist being drawn into Afton’s Amalgamation, and 2) the Stitchwraith had burned the infection out of Larson’s belly.",
+    "note": "Afton's Amalgamation по имени",
+    "g": "A"
+   },
+   {
+    "s": "b-ff8",
+    "loc": "books/text/08-gumdrop-angel.txt, строка 5428",
+    "q": "He strongly suspected that the Stitchwraith wasn’t evil after all.",
+    "note": "Stitchwraith не злой",
+    "g": "A"
+   },
+   {
+    "s": "b-ff8",
+    "loc": "books/text/08-gumdrop-angel.txt, строка 5791",
+    "q": "looked like blood. Old, old blood.",
+    "note": "кровь в яме",
+    "g": "A"
+   },
+   {
+    "s": "b-ff9",
+    "loc": "books/text/09-the-puppet-carver.txt, строка 4142",
+    "q": "The blood samples, according to the report, were from the same person, but they were all from different time periods.",
+    "note": "одно существо, разные годы",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "bk-ff-eleanor-end"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #8-9, только книги"
+ },
+ {
+  "kind": "event",
+  "zone": "z-time",
+  "era": "e-hw",
+  "lane": "l-books",
+  "w": 360,
+  "sure": "твёрдо",
+  "when": "спорно",
+  "threads": [],
+  "id": "bk-ff-eleanor-end",
+  "order": 86.8,
+  "title": "Эпилоги 10-11: Remnant, Талберт и конец Элинор",
+  "short": "Элинор питалась страданием и подпитывала Афтона; Remnant определён как смесь осязаемого и памяти.",
+  "body": "«Ренелль» оказывается **Элинор**. Доктор Талберт работает с **Remnant**: «как кипящая ртуть», и в #11 он даёт определение: «смешение осязаемого с неосязаемым, памяти с настоящим». Его медальон из Remnant для дочери и стал основой Элинор. Элинор описана как сила, которая питается страданием, и она дала Афтону последний всплеск силы. В #11 Stitchwraith кладёт ей конец, Джейк хоронит останки в яме, «кладбище душ», а шарики превращаются в сферы с мирными сценами. Сквозная история на этом закончена, в книге #12 эпилога нет.\n\n### спор\n* Это только книги: Fazbear Frights связаны с играми частично, единого правила «книги канон» нет ([[books-separate-canon]]).\n* Год в тексте не назван. По технике (смартфоны, YouTube, мессенджеры) это наши дни, поэтому карточка стоит в колонке HW условно.",
+  "ev": [
+   {
+    "s": "b-ff10",
+    "loc": "books/text/10-friendly-face.txt, строка 5565",
+    "q": "bubbling liquid mercury,” but no one knew what it did.",
+    "note": "Remnant как кипящая ртуть",
+    "g": "A"
+   },
+   {
+    "s": "b-ff10",
+    "loc": "books/text/10-friendly-face.txt, строка 5861",
+    "q": "This thing, Eleanor—not the man named Afton—had been the thing powering the giant monster. Afton, while unimaginably evil, had been too weak at the time. Eleanor had given him his last burst of strength",
+    "note": "Элинор подпитывала Афтона",
+    "g": "A"
+   },
+   {
+    "s": "b-ff11",
+    "loc": "books/text/11-prankster.txt, строка 5810",
+    "q": "Remnant is the mixing of the tangible with the intangible, of memory with the present.",
+    "note": "определение Remnant",
+    "g": "A"
+   },
+   {
+    "s": "b-ff11",
+    "loc": "books/text/11-prankster.txt, строка 5818",
+    "q": "I made this little pendant for her out of Remnant.",
+    "note": "медальон из Remnant",
+    "g": "A"
+   },
+   {
+    "s": "b-ff11",
+    "loc": "books/text/11-prankster.txt, строка 5790",
+    "q": "the Stitchwraith finally put an end to Eleanor",
+    "note": "конец Элинор",
+    "g": "A"
+   },
+   {
+    "s": "b-ff11",
+    "loc": "books/text/11-prankster.txt, строка 5682",
+    "q": "It was like a graveyard for the souls of victims of a",
+    "note": "яма как кладбище душ",
+    "g": "A"
+   }
+  ],
+  "links": [
+   "stitchwraith",
+   "bk-ff-eleanor"
+  ],
+  "year": "наши дни по технике, точнее спорно",
+  "sub": "наши дни по технике, точнее спорно · Fazbear Frights #10-11, только книги"
  }
 ]
