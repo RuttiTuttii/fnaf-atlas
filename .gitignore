@@ -3,8 +3,9 @@ books/pdf/
 books/text/
 # сырые картинки: фан-арт и обложки только локально
 media/raw/
-# производные от локальных картинок
+# производные от локальных картинок; обложки fazbear frights публичные (опознание издания)
 docs/media/*/cv-*
+!docs/media/*/cv-b-ff*
 docs/media/*/fa-*
 __pycache__/
 .venv/
