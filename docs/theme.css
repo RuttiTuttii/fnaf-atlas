@@ -21,7 +21,8 @@ body{font-family:var(--mono)}
 #viewport::before{content:"";position:fixed;left:0;top:0;width:calc(100vw + 1600px);height:100vh;pointer-events:none;z-index:4;opacity:.035;
   background:url(assets/static.png) 0 0/1600px 225px;animation:static 0.5s steps(4) infinite;will-change:transform}
 @keyframes static{to{transform:translateX(-1600px)}}
-@media (prefers-reduced-motion:reduce){#viewport::before{animation:none}}
+/* на телефонах помехи стоят на месте: анимация держала gpu занятым каждый кадр */
+@media (prefers-reduced-motion:reduce),(pointer:coarse){#viewport::before{animation:none}}
 
 /* регионы: стены пиццерии с клетчатой полосой */
 .region{border:3px solid #1c1922;border-radius:18px;background-color:#ffffff03;background-image:none;overflow:visible}

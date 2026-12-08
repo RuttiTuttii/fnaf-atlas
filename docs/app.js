@@ -95,7 +95,7 @@ for (const n of A.nodes) {
   const thr = (n.threads || []).filter(t => threadById.has(t));
   if (thr.length) { const s = el('div', 'thr'); for (const t of thr) { const i = el('i'); i.style.background = threadById.get(t).color; s.append(i); } d.append(s); }
   const m = n.img && media[n.img];
-  if (m) { const im = el('div', 'img' + (m.fit === 'contain' ? ' contain' : '')); im.dataset.src = m.thumb || m.file; if (m.ratio) im.style.aspectRatio = m.ratio; im.dataset.cam = 'CAM ' + String(++camNo).padStart(2, '0'); if (m.pixel) im.style.imageRendering = 'pixelated'; d.append(im); }
+  if (m) { const im = el('div', 'img' + (m.fit === 'contain' ? ' contain' : '')); im.dataset.src = m.small || m.thumb || m.file; if (m.small) im.dataset.full = m.thumb; if (m.ratio) im.style.aspectRatio = m.ratio; im.dataset.cam = 'CAM ' + String(++camNo).padStart(2, '0'); if (m.pixel) im.style.imageRendering = 'pixelated'; d.append(im); }
   if ((n.kind === 'myth' || n.kind === 'theory' || n.kind === 'hole') && n.status) d.append(el('div', 'stamp', esc(STAMP[n.status] || n.status)));
   const tx = el('div', 'tx');
   const k = el('div', 'k'); k.innerHTML = esc(KIND[n.kind] || n.kind) + (n.status ? ' <span class="badge st-' + n.status + '">' + esc(STATUS[n.status] || n.status) + '</span>' : '') + (n.year ? '<span class="yr">' + esc(n.year) + '</span>' : '');
@@ -113,7 +113,12 @@ const dimEl = el('div'); dimEl.id = 'dim'; world.append(dimEl);
 function sizeDim() { Object.assign(dimEl.style, {left: (bounds.x0 - 4000) + 'px', top: (bounds.y0 - 4000) + 'px', width: (bounds.w + 8000) + 'px', height: (bounds.h + 8000) + 'px'}); }
 
 // node heights after layout
-function measure() { for (const n of A.nodes) { const d = nodeEls.get(n.id); n._h = d.offsetHeight; } }
+function measure() {
+  world.classList.remove('cv');
+  for (const n of A.nodes) { const d = nodeEls.get(n.id); n._h = d.offsetHeight; d.style.containIntrinsicSize = n.w + 'px ' + n._h + 'px'; }
+  // offscreen cards skip paint entirely; their box keeps the measured size
+  world.classList.add('cv');
+}
 
 // ---------- edges ----------
 const edgeEls = [];
@@ -151,7 +156,21 @@ function applyEdgeVis() {
 }
 
 // ---------- view transform ----------
-let curLod = -1, curPct = -1, miniQueued = false;
+let curLod = -1, curPct = -1, miniQueued = false, applyQueued = false, movingT = 0;
+// one transform write per frame, however many pointer events arrive
+function applySoon() { if (applyQueued) return; applyQueued = true; requestAnimationFrame(() => { applyQueued = false; apply(); }); }
+// keep the world on its own layer for the whole gesture plus fling; toggling it per event re-rasters everything
+// the world stays on its own gpu layer; after a zoom settles it is re-rastered once at the new scale
+let rasterS = 0;
+function moving() {
+  clearTimeout(movingT);
+  movingT = setTimeout(() => {
+    movingT = 0;
+    if (rasterS && Math.abs(view.s - rasterS) / rasterS < 0.04) return;
+    rasterS = view.s; world.style.willChange = 'auto';
+    requestAnimationFrame(() => requestAnimationFrame(() => { world.style.willChange = ''; }));
+  }, 250);
+}
 function apply() {
   world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.s + ')';
   // touch classes and text only when they change: a class write restyles every card
@@ -159,7 +178,7 @@ function apply() {
   if (lod !== curLod) { vp.classList.remove('lod' + curLod); vp.classList.add('lod' + lod); curLod = lod; }
   const pct = Math.round(view.s * 100);
   if (pct !== curPct) { $('#zoomlvl').textContent = 'масштаб ' + pct + '% · 0 показывает всю карту'; curPct = pct; }
-  scheduleLazy();
+  scheduleLazy(); moving();
   if (!miniQueued) { miniQueued = true; requestAnimationFrame(() => { miniQueued = false; drawMini(); }); }
 }
 function fit(x0, y0, w, h, pad = 60) {
@@ -169,7 +188,7 @@ function fit(x0, y0, w, h, pad = 60) {
   view.x = W / 2 - (x0 + w / 2) * view.s; view.y = H / 2 - (y0 + h / 2) * view.s;
 }
 function animateTo(target, ms = 450) {
-  const from = {...view}, t0 = performance.now(); world.classList.add('moving');
+  const from = {...view}, t0 = performance.now();
   const step = t => { let k = Math.min(1, (t - t0) / ms); k = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
     // interpolate in log-scale for smooth zoom
     const ls = Math.log(from.s) + (Math.log(target.s) - Math.log(from.s)) * k; const s = Math.exp(ls);
@@ -177,7 +196,7 @@ function animateTo(target, ms = 450) {
     const cx0 = (W - from.x) / from.s, cy0 = (H - from.y) / from.s, cx1 = (W - target.x) / target.s, cy1 = (H - target.y) / target.s;
     const cx = cx0 + (cx1 - cx0) * k, cy = cy0 + (cy1 - cy0) * k;
     view = {s, x: W - cx * s, y: H - cy * s}; apply();
-    if (k < 1) requestAnimationFrame(step); else world.classList.remove('moving'); };
+    moving(); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
 function flyToNode(id, zoom = 0.9) {
@@ -231,13 +250,13 @@ vp.addEventListener('pointermove', e => {
     const wx = (P.cx - P.vx) / P.s, wy = (P.cy - P.vy) / P.s;
     // zoom around the start midpoint and follow the midpoint, so two fingers can also pan
     view = {s, x: cx - wx * s, y: cy - wy * s}; drag.moved = 99; clearTimeout(pressT);
-    world.classList.add('moving'); apply(); return;
+    moving(); applySoon(); return;
   }
   const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
   drag.moved = Math.max(drag.moved, Math.abs(dx) + Math.abs(dy));
   if (drag.moved > (isTouch(e) ? 8 : 4)) {
-    clearTimeout(pressT); vp.classList.add('drag'); world.classList.add('moving');
-    view.x = drag.vx + dx; view.y = drag.vy + dy; apply();
+    clearTimeout(pressT); if (!drag.panning) { drag.panning = true; vp.classList.add('drag'); }
+    moving(); view.x = drag.vx + dx; view.y = drag.vy + dy; applySoon();
     drag.hist.push({t: performance.now(), x: e.clientX, y: e.clientY}); if (drag.hist.length > 6) drag.hist.shift();
   }
 });
@@ -246,7 +265,7 @@ const endDrag = e => {
   pointers.delete(e.pointerId); clearTimeout(pressT);
   if (!drag) return;
   if (pointers.size > 0) { rebase(); return; }
-  vp.classList.remove('drag'); world.classList.remove('moving');
+  vp.classList.remove('drag');
   const d = drag; drag = null;
   if (d.moved <= (isTouch(e) ? 8 : 4) && !d.longpress && e.type === 'pointerup') tap(d.target, e, d.alt);
   else if (!d.longpress) fling(d.hist);
@@ -259,11 +278,10 @@ function fling(h) {
   if (dt <= 0 || performance.now() - b.t > 90) return;
   let vx = (b.x - a.x) / dt * 16, vy = (b.y - a.y) / dt * 16;
   if (Math.hypot(vx, vy) < 2) return;
-  world.classList.add('moving');
   const step = () => {
     vx *= 0.93; vy *= 0.93;
-    if (Math.abs(vx) + Math.abs(vy) < 0.4) { inertia = 0; world.classList.remove('moving'); return; }
-    view.x += vx; view.y += vy; apply(); inertia = requestAnimationFrame(step);
+    if (Math.abs(vx) + Math.abs(vy) < 0.4) { inertia = 0; return; }
+    moving(); view.x += vx; view.y += vy; apply(); inertia = requestAnimationFrame(step);
   };
   inertia = requestAnimationFrame(step);
 }
@@ -296,13 +314,30 @@ function click(target, e, alt) {
 // ---------- lazy images ----------
 let lazyT = 0;
 function scheduleLazy() { if (lazyT) return; lazyT = setTimeout(() => { lazyT = 0; lazy(); }, 120); }
+// close up: visible cards get the 560 px picture; far away they fall back to the small one to free memory
+const HI = 0.45, hiCards = new Set();
 function lazy() {
+  if (view.s < HI) {
+    for (const d of hiCards) { const im = d.querySelector('.img'); im.style.backgroundImage = 'url("' + im.dataset.lo + '")'; }
+    hiCards.clear();
+  } else {
+    const W = vp.clientWidth, H = vp.clientHeight, x0 = -view.x / view.s, y0 = -view.y / view.s, x1 = x0 + W / view.s, y1 = y0 + H / view.s, pad = 600;
+    for (const n of A.nodes) {
+      if (n.x > x1 + pad || n.x + n.w < x0 - pad || n.y > y1 + pad || n.y + (n._h || 300) < y0 - pad) continue;
+      const d = nodeEls.get(n.id), im = d.querySelector('.img[data-full]');
+      if (!im || hiCards.has(d) || !im.dataset.lo) continue;
+      hiCards.add(d);
+      // swap only after decode so the card never flashes empty
+      const pic = new Image(); pic.src = im.dataset.full;
+      (pic.decode ? pic.decode() : Promise.resolve()).catch(() => {}).then(() => { if (hiCards.has(d)) im.style.backgroundImage = 'url("' + im.dataset.full + '")'; });
+    }
+  }
   if (view.s < 0.06) return;
   const W = vp.clientWidth, H = vp.clientHeight, x0 = -view.x / view.s, y0 = -view.y / view.s, x1 = x0 + W / view.s, y1 = y0 + H / view.s;
   for (const n of A.nodes) {
     if (n.x > x1 || n.x + n.w < x0 || n.y > y1 || n.y + (n._h || 300) < y0) continue;
     const im = nodeEls.get(n.id).querySelector('.img[data-src]');
-    if (im) { im.style.backgroundImage = 'url("' + im.dataset.src + '")'; im.removeAttribute('data-src'); }
+    if (im) { im.style.backgroundImage = 'url("' + im.dataset.src + '")'; im.dataset.lo = im.dataset.src; im.removeAttribute('data-src'); }
   }
 }
 
@@ -607,7 +642,7 @@ function startIntro() {
 
 // ---------- preload: every card picture is fetched and decoded before the map shows ----------
 function preload(onProgress) {
-  const urls = [...new Set(A.nodes.map(n => n.img && media[n.img] && (media[n.img].thumb || media[n.img].file)).filter(Boolean))];
+  const urls = [...new Set(A.nodes.map(n => n.img && media[n.img] && (media[n.img].small || media[n.img].thumb || media[n.img].file)).filter(Boolean))];
   let done = 0, next = 0;
   if (onProgress) onProgress(0, urls.length);
   const one = u => new Promise(res => {
@@ -615,7 +650,8 @@ function preload(onProgress) {
   }).then(() => { done++; if (onProgress) onProgress(done, urls.length); });
   const worker = async () => { while (next < urls.length) await one(urls[next++]); };
   return Promise.all(Array.from({length: 6}, worker)).then(() => {
-    for (const d of nodeEls.values()) { const im = d.querySelector('.img[data-src]'); if (im) { im.style.backgroundImage = 'url("' + im.dataset.src + '")'; im.removeAttribute('data-src'); } }
+    for (const d of nodeEls.values()) { const im = d.querySelector('.img[data-src]'); if (im) { im.style.backgroundImage = 'url("' + im.dataset.src + '")'; im.dataset.lo = im.dataset.src; im.removeAttribute('data-src'); } }
+    lazy();
   });
 }
 
@@ -642,6 +678,11 @@ function route() {
   const loading = preload(intro ? intro.progress : null);
   if (intro) { await Promise.race([loading, intro.skipped]); await intro.finish(); } else await loading;
   window.__atlasReady = true;
+  // warm the offline cache with the close-up pictures in the background, one at a time
+  if (!(navigator.connection && navigator.connection.saveData)) {
+    const full = [...new Set(A.nodes.map(n => n.img && media[n.img] && media[n.img].small && media[n.img].thumb).filter(Boolean))];
+    (async () => { for (const u of full) { await fetch(u, {priority: 'low'}).catch(() => {}); await wait(30); } })();
+  }
   // test hook: headless checks drive the view without the closure
   window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }};
 })();

@@ -22,7 +22,10 @@ a{color:var(--accent)}
 #viewport,#bar,#minimap,#zoomlvl{user-select:none;-webkit-user-select:none}
 #panel,#library,#sources,#help,.unote textarea{user-select:text;-webkit-user-select:text}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
-#world.moving{will-change:transform}
+/* мир всегда на своём слое: пан двигает готовую текстуру, растр пересобирается только после зума */
+#world{will-change:transform}
+/* карточки вне экрана не рисуются вообще, размер берётся из замера */
+#world.cv .node{content-visibility:auto}
 #edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
 /* прозрачность через stroke-opacity: opacity на сотнях путей даёт сотни слоёв эффектов */
 #edges path{fill:none;stroke-width:3;stroke-opacity:.55;stroke-linecap:round}

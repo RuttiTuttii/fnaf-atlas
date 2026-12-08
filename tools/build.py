@@ -293,15 +293,20 @@ def resolve_media(at: Atlas, public: bool) -> dict:
         thumb = MEDIA_OUT / "thumb" / f"{mid}-{digest}.webp"
         if not full.exists():
             _magick(src, full, m.get("max", 1800), pixel)
+        # маленькая копия для обзорных масштабов: 228 декодированных картинок по 560 px не влезают в память телефона
+        small = MEDIA_OUT / "thumb" / f"{mid}-{digest}-s.webp"
         if not thumb.exists():
             _magick(src, thumb, 560, pixel)
+        if not small.exists():
+            _magick(src, small, 200, pixel)
         w, h = _size(full)
         out[mid] = {k: v for k, v in m.items() if k not in {"path"}}
-        out[mid].update({"file": f"media/full/{full.name}", "thumb": f"media/thumb/{thumb.name}", "w": w, "h": h,
+        out[mid].update({"file": f"media/full/{full.name}", "thumb": f"media/thumb/{thumb.name}",
+                         "small": f"media/thumb/{small.name}", "w": w, "h": h,
                          "ratio": f"{w}/{h}", "pixel": pixel})
         m["ratio_num"] = w / h
     # устаревшие миниатюры (старый формат, удалённые картинки) не должны попадать в docs
-    keep_thumbs = {Path(v["thumb"]).name for v in out.values()}
+    keep_thumbs = {Path(v[k]).name for v in out.values() for k in ("thumb", "small")}
     for f in (MEDIA_OUT / "thumb").iterdir():
         if f.name not in keep_thumbs:
             f.unlink()
