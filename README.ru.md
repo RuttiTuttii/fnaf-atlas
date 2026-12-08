@@ -94,6 +94,7 @@ data/                     источник правды, правки тольк
 tools/
 ├── build.py              раскладка, проверка ссылок, миниатюры -> docs/data.js
 ├── selftest.sh           проверка наложений и вылезающего текста
+├── sw.js                 шаблон service worker, версию кэша ставит build.py
 ├── render_frame.py       сборка сцены из дампа Clickteam
 ├── import_chronology.py  хронология по дорожкам героев
 └── import_holes.py       зона дыр

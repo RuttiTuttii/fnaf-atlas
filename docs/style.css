@@ -24,10 +24,11 @@ a{color:var(--accent)}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #world.moving{will-change:transform}
 #edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-#edges path{fill:none;stroke-width:3;opacity:.55;stroke-linecap:round}
-#edges path.ev{stroke-width:2.5;stroke-dasharray:10 8;opacity:.85}
-#edges path.hl{opacity:1;stroke-width:5}
-#edges path.dim{opacity:.07}
+/* прозрачность через stroke-opacity: opacity на сотнях путей даёт сотни слоёв эффектов */
+#edges path{fill:none;stroke-width:3;stroke-opacity:.55;stroke-linecap:round}
+#edges path.ev{stroke-width:2.5;stroke-dasharray:10 8;stroke-opacity:.85}
+#edges path.hl{stroke-opacity:1;stroke-width:5}
+#edges path.dim{stroke-opacity:.07}
 #edges text{font:600 22px var(--sans);fill:var(--dim)}
 
 /* регионы */
@@ -52,7 +53,11 @@ a{color:var(--accent)}
   box-shadow:0 10px 30px #0008;cursor:pointer;overflow:hidden;transition:border-color .15s, box-shadow .15s}
 .node:hover{border-color:var(--accent)}
 .node.sel{border-color:var(--accent);box-shadow:0 0 0 4px #e0b54a55,0 10px 40px #000c}
-.node.faded{opacity:.18}
+/* фокус на выбранной карточке: одна тёмная плёнка вместо прозрачности у каждой карточки */
+#dim{position:absolute;display:none;background:#060508c4;pointer-events:none;z-index:2}
+#world.focus #dim{display:block}
+#world.focus #edges{z-index:3}
+#world.focus .node.near{z-index:4}
 .node .img{width:100%;aspect-ratio:4/3;background:#0006 center/cover no-repeat;border-bottom:1px solid var(--line)}
 .node .img.contain{background-size:contain}
 .node .tx{padding:10px 14px 12px}
@@ -86,7 +91,6 @@ a{color:var(--accent)}
 .lod0 .node .tx .b,.lod0 .node .tx .s,.lod1 .node .tx .b{display:none}
 .lod0 .node .t{font-size:34px}
 .lod0 .node .k{display:none}
-.lod0 .node.event,.lod0 .node.source{opacity:.5}
 
 /* пометки пользователя */
 .unote{position:absolute;min-width:260px;max-width:420px;background:#9fd3ff;color:#0d2233;padding:10px 12px;border-radius:4px;
@@ -111,7 +115,7 @@ a{color:var(--accent)}
 .drop label small{display:block;color:var(--dim)}
 
 /* досье */
-#panel{position:fixed;right:0;top:0;bottom:0;width:min(560px,94vw);z-index:30;background:#121016f7;border-left:1px solid var(--line);overflow:auto;padding:22px 26px 60px;backdrop-filter:blur(6px)}
+#panel{position:fixed;right:0;top:0;bottom:0;width:min(560px,94vw);z-index:30;background:#121016f7;border-left:1px solid var(--line);overflow:auto;padding:22px 26px 60px}
 #panel h1{font:800 26px/1.15 var(--serif);margin:6px 0 4px}
 #panel .meta{color:var(--dim);font:12px var(--mono);text-transform:uppercase;letter-spacing:.05em}
 #panel .hero{width:100%;border-radius:10px;margin:12px 0 4px;cursor:zoom-in;background:#000}

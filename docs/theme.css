@@ -14,11 +14,14 @@ body{font-family:var(--mono)}
 
 /* шум камеры и строки развёртки поверх всей карты */
 #viewport{background:radial-gradient(ellipse at 50% 35%,#15121b 0%,#060508 75%)}
+/* строки развёртки: статичный слой без смешивания, рисуется один раз */
 #viewport::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;
-  background:repeating-linear-gradient(0deg,#0000 0 2px,#00000038 2px 3px);mix-blend-mode:multiply}
-#viewport::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.035;
-  background:url(assets/static.png) 0 0/1600px 225px;animation:static 0.5s steps(4) infinite}
-@keyframes static{to{background-position:-1600px 0}}
+  background:repeating-linear-gradient(0deg,#0000 0 2px,#00000030 2px 3px)}
+/* помехи двигаются трансформом на композиторе, без перерисовки экрана */
+#viewport::before{content:"";position:fixed;left:0;top:0;width:calc(100vw + 1600px);height:100vh;pointer-events:none;z-index:4;opacity:.035;
+  background:url(assets/static.png) 0 0/1600px 225px;animation:static 0.5s steps(4) infinite;will-change:transform}
+@keyframes static{to{transform:translateX(-1600px)}}
+@media (prefers-reduced-motion:reduce){#viewport::before{animation:none}}
 
 /* регионы: стены пиццерии с клетчатой полосой */
 .region{border:3px solid #1c1922;border-radius:18px;background-color:#ffffff03;background-image:none;overflow:visible}
@@ -32,14 +35,14 @@ body{font-family:var(--mono)}
 .tick{background:#ffffff14}.tick b{font-family:var(--pixel);color:#ece6d670}
 
 /* карточки: мониторы камер */
-.node{background:var(--card);border:2px solid #2b2733;border-radius:6px;box-shadow:0 0 0 1px #000,0 14px 30px #000a;font-family:var(--mono)}
+/* жёсткая тень без размытия: на сотнях карточек размытие дорого перерисовывать */
+.node{background:var(--card);border:2px solid #2b2733;border-radius:6px;box-shadow:0 0 0 1px #000,6px 8px 0 #0008;font-family:var(--mono)}
 .node:hover{border-color:var(--cam)}
 .node.sel{border-color:var(--sel);box-shadow:0 0 0 3px #f1d54a55,0 14px 40px #000c}
-.node .img{position:relative;background-color:#000;filter:contrast(1.05) saturate(.9)}
-.node .img::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px),radial-gradient(ellipse at center,#0000 55%,#000a 100%)}
+/* без css-фильтра и оверлея на каждой картинке: они давали основной лаг при перетаскивании */
+.node .img{position:relative;background-color:#000}
 .node .img::before{content:attr(data-cam);position:absolute;left:8px;top:6px;z-index:1;font:700 12px var(--mono);color:#fff;text-shadow:0 0 3px #000}
-.node:hover .img::after{background:url(assets/static.png) 0 0/1600px 100%,repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px);opacity:.35;animation:static .3s steps(4) infinite}
+.node:hover .img::after{content:"";position:absolute;inset:0;pointer-events:none;background:url(assets/static.png) 0 0/1600px 100%,repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px);opacity:.35;animation:static .3s steps(4) infinite}
 .node .k{font:400 11px var(--mono);letter-spacing:.04em;color:#9a93a6}
 .node .t{font:600 22px/1.15 var(--display);letter-spacing:.01em}
 .node .s,.node .b{font-family:var(--mono);overflow-wrap:anywhere}
@@ -169,3 +172,29 @@ html,body{overscroll-behavior:none}
 
   #lb-cap{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 }
+
+/* вступление: монитор охраны, пока грузятся записи */
+#intro{position:fixed;inset:0;z-index:100;background:#050406;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;transform-origin:50% 50%}
+#intro-noise{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;opacity:.09}
+#intro::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0000 0 2px,#00000055 2px 3px),radial-gradient(ellipse at center,#0000 50%,#000c 100%)}
+#intro .term{position:relative;z-index:1;width:min(640px,88vw);font:15px/1.65 var(--mono);color:#d8d8d8;text-shadow:0 0 6px #ffffff40}
+#intro .hd{font:700 30px/1.1 var(--display);color:var(--sel);letter-spacing:.02em;margin-bottom:14px;text-shadow:2px 0 #d4473f99,-2px 0 #3a7bd599}
+#intro .ok{color:#7fd08a}
+#intro .bar{height:16px;border:2px solid #cfcfcf;margin:12px 0 6px;padding:2px}
+#intro .bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#d8d8d8 0 10px,#0000 10px 14px);transition:width .12s linear}
+#intro .pct{font-size:12px;color:#8f8899}
+#intro .hud{position:absolute;z-index:1;top:max(18px,env(safe-area-inset-top));font:700 13px var(--mono);color:#e8e8e8;letter-spacing:.08em;text-transform:uppercase}
+#intro .hud.tl{left:22px}#intro .hud.tr{right:22px;color:#cfcfcf}
+#intro .rec{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d4473f;box-shadow:0 0 8px #d4473f;margin-right:6px;animation:rec 1s steps(1) infinite}
+@keyframes rec{50%{opacity:0}}
+#intro .hint{position:absolute;z-index:1;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;font:12px var(--mono);color:#6d6677}
+/* уход: картинка схлопывается в полосу, как выключенный монитор, и открывает карту */
+#intro.out{animation:crt-off .55s cubic-bezier(.6,0,.9,.4) forwards;pointer-events:none}
+#intro.out .term{animation:glitch .25s steps(3) 2}
+@keyframes crt-off{0%{transform:scale(1,1);filter:brightness(1)}45%{transform:scale(1,.006);filter:brightness(4)}100%{transform:scale(0,.006);filter:brightness(6);opacity:0}}
+@keyframes glitch{0%{transform:translate(0)}33%{transform:translate(-6px,2px);text-shadow:4px 0 #d4473f,-4px 0 #3a7bd5}66%{transform:translate(5px,-1px)}100%{transform:translate(0)}}
+/* карта включается со вспышкой помех */
+#viewport.crt-on::before{animation:static .5s steps(4) infinite,flash .7s ease-out}
+@keyframes flash{0%{opacity:.6}100%{opacity:.035}}
+@media (prefers-reduced-motion:reduce){#intro.out{animation:fade .3s forwards}@keyframes fade{to{opacity:0}}#intro .rec{animation:none}}
+@media (max-width:760px){#intro .hd{font-size:24px}#intro .term{font-size:13px}}

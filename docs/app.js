@@ -1,6 +1,6 @@
 // fnaf atlas viewer: pan/zoom map, dossier panel, library, sources
 'use strict';
-window.addEventListener('error', e => { document.body.dataset.err = (document.body.dataset.err || '') + e.message + ' @' + e.lineno + ';'; });
+window.addEventListener('error', e => { document.body.dataset.err = (document.body.dataset.err || '') + e.message + ' @' + e.lineno + ';'; document.getElementById('intro')?.remove(); });
 (() => {
 const A = window.ATLAS;
 const $ = (s, r = document) => r.querySelector(s);
@@ -108,6 +108,10 @@ for (const n of A.nodes) {
   nodesEl.append(d); nodeEls.set(n.id, d);
 }
 
+// dim film covers the whole world under the focused cards
+const dimEl = el('div'); dimEl.id = 'dim'; world.append(dimEl);
+function sizeDim() { Object.assign(dimEl.style, {left: (bounds.x0 - 4000) + 'px', top: (bounds.y0 - 4000) + 'px', width: (bounds.w + 8000) + 'px', height: (bounds.h + 8000) + 'px'}); }
+
 // node heights after layout
 function measure() { for (const n of A.nodes) { const d = nodeEls.get(n.id); n._h = d.offsetHeight; } }
 
@@ -147,12 +151,16 @@ function applyEdgeVis() {
 }
 
 // ---------- view transform ----------
+let curLod = -1, curPct = -1, miniQueued = false;
 function apply() {
   world.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.s + ')';
+  // touch classes and text only when they change: a class write restyles every card
   const lod = view.s < 0.12 ? 0 : view.s < 0.3 ? 1 : view.s < 0.7 ? 2 : 3;
-  vp.className = 'lod' + lod;
-  $('#zoomlvl').textContent = 'масштаб ' + Math.round(view.s * 100) + '% · 0 показывает всю карту';
-  scheduleLazy(); drawMini();
+  if (lod !== curLod) { vp.classList.remove('lod' + curLod); vp.classList.add('lod' + lod); curLod = lod; }
+  const pct = Math.round(view.s * 100);
+  if (pct !== curPct) { $('#zoomlvl').textContent = 'масштаб ' + pct + '% · 0 показывает всю карту'; curPct = pct; }
+  scheduleLazy();
+  if (!miniQueued) { miniQueued = true; requestAnimationFrame(() => { miniQueued = false; drawMini(); }); }
 }
 function fit(x0, y0, w, h, pad = 60) {
   const W = vp.clientWidth, H = vp.clientHeight;
@@ -308,7 +316,9 @@ function select(id, fly = false) {
   if (selected) nodeEls.get(selected)?.classList.remove('sel');
   selected = id && byId.has(id) ? id : null;
   const near = new Set(selected ? [selected, ...neighbours(selected).map(x => x[0])] : []);
-  for (const [nid, d] of nodeEls) d.classList.toggle('faded', !!selected && !near.has(nid));
+  // one dim film over the map, the selected card and its neighbours sit above it
+  world.classList.toggle('focus', !!selected);
+  for (const [nid, d] of nodeEls) d.classList.toggle('near', near.has(nid));
   applyEdgeVis();
   if (!selected) { $('#panel').hidden = true; $('#panel').style.height = ''; history.replaceState(null, '', location.pathname); return; }
   nodeEls.get(selected).classList.add('sel');
@@ -549,19 +559,93 @@ $('#btn-help').onclick = () => { $('#help').hidden = false; };
 $('#grades').innerHTML = Object.entries(A.grades).map(([g, d]) => '<p><span class="badge g-' + g + '">' + g + '</span> <b>' + esc(d.label) + '.</b> ' + esc(d.desc) + '</p>').join('');
 window.addEventListener('resize', () => apply());
 
+// ---------- intro: a security monitor boots while every card picture loads ----------
+const wait = ms => new Promise(r => setTimeout(r, ms));
+function startIntro() {
+  const box = $('#intro'), log = $('#intro-log'), bar = $('#intro-bar'), pct = $('#intro-pct');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fast = localStorage.getItem('atlas.introSeen') === '1';
+  // tv noise: a tiny canvas scaled up, redrawn a few times per second
+  const cv = $('#intro-noise'), g = cv.getContext('2d'), img = g.createImageData(cv.width, cv.height);
+  let alive = true, noiseT = 0;
+  const noise = () => { const d = img.data; for (let i = 0; i < d.length; i += 4) { const v = Math.random() * 255 | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } g.putImageData(img, 0, 0); };
+  const tick = () => { if (!alive) return; noise(); noiseT = setTimeout(tick, 70); };
+  if (reduced) noise(); else tick();
+  // camera clock in the corner
+  const clock = () => { const t = new Date(); $('#intro-clock').textContent = t.toLocaleDateString('ru-RU') + ' ' + t.toLocaleTimeString('ru-RU'); };
+  clock(); const clockT = setInterval(clock, 1000);
+  let skip = false, onSkip; const skipped = new Promise(r => onSkip = r);
+  const doSkip = () => { if (skip) return; skip = true; onSkip(); };
+  box.addEventListener('pointerdown', doSkip); document.addEventListener('keydown', doSkip, {once: true});
+  const line = async (text, cls) => {
+    const d = el('div', cls || null); log.append(d);
+    if (reduced || fast || skip) { d.textContent = text; await wait(fast ? 40 : 0); return; }
+    for (let i = 1; i <= text.length; i++) { d.textContent = text.slice(0, i) + (i < text.length ? '_' : ''); await wait(12); }
+  };
+  const evN = A.nodes.reduce((s, n) => s + (n.ev || []).length, 0);
+  const script = (async () => {
+    await line('архив фазбера', 'hd');
+    await line('> система просмотра записей ......... ok');
+    await line('> досье на карте: ' + A.nodes.length + ' · улик: ' + evN);
+    await line('> кассет на полке: ' + Object.keys(sources).length);
+    await line('> загрузка записей');
+  })();
+  return {
+    skipped,
+    progress(done, total) { const p = total ? Math.round(done / total * 100) : 100; bar.style.width = p + '%'; pct.textContent = p + '% · ' + done + '/' + total; },
+    async finish() {
+      await Promise.race([script, skipped]);
+      if (!skip && !reduced) { await line('> cam 01 · сигнал есть', 'ok'); await wait(fast ? 120 : 420); }
+      localStorage.setItem('atlas.introSeen', '1');
+      box.classList.add('out'); vp.classList.add('crt-on');
+      await wait(reduced ? 300 : 560);
+      alive = false; clearTimeout(noiseT); clearInterval(clockT); document.removeEventListener('keydown', doSkip);
+      box.remove(); setTimeout(() => vp.classList.remove('crt-on'), 700);
+    },
+  };
+}
+
+// ---------- preload: every card picture is fetched and decoded before the map shows ----------
+function preload(onProgress) {
+  const urls = [...new Set(A.nodes.map(n => n.img && media[n.img] && (media[n.img].thumb || media[n.img].file)).filter(Boolean))];
+  let done = 0, next = 0;
+  if (onProgress) onProgress(0, urls.length);
+  const one = u => new Promise(res => {
+    const im = new Image(); im.onload = () => (im.decode ? im.decode().catch(() => {}) : Promise.resolve()).then(res); im.onerror = res; im.src = u;
+  }).then(() => { done++; if (onProgress) onProgress(done, urls.length); });
+  const worker = async () => { while (next < urls.length) await one(urls[next++]); };
+  return Promise.all(Array.from({length: 6}, worker)).then(() => {
+    for (const d of nodeEls.values()) { const im = d.querySelector('.img[data-src]'); if (im) { im.style.backgroundImage = 'url("' + im.dataset.src + '")'; im.removeAttribute('data-src'); } }
+  });
+}
+
 // ---------- boot ----------
 renderThreads(); renderUserNotes();
-requestAnimationFrame(() => {
-  measure(); drawEdges(); drawMiniBase();
+function route() {
   const h = location.hash;
-  if (h.startsWith('#n=') && byId.has(h.slice(3))) { home(false); select(h.slice(3), true); }
-  else if (h.startsWith('#a=')) { home(false); openLibrary(h.slice(3)); }
-  else { const start = A.start && byId.get(A.start); if (start) { home(false); } else home(false); }
+  home(false);
+  if (h.startsWith('#n=') && byId.has(h.slice(3))) select(h.slice(3), true);
+  else if (h.startsWith('#a=')) openLibrary(h.slice(3));
+}
+(async () => {
+  const SELFTEST = location.hash === '#selftest';
+  if (SELFTEST) $('#intro').remove();
+  // offline cache first: the worker claims the page, so the preload below already fills it
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  const intro = SELFTEST ? null : startIntro();
+  // card heights depend on the final fonts, so measure after they load
+  if (document.fonts) await document.fonts.ready;
+  measure(); drawEdges(); drawMiniBase(); sizeDim();
+  if (!SELFTEST) route(); else home(false);
+  // layout does not wait for pictures: card image boxes have a fixed aspect ratio
+  if (SELFTEST) { window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }}; selftest(); }
+  const loading = preload(intro ? intro.progress : null);
+  if (intro) { await Promise.race([loading, intro.skipped]); await intro.finish(); } else await loading;
   window.__atlasReady = true;
   // test hook: headless checks drive the view without the closure
   window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }};
-  // self-test for headless checks: overlaps and missing links
-  if (location.hash === '#selftest') {
+})();
+function selftest() {
     const r = A.nodes.map(n => ({id: n.id, x: n.x, y: n.y, w: n.w, h: nodeEls.get(n.id).offsetHeight}));
     const over = [];
     for (let i = 0; i < r.length; i++) for (let j = i + 1; j < r.length; j++) { const a = r[i], b = r[j]; if (a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h) over.push(a.id + '~' + b.id); }
@@ -575,6 +659,5 @@ requestAnimationFrame(() => {
     const textSpill = A.nodes.filter(n => { const d = nodeEls.get(n.id); return [...d.querySelectorAll('.t,.s,.k')].some(e => e.scrollWidth > e.clientWidth + 1); }).map(n => n.id);
     const barEls = [...document.querySelectorAll('#bar button, #q')]; const barH = new Set(barEls.map(e => Math.round(e.getBoundingClientRect().height))); const barF = new Set(barEls.map(e => getComputedStyle(e).fontSize)); const barMismatch = barH.size > 1 || barF.size > 1 ? {h: [...barH], f: [...barF]} : null;
     document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, barMismatch, overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
-  }
-});
+}
 })();

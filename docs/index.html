@@ -5,11 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#060508">
 <title>архив фазбера: сюжет fnaf с доказательствами</title>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="fonts.css?v=4638a8730e">
+<link rel="stylesheet" href="style.css?v=4638a8730e">
+<link rel="stylesheet" href="theme.css?v=4638a8730e">
 </head>
 <body>
+<!-- вступление: экран монитора, пока грузятся записи -->
+<div id="intro" aria-label="загрузка">
+  <canvas id="intro-noise" width="160" height="90"></canvas>
+  <div class="hud tl"><i class="rec"></i> rec · cam 01</div>
+  <div class="hud tr" id="intro-clock"></div>
+  <div class="term">
+    <div id="intro-log"></div>
+    <div class="bar"><i id="intro-bar"></i></div>
+    <div class="pct" id="intro-pct">0%</div>
+  </div>
+  <div class="hint">нажми, чтобы пропустить</div>
+</div>
+
 <div id="viewport" tabindex="0" aria-label="карта сюжета">
   <div id="world">
     <svg id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
@@ -80,7 +93,7 @@
 <canvas id="minimap" width="220" height="150" title="мини-карта"></canvas>
 <div id="zoomlvl"></div>
 
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=4638a8730e"></script>
+<script src="app.js?v=4638a8730e"></script>
 </body>
 </html>

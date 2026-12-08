@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import json
 import math
+import re
 import subprocess
 import sys
 from dataclasses import dataclass, field
@@ -288,7 +289,8 @@ def resolve_media(at: Atlas, public: bool) -> dict:
         pixel = bool(m.get("pixel"))
         ext = ".png" if pixel or src.suffix.lower() == ".png" else ".jpg"
         full = MEDIA_OUT / "full" / f"{mid}-{digest}{ext}"
-        thumb = MEDIA_OUT / "thumb" / f"{mid}-{digest}{ext}"
+        # миниатюры для карты в webp: фото с потерями, пиксель-арт без потерь
+        thumb = MEDIA_OUT / "thumb" / f"{mid}-{digest}.webp"
         if not full.exists():
             _magick(src, full, m.get("max", 1800), pixel)
         if not thumb.exists():
@@ -298,6 +300,11 @@ def resolve_media(at: Atlas, public: bool) -> dict:
         out[mid].update({"file": f"media/full/{full.name}", "thumb": f"media/thumb/{thumb.name}", "w": w, "h": h,
                          "ratio": f"{w}/{h}", "pixel": pixel})
         m["ratio_num"] = w / h
+    # устаревшие миниатюры (старый формат, удалённые картинки) не должны попадать в docs
+    keep_thumbs = {Path(v["thumb"]).name for v in out.values()}
+    for f in (MEDIA_OUT / "thumb").iterdir():
+        if f.name not in keep_thumbs:
+            f.unlink()
     return out
 
 
@@ -307,7 +314,27 @@ def _magick(src: Path, dst: Path, size: int, pixel: bool) -> None:
         args += ["-filter", "point", "-resize", f"{size}x{size}"]
     else:
         args += ["-resize", f"{size}x{size}>", "-strip", "-quality", "86"]
+    if dst.suffix == ".webp":
+        args += ["-define", "webp:lossless=true"] if pixel else ["-quality", "80"]
     subprocess.run(args + [str(dst)], check=True)
+
+
+def write_cache_version(data_js: Path) -> str:
+    """версия сборки: хэш данных и фронта; проставляется в ссылки index.html и в service worker"""
+    files = [data_js] + [DOCS / f for f in ("app.js", "style.css", "theme.css", "fonts.css")]
+    version = hashlib.sha1(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
+    index = DOCS / "index.html"
+    html = re.sub(r'(href|src)="((?:fonts|style|theme)\.css|data\.js|app\.js)(?:\?v=[0-9a-f]+)?"',
+                  lambda m: f'{m.group(1)}="{m.group(2)}?v={version}"', index.read_text())
+    index.write_text(html)
+    core = ["./", f"style.css?v={version}", f"theme.css?v={version}", f"fonts.css?v={version}",
+            f"data.js?v={version}", f"app.js?v={version}"]
+    core += [f"fonts/{f.name}" for f in sorted((DOCS / "fonts").glob("*.woff2"))]
+    core += [f"assets/{f.name}" for f in sorted((DOCS / "assets").glob("*.png"))]
+    sw = (ROOT / "tools" / "sw.js").read_text()
+    sw = sw.replace("__VERSION__", version).replace("__CORE__", json.dumps(core, ensure_ascii=False))
+    (DOCS / "sw.js").write_text(sw)
+    return version
 
 
 def _size(p: Path) -> tuple[int, int]:
@@ -362,8 +389,9 @@ def main() -> int:
         # один кегль на уровень: зона, кластер, дорожка; длинный заголовок переносится, а не ужимается
         r["fs"] = 90 if r.get("lane") else 92 if r.get("cluster") else 150
     (DOCS / "data.js").write_text("window.ATLAS = " + json.dumps(payload, ensure_ascii=False) + ";\n")
+    version = write_cache_version(DOCS / "data.js")
     print(f"узлов {len(nodes)}, связей {len(edges)}, регионов {len(regions)}, картинок {len(media)}, "
-          f"статей {len(at.articles)}, источников {len(at.sources)}")
+          f"статей {len(at.articles)}, источников {len(at.sources)}, версия кэша {version}")
     return 0
 
 
