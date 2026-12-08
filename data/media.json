@@ -362,17 +362,21 @@
   "path": "media/raw/covers/b-ff1-001.jpg",
   "title": "обложка: Fazbear Frights #1: Into the Pit",
   "author": "Scholastic (обложка издания)",
-  "license": "обложка книги, только локально",
+  "license": "обложка книги, для опознания издания",
   "kind": "cover",
-  "public": false
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
  },
  "cv-b-ff7": {
   "path": "media/raw/covers/b-ff7-001.jpg",
   "title": "обложка: Fazbear Frights #7: The Cliffs",
   "author": "Scholastic (обложка издания)",
-  "license": "обложка книги, только локально",
+  "license": "обложка книги, для опознания издания",
   "kind": "cover",
-  "public": false
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
  },
  "cv-b-tftp6": {
   "path": "media/raw/covers/b-tftp6-001.jpg",
@@ -394,9 +398,11 @@
   "path": "media/raw/covers/b-ff11-001.jpg",
   "title": "обложка: Fazbear Frights #11: Prankster",
   "author": "Scholastic (обложка издания)",
-  "license": "обложка книги, только локально",
+  "license": "обложка книги, для опознания издания",
   "kind": "cover",
-  "public": false
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
  },
  "cv-b-logbook": {
   "path": "media/raw/covers/b-logbook-01.jpg",
@@ -3090,5 +3096,95 @@
   "pixel": false,
   "fit": "contain",
   "src_url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/f/f9/MimiElevatorDrop.gif/revision/latest?cb=20250623210927"
+ },
+ "cv-b-ff2": {
+  "path": "media/raw/covers/b-ff2-001.jpg",
+  "title": "обложка: Fazbear Frights #2: Fetch",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff3": {
+  "path": "media/raw/covers/b-ff3-001.jpg",
+  "title": "обложка: Fazbear Frights #3: 1:35 AM",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff4": {
+  "path": "media/raw/covers/b-ff4-001.jpg",
+  "title": "обложка: Fazbear Frights #4: Step Closer",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff5": {
+  "path": "media/raw/covers/b-ff5-001.jpg",
+  "title": "обложка: Fazbear Frights #5: Bunny Call",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff6": {
+  "path": "media/raw/covers/b-ff6-001.jpg",
+  "title": "обложка: Fazbear Frights #6: Blackbird",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff8": {
+  "path": "media/raw/covers/b-ff8-001.jpg",
+  "title": "обложка: Fazbear Frights #8: Gumdrop Angel",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff9": {
+  "path": "media/raw/covers/b-ff9-001.jpg",
+  "title": "обложка: Fazbear Frights #9: The Puppet Carver",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff10": {
+  "path": "media/raw/covers/b-ff10-001.jpg",
+  "title": "обложка: Fazbear Frights #10: Friendly Face",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
+ },
+ "cv-b-ff12": {
+  "path": "media/raw/covers/b-ff12-001.jpg",
+  "title": "обложка: Fazbear Frights #12: Felix the Shark",
+  "author": "Scholastic (обложка издания)",
+  "license": "обложка книги, для опознания издания",
+  "kind": "cover",
+  "public": true,
+  "pixel": false,
+  "fit": "contain"
  }
 }
