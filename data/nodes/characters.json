@@ -472,7 +472,7 @@
   "title": "Шарлотта «Чарли» Эмили",
   "sub": "дочь Генри, Puppet",
   "short": "Ребёнок, убитый у дверей пиццерии. Её дух в Марионетке «даёт жизнь» другим.",
-  "body": "Мини-игра FNAF2 «Take Cake to the Children»: ребёнок плачет снаружи у двери (дождя в этой мини-игре нет, он появится позже, в Security Puppet из FFPS), подъезжает фиолетовая машина, ребёнка убивают. «Give Gifts, Give Life»: Марионетка надевает маски на тела детей. Монолог Генри в FFPS обращается к дочери, которая «вернулась» и защищает невинных.\n\nВ книгах Чарли главная героиня трилогии Silver Eyes, но там у неё другая судьба. Фильм 2 (2025) показывает её смерть иначе.\n\n### фан-арт\n* [stages of grief](https://www.tumblr.com/frosted-co0kies/807091962737983488/stages-of-grief), автор [frosted-co0kies](https://www.tumblr.com/frosted-co0kies), Tumblr\n* [the agony that comes from inside (happy birthday charlie)](https://psiirockin.tumblr.com/post/750399597932904448/the-agony-that-comes-from-inside-happy-birthday), автор [psiirockin](https://psiirockin.tumblr.com), Tumblr",
+  "body": "Мини-игра FNAF2 «Take Cake to the Children»: ребёнок плачет снаружи у двери (дождя в этой мини-игре нет, он появится позже, в Security Puppet из FFPS), подъезжает фиолетовая машина, ребёнка убивают. «Give Gifts, Give Life»: Марионетка надевает маски на тела детей. Монолог Генри в FFPS обращается к дочери, которая «вернулась» и защищает невинных.\n\nВ книгах Чарли главная героиня трилогии Silver Eyes, но там у неё другая судьба. У фильмов своя континуальность.\n\n### фан-арт\n* [stages of grief](https://www.tumblr.com/frosted-co0kies/807091962737983488/stages-of-grief), автор [frosted-co0kies](https://www.tumblr.com/frosted-co0kies), Tumblr\n* [the agony that comes from inside (happy birthday charlie)](https://psiirockin.tumblr.com/post/750399597932904448/the-agony-that-comes-from-inside-happy-birthday), автор [psiirockin](https://psiirockin.tumblr.com), Tumblr",
   "threads": [
    "th-henry"
   ],
@@ -513,39 +513,11 @@
     "note": "Медведь с ночи исчезновения Майкла тоже был жёлтым (золотой Фредбер), то есть первоисточник связывает два похищения через жёлтые костюмы."
    },
    {
-    "s": "g-world",
-    "loc": "кадр frame_27 (cinematic (800x480)), события 121, 128, 144",
-    "q": "Play along for now. You are being pulled on a string for his amusement. The one who pulls the strings is always watching. He allows you to progress. Don't be deceived by the one pulling the strings.",
-    "note": "В катсцене World говорится о том, кто \"pulls the strings\" и наблюдает за игроком; это образ кукловода (в концовках Scott Cawthon (Boss) говорит о себе как о puppet-master). Прямой связи с Марионеткой по тексту нет. Говорит: неизвестный персонаж катсцены (по дампу не назван).",
-    "g": "A"
-   },
-   {
-    "s": "g-world",
-    "loc": "кадр frame_20 (ending 1 (800x480)), события 12, 14",
-    "q": "You beat an imaginary monster in an imaginary game, without taking any risks, and without finding anything interesting. So great job. I am still in control of you, and I say that you are finished here. You did away with a pretty powerful creation, but as for me- I remain out of your reach.",
-    "note": "Концовка 1 FNAF World: игрок побеждает \"imaginary monster\", но говорящий остается \"in control\" и \"out of your reach\". Первая из трех концовок, где кукловод сохраняет контроль. Говорит: неизвестный говорящий в концовке 1 (по дампу не назван).",
-    "g": "A"
-   },
-   {
     "s": "g-ucn",
     "loc": "кадр frame_01 (Frame 1 (1920x1080)), события 402",
     "q": "Marionette: Keep his music box wound or he will come to get you! The global music box also works against him.",
     "note": "Марионетка приходит, если музыкальная шкатулка не заведена. Это правило из FNAF2, перенесенное в UCN без изменений. Говорит: подсказка в игре (help text, frame_01).",
     "g": "A"
-   },
-   {
-    "s": "g-world",
-    "loc": "страница вики «Scott Cawthon (Boss)», блок цитат",
-    "q": "It was fun being the puppet-master, but now I grow weary. It’s time to put you back in your place.",
-    "note": "Scott Cawthon (Boss) по вики: быть кукловодом было весело, но теперь он устал и вернет игрока на место. Говорит: Scott Cawthon (Boss, FNaF World, по вики).",
-    "g": "B"
-   },
-   {
-    "s": "g-world",
-    "loc": "страница вики «Endings (FW)», блок цитат",
-    "q": "It was fun being the puppet master, but now I grow weary. It is time to put you in your place.",
-    "note": "Концовка FNaF World: Animdude говорит, что быть кукловодом было весело, но теперь он устал и поставит игрока на место. Говорит: Animdude (по вики, концовка FNaF World).",
-    "g": "B"
    }
   ],
   "img": "wk-charlie-emily",

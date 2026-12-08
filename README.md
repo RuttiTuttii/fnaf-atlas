@@ -20,13 +20,13 @@
 ## <img src="assets/icons/map.svg" width="20" height="20" valign="middle" /> what is inside
 
 * **299 cards on one map:** 104 timeline events, 72 theories, 26 minigames, 25 plot holes, 21 characters, 5 myths
-* **1123 graded pieces of evidence:** A game files (726), B official books and the author's words (256), C wiki and fan reconstructions (38), D pure theory (3)
+* **1108 graded pieces of evidence:** A primary source: game file, frame or text, book text, a verified Scott post (802); B checkable retelling: wiki transcript or datamine with an exact place (259); C a theorist's analysis (42); D rumor or meme (5)
 * **378 sources:** games, books, Scott's interviews and posts, videos with timestamps
-* **279 cards with art:** sprites and scenes built straight from the game files, official wiki stills for the 3D games
+* **268 cards with art:** sprites and scenes built straight from the game files, official wiki stills for the 3D games
 
 ## <img src="assets/icons/clock.svg" width="20" height="20" valign="middle" /> timeline by person
 
-lanes follow people: William, Henry, Michael, the Crying Child, Elizabeth, the victims, the guards, the Murrays, Vanessa and the company. every event has a year, a place and a label: **firm**, **reconstruction** or **disputed**.
+lanes follow people: William, Henry, Michael, the Crying Child, Elizabeth, the victims, the guards, the Murrays, Vanessa and the company. every event has a year, a place and two labels: how firm the event itself is and how firm its place in time is, each **firm**, **reconstruction** or **disputed**. the build only lets an event be firm when it has a grade A piece of evidence.
 
 ## <img src="assets/icons/puzzle.svg" width="20" height="20" valign="middle" /> plot holes
 
