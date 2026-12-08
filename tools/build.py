@@ -334,7 +334,7 @@ def main() -> int:
         print(f"ошибка сборки: {exc}", file=sys.stderr)
         return 1
     keep = ("id", "kind", "title", "sub", "short", "body", "verdict", "x", "y", "w", "h", "img", "gallery", "year",
-            "threads", "ev", "status", "aliases", "article")
+            "threads", "ev", "status", "aliases", "article", "sure", "when")
     nodes = []
     for n in at.nodes:
         o = {k: n[k] for k in keep if k in n}
@@ -343,6 +343,11 @@ def main() -> int:
         if "gallery" in o:
             o["gallery"] = [g for g in o["gallery"] if g in media]
         nodes.append(o)
+    # метка «твёрдо» у события держится только на улике уровня A
+    weak = [n["id"] for n in nodes if n.get("sure") == "твёрдо"
+            and not any((e.get("g") or at.sources.get(e.get("s"), {}).get("grade")) == "A" for e in n.get("ev", []))]
+    if weak:
+        sys.exit(f"метка «твёрдо» без улики A: {', '.join(weak)}")
     payload = {
         "meta": {"title": "атлас сюжета fnaf", "public": args.public},
         "grades": GRADES,
@@ -354,9 +359,8 @@ def main() -> int:
         "start": at.layout.get("start"),
     }
     for r in regions:
-        # заголовок региона не шире самого региона: около 0.62 em на символ
-        size = 120 if not r.get("lane") else 90
-        r["fs"] = int(max(40, min(size, (r["w"] - 120) / (0.62 * max(1, len(r["title"]))))))
+        # один кегль на уровень: зона, кластер, дорожка; длинный заголовок переносится, а не ужимается
+        r["fs"] = 90 if r.get("lane") else 92 if r.get("cluster") else 150
     (DOCS / "data.js").write_text("window.ATLAS = " + json.dumps(payload, ensure_ascii=False) + ";\n")
     print(f"узлов {len(nodes)}, связей {len(edges)}, регионов {len(regions)}, картинок {len(media)}, "
           f"статей {len(at.articles)}, источников {len(at.sources)}")

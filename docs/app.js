@@ -64,6 +64,12 @@ function credit(md) {
   return esc(md.title || '') + (who ? ' · автор: ' + who : '') + src + (md.license ? ' · ' + esc(md.license) : '');
 }
 
+const MARK_CLS = {'твёрдо': 'm-firm', 'реконструкция': 'm-rec', 'спорно': 'm-disp'};
+function marks(n) {
+  return (n.sure ? '<span class="' + (MARK_CLS[n.sure] || '') + '">событие: ' + esc(n.sure) + '</span>' : '') +
+    (n.when ? '<span class="' + (MARK_CLS[n.when] || '') + '">дата: ' + esc(n.when) + '</span>' : '');
+}
+
 // ---------- build map DOM ----------
 const regionsEl = $('#regions'), nodesEl = $('#nodes');
 for (const r of A.regions) {
@@ -94,6 +100,8 @@ for (const n of A.nodes) {
   const tx = el('div', 'tx');
   const k = el('div', 'k'); k.innerHTML = esc(KIND[n.kind] || n.kind) + (n.status ? ' <span class="badge st-' + n.status + '">' + esc(STATUS[n.status] || n.status) + '</span>' : '') + (n.year ? '<span class="yr">' + esc(n.year) + '</span>' : '');
   tx.append(k, el('div', 't', esc(n.title)));
+  // event cards carry two marks: how firm the event is and how firm its date is
+  if (n.sure || n.when) tx.append(el('div', 'lbl', marks(n)));
   if (n.sub) tx.append(el('div', 's', esc(n.sub)));
   if (n.short) tx.append(el('div', 'b', inline(n.short)));
   d.append(tx);
@@ -166,45 +174,113 @@ function animateTo(target, ms = 450) {
 }
 function flyToNode(id, zoom = 0.9) {
   const n = byId.get(id); if (!n) return;
-  const W = vp.clientWidth, H = vp.clientHeight, panelW = $('#panel').hidden ? 0 : Math.min(560, W * .94);
-  const s = zoom, cx = n.x + n.w / 2, cy = n.y + (n._h || 200) / 2;
-  animateTo({s, x: (W - panelW) / 2 - cx * s, y: H / 2 - cy * s});
+  const W = vp.clientWidth, H = vp.clientHeight, open = !$('#panel').hidden, sheet = open && mobile();
+  const panelW = open && !sheet ? Math.min(560, W * .94) : 0, panelH = sheet ? $('#panel').getBoundingClientRect().height : 0;
+  const top = sheet ? 96 : 0, availH = H - panelH - top;
+  // on a phone fit the card into the strip above the sheet
+  const s = sheet ? Math.min(zoom, (W - 24) / n.w, availH / ((n._h || 300) + 40)) : zoom;
+  const cx = n.x + n.w / 2, cy = n.y + (n._h || 200) / 2;
+  animateTo({s, x: (W - panelW) / 2 - cx * s, y: top + availH / 2 - cy * s});
 }
 function home(animated = true) { const save = {...view}; fit(bounds.x0, bounds.y0, bounds.w, bounds.h); const t = {...view}; if (animated) { view = save; animateTo(t); } else apply(); }
 
-// ---------- input: pan/zoom ----------
-let drag = null; const pointers = new Map();
+// ---------- input: pan, pinch, inertia, double tap, long press ----------
+let drag = null, inertia = 0, pressT = 0, lastTap = null, lastPointer = 'mouse';
+const pointers = new Map();
+const isTouch = e => e.pointerType === 'touch' || e.pointerType === 'pen';
+const clampS = s => Math.max(0.02, Math.min(3, s));
+const mobile = () => matchMedia('(max-width: 760px)').matches;
+// restart the gesture from the fingers still down, so lifting one finger never jumps the map
+function rebase() {
+  if (!drag) return;
+  const pts = [...pointers.values()];
+  drag.hist = [];
+  if (pts.length >= 2) { const [p, q] = pts; drag.pinch = {d: Math.hypot(p.x - q.x, p.y - q.y) || 1, s: view.s, cx: (p.x + q.x) / 2, cy: (p.y + q.y) / 2, vx: view.x, vy: view.y}; }
+  else if (pts.length === 1) { drag.pinch = null; drag.x = pts[0].x; drag.y = pts[0].y; drag.vx = view.x; drag.vy = view.y; }
+}
+function stopInertia() { if (inertia) cancelAnimationFrame(inertia); inertia = 0; }
 vp.addEventListener('pointerdown', e => {
   if (e.target.closest('.unote')) return;
+  stopInertia(); lastPointer = e.pointerType;
   vp.setPointerCapture(e.pointerId); pointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
-  drag = {x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: 0, target: e.target, alt: e.altKey};
-  if (pointers.size === 2) { const [p, q] = [...pointers.values()]; drag.pinch = {d: Math.hypot(p.x - q.x, p.y - q.y), s: view.s, cx: (p.x + q.x) / 2, cy: (p.y + q.y) / 2, vx: view.x, vy: view.y}; }
+  if (!drag) drag = {x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: 0, target: e.target, alt: e.altKey, hist: []};
+  rebase();
+  if (pointers.size > 1) drag.moved = 99;
+  clearTimeout(pressT);
+  // long press on empty map drops a user note (touch replacement for alt + click)
+  if (isTouch(e) && pointers.size === 1 && !e.target.closest('.node')) {
+    const x = e.clientX, y = e.clientY;
+    pressT = setTimeout(() => { if (drag && drag.moved <= 8 && pointers.size === 1) { drag.moved = 99; drag.longpress = true; if (navigator.vibrate) navigator.vibrate(15); addUserNote((x - view.x) / view.s, (y - view.y) / view.s); } }, 550);
+  }
 });
 vp.addEventListener('pointermove', e => {
-  if (!drag) return; pointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
-  if (drag.pinch && pointers.size === 2) { const [p, q] = [...pointers.values()]; const d = Math.hypot(p.x - q.x, p.y - q.y); const s = clampS(drag.pinch.s * d / drag.pinch.d);
-    const wx = (drag.pinch.cx - drag.pinch.vx) / drag.pinch.s, wy = (drag.pinch.cy - drag.pinch.vy) / drag.pinch.s; view = {s, x: drag.pinch.cx - wx * s, y: drag.pinch.cy - wy * s}; drag.moved = 99; apply(); return; }
-  const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.moved = Math.max(drag.moved, Math.abs(dx) + Math.abs(dy));
-  if (drag.moved > 4) { vp.classList.add('drag'); world.classList.add('moving'); view.x = drag.vx + dx; view.y = drag.vy + dy; apply(); }
+  if (!drag || !pointers.has(e.pointerId)) return;
+  pointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+  if (drag.pinch && pointers.size >= 2) {
+    const [p, q] = [...pointers.values()], P = drag.pinch;
+    const d = Math.hypot(p.x - q.x, p.y - q.y), s = clampS(P.s * d / P.d);
+    const cx = (p.x + q.x) / 2, cy = (p.y + q.y) / 2;
+    const wx = (P.cx - P.vx) / P.s, wy = (P.cy - P.vy) / P.s;
+    // zoom around the start midpoint and follow the midpoint, so two fingers can also pan
+    view = {s, x: cx - wx * s, y: cy - wy * s}; drag.moved = 99; clearTimeout(pressT);
+    world.classList.add('moving'); apply(); return;
+  }
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  drag.moved = Math.max(drag.moved, Math.abs(dx) + Math.abs(dy));
+  if (drag.moved > (isTouch(e) ? 8 : 4)) {
+    clearTimeout(pressT); vp.classList.add('drag'); world.classList.add('moving');
+    view.x = drag.vx + dx; view.y = drag.vy + dy; apply();
+    drag.hist.push({t: performance.now(), x: e.clientX, y: e.clientY}); if (drag.hist.length > 6) drag.hist.shift();
+  }
 });
 const endDrag = e => {
-  pointers.delete(e.pointerId); if (!drag) return; vp.classList.remove('drag'); world.classList.remove('moving');
-  if (drag.moved <= 4 && pointers.size === 0) click(drag.target, e, drag.alt);
-  if (pointers.size === 0) drag = null;
+  if (!pointers.has(e.pointerId)) return;
+  pointers.delete(e.pointerId); clearTimeout(pressT);
+  if (!drag) return;
+  if (pointers.size > 0) { rebase(); return; }
+  vp.classList.remove('drag'); world.classList.remove('moving');
+  const d = drag; drag = null;
+  if (d.moved <= (isTouch(e) ? 8 : 4) && !d.longpress && e.type === 'pointerup') tap(d.target, e, d.alt);
+  else if (!d.longpress) fling(d.hist);
 };
 vp.addEventListener('pointerup', endDrag); vp.addEventListener('pointercancel', endDrag);
-const clampS = s => Math.max(0.02, Math.min(3, s));
+// kinetic pan after a flick
+function fling(h) {
+  if (h.length < 2) return;
+  const a = h[0], b = h[h.length - 1], dt = b.t - a.t;
+  if (dt <= 0 || performance.now() - b.t > 90) return;
+  let vx = (b.x - a.x) / dt * 16, vy = (b.y - a.y) / dt * 16;
+  if (Math.hypot(vx, vy) < 2) return;
+  world.classList.add('moving');
+  const step = () => {
+    vx *= 0.93; vy *= 0.93;
+    if (Math.abs(vx) + Math.abs(vy) < 0.4) { inertia = 0; world.classList.remove('moving'); return; }
+    view.x += vx; view.y += vy; apply(); inertia = requestAnimationFrame(step);
+  };
+  inertia = requestAnimationFrame(step);
+}
+function zoomAt(x, y, k) { const s = clampS(view.s * k); return {s, x: x - (x - view.x) * s / view.s, y: y - (y - view.y) * s / view.s}; }
+function tap(target, e, alt) {
+  const now = performance.now();
+  // double tap zooms in around the finger; the first tap already selected or cleared
+  if (isTouch(e) && lastTap && now - lastTap.t < 320 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 40) {
+    lastTap = null; animateTo(zoomAt(e.clientX, e.clientY, 2.2), 260); return;
+  }
+  lastTap = isTouch(e) ? {t: now, x: e.clientX, y: e.clientY} : null;
+  click(target, e, alt);
+}
 vp.addEventListener('wheel', e => {
-  e.preventDefault();
+  e.preventDefault(); stopInertia();
   const k = Math.exp(-(e.ctrlKey ? e.deltaY * 3 : e.deltaY) * 0.0015);
   const s = clampS(view.s * k), r = vp.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
   view.x = mx - (mx - view.x) * (s / view.s); view.y = my - (my - view.y) * (s / view.s); view.s = s; apply();
 }, {passive: false});
-vp.addEventListener('dblclick', e => { const d = e.target.closest('.node'); if (d) flyToNode(d.dataset.id, 1.2); });
+// touch browsers may synthesize dblclick after a double tap: the tap handler already zoomed
+vp.addEventListener('dblclick', e => { if (lastPointer !== 'mouse') return; const d = e.target.closest('.node'); if (d) flyToNode(d.dataset.id, 1.2); });
 
 function click(target, e, alt) {
   const d = target.closest && target.closest('.node');
-  if (d) { select(d.dataset.id); return; }
+  if (d) { select(d.dataset.id, mobile()); return; }
   if (alt) { addUserNote((e.clientX - view.x) / view.s, (e.clientY - view.y) / view.s); return; }
   select(null);
 }
@@ -234,7 +310,7 @@ function select(id, fly = false) {
   const near = new Set(selected ? [selected, ...neighbours(selected).map(x => x[0])] : []);
   for (const [nid, d] of nodeEls) d.classList.toggle('faded', !!selected && !near.has(nid));
   applyEdgeVis();
-  if (!selected) { $('#panel').hidden = true; history.replaceState(null, '', location.pathname); return; }
+  if (!selected) { $('#panel').hidden = true; $('#panel').style.height = ''; history.replaceState(null, '', location.pathname); return; }
   nodeEls.get(selected).classList.add('sel');
   history.replaceState(null, '', '#n=' + selected);
   renderPanel(byId.get(selected));
@@ -253,6 +329,7 @@ function renderPanel(n) {
   const b = $('#panel-body'); const m = n.img && media[n.img];
   let h = '<div class="meta">' + esc(KIND[n.kind] || n.kind) + (n.year ? ' · ' + esc(n.year) : '') + (n.status ? ' · <span class="st-' + n.status + '">' + esc(STATUS[n.status]) + '</span>' : '') + '</div>';
   h += '<h1>' + esc(n.title) + '</h1>' + (n.sub ? '<div class="credit">' + esc(n.sub) + '</div>' : '');
+  if (n.sure || n.when) h += '<div class="lbl">' + marks(n) + '</div>';
   if (n.aliases && n.aliases.length) h += '<div class="credit">также: ' + esc(n.aliases.join(', ')) + '</div>';
   if (m) h += '<img class="hero" src="' + esc(m.file) + '" data-media="' + esc(n.img) + '" alt="' + esc(m.title) + '"><div class="credit">' + credit(m) + '</div>';
   if (n.threads && n.threads.length) h += '<div class="chips" style="margin-top:10px">' + n.threads.map(t => threadById.get(t)).filter(Boolean).map(t => '<span class="chip" style="border-color:' + t.color + '">' + esc(t.title) + '</span>').join('') + '</div>';
@@ -305,7 +382,7 @@ function openLibrary(id) {
   const lib = $('#library'), toc = $('#lib-toc');
   const groups = {}; for (const a of A.articles) (groups[a.group] = groups[a.group] || []).push(a);
   toc.innerHTML = Object.entries(groups).map(([g, list]) => '<h4>' + esc(g) + '</h4>' + list.map(a => '<a href="#a=' + a.id + '" data-a="' + a.id + '">' + esc(a.title) + '</a>').join('')).join('');
-  toc.querySelectorAll('a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); showArticle(a.dataset.a); }));
+  toc.querySelectorAll('a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); showArticle(a.dataset.a); lib.classList.remove('toc-open'); }));
   lib.hidden = false; showArticle(id || A.articles[0]?.id);
 }
 function showArticle(id) {
@@ -331,16 +408,87 @@ function openLightbox(id) {
   const m = media[id]; if (!m) return;
   const img = $('#lb-img'), st = $('#lb-stage');
   $('#lightbox').hidden = false; $('#lb-cap').innerHTML = credit(m);
-  img.onload = () => { const W = st.clientWidth, H = st.clientHeight; const s = Math.min(W / img.naturalWidth, H / img.naturalHeight, 4); lb = {s, x: (W - img.naturalWidth * s) / 2, y: (H - img.naturalHeight * s) / 2}; lbApply(); };
+  img.onload = () => lbFit();
   img.src = m.file;
   img.style.imageRendering = m.pixel ? 'pixelated' : 'auto';
 }
+// fit the picture into the stage and remember that scale for gestures
+function lbFit() { const img = $('#lb-img'), st = $('#lb-stage'); if (!img.naturalWidth) return; const W = st.clientWidth, H = st.clientHeight; const s = Math.min(W / img.naturalWidth, H / img.naturalHeight, 4); lb = {s, fit: s, x: (W - img.naturalWidth * s) / 2, y: (H - img.naturalHeight * s) / 2}; lbApply(); }
 function lbApply() { $('#lb-img').style.transform = 'translate(' + lb.x + 'px,' + lb.y + 'px) scale(' + lb.s + ')'; }
-(() => { const st = $('#lb-stage'); let d = null;
-  st.addEventListener('wheel', e => { e.preventDefault(); const k = Math.exp(-e.deltaY * 0.0015), s = Math.max(.05, Math.min(20, lb.s * k)), r = st.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; lb.x = mx - (mx - lb.x) * (s / lb.s); lb.y = my - (my - lb.y) * (s / lb.s); lb.s = s; lbApply(); }, {passive: false});
-  st.addEventListener('pointerdown', e => { d = {x: e.clientX - lb.x, y: e.clientY - lb.y}; st.setPointerCapture(e.pointerId); });
-  st.addEventListener('pointermove', e => { if (d) { lb.x = e.clientX - d.x; lb.y = e.clientY - d.y; lbApply(); } });
-  st.addEventListener('pointerup', () => d = null);
+(() => {
+  // lightbox gestures: drag, wheel, pinch, double tap toggles zoom, swipe down at fit size closes
+  const st = $('#lb-stage'), pts = new Map(); let g = null, lastT = 0;
+  const clampL = s => Math.max(.05, Math.min(20, s));
+  const base = () => {
+    const p = [...pts.values()];
+    if (p.length >= 2) { const [a, b] = p; g = {pinch: {d: Math.hypot(a.x - b.x, a.y - b.y) || 1, s: lb.s, cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2, x: lb.x, y: lb.y}}; }
+    else if (p.length === 1) g = {ox: p[0].x - lb.x, oy: p[0].y - lb.y, sx: p[0].x, sy: p[0].y, s0: lb.s, moved: 0, pinched: g && (g.pinch || g.pinched)};
+    else g = null;
+  };
+  st.addEventListener('wheel', e => { e.preventDefault(); const k = Math.exp(-e.deltaY * 0.0015), s = clampL(lb.s * k), r = st.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top; lb.x = mx - (mx - lb.x) * (s / lb.s); lb.y = my - (my - lb.y) * (s / lb.s); lb.s = s; lbApply(); }, {passive: false});
+  st.addEventListener('pointerdown', e => { st.setPointerCapture(e.pointerId); pts.set(e.pointerId, {x: e.clientX, y: e.clientY}); base(); });
+  st.addEventListener('pointermove', e => {
+    if (!pts.has(e.pointerId) || !g) return; pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    const r = st.getBoundingClientRect();
+    if (g.pinch && pts.size >= 2) { const [a, b] = [...pts.values()], P = g.pinch; const s = clampL(P.s * Math.hypot(a.x - b.x, a.y - b.y) / P.d);
+      const wx = (P.cx - r.left - P.x) / P.s, wy = (P.cy - r.top - P.y) / P.s, cx = (a.x + b.x) / 2 - r.left, cy = (a.y + b.y) / 2 - r.top;
+      lb = {...lb, s, x: cx - wx * s, y: cy - wy * s}; lbApply(); return; }
+    if (g.pinch) return;
+    lb.x = e.clientX - g.ox; lb.y = e.clientY - g.oy; g.moved = Math.max(g.moved, Math.hypot(e.clientX - g.sx, e.clientY - g.sy)); lbApply();
+  });
+  const up = e => {
+    if (!pts.has(e.pointerId)) return; pts.delete(e.pointerId);
+    const was = g; base(); if (pts.size || !was || was.pinch || was.pinched) return;
+    const dy = e.clientY - was.sy, dx = e.clientX - was.sx;
+    if (e.pointerType !== 'mouse' && was.s0 <= lb.fit * 1.05 && dy > 110 && Math.abs(dx) < 90) { $('#lightbox').hidden = true; return; }
+    if (was.moved < 8) {
+      const now = performance.now();
+      if (e.pointerType !== 'mouse' && now - lastT < 320) { lastT = 0;
+        if (lb.s > lb.fit * 1.3) lbFit(); else { const r = st.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, k = 2.5; lb.x = mx - (mx - lb.x) * k; lb.y = my - (my - lb.y) * k; lb.s *= k; lbApply(); }
+      } else lastT = now;
+    }
+  };
+  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+})();
+
+// ---------- bottom sheet (phones): drag the strip or pull down from the top of the dossier ----------
+(() => {
+  const panel = $('#panel'); let sh = null;
+  panel.addEventListener('touchstart', e => {
+    if (!mobile() || e.touches.length !== 1) return;
+    const grab = !!e.target.closest('.grab'); if (!grab && panel.scrollTop > 0) return;
+    sh = {y: e.touches[0].clientY, h: panel.getBoundingClientRect().height, grab, active: false};
+  }, {passive: true});
+  panel.addEventListener('touchmove', e => {
+    if (!sh) return; const dy = e.touches[0].clientY - sh.y;
+    if (!sh.active) { if (Math.abs(dy) < 6) return; if (!sh.grab && dy < 0) { sh = null; return; } sh.active = true; panel.style.transition = 'none'; }
+    e.preventDefault();
+    panel.style.height = Math.max(90, Math.min(innerHeight * .94, sh.h - dy)) + 'px';
+  }, {passive: false});
+  const end = () => {
+    if (!sh) return; const s = sh; sh = null; if (!s.active) return;
+    panel.style.transition = ''; const h = panel.getBoundingClientRect().height, H = innerHeight;
+    // three stops: closed, half, almost full screen
+    if (h < H * .3) select(null); else if (h > H * .72 || (h > s.h + 40 && h > H * .5)) panel.style.height = Math.round(H * .94) + 'px'; else panel.style.height = '';
+  };
+  panel.addEventListener('touchend', end); panel.addEventListener('touchcancel', end);
+})();
+
+// ---------- library drawer (phones): button or horizontal swipe ----------
+(() => {
+  const lib = $('#library'); let sw = null;
+  $('#lib-menu').addEventListener('click', () => lib.classList.toggle('toc-open'));
+  lib.addEventListener('touchstart', e => { if (!mobile() || e.touches.length !== 1) return; sw = {x: e.touches[0].clientX, y: e.touches[0].clientY}; }, {passive: true});
+  // a horizontal swipe belongs to the drawer, not to browser history navigation
+  lib.addEventListener('touchmove', e => {
+    if (!sw || e.touches.length !== 1) return; const dx = e.touches[0].clientX - sw.x, dy = e.touches[0].clientY - sw.y;
+    if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) e.preventDefault();
+  }, {passive: false});
+  lib.addEventListener('touchend', e => {
+    if (!sw) return; const t = e.changedTouches[0], dx = t.clientX - sw.x, dy = t.clientY - sw.y; sw = null;
+    if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.6) return;
+    lib.classList.toggle('toc-open', dx > 0);
+  });
 })();
 
 // ---------- user notes (localStorage) ----------
@@ -410,6 +558,8 @@ requestAnimationFrame(() => {
   else if (h.startsWith('#a=')) { home(false); openLibrary(h.slice(3)); }
   else { const start = A.start && byId.get(A.start); if (start) { home(false); } else home(false); }
   window.__atlasReady = true;
+  // test hook: headless checks drive the view without the closure
+  window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }};
   // self-test for headless checks: overlaps and missing links
   if (location.hash === '#selftest') {
     const r = A.nodes.map(n => ({id: n.id, x: n.x, y: n.y, w: n.w, h: nodeEls.get(n.id).offsetHeight}));

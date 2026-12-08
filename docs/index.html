@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060508">
 <title>архив фазбера: сюжет fnaf с доказательствами</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
@@ -19,10 +20,10 @@
 </div>
 
 <header id="bar">
-  <button id="btn-home" class="logo" title="вся карта (0)">архив фазбера</button>
-  <button id="btn-story" title="весь сюжет по порядку (p)">весь сюжет по порядку</button>
+  <button id="btn-home" class="logo" title="вся карта (0)"><span class="full">архив фазбера</span><span class="short">архив</span></button>
+  <button id="btn-story" title="весь сюжет по порядку (p)"><span class="full">весь сюжет по порядку</span><span class="short">сюжет</span></button>
   <div class="search">
-    <input id="q" type="search" placeholder="поиск: персонаж, игра, теория, цитата  (/)" autocomplete="off">
+    <input id="q" type="search" placeholder="поиск: персонаж, игра, теория, цитата  (/)" autocomplete="off" enterkeyhint="search">
     <ol id="results" hidden></ol>
   </div>
   <button id="btn-threads" title="нити (t)">нити</button>
@@ -34,11 +35,13 @@
 <aside id="threads" class="drop" hidden></aside>
 
 <aside id="panel" hidden>
+  <div class="grab" aria-hidden="true"></div>
   <button class="close" data-close="panel" title="закрыть (esc)">×</button>
   <div id="panel-body"></div>
 </aside>
 
 <section id="library" class="overlay" hidden>
+  <button id="lib-menu" type="button">статьи</button>
   <nav id="lib-toc"></nav>
   <article id="lib-doc"></article>
   <button class="close" data-close="library" title="закрыть (esc)">×</button>
@@ -58,11 +61,16 @@
 <section id="help" class="overlay small" hidden>
   <h2>управление</h2>
   <ul>
-    <li><b>перетаскивание</b> двигает карту, <b>колесо</b> или щипок меняют масштаб</li>
-    <li><b>клик по карточке</b> открывает досье: доказательства, оценки источников, связи</li>
-    <li><b>двойной клик</b> по карточке приближает к ней</li>
-    <li><b>alt + клик</b> по пустому месту ставит свою пометку, она хранится в браузере</li>
-    <li><b>p</b> весь сюжет по порядку, <b>/</b> поиск, <b>t</b> нити, <b>l</b> библиотека, <b>s</b> источники, <b>0</b> вся карта, <b>esc</b> закрыть</li>
+    <li class="desk"><b>перетаскивание</b> двигает карту, <b>колесо</b> или щипок меняют масштаб</li>
+    <li class="desk"><b>клик по карточке</b> открывает досье: доказательства, оценки источников, связи</li>
+    <li class="desk"><b>двойной клик</b> по карточке приближает к ней</li>
+    <li class="desk"><b>alt + клик</b> по пустому месту ставит свою пометку, она хранится в браузере</li>
+    <li class="touch"><b>один палец</b> двигает карту, после броска она катится по инерции</li>
+    <li class="touch"><b>щипок</b> меняет масштаб, <b>двойной тап</b> приближает в точке касания</li>
+    <li class="touch"><b>тап по карточке</b> открывает досье снизу: потяни за полоску вверх, чтобы развернуть, вниз, чтобы закрыть</li>
+    <li class="touch"><b>долгое нажатие</b> на пустом месте ставит свою пометку</li>
+    <li class="touch">в библиотеке <b>свайп вправо</b> открывает список статей, в картинке <b>свайп вниз</b> закрывает её</li>
+    <li class="desk"><b>p</b> весь сюжет по порядку, <b>/</b> поиск, <b>t</b> нити, <b>l</b> библиотека, <b>s</b> источники, <b>0</b> вся карта, <b>esc</b> закрыть</li>
   </ul>
   <h3>оценки достоверности</h3>
   <div id="grades"></div>

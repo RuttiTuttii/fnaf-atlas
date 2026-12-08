@@ -5,6 +5,9 @@
   --pixel:"PixelifySans","Pixelify Sans",var(--mono);
   --mono:"PTMono","PT Mono","DejaVu Sans Mono",monospace;
   --hand:"Caveat",cursive;
+  /* крупный текст: узкий плакатный гротеск, длинный текст: антиква с нормальной кириллицей */
+  --display:"Oswald","Arial Narrow",sans-serif;
+  --serif:"PT Serif","Noto Serif",Georgia,serif;
 }
 html,body{background:var(--bg)}
 body{font-family:var(--mono)}
@@ -22,7 +25,7 @@ body{font-family:var(--mono)}
 .region::before{content:"";position:absolute;left:0;right:0;top:0;height:44px;border-radius:15px 15px 0 0;opacity:.5;
   background:conic-gradient(#e9e4d8 25%,#111 0 50%,#e9e4d8 0 75%,#111 0) 0 0/44px 44px}
 .region.lane::before{height:auto;bottom:0;right:auto;width:22px;border-radius:15px 0 0 15px;opacity:.18;background-size:22px 22px}
-.region>h2{font-family:var(--pixel);font-weight:700;letter-spacing:0;color:#ece6d6cc;
+.region>h2{font-family:var(--display);font-weight:700;letter-spacing:.01em;line-height:1;color:#ece6d6cc;white-space:normal;max-width:calc(100% - 96px);
   text-shadow:4px 0 #d4473f88,-4px 0 #3a7bd588}
 .region.lane>h2{color:#ece6d630;text-shadow:none;left:60px}
 .region>p{font-family:var(--mono);color:#ece6d655}
@@ -38,12 +41,18 @@ body{font-family:var(--mono)}
 .node .img::before{content:attr(data-cam);position:absolute;left:8px;top:6px;z-index:1;font:700 12px var(--mono);color:#fff;text-shadow:0 0 3px #000}
 .node:hover .img::after{background:url(assets/static.png) 0 0/1600px 100%,repeating-linear-gradient(0deg,#0000 0 2px,#0004 2px 3px);opacity:.35;animation:static .3s steps(4) infinite}
 .node .k{font:400 11px var(--mono);letter-spacing:.04em;color:#9a93a6}
-.node .t{font:700 20px/1.15 var(--pixel);letter-spacing:.01em}
+.node .t{font:600 22px/1.15 var(--display);letter-spacing:.01em}
 .node .s,.node .b{font-family:var(--mono);overflow-wrap:anywhere}
 .node .t,.node .k{overflow-wrap:anywhere;hyphens:auto;min-width:0}
 .node .k{flex-wrap:wrap}
 .node .k{white-space:normal;overflow-wrap:anywhere}
 .node .rec{display:inline-block;width:8px;height:8px;border-radius:50%;background:#d4473f;box-shadow:0 0 6px #d4473f}
+
+/* метки события и даты */
+.lbl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.lbl span{font:700 11px var(--mono);padding:1px 6px;border:1px solid currentColor;border-radius:3px;text-transform:lowercase}
+.m-firm{color:var(--green)}.m-rec{color:var(--accent)}.m-disp{color:var(--violet)}
+#panel .lbl span{font-size:12px}
 
 /* штамп статуса */
 .badge{font:700 11px var(--mono);border-width:2px;border-radius:3px;padding:1px 6px;text-transform:lowercase}
@@ -51,7 +60,7 @@ body{font-family:var(--mono)}
 
 /* теории: карточки дела */
 .node.theory{background:#121016;border-width:2px}
-.node.theory .t{font-size:18px}
+.node.theory .t{font-size:21px}
 
 /* пометки: бумага из fnaf1 без текста, перекрашенная в жёлтый */
 .node.note{background:url(assets/paper-yellow.png) center/100% 100% no-repeat;color:#2b2414;border:none;border-radius:2px;box-shadow:0 10px 24px #000b;transform:rotate(-1.2deg)}
@@ -64,7 +73,7 @@ body{font-family:var(--mono)}
 .node.myth{background:url(assets/paper-pink.png) center/100% 100% no-repeat;color:#2a1418;border:none;border-radius:2px;box-shadow:0 12px 28px #000c;transform:rotate(.8deg)}
 .node.myth .k{color:#7a3440}
 .node.myth .k::before{content:"notice of termination · ";letter-spacing:.08em}
-.node.myth .t{font:700 22px/1.2 "Noto Serif","DejaVu Serif",Georgia,serif;color:#24110f}
+.node.myth .t{font:700 22px/1.2 var(--serif);color:#24110f}
 .node.myth .b{color:#3a1d20;font-family:var(--hand);font-size:19px;line-height:1.25}
 .node.myth .stamp{color:#b3171a;background:#ffffff40;top:auto;bottom:14px;right:16px;font-size:18px}
 .node.myth.mixed .stamp{color:#6b2fa3}
@@ -85,16 +94,78 @@ body{font-family:var(--mono)}
 
 /* досье: планшет охранника */
 #panel{background:#0b0a0ef5;border-left:3px solid #2a2531}
-#panel h1{font:700 28px/1.1 var(--pixel)}
+#panel h1{font:700 32px/1.1 var(--display);letter-spacing:.01em}
+#panel .hero{max-height:46vh;object-fit:contain}
 #panel h3{font:700 12px var(--mono);color:var(--sel)}
 #panel h3::before{content:"> "}
 .ev{background:#ffffff06}
-.ev q{font-family:"Noto Serif","DejaVu Serif",Georgia,serif}
+.ev q{font-family:var(--serif)}
 
 /* библиотека */
-#lib-doc h1,#lib-doc h2{font-family:var(--pixel)}
+#lib-doc h1,#lib-doc h2{font-family:var(--display);font-weight:700;letter-spacing:.01em}
+#lib-doc h1{font-size:46px;line-height:1.05}
+#lib-doc h3{font-family:var(--display);font-weight:500;font-size:21px}
 #lib-toc a{font-family:var(--mono);font-size:14px}
 
 /* мини-карта как схема камер */
 #minimap{background:#050505e8;border:2px solid #cfcfcf;border-radius:3px}
 #zoomlvl{font:12px var(--mono);color:#cfcfcf;text-shadow:0 0 4px #000}
+
+/* грипп-полоска нижнего листа и кнопка оглавления видны только на телефоне */
+#panel .grab,#lib-menu{display:none}
+.short{display:none}
+/* жесты на карте и в лайтбоксе обрабатывает сам сайт, браузер их не трогает */
+#viewport,#lb-stage{touch-action:none}
+html,body{overscroll-behavior:none}
+#panel,#lib-doc,#lib-toc,#src-doc{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+/* подсказки управления: мышь или палец */
+@media (hover:none){.desk{display:none}}
+@media (hover:hover){.touch{display:none}}
+
+@media (max-width:760px){
+  .full{display:none}.short{display:inline}
+  /* панель: логотип и поиск в первой строке, кнопки во второй */
+  /* сетка: логотип и поиск, ниже пять кнопок одной строкой */
+  #bar{left:8px;right:8px;top:max(8px,env(safe-area-inset-top));display:grid;gap:6px;
+    grid-template-columns:repeat(6,minmax(0,1fr)) 40px;grid-template-areas:"logo logo q q q q q" "story thr lib lib src src help"}
+  #btn-home{grid-area:logo;padding:0 10px}
+  .search{grid-area:q;min-width:0;max-width:none}
+  #btn-story{grid-area:story}#btn-threads{grid-area:thr}#btn-library{grid-area:lib}#btn-sources{grid-area:src}#btn-help{grid-area:help}
+  #q{font-size:16px}
+  #bar #btn-story,#bar #btn-threads,#bar #btn-library,#bar #btn-sources,#bar #btn-help{padding:0 4px;font-size:12px;height:36px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  #results{max-height:50vh}
+  .drop{top:104px;left:8px;right:8px;width:auto;max-height:60vh}
+  #minimap,#zoomlvl{display:none}
+
+  /* досье: нижний лист, тянется за полоску */
+  #panel{top:auto;left:0;right:0;bottom:0;width:100%;height:58vh;border-left:none;border-top:3px solid #2a2531;
+    border-radius:16px 16px 0 0;padding:26px 18px calc(40px + env(safe-area-inset-bottom));transition:height .22s ease;box-shadow:0 -12px 40px #000c}
+  #panel .grab{display:block;position:sticky;top:-26px;margin:-26px -18px 8px;height:26px;z-index:3;background:#0b0a0ef5;touch-action:none;cursor:grab}
+  #panel .grab::after{content:"";position:absolute;left:50%;top:9px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:#5a5363}
+  #panel h1{font-size:26px;padding-right:44px}
+  #panel .hero{max-height:32vh}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+
+  /* крестики под палец */
+  .overlay .close,#panel .close,#lightbox .close{min-width:44px;min-height:44px;font-size:24px;top:max(8px,env(safe-area-inset-top))}
+  #panel .close{top:30px;right:10px}
+
+  /* библиотека: оглавление уезжает влево, открывается кнопкой или свайпом вправо */
+  #library{display:block;touch-action:pan-y}
+  #lib-toc{position:fixed;left:0;top:0;bottom:0;width:min(84vw,340px);z-index:3;background:#0d0c10;transform:translateX(-102%);
+    transition:transform .22s ease;padding-top:max(20px,env(safe-area-inset-top));box-shadow:12px 0 40px #000c}
+  #library.toc-open #lib-toc{transform:none}
+  #lib-menu{display:block;position:fixed;left:10px;top:max(8px,env(safe-area-inset-top));z-index:2;height:44px;font:700 13px var(--mono);background:#141218;border:2px solid #cfcfcf;border-radius:3px}
+  #lib-doc{position:absolute;inset:0;padding:68px 18px 120px;font-size:16.5px;line-height:1.6}
+  #lib-doc h1{font-size:32px}
+  #lib-doc h2{font-size:24px}
+  #lib-doc table{display:block;overflow-x:auto}
+
+  /* источники: таблица прокручивается вбок, а не ломает страницу */
+  #src-doc{padding:64px 14px 100px}
+  #src-doc h1{font-size:28px!important}
+  #src-doc table{display:block;overflow-x:auto;font-size:13px}
+  .overlay.small{padding:18px 18px;width:calc(100vw - 20px)}
+
+  #lb-cap{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+}
