@@ -8,7 +8,7 @@
   "title": "Генри и Уильям основывают дело",
   "year": "до 1979",
   "short": "Fredbear's Family Diner, пружинные костюмы Fredbear и Spring Bonnie.",
-  "body": "Партнёрство Генри и Афтона. Ранние заведения используют пружинные костюмы, которые работают и как костюм, и как аниматроник. Кассеты FNAF3 предупреждают сотрудников про пружинные замки и безопасную комнату. Монолог Генри в FFPS называет Афтона «old friend».\n\n### спор\nКто именно изобрёл пружинные костюмы и когда открылась первая закусочная: в FNAF3 и книжной трилогии (The Silver Eyes, стр. 121, 141) пружинные костюмы связывали с Генри и Fredbear's Family Diner, но Secret of the Mimic (2025) показывает, что в 1970-х костюмы для diner и Fazbear Project разрабатывались подрядчиком Murray Co. (Эдвином и Фионой), а Генри и W.A. выступали заказчиками и совладельцами. Точный год основания Fredbear's Family Diner в играх не назван.",
+  "body": "Партнёрство Генри и Афтона. Ранние заведения используют пружинные костюмы, которые работают и как костюм, и как аниматроник. Кассеты FNAF3 предупреждают сотрудников про пружинные замки и безопасную комнату. Монолог Генри в FFPS называет Афтона «old friend».\n\n### спор\nКто изобрёл пружинные костюмы, игры не говорят. В FNAF3 и книжной трилогии (The Silver Eyes, стр. 121, 141) они связаны с Генри и Fredbear's Family Diner. Secret of the Mimic (2025) показывает другое звено: в 1979 году подрядчик Murray Co. (Эдвин и Фиона) готовит «new springlocks» для уже работающей закусочной («ready for the diner soon»), а Генри присылает ему change order. Слово «new» значит, что пружинные костюмы были и раньше, поэтому SotM называет поставщика новых костюмов, а не изобретателя. Закусочная тоже старше контракта с Мюрреями: в 2D-игре SotM про мир Дэвида пластинка «Fredbear's Singing Show» подписана «Our favorite restaurant». Точный год основания Fredbear's Family Diner в играх не назван.",
   "threads": [
    "th-company",
    "th-william",
@@ -46,7 +46,7 @@
     "s": "g-sotm",
     "loc": "extract/sotm/locres_en.json, Loc_2DGame/Loc_2DGame_Act_ForestPath_WOOwl_Text20",
     "q": "There is a square record nailed to the three. \"Fredbear's Singing Show\". Our favorite restaurant.",
-    "note": "Упоминание самого раннего ресторана бренда, «Fredbear's Singing Show», предшественника Fredbear's Family Diner.",
+    "note": "2D-игра SotM про мир Дэвида Мюррея: пластинка «Fredbear's Singing Show» подписана «Our favorite restaurant». Ресторан Fredbear уже существует, и семья туда ходит; связь с Fredbear's Family Diner вероятна, но названием не подтверждена.",
     "g": "A"
    },
    {
