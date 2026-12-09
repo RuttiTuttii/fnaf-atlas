@@ -1204,25 +1204,31 @@
   "options": [
    {
     "id": "hybrid",
-    "label": "Clock Ending связан с играми",
-    "why": "Код Clock Ending воспроизводит ключи мини-игр FNAF 3 (включая код 395248) и выдаёт трофей Crying Child, а сцена OMC в UCN записывает флаг beatgame4 = 1 в общий файл сохранений.",
+    "label": "концовки часов и утопления в сюжете",
+    "why": "Clock Ending повторяет этапы освобождения душ из FNAF3 (код 395248) и фразу «We are still your friends» из FNAF4, а концовку утопления Скотт перенёс в UCN, и UCN пишет в сохранения FNaF World флаг beatgame4 = 1. Остальная игра спин-офф.",
     "on": [
      "fnaf-world-story-clock",
-     "old-man-consequences"
+     "mg-world-clock-ending",
+     "mg-world-omc-lake",
+     "old-man-consequences",
+     "ce-ucn-omc-rest"
     ],
     "off": [],
     "src": [
      "fnaf-world-story-clock",
-     "old-man-consequences"
+     "mg-world-clock-ending",
+     "mg-world-omc-lake"
     ]
    },
    {
     "id": "out",
     "label": "вне канона",
-    "why": "Скотт в 2015 году заявлял, что игра не дополняет основной сюжет, позже назвал привязку ошибкой, а Ultimate Guide выводит её за пределы канона.",
+    "why": "Скотт в 2015 году писал, что история завершена и новая игра к ней не добавит, а позже жалел, что пытался привязать FNaF World к канону.",
     "on": [],
     "off": [
-     "fnaf-world-story-clock"
+     "fnaf-world-story-clock",
+     "mg-world-clock-ending",
+     "mg-world-omc-lake"
     ],
     "src": [
      "fnaf-world-story-clock"
