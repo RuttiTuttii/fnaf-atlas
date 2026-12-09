@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#060508">
 <title>архив фазбера: сюжет fnaf с доказательствами</title>
-<link rel="stylesheet" href="fonts.css?v=2ccb1e6466">
-<link rel="stylesheet" href="style.css?v=2ccb1e6466">
-<link rel="stylesheet" href="theme.css?v=2ccb1e6466">
+<link rel="stylesheet" href="fonts.css?v=2d95a742ae">
+<link rel="stylesheet" href="style.css?v=2d95a742ae">
+<link rel="stylesheet" href="theme.css?v=2d95a742ae">
 </head>
 <body>
 <!-- вступление: экран монитора, пока грузятся записи -->
@@ -40,12 +40,14 @@
     <ol id="results" hidden></ol>
   </div>
   <button id="btn-threads" title="нити (t)">нити</button>
-  <button id="btn-library" title="библиотека (l)">библиотека</button>
+  <button id="btn-versions" title="версии сюжета: выбрать трактовку (v)">версии</button>
+  <button id="btn-library" title="библиотека (l)"><span class="full">библиотека</span><span class="short">статьи</span></button>
   <button id="btn-sources" title="источники и достоверность (s)">источники</button>
   <button id="btn-help" title="управление (?)">?</button>
 </header>
 
 <aside id="threads" class="drop" hidden></aside>
+<aside id="versions" class="drop" hidden aria-label="версии сюжета"></aside>
 
 <aside id="panel" hidden>
   <div class="grab" aria-hidden="true"></div>
@@ -82,8 +84,9 @@
     <li class="touch"><b>щипок</b> меняет масштаб, <b>двойной тап</b> приближает в точке касания</li>
     <li class="touch"><b>тап по карточке</b> открывает досье снизу: потяни за полоску вверх, чтобы развернуть, вниз, чтобы закрыть</li>
     <li class="touch"><b>долгое нажатие</b> на пустом месте ставит свою пометку</li>
+    <li><b>версии</b>: выбери трактовку спорного места, подходящие карточки загорятся зелёным, противоречащие погаснут, а развилки про время переставят карточки в хронологии. Выбор сохраняется в ссылке</li>
     <li class="touch">в библиотеке <b>свайп вправо</b> открывает список статей, в картинке <b>свайп вниз</b> закрывает её</li>
-    <li class="desk"><b>p</b> весь сюжет по порядку, <b>/</b> поиск, <b>t</b> нити, <b>l</b> библиотека, <b>s</b> источники, <b>0</b> вся карта, <b>esc</b> закрыть</li>
+    <li class="desk"><b>p</b> весь сюжет по порядку, <b>/</b> поиск, <b>t</b> нити, <b>v</b> версии, <b>l</b> библиотека, <b>s</b> источники, <b>0</b> вся карта, <b>esc</b> закрыть</li>
   </ul>
   <h3>оценки достоверности</h3>
   <div id="grades"></div>
@@ -93,7 +96,7 @@
 <canvas id="minimap" width="220" height="150" title="мини-карта"></canvas>
 <div id="zoomlvl"></div>
 
-<script src="data.js?v=2ccb1e6466"></script>
-<script src="app.js?v=2ccb1e6466"></script>
+<script src="data.js?v=2d95a742ae"></script>
+<script src="app.js?v=2d95a742ae"></script>
 </body>
 </html>

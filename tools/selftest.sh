@@ -9,5 +9,7 @@ echo "$out"
 # ошибка JS или любое ненулевое наложение валит проверку
 if echo "$out" | grep -q 'data-err='; then exit 1; fi
 if echo "$out" | grep -qE '"barMismatch":\{'; then exit 1; fi
+# версии сюжета: пустой выбор повторяет раскладку сборки, любые комбинации временных развилок влезают в строки
+if echo "$out" | grep -qE '"(verBaseDiff|verStretch|verOverlap|barText)":\["'; then exit 1; fi
 if echo "$out" | grep -qE '"(overlapN|titleOnCardN)":[1-9]|"(titleSpill|titleOverlap|textSpill)":\["'; then exit 1; fi
 echo "ok"

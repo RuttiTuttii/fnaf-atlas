@@ -131,12 +131,12 @@ html,body{overscroll-behavior:none}
   /* панель: логотип и поиск в первой строке, кнопки во второй */
   /* сетка: логотип и поиск, ниже пять кнопок одной строкой */
   #bar{left:8px;right:8px;top:max(8px,env(safe-area-inset-top));display:grid;gap:6px;
-    grid-template-columns:repeat(6,minmax(0,1fr)) 40px;grid-template-areas:"logo logo q q q q q" "story thr lib lib src src help"}
+    grid-template-columns:minmax(0,.9fr) minmax(0,.75fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.45fr) 40px;grid-template-areas:"logo logo q q q q" "story thr ver lib src help"}
   #btn-home{grid-area:logo;padding:0 10px}
   .search{grid-area:q;min-width:0;max-width:none}
-  #btn-story{grid-area:story}#btn-threads{grid-area:thr}#btn-library{grid-area:lib}#btn-sources{grid-area:src}#btn-help{grid-area:help}
+  #btn-story{grid-area:story}#btn-threads{grid-area:thr}#btn-versions{grid-area:ver}#btn-library{grid-area:lib}#btn-sources{grid-area:src}#btn-help{grid-area:help}
   #q{font-size:16px}
-  #bar #btn-story,#bar #btn-threads,#bar #btn-library,#bar #btn-sources,#bar #btn-help{padding:0 4px;font-size:12px;height:36px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  #bar #btn-story,#bar #btn-threads,#bar #btn-versions,#bar #btn-library,#bar #btn-sources,#bar #btn-help{padding:0 4px;font-size:12px;height:36px;min-width:0;overflow:hidden;text-overflow:ellipsis}
   #results{max-height:50vh}
   .drop{top:104px;left:8px;right:8px;width:auto;max-height:60vh}
   #minimap,#zoomlvl{display:none}
@@ -199,3 +199,34 @@ html,body{overscroll-behavior:none}
 @keyframes flash{0%{opacity:.6}100%{opacity:.035}}
 @media (prefers-reduced-motion:reduce){#intro.out{animation:fade .3s forwards}@keyframes fade{to{opacity:0}}#intro .rec{animation:none}}
 @media (max-width:760px){#intro .hd{font-size:24px}#intro .term{font-size:13px}}
+
+/* версии сюжета: выпадашка с развилками и пометки на карте */
+#versions{width:440px}
+#versions .vh{display:flex;flex-direction:column;gap:4px;padding:2px 4px 10px;border-bottom:1px solid var(--line)}
+#versions .vh b{font:700 15px var(--mono)}
+#versions .vh span{color:var(--dim);font-size:12px}
+#versions .vb{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
+#versions h4{font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--dim);margin:14px 4px 2px}
+#versions .fork{padding:9px 4px;border-bottom:1px solid #ffffff10}
+#versions .fh{display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+#versions .fh b{font:600 14px var(--mono)}
+#versions .fh a{font:12px var(--mono);color:var(--dim);white-space:nowrap}
+#versions .opts{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+#versions button{font:600 12px var(--mono);color:var(--ink);background:#1b1822;border:1px solid #3a3444;border-radius:4px;padding:5px 9px;min-height:32px;cursor:pointer}
+#versions button:disabled{opacity:.45;cursor:default}
+#versions .opts button[aria-checked=true]{background:#14261a;border-color:#5fb86a;color:#8fe09a}
+#versions .opts button[data-o=""][aria-checked=true]{background:#1b1822;border-color:#5a5363;color:var(--dim)}
+#versions .why{margin:7px 2px 0;font-size:12.5px;line-height:1.45;color:#cfc8bb}
+#bar #btn-versions.on{border-color:#5fb86a;color:#8fe09a}
+#world.reflow .node,#world.reflow .tick,#world.reflow .vtag{transition:left .6s cubic-bezier(.4,0,.2,1),top .6s cubic-bezier(.4,0,.2,1),border-color .15s,box-shadow .15s}
+/* погашенная карточка: плоская плёнка поверх, без opacity, чтобы не плодить слои */
+.node.v-off::after{content:"";position:absolute;inset:0;background:#060508cc;z-index:6;pointer-events:none}
+.node.v-on:not(.sel){border-color:#5fb86a;box-shadow:0 0 0 5px #5fb86a77,6px 8px 0 #0008}
+.node.v-clash:not(.sel){border-color:#d4473f;box-shadow:0 0 0 5px #d4473f77,6px 8px 0 #0008}
+.vtag{position:absolute;z-index:3;font:700 18px var(--mono);padding:4px 10px;border-radius:4px;background:#5fb86a;color:#06120a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.vtag.clash{background:#d4473f;color:#fff}
+#viewport.lod0 .vtag{font-size:60px;padding:8px 20px}
+#panel .vnote{margin-top:8px;padding:6px 10px;border-left:3px solid;font-size:13px}
+#panel .vnote.on{border-color:#5fb86a;background:#5fb86a14}
+#panel .vnote.off{border-color:#d4473f;background:#d4473f14}
+@media (max-width:760px){#versions{width:auto}}

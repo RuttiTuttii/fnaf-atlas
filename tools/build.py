@@ -52,6 +52,7 @@ class Atlas:
     media: dict[str, dict]
     nodes: list[dict] = field(default_factory=list)
     articles: list[dict] = field(default_factory=list)
+    forks: list[dict] = field(default_factory=list)
 
 
 def load() -> Atlas:
@@ -66,6 +67,8 @@ def load() -> Atlas:
         for n in load_json(f):
             n.setdefault("_file", f.name)
             at.nodes.append(n)
+    if (DATA / "forks.json").exists():
+        at.forks = load_json(DATA / "forks.json")
     idx = load_json(DATA / "articles.json") if (DATA / "articles.json").exists() else []
     for a in idx:
         a["md"] = (DATA / "articles" / a["file"]).read_text()
@@ -120,13 +123,24 @@ def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:
                 if c not in col_ix or r not in row_ix:
                     raise BuildError(f"{n['id']}: нет колонки {c!r} или строки {r!r} в зоне {zid}")
                 cells.setdefault((col_ix[c], row_ix[r]), []).append(n)
+            # версии сюжета переносят карточки между колонками: строка берёт высоту с запасом под любой выбор
+            extra: dict[tuple[int, int], list[dict]] = {}
+            here = {n["id"]: n for n in items}
+            for f in at.forks:
+                for o in f.get("options", []):
+                    for nid, mv in o.get("move", {}).items():
+                        era = mv["era"] if isinstance(mv, dict) else mv
+                        if nid in here and era in col_ix:
+                            extra.setdefault((col_ix[era], row_ix[here[nid][z["row_key"]]]), []).append(here[nid])
             # высота строки = максимум стопок по колонкам
             row_h = []
             for ri in range(len(rows)):
                 hs = [0]
                 for ci in range(len(cols)):
                     stack = cells.get((ci, ri), [])
-                    hs.append(sum(_stack_h(stack, cw - pad * 2)))
+                    ids_in = {n["id"] for n in stack}
+                    more = list({n["id"]: n for n in extra.get((ci, ri), []) if n["id"] not in ids_in}.values())
+                    hs.append(sum(_stack_h(_ordered(stack + more), cw - pad * 2)))
                 row_h.append(max(max(hs), z.get("min_row_h", 300)) + 230)
             y = oy + 200
             row_y = []
@@ -134,16 +148,18 @@ def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:
                 row_y.append(y)
                 y += row_h[ri]
             total_h = y - oy + 60
+            # параметры сетки уходят во вьюер: версии сюжета перекладывают её в браузере
+            z["_box"] = {"ox": ox, "oy": oy, "total_h": total_h, "pad": pad, "row_y": row_y, "row_h": row_h}
             for (ci, ri), stack in cells.items():
                 x0 = ox + ci * cw + pad
                 yy = row_y[ri] + 150
-                stack.sort(key=lambda n: (n.get("order", 50), n["id"]))
-                for n in _pack(stack, cw - pad * 2):
+                for n in _pack(_ordered(stack), cw - pad * 2):
                     n["x"], n["y"] = x0 + n["_dx"], yy + n["_dy"]
             regions.append({"id": zid, "title": z["title"], "sub": z.get("sub"), "x": ox, "y": oy,
                             "w": cw * len(cols), "h": total_h, "color": z.get("color")})
             for ci, c in enumerate(cols):
-                ticks.append({"x": ox + ci * cw, "y": oy + 150, "h": total_h - 150, "label": c["title"]})
+                ticks.append({"x": ox + ci * cw, "y": oy + 150, "h": total_h - 150, "label": c["title"],
+                              "grid": zid, "col": c["id"]})
             for ri, r in enumerate(rows):
                 regions.append({"id": f"{zid}-{r['id']}", "title": r["title"], "sub": r.get("sub"), "x": ox + 20,
                                 "y": row_y[ri] - 10, "w": cw * len(cols) - 40, "h": row_h[ri] - 30,
@@ -188,6 +204,69 @@ def layout_nodes(at: Atlas) -> tuple[list[dict], list[dict]]:
     return regions, ticks
 
 
+def resolve_forks(at: Atlas) -> tuple[list[dict], list[dict]]:
+    """проверяет развилки версий и раскрывает lane:<id> в списки узлов"""
+    ids = {n["id"] for n in at.nodes}
+    by_lane: dict[str, list[str]] = {}
+    for n in at.nodes:
+        if n.get("lane"):
+            by_lane.setdefault(n["lane"], []).append(n["id"])
+    grids = [z for z in at.layout["zones"] if z["layout"] == "grid2d"]
+    cols = {c["id"] for z in grids for c in z["cols"]}
+    timeline = {n["id"] for n in at.nodes if n.get("zone") in {z["id"] for z in grids}}
+
+    def expand(fid: str, refs: list[str]) -> list[str]:
+        out: list[str] = []
+        for r in refs:
+            if r.startswith("lane:"):
+                if r[5:] not in by_lane:
+                    raise BuildError(f"развилка {fid}: нет строки {r[5:]}")
+                out += by_lane[r[5:]]
+            elif r not in ids:
+                raise BuildError(f"развилка {fid}: нет узла {r}")
+            else:
+                out.append(r)
+        return out
+
+    seen: set[str] = set()
+    for f in at.forks:
+        fid = f["id"]
+        if fid in seen:
+            raise BuildError(f"развилка {fid} повторяется")
+        seen.add(fid)
+        if f.get("hole") and f["hole"] not in ids:
+            raise BuildError(f"развилка {fid}: нет карточки-доказательства {f['hole']}")
+        opts = {o["id"] for o in f["options"]}
+        if f.get("kind") == "time" and f.get("default") not in opts:
+            raise BuildError(f"развилка {fid}: default {f.get('default')!r} не среди вариантов")
+        for o in f["options"]:
+            o["on"], o["off"] = expand(fid, o.get("on", [])), expand(fid, o.get("off", []))
+            if f.get("kind") == "time" and o["id"] == f["default"] and (o.get("move") or o.get("cols")):
+                raise BuildError(f"развилка {fid}: вариант по умолчанию {o['id']} ничего не должен двигать")
+            if f.get("kind") != "time" and (o.get("move") or o.get("cols")):
+                raise BuildError(f"развилка {fid}: перенос карточек только у развилок kind=time")
+            if set(o["on"]) & set(o["off"]):
+                raise BuildError(f"развилка {fid}/{o['id']}: карточка и в on, и в off: {sorted(set(o['on']) & set(o['off']))}")
+            for nid, mv in o.get("move", {}).items():
+                era = mv["era"] if isinstance(mv, dict) else mv
+                if nid not in timeline or era not in cols:
+                    raise BuildError(f"развилка {fid}/{o['id']}: перенос {nid} в {era} невозможен")
+            for c in o.get("cols", []):
+                if c["col"] not in cols or c["after"] not in cols:
+                    raise BuildError(f"развилка {fid}/{o['id']}: нет колонки {c}")
+            for nid in o.get("relabel", {}):
+                if nid not in ids:
+                    raise BuildError(f"развилка {fid}/{o['id']}: подпись для несуществующего {nid}")
+            for c in o.get("coltitle", {}):
+                if c not in cols:
+                    raise BuildError(f"развилка {fid}/{o['id']}: нет колонки {c}")
+    out_grids = [{"id": z["id"], "cw": z["col_w"], "min_row_h": z.get("min_row_h", 300),
+                  "col_key": z["col_key"], "row_key": z["row_key"], **z["_box"],
+                  "cols": [{"id": c["id"], "title": c["title"]} for c in z["cols"]],
+                  "rows": [r["id"] for r in z["rows"]]} for z in grids]
+    return at.forks, out_grids
+
+
 def _zone_origin(z: dict, boxes: dict[str, tuple[int, int, int, int]]) -> tuple[int, int]:
     # зона ставится явно (x, y) или относительно уже разложенной: below / right
     if "after" not in z:
@@ -201,6 +280,11 @@ def _zone_origin(z: dict, boxes: dict[str, tuple[int, int, int, int]]) -> tuple[
     if how == "right":
         return x1 + gap, z.get("y", y0)
     raise BuildError(f"зона {z['id']}: непонятное направление {how}")
+
+
+def _ordered(stack: list[dict]) -> list[dict]:
+    # порядок в ячейке: поле order, при равенстве id; вьюер сортирует так же
+    return sorted(stack, key=lambda n: (n.get("order", 50), n["id"]))
 
 
 def _stack_h(stack: list[dict], width: int) -> list[int]:
@@ -362,11 +446,12 @@ def main() -> int:
         check_sources(at)
         regions, ticks = layout_nodes(at)
         edges = make_edges(at)
+        forks, grids = resolve_forks(at)
     except BuildError as exc:
         print(f"ошибка сборки: {exc}", file=sys.stderr)
         return 1
     keep = ("id", "kind", "title", "sub", "short", "body", "verdict", "x", "y", "w", "h", "img", "gallery", "year",
-            "threads", "ev", "status", "aliases", "article", "sure", "when")
+            "threads", "ev", "status", "aliases", "article", "sure", "when", "era", "lane", "order")
     nodes = []
     for n in at.nodes:
         o = {k: n[k] for k in keep if k in n}
@@ -389,6 +474,7 @@ def main() -> int:
         "articles": [{k: a[k] for k in ("id", "title", "group", "md")} for a in at.articles],
         "sourcesIntro": (DATA / "sources_intro.md").read_text() if (DATA / "sources_intro.md").exists() else "",
         "start": at.layout.get("start"),
+        "forks": forks, "grids": grids, "gap": GAP,
     }
     for r in regions:
         # один кегль на уровень: зона, кластер, дорожка; длинный заголовок переносится, а не ужимается

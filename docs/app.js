@@ -80,9 +80,11 @@ for (const r of A.regions) {
   d.dataset.rid = r.id;
   regionsEl.append(d);
 }
+const tickEls = new Map();
 for (const t of (A.ticks || [])) {
   const d = el('div', 'tick'); Object.assign(d.style, {left: t.x + 'px', top: t.y + 'px', height: t.h + 'px'});
   d.append(el('b', null, esc(t.label))); regionsEl.append(d);
+  if (t.grid) tickEls.set(t.grid + '|' + t.col, d);
 }
 const nodeEls = new Map();
 let camNo = 0;
@@ -355,9 +357,9 @@ function select(id, fly = false) {
   world.classList.toggle('focus', !!selected);
   for (const [nid, d] of nodeEls) d.classList.toggle('near', near.has(nid));
   applyEdgeVis();
-  if (!selected) { $('#panel').hidden = true; $('#panel').style.height = ''; history.replaceState(null, '', location.pathname); return; }
+  if (!selected) { $('#panel').hidden = true; $('#panel').style.height = ''; setHash(''); return; }
   nodeEls.get(selected).classList.add('sel');
-  history.replaceState(null, '', '#n=' + selected);
+  setHash('n=' + selected);
   renderPanel(byId.get(selected));
   if (fly) flyToNode(selected);
 }
@@ -375,6 +377,7 @@ function renderPanel(n) {
   let h = '<div class="meta">' + esc(KIND[n.kind] || n.kind) + (n.year ? ' · ' + esc(n.year) : '') + (n.status ? ' · <span class="st-' + n.status + '">' + esc(STATUS[n.status]) + '</span>' : '') + '</div>';
   h += '<h1>' + esc(n.title) + '</h1>' + (n.sub ? '<div class="credit">' + esc(n.sub) + '</div>' : '');
   if (n.sure || n.when) h += '<div class="lbl">' + marks(n) + '</div>';
+  h += verNote(n.id);
   if (n.aliases && n.aliases.length) h += '<div class="credit">также: ' + esc(n.aliases.join(', ')) + '</div>';
   if (m) h += '<img class="hero" src="' + esc(m.file) + '" data-media="' + esc(n.img) + '" alt="' + esc(m.title) + '"><div class="credit">' + credit(m) + '</div>';
   if (n.threads && n.threads.length) h += '<div class="chips" style="margin-top:10px">' + n.threads.map(t => threadById.get(t)).filter(Boolean).map(t => '<span class="chip" style="border-color:' + t.color + '">' + esc(t.title) + '</span>').join('') + '</div>';
@@ -422,6 +425,150 @@ function renderThreads() {
   d.querySelectorAll('input').forEach(i => i.addEventListener('change', () => { i.checked ? hiddenThreads.delete(i.dataset.t) : hiddenThreads.add(i.dataset.t); localStorage.setItem('atlas.hiddenThreads', JSON.stringify([...hiddenThreads])); applyEdgeVis(); }));
 }
 
+// ---------- versions: pick a reading of a plot fork, the map lights matching cards, dims contradicted ones, time forks move cards ----------
+const forks = A.forks || [], forkById = new Map(forks.map(f => [f.id, f]));
+const GAP = A.gap || 46;
+const baseYear = new Map(A.nodes.map(n => [n.id, n.year]));
+let versions = new Map(), verCur = {on: new Map(), off: new Map()};
+const vtagEls = new Map();
+function parseVersions(s) {
+  const m = new Map();
+  for (const part of String(s || '').split(',')) { const [f, o] = part.split(':'); const fk = forkById.get(f); if (fk && fk.options.some(x => x.id === o)) m.set(f, o); }
+  return m;
+}
+const picked = state => forks.filter(f => state.has(f.id)).map(f => [f, f.options.find(o => o.id === state.get(f.id))]);
+const verString = () => picked(versions).map(([f, o]) => f.id + ':' + o.id).join(',');
+// same masonry as tools/build.py _pack: shortest column first
+function packCell(stack, width) {
+  const cw = Math.max(...stack.map(n => n.w)) + GAP, ncol = Math.max(1, Math.floor((width + GAP) / cw)), colH = new Array(ncol).fill(0);
+  for (const n of stack) { let c = 0; for (let i = 1; i < ncol; i++) if (colH[i] < colH[c]) c = i; n._p = [c * cw, colH[c]]; colH[c] += n.h + GAP; }
+}
+// pure layout of the timeline grids for a set of picks; the build reserved row height for every move
+function layoutFor(state) {
+  const picks = picked(state).map(x => x[1]);
+  const pos = new Map(), order = new Map(), titles = new Map(), years = new Map(), stretch = [];
+  for (const g of (A.grids || [])) {
+    let cols = g.cols.map(c => c.id);
+    for (const o of picks) for (const c of (o.cols || [])) { if (!cols.includes(c.col) || c.col === c.after) continue; cols = cols.filter(x => x !== c.col); cols.splice(cols.indexOf(c.after) + 1, 0, c.col); }
+    order.set(g.id, cols);
+    const colIx = new Map(cols.map((c, i) => [c, i])), rowIx = new Map(g.rows.map((r, i) => [r, i]));
+    const cells = new Map();
+    for (const n of A.nodes) {
+      if (!colIx.has(n[g.col_key]) || !rowIx.has(n[g.row_key])) continue;
+      let era = n[g.col_key], ord = n.order ?? 50;
+      for (const o of picks) { const mv = o.move && o.move[n.id]; if (!mv) continue; era = typeof mv === 'string' ? mv : mv.era; if (mv.order != null) ord = mv.order; }
+      const key = colIx.get(era) + '|' + rowIx.get(n[g.row_key]);
+      if (!cells.has(key)) cells.set(key, []);
+      cells.get(key).push({n, ord});
+    }
+    for (const [key, list] of cells) {
+      const [ci, ri] = key.split('|').map(Number);
+      list.sort((a, b) => a.ord - b.ord || (a.n.id < b.n.id ? -1 : a.n.id > b.n.id ? 1 : 0));
+      const stack = list.map(x => x.n); packCell(stack, g.cw - g.pad * 2);
+      for (const n of stack) pos.set(n.id, [g.ox + ci * g.cw + g.pad + n._p[0], g.row_y[ri] + 150 + n._p[1]]);
+      // a stack taller than its row would run into the next lane
+      const bottom = Math.max(...stack.map(n => n._p[1] + n.h)) + GAP;
+      if (150 + bottom > g.row_h[ri] - 30) stretch.push(g.rows[ri] + '/' + cols[ci]);
+    }
+    for (const o of picks) for (const [c, t] of Object.entries(o.coltitle || {})) titles.set(c, t);
+  }
+  for (const o of picks) for (const [id, y] of Object.entries(o.relabel || {})) years.set(id, y);
+  return {pos, order, titles, years, stretch};
+}
+function verMarks(state) {
+  const on = new Map(), off = new Map();
+  const add = (m, id, x) => { if (!m.has(id)) m.set(id, []); m.get(id).push(x); };
+  for (const [f, o] of picked(state)) { for (const id of o.on || []) add(on, id, [f, o]); for (const id of o.off || []) add(off, id, [f, o]); }
+  return {on, off};
+}
+let reflowT = 0;
+function applyVersions(animate) {
+  const L = layoutFor(versions);
+  const smooth = animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let moved = false;
+  if (smooth) world.classList.add('reflow');
+  for (const [id, [x, y]] of L.pos) {
+    const n = byId.get(id); if (n.x === x && n.y === y) continue;
+    n.x = x; n.y = y; moved = true;
+    const d = nodeEls.get(id); d.style.left = x + 'px'; d.style.top = y + 'px';
+  }
+  // column ticks follow their column and may get a new caption
+  for (const g of (A.grids || [])) L.order.get(g.id).forEach((c, i) => {
+    const t = tickEls.get(g.id + '|' + c); if (!t) return;
+    t.style.left = (g.ox + i * g.cw) + 'px';
+    t.querySelector('b').textContent = L.titles.get(c) ?? g.cols.find(x => x.id === c).title;
+  });
+  // year captions on cards
+  for (const n of A.nodes) {
+    const y = L.years.get(n.id) ?? baseYear.get(n.id); if ((n.year ?? null) === (y ?? null)) continue;
+    n.year = y; const k = nodeEls.get(n.id).querySelector('.k'); let s = k.querySelector('.yr');
+    if (!y) { s?.remove(); continue; }
+    if (!s) { s = el('span', 'yr'); k.append(s); }
+    s.textContent = y;
+  }
+  // card marks: confirmed by the chosen reading, contradicted by it, or both at once by two readings
+  const M = verMarks(versions), touched = new Set([...verCur.on.keys(), ...verCur.off.keys(), ...M.on.keys(), ...M.off.keys()]);
+  verCur = M;
+  for (const id of touched) {
+    const d = nodeEls.get(id); if (!d) continue;
+    const on = M.on.has(id), off = M.off.has(id), clash = on && off;
+    d.classList.toggle('v-on', on && !off); d.classList.toggle('v-off', off && !on); d.classList.toggle('v-clash', clash);
+    let t = vtagEls.get(id);
+    if (on) {
+      if (!t) { t = el('div', 'vtag'); nodesEl.append(t); vtagEls.set(id, t); }
+      const n = byId.get(id); t.className = 'vtag' + (clash ? ' clash' : '');
+      t.textContent = clash ? 'спорят две выбранные версии' : 'версия: ' + M.on.get(id).map(([, o]) => o.label).join(', ');
+      Object.assign(t.style, {left: n.x + 'px', top: (n.y - 44) + 'px', maxWidth: n.w + 'px'});
+    } else if (t) { t.remove(); vtagEls.delete(id); }
+  }
+  for (const [id, t] of vtagEls) { const n = byId.get(id); t.style.left = n.x + 'px'; t.style.top = (n.y - 44) + 'px'; }
+  const done = () => { world.classList.remove('reflow'); svg.style.visibility = ''; drawEdges(); drawMiniBase(); drawMini(); lazy(); };
+  clearTimeout(reflowT);
+  if (moved && smooth) { svg.style.visibility = 'hidden'; reflowT = setTimeout(done, 650); }
+  else { world.classList.remove('reflow'); if (moved) done(); }
+  $('#btn-versions').classList.toggle('on', versions.size > 0);
+  if (selected) renderPanel(byId.get(selected));
+}
+function verNote(id) {
+  const on = verCur.on.get(id) || [], off = verCur.off.get(id) || [];
+  const line = (cls, txt, list) => '<div class="vnote ' + cls + '">' + txt + ': ' + list.map(([f, o]) => esc(f.title) + ' → ' + esc(o.label)).join('; ') + '</div>';
+  return (on.length ? line('on', 'подходит к выбранной версии', on) : '') + (off.length ? line('off', 'противоречит выбранной версии', off) : '');
+}
+// hash keeps the open card or article plus the picked versions, so a version can be sent as a link
+function setHash(main) {
+  const v = verString(), h = [main, v && 'v=' + v].filter(Boolean).join('&');
+  history.replaceState(null, '', location.pathname + location.search + (h ? '#' + h : ''));
+}
+function hashMain() { const P = new URLSearchParams(location.hash.slice(1)); for (const k of ['n', 'a']) if (P.get(k)) return k + '=' + P.get(k); return ''; }
+function renderVersions() {
+  const d = $('#versions'), n = versions.size;
+  const block = f => {
+    const cur = versions.get(f.id) || '', o = f.options.find(x => x.id === cur);
+    return '<div class="fork' + (cur ? ' set' : '') + '" data-f="' + f.id + '"><div class="fh"><b>' + esc(f.title) + '</b>' +
+      (f.hole && byId.has(f.hole) ? '<a href="#n=' + f.hole + '" data-node="' + f.hole + '">доказательства</a>' : '') + '</div>' +
+      '<div class="opts" role="radiogroup" aria-label="' + esc(f.title) + '">' + [{id: '', label: 'не выбрано'}, ...f.options].map(x =>
+        '<button type="button" role="radio" aria-checked="' + (x.id === cur) + '" data-o="' + x.id + '">' + esc(x.label) + '</button>').join('') + '</div>' +
+      (o ? '<p class="why">' + inline(o.why || '') + '</p>' : '') + '</div>';
+  };
+  const tf = forks.filter(f => f.kind === 'time'), gf = forks.filter(f => f.kind !== 'time');
+  d.innerHTML = '<div class="vh"><b>версии сюжета</b><span>' + (n ? 'выбрано ' + n + ' из ' + forks.length : 'выбери трактовку: подходящие карточки загорятся, противоречащие погаснут') + '</span>' +
+    '<div class="vb"><button type="button" data-vact="copy"' + (n ? '' : ' disabled') + '>ссылка на эту версию</button><button type="button" data-vact="reset"' + (n ? '' : ' disabled') + '>сбросить</button></div></div>' +
+    (tf.length ? '<h4>двигают хронологию</h4>' + tf.map(block).join('') : '') +
+    (gf.length ? '<h4>подсвечивают карточки</h4>' + gf.map(block).join('') : '');
+}
+function setVersions(m) { versions = m; applyVersions(true); renderVersions(); setHash(hashMain()); }
+$('#versions').addEventListener('click', e => {
+  const b = e.target.closest('button[data-o]');
+  if (b) { const f = b.closest('.fork').dataset.f, m = new Map(versions); if (b.dataset.o) m.set(f, b.dataset.o); else m.delete(f); setVersions(m); return; }
+  const a = e.target.closest('button[data-vact]'); if (!a) return;
+  if (a.dataset.vact === 'reset') setVersions(new Map());
+  else {
+    const url = location.href, ok = () => { a.textContent = 'ссылка скопирована'; setTimeout(() => { a.textContent = 'ссылка на эту версию'; }, 1500); };
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(ok, () => window.prompt('ссылка на версию', url));
+  }
+});
+function toggleDrop(id) { for (const x of ['threads', 'versions']) if (x !== id) $('#' + x).hidden = true; $('#' + id).hidden = !$('#' + id).hidden; }
+
 // ---------- library ----------
 function openLibrary(id) {
   const lib = $('#library'), toc = $('#lib-toc');
@@ -434,7 +581,7 @@ function showArticle(id) {
   const a = A.articles.find(x => x.id === id); if (!a) return;
   $('#lib-doc').innerHTML = '<h1>' + esc(a.title) + '</h1>' + md(a.md); $('#lib-doc').scrollTop = 0;
   $('#lib-toc').querySelectorAll('a').forEach(x => x.classList.toggle('on', x.dataset.a === id));
-  history.replaceState(null, '', '#a=' + id);
+  setHash('a=' + id);
 }
 
 // ---------- sources ----------
@@ -570,7 +717,7 @@ function drawMini() {
 mini.addEventListener('click', e => { const r = mini.getBoundingClientRect(), k = miniBase.k; const wx = (e.clientX - r.left) / k + bounds.x0, wy = (e.clientY - r.top) / k + bounds.y0; animateTo({s: view.s, x: vp.clientWidth / 2 - wx * view.s, y: vp.clientHeight / 2 - wy * view.s}, 300); });
 
 // ---------- keys, buttons ----------
-function closeOverlays() { for (const id of ['library', 'sources', 'help', 'lightbox', 'threads']) $('#' + id).hidden = true; }
+function closeOverlays() { for (const id of ['library', 'sources', 'help', 'lightbox', 'threads', 'versions']) $('#' + id).hidden = true; }
 // full-screen overlays hide the map: no paint/composite under them, DOM and layout stay cached
 const coverIds = ['library', 'sources', 'lightbox'];
 const syncCover = () => document.body.classList.toggle('covered', coverIds.some(id => !$('#' + id).hidden));
@@ -579,9 +726,10 @@ for (const id of coverIds) coverObs.observe($('#' + id), {attributes: true, attr
 document.addEventListener('keydown', e => {
   if (e.target.matches('input, textarea')) return;
   if (e.key === '/') { e.preventDefault(); q.focus(); }
-  else if (e.key === 'Escape') { if (!$('#lightbox').hidden) $('#lightbox').hidden = true; else if (!$('#library').hidden || !$('#sources').hidden || !$('#help').hidden) closeOverlays(); else select(null); }
+  else if (e.key === 'Escape') { if (!$('#lightbox').hidden) $('#lightbox').hidden = true; else if (!$('#library').hidden || !$('#sources').hidden || !$('#help').hidden || !$('#threads').hidden || !$('#versions').hidden) closeOverlays(); else select(null); }
   else if (e.key === '0') home();
-  else if (e.key === 't') $('#threads').hidden = !$('#threads').hidden;
+  else if (e.key === 't') toggleDrop('threads');
+  else if (e.key === 'v') toggleDrop('versions');
   else if (e.key === 'l') openLibrary();
   else if (e.key === 's') openSources();
   else if (e.key === 'p') openLibrary('a-full-story');
@@ -591,7 +739,8 @@ document.addEventListener('keydown', e => {
 });
 function zoomed(k) { const s = clampS(view.s * k), W = vp.clientWidth / 2, H = vp.clientHeight / 2; return {s, x: W - (W - view.x) * s / view.s, y: H - (H - view.y) * s / view.s}; }
 $('#btn-home').onclick = () => home();
-$('#btn-threads').onclick = () => { $('#threads').hidden = !$('#threads').hidden; };
+$('#btn-threads').onclick = () => toggleDrop('threads');
+$('#btn-versions').onclick = () => toggleDrop('versions');
 $('#btn-library').onclick = () => openLibrary();
 $('#btn-sources').onclick = () => openSources();
 $('#btn-story').onclick = () => openLibrary('a-full-story');
@@ -661,12 +810,14 @@ function preload(onProgress) {
 }
 
 // ---------- boot ----------
-renderThreads(); renderUserNotes();
+renderThreads(); renderUserNotes(); renderVersions();
 function route() {
-  const h = location.hash;
+  const P = new URLSearchParams(location.hash.slice(1));
+  versions = parseVersions(P.get('v'));
+  if (versions.size) { applyVersions(false); renderVersions(); }
   home(false);
-  if (h.startsWith('#n=') && byId.has(h.slice(3))) select(h.slice(3), true);
-  else if (h.startsWith('#a=')) openLibrary(h.slice(3));
+  if (P.get('n') && byId.has(P.get('n'))) select(P.get('n'), true);
+  else if (P.get('a')) openLibrary(P.get('a'));
 }
 (async () => {
   const SELFTEST = location.hash === '#selftest';
@@ -679,7 +830,7 @@ function route() {
   measure(); drawEdges(); drawMiniBase(); sizeDim();
   if (!SELFTEST) route(); else home(false);
   // layout does not wait for pictures: card image boxes have a fixed aspect ratio
-  if (SELFTEST) { window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }}; selftest(); }
+  if (SELFTEST) { window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, setVersions: s => setVersions(parseVersions(s)), get view() { return view; }}; selftest(); }
   const loading = preload(intro ? intro.progress : null);
   if (intro) { await Promise.race([loading, intro.skipped]); await intro.finish(); } else await loading;
   window.__atlasReady = true;
@@ -689,7 +840,7 @@ function route() {
     (async () => { for (const u of full) { await fetch(u, {priority: 'low'}).catch(() => {}); await wait(30); } })();
   }
   // test hook: headless checks drive the view without the closure
-  window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, get view() { return view; }};
+  window.atlas = {fitRect: (x, y, w, h) => { fit(x, y, w, h, 20); apply(); }, select, openLibrary, openSources, setVersions: s => setVersions(parseVersions(s)), get view() { return view; }};
 })();
 function selftest() {
     const r = A.nodes.map(n => ({id: n.id, x: n.x, y: n.y, w: n.w, h: nodeEls.get(n.id).offsetHeight}));
@@ -704,6 +855,17 @@ function selftest() {
     for (let i = 0; i < titles.length; i++) { for (let j = i + 1; j < titles.length; j++) if (hit(titles[i], titles[j])) tOver.push(titles[i].id + '~' + titles[j].id); for (const n of r) if (hit(titles[i], n)) tHit.push(titles[i].id + '~' + n.id); }
     const textSpill = A.nodes.filter(n => { const d = nodeEls.get(n.id); return [...d.querySelectorAll('.t,.s,.k')].some(e => e.scrollWidth > e.clientWidth + 1); }).map(n => n.id);
     const barEls = [...document.querySelectorAll('#bar button, #q')]; const barH = new Set(barEls.map(e => Math.round(e.getBoundingClientRect().height))); const barF = new Set(barEls.map(e => getComputedStyle(e).fontSize)); const barMismatch = barH.size > 1 || barF.size > 1 ? {h: [...barH], f: [...barF]} : null;
-    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, barMismatch, overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
+    // versions: the empty pick must reproduce the build layout; every combination of time forks must fit its rows
+    const base = layoutFor(new Map()), verBaseDiff = [...base.pos].filter(([id, [x, y]]) => byId.get(id).x !== x || byId.get(id).y !== y).map(([id]) => id);
+    const tf = forks.filter(f => f.kind === 'time'); let combos = [new Map()];
+    for (const f of tf) combos = combos.flatMap(m => [m, ...f.options.filter(o => o.id !== f.default).map(o => new Map([...m, [f.id, o.id]]))]);
+    const verStretch = new Set(), verOverlap = new Set();
+    for (const m of combos.slice(0, 4000)) {
+      const L = layoutFor(m); L.stretch.forEach(s => verStretch.add(s));
+      const pts = [...L.pos].map(([id, [x, y]]) => ({id, x, y, w: byId.get(id).w, h: byId.get(id).h}));
+      for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) if (hit(pts[i], pts[j])) verOverlap.add(pts[i].id + '~' + pts[j].id);
+    }
+    const barText = barEls.filter(e => e.tagName === 'BUTTON' && e.scrollWidth > e.clientWidth + 1).map(e => e.id);
+    document.body.dataset.selftest = JSON.stringify({nodes: A.nodes.length, barMismatch, barText, forks: forks.length, verCombos: combos.length, verBaseDiff: verBaseDiff.slice(0, 20), verStretch: [...verStretch].slice(0, 20), verOverlap: [...verOverlap].slice(0, 20), overlapN: over.length, overlaps: over.slice(0, 20), underN: under.length, titleSpill: tSpill, titleOverlap: tOver, titleOnCard: tHit.slice(0, 20), titleOnCardN: tHit.length, textSpill: textSpill.slice(0, 20)});
 }
 })();

@@ -1,0 +1,1233 @@
+[
+ {
+  "id": "sl",
+  "title": "где стоит sister location",
+  "kind": "time",
+  "hole": "hole-afton-death-timing",
+  "default": "after87",
+  "options": [
+   {
+    "id": "after87",
+    "label": "после 1987, до FNAF1",
+    "why": "Текущая раскладка: Sister Location после FNAF2 и до FNAF1, Уильям ещё жив и отправляет Майкла в бункер. Это буквально объясняет «Odor» в FNAF1, но вступает в конфликт с MoltenMCI из Insanity Ending (HRY223).",
+    "on": [
+     "ce-afton-sends-michael-to-sl",
+     "ce-mike-schmidt-fired"
+    ],
+    "off": [],
+    "src": [
+     "hole-afton-death-timing"
+    ]
+   },
+   {
+    "id": "afterfnaf1",
+    "label": "после FNAF1 и Follow Me",
+    "why": "По версии: FNAF1, затем Follow Me (Афтон разбирает классическую четвёрку, переплавляет эндоскелеты в Funtime-аниматроников и гибнет в Spring Bonnie), затем Sister Location, где Майкл ищет уже пропавшего отца. Снимает противоречие с MoltenMCI, а «Odor» в FNAF1 остаётся бытовой шуткой.",
+    "on": [
+     "ce-follow-me-dismantling",
+     "ev-springlock-death"
+    ],
+    "off": [],
+    "cols": [
+     {
+      "col": "e-sl",
+      "after": "e-fnaf1"
+     }
+    ],
+    "src": [
+     "hole-afton-death-timing"
+    ]
+   },
+   {
+    "id": "before87",
+    "label": "до FNAF2 (Fritz это Майкл)",
+    "why": "По версии: если Fritz Smith из FNAF2 это ранний псевдоним Майкла, а «Odor» означает гниение после Sister Location, то SL должна была произойти до ноября 1987 года. Сама дыра отмечает, что это ломает возраст Майкла и MoltenMCI.",
+    "on": [
+     "ce-fritz-smith-night7"
+    ],
+    "off": [],
+    "cols": [
+     {
+      "col": "e-sl",
+      "after": "e-1985"
+     }
+    ],
+    "src": [
+     "hole-fritz-jeremy-identities",
+     "hole-afton-death-timing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hd",
+  "title": "когда происходит happiest day",
+  "kind": "time",
+  "hole": "hole-happiest-day-canon-ending",
+  "default": "fnaf3",
+  "options": [
+   {
+    "id": "fnaf3",
+    "label": "в FNAF3, при пожаре",
+    "why": "Текущая раскладка: Good Ending FNAF3 был буквальным финалом трилогии (Скотт, Dawko 2018: изначально задумывалось три игры), освобождение душ стоит в колонке FNAF3.",
+    "on": [
+     "ce-happiest-day",
+     "ce-fnaf3-cake-minigames"
+    ],
+    "off": [],
+    "src": [
+     "hole-happiest-day-canon-ending",
+     "ce-happiest-day"
+    ]
+   },
+   {
+    "id": "ffps",
+    "label": "после пожара FFPS",
+    "why": "По версии: при пожаре Fazbear's Fright сбылась Bad Ending (души остались связаны через Molten Freddy и Lefty), а Happiest Day происходит после пожара FFPS и/или после ухода мстительного духа в UCN.",
+    "on": [
+     "ce-salvage-lefty-puppet",
+     "ce-ucn-omc-rest"
+    ],
+    "off": [],
+    "move": {
+     "ce-happiest-day": {
+      "era": "e-ffps"
+     }
+    },
+    "src": [
+     "hole-happiest-day-canon-ending",
+     "ce-happiest-day"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "year",
+  "title": "какой год у fnaf1 и fnaf3",
+  "kind": "time",
+  "hole": "hole-fnaf3-30-years-fnaf1-year",
+  "default": "y1993",
+  "options": [
+   {
+    "id": "y1993",
+    "label": "FNAF1 ~1993, FNAF3 ~2023",
+    "why": "Текущая раскладка: чек $120, пятница 12 ноября 1993, «30 лет спустя» в FNAF3 и код HRY223 в FFPS складываются в одну сетку. Год 1993 нигде не написан в файлах FNAF1.",
+    "on": [
+     "ev-fnaf1",
+     "fnaf1-year"
+    ],
+    "off": [],
+    "src": [
+     "hole-fnaf3-30-years-fnaf1-year",
+     "ev-fnaf1"
+    ]
+   },
+   {
+    "id": "y2015",
+    "label": "«30 лет» от 1985, FNAF3 = 2015",
+    "why": "По версии: «30 лет спустя» отсчитывается от закрытия пиццерии MCI 1985 года, значит FNAF3 попадает на 2015, а FNAF1 на 1992 или 1993. Против: HRY223 в FFPS и пояснение в The Ultimate Guide тянут финал к 2023 году.",
+    "on": [
+     "fnaf1-year"
+    ],
+    "off": [],
+    "relabel": {
+     "ev-fnaf3": "2015 (30 лет от 1985)",
+     "ev-fnaf1": "1992-1993"
+    },
+    "coltitle": {
+     "e-fnaf3": "2015 (30 лет от 1985)",
+     "e-fnaf1": "~1992-1993"
+    },
+    "src": [
+     "hole-fnaf3-30-years-fnaf1-year"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "charlie",
+  "title": "когда погибла чарли относительно укуса 83",
+  "kind": "time",
+  "hole": "ev-charlie-death",
+  "default": "before83",
+  "options": [
+   {
+    "id": "before83",
+    "label": "до Укуса 83",
+    "why": "Текущая раскладка: Чарли погибает до или около 1983 (фраза Генри в Insanity Ending про «a wound first inflicted on me»). Версия Midnight Motorist, где в кресле Майкл, а сбежал младший сын, требует, чтобы Crying Child ещё был жив.",
+    "on": [
+     "ev-charlie-death",
+     "ce-midnight-motorist-runaway"
+    ],
+    "off": [],
+    "src": [
+     "ev-charlie-death",
+     "hole-midnight-motorist"
+    ]
+   },
+   {
+    "id": "after83",
+    "label": "после Укуса 83",
+    "why": "По версии: сцена Midnight Motorist идёт после Укуса 83, в кресле миссис Афтон, сбежал Майкл, а насыпь в лесу это могила Crying Child. Книги расходятся: The Silver Eyes даёт 1982, The Fourth Closet 1983 на надгробии.",
+    "on": [
+     "crying-child-died"
+    ],
+    "off": [],
+    "move": {
+     "ev-charlie-death": {
+      "era": "e-1982",
+      "order": 30
+     },
+     "ce-charlie-locked-out": {
+      "era": "e-1982",
+      "order": 30.1
+     },
+     "ce-puppet-finds-charlie": {
+      "era": "e-1982",
+      "order": 30.2
+     },
+     "ce-midnight-motorist-drive": {
+      "era": "e-1982",
+      "order": 30.3
+     },
+     "ce-midnight-motorist-runaway": {
+      "era": "e-1982",
+      "order": 30.4
+     }
+    },
+    "relabel": {
+     "ev-charlie-death": "1983, после Укуса 83",
+     "ce-charlie-locked-out": "1983, после Укуса 83",
+     "ce-puppet-finds-charlie": "1983, после Укуса 83",
+     "ce-midnight-motorist-drive": "1983, после Укуса 83",
+     "ce-midnight-motorist-runaway": "1983, после Укуса 83"
+    },
+    "src": [
+     "ev-charlie-death",
+     "hole-midnight-motorist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "elizabeth",
+  "title": "когда погибла элизабет",
+  "kind": "time",
+  "hole": "ev-elizabeth",
+  "default": "after85",
+  "options": [
+   {
+    "id": "after85",
+    "label": "после MCI, 1985",
+    "why": "Текущая раскладка: в Sister Location HandUnit говорит, что Circus Baby's Entertainment and Rental открылся после «unfortunate closing of Freddy Fazbear's Pizza», а технология Funtime выглядит значительно новее 1983 года.",
+    "on": [
+     "ce-afton-forbids-elizabeth",
+     "ce-cbpw-cancelled-gas-leaks"
+    ],
+    "off": [],
+    "src": [
+     "ev-elizabeth"
+    ]
+   },
+   {
+    "id": "before83",
+    "label": "до Укуса 83",
+    "why": "По версии: в мини-игре FNAF4 пустая розовая комната девочки со сломанной игрушкой Mangle, а Элизабет нет на дне рождения брата. Прямой даты в играх нет, поэтому вместе с ней сдвигаются карточки про Circus Baby's Pizza World.",
+    "on": [
+     "ev-elizabeth",
+     "elizabeth-is-baby"
+    ],
+    "off": [],
+    "move": {
+     "ev-elizabeth": {
+      "era": "e-1982"
+     },
+     "ce-afton-forbids-elizabeth": {
+      "era": "e-1982"
+     },
+     "ce-cbpw-cancelled-gas-leaks": {
+      "era": "e-1982"
+     },
+     "ce-afton-designs-funtime": {
+      "era": "e-1982"
+     }
+    },
+    "relabel": {
+     "ev-elizabeth": "до 1983",
+     "ce-afton-forbids-elizabeth": "до 1983",
+     "ce-cbpw-cancelled-gas-leaks": "до 1983",
+     "ce-afton-designs-funtime": "до 1983"
+    },
+    "src": [
+     "ev-elizabeth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "afton-death",
+  "title": "когда умер афтон в follow me",
+  "kind": "time",
+  "hole": "hole-afton-death-timing",
+  "default": "early",
+  "options": [
+   {
+    "id": "early",
+    "label": "сразу после закрытия FNAF1",
+    "why": "Текущая раскладка: в Follow Me протекает крыша, бегают крысы, разбираются именно классические аниматроники FNAF1, поэтому смерть в пружинном костюме ставят после закрытия пиццерии (~1993-1995).",
+    "on": [
+     "ev-springlock-death",
+     "ce-follow-me-dismantling"
+    ],
+    "off": [],
+    "src": [
+     "ev-springlock-death"
+    ]
+   },
+   {
+    "id": "late",
+    "label": "намного позже, 2000-е",
+    "why": "По версии: в Security Breach психолог говорит Ванессе «Your dad's name was Bill?»; если Bill это Афтон, а Ванесса родилась около 1997 (почта ness97 в FNAF AR), Афтон жив в её детстве. Слабые звенья: игра не называет Bill Афтоном, а 97 не обязательно год рождения.",
+    "on": [
+     "vanessa"
+    ],
+    "off": [],
+    "move": {
+     "ce-follow-me-dismantling": {
+      "era": "e-fnaf3",
+      "order": 62
+     },
+     "ev-springlock-death": {
+      "era": "e-fnaf3",
+      "order": 62.1
+     }
+    },
+    "relabel": {
+     "ce-follow-me-dismantling": "не раньше 2000-х",
+     "ev-springlock-death": "не раньше 2000-х"
+    },
+    "src": [
+     "ev-springlock-death"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cc",
+  "title": "кто плачущий ребёнок",
+  "hole": "hole-crying-child-fate",
+  "options": [
+   {
+    "id": "brother",
+    "label": "младший брат, умер",
+    "why": "Ребёнок из FNAF4 это младший сын Афтона, после укуса он умирает. Имя Эван фанаты берут не из игр.",
+    "on": [
+     "crying-child-died",
+     "crying-child-evan-name"
+    ],
+    "off": [
+     "crying-child-is-michael"
+    ]
+   },
+   {
+    "id": "michael",
+    "label": "сам Майкл, выжил",
+    "why": "Укушенный выжил и вырос в Майкла из SL. Версия держится, только если финал FNAF4 не означает смерть.",
+    "on": [
+     "crying-child-is-michael"
+    ],
+    "off": [
+     "crying-child-died",
+     "crying-child-evan-name"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dream",
+  "title": "чей кошмар FNAF4",
+  "hole": "hole-fnaf4-dream-vs-experiments",
+  "options": [
+   {
+    "id": "child",
+    "label": "ребёнка",
+    "why": "Кошмары видит сам ребёнок: по счётчику мини-игр ночи 1-5 идут до укуса.",
+    "on": [
+     "tt-fnaf4-dream",
+     "nightmares-childs-fears"
+    ],
+    "off": [
+     "tt-fnaf4-michael-guilt"
+    ]
+   },
+   {
+    "id": "michael",
+    "label": "Майкла",
+    "why": "Сны видит старший брат, это его вина за шутку. Капельница и цветы это то, что он видел у кровати брата.",
+    "on": [
+     "tt-fnaf4-michael-guilt"
+    ],
+    "off": [
+     "tt-fnaf4-dream",
+     "nightmares-childs-fears"
+    ]
+   },
+   {
+    "id": "tests",
+    "label": "эксперименты Афтона",
+    "why": "Ночной геймплей это не сон, а реальные опыты со страхом. Версия окрепла после Dittophobia (2023).",
+    "on": [
+     "hole-fnaf4-dream-vs-experiments"
+    ],
+    "off": [
+     "tt-fnaf4-dream",
+     "nightmares-childs-fears"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mike",
+  "title": "Майк Шмидт",
+  "hole": "hole-mike-schmidt-is-michael",
+  "options": [
+   {
+    "id": "michael",
+    "label": "это Майкл",
+    "why": "Охранник FNAF1 это Майкл Афтон под другим именем.",
+    "on": [
+     "tt-mike-schmidt"
+    ],
+    "off": []
+   },
+   {
+    "id": "other",
+    "label": "другой человек",
+    "why": "Майк Шмидт отдельный человек, Mike и Michael просто совпадение.",
+    "on": [],
+    "off": [
+     "tt-mike-schmidt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "title": "Phone Guy",
+  "hole": "hole-phone-guy-identity",
+  "options": [
+   {
+    "id": "ralph",
+    "label": "Ральф",
+    "why": "The Week Before называет охранника последней недели Ralph, фанаты читают это как имя Phone Guy.",
+    "on": [
+     "phone-guy-ralph"
+    ],
+    "off": [
+     "phone-guy-henry",
+     "phone-guy-william"
+    ]
+   },
+   {
+    "id": "henry",
+    "label": "Генри",
+    "why": "Ранняя популярная теория: голос по телефону это Генри.",
+    "on": [
+     "phone-guy-henry"
+    ],
+    "off": [
+     "phone-guy-ralph",
+     "phone-guy-william"
+    ]
+   },
+   {
+    "id": "william",
+    "label": "Уильям",
+    "why": "Phone Guy это сам Афтон, который инструктирует охранников.",
+    "on": [
+     "phone-guy-william"
+    ],
+    "off": [
+     "phone-guy-ralph",
+     "phone-guy-henry"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vanny",
+  "title": "Vanny и Ванесса",
+  "hole": "hole-vanny-vanessa",
+  "options": [
+   {
+    "id": "one",
+    "label": "один человек",
+    "why": "Ванесса и Vanny это одна женщина под влиянием Glitchtrap.",
+    "on": [
+     "vanny-vanessa"
+    ],
+    "off": []
+   },
+   {
+    "id": "two",
+    "label": "два человека",
+    "why": "Это две разные женщины, в концовке на крыше их видно обеих.",
+    "on": [],
+    "off": [
+     "vanny-vanessa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mimic",
+  "title": "Glitchtrap и Burntrap после Mimic",
+  "hole": "hole-glitchtrap-mimic-sotm",
+  "options": [
+   {
+    "id": "afton",
+    "label": "Афтон",
+    "why": "Glitchtrap и Burntrap это Афтон, Мимик отдельная сущность.",
+    "on": [
+     "tt-glitchtrap",
+     "burntrap-identity",
+     "springtrap-william"
+    ],
+    "off": [
+     "tt-mimic-retcon"
+    ]
+   },
+   {
+    "id": "mimic",
+    "label": "Мимик",
+    "why": "После Secret of the Mimic (2025) их читают как Мимика.",
+    "on": [
+     "tt-mimic-retcon",
+     "the-mimic-sotm-edwin"
+    ],
+    "off": []
+   },
+   {
+    "id": "hybrid",
+    "label": "гибрид",
+    "why": "Вирус Афтона и программа Мимика смешались.",
+    "on": [
+     "hole-glitchtrap-mimic-sotm",
+     "tt-glitchtrap"
+    ],
+    "off": []
+   }
+  ]
+ },
+ {
+  "id": "books",
+  "title": "Фрайты и игры",
+  "hole": "books-separate-canon",
+  "options": [
+   {
+    "id": "one",
+    "label": "одна вселенная",
+    "why": "Сквозной сюжет эпилогов продолжает игры: амальгама Афтона, Remnant, Stitchwraith.",
+    "on": [
+     "lane:l-books",
+     "stitchwraith",
+     "remnant-agony-books",
+     "tt-stitchwraith"
+    ],
+    "off": []
+   },
+   {
+    "id": "no",
+    "label": "отдельный канон",
+    "why": "Книги отдельная вселенная: совпадают имена и бренд, а не события.",
+    "on": [
+     "books-separate-canon"
+    ],
+    "off": [
+     "lane:l-books",
+     "stitchwraith",
+     "remnant-agony-books",
+     "tt-stitchwraith"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mimic-origin",
+  "title": "как sotm связан с играми и tales",
+  "kind": "tag",
+  "hole": "hole-hw2-sotm-chronology",
+  "options": [
+   {
+    "id": "games",
+    "label": "SotM как пролог игр",
+    "why": "Secret of the Mimic открывает хронологию в 1979 году; Fazbear после выкупа Murray Co. (письма W.A.) забрала технологии MCM, а десятилетия спустя погрузила M.X.E.S. и M2 в руины под Pizzaplex.",
+    "on": [
+     "ev-murray-1979",
+     "the-mimic-sotm-edwin",
+     "ce-afton-buyout-mcm",
+     "ev-hw2"
+    ],
+    "off": [
+     "ev-mimic-tftp"
+    ],
+    "src": [
+     "hole-hw2-sotm-chronology",
+     "ev-murray-1979"
+    ]
+   },
+   {
+    "id": "tales",
+    "label": "Tales отдельно от SotM",
+    "why": "Между SotM и рассказом The Mimic (Tales from the Pizzaplex #6) жёсткий конфликт: в книге Фиона умерла при родах, в игре погибла в Fall Fest, в книге нет Афтона, Генри, F10-N4 и M.X.E.S. Рассказ работает как альтернативная версия или черновик, а не буквальный канон.",
+    "on": [
+     "ev-mimic-tftp",
+     "books-separate-canon"
+    ],
+    "off": [],
+    "src": [
+     "hole-hw2-sotm-chronology",
+     "ev-mimic-tftp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ucn",
+  "title": "что такое ultimate custom night",
+  "kind": "tag",
+  "hole": "hole-ucn-afton-hell",
+  "options": [
+   {
+    "id": "hell",
+    "label": "ад Афтона после FFPS",
+    "why": "UCN это бесконечный кошмар или чистилище Афтона после пожара FFPS, поддерживаемый мстительным духом («The One You Should Not Have Killed»). Стыкуется со словами Генри в FFPS про «the darkest pit of hell» и со сценой OMC («Leave the demon to his demons»).",
+    "on": [
+     "tt-ucn-hell",
+     "ce-ucn-omc-rest"
+    ],
+    "off": [],
+    "src": [
+     "hole-ucn-afton-hell",
+     "ev-ucn"
+    ]
+   },
+   {
+    "id": "noncanon",
+    "label": "неканон, вне хронологии",
+    "why": "UCN это неканоничный фан-сервис без места в хронологии. Снимает вопрос о Nightmarionne, Jack-O-Chica, Dee Dee и двух версиях Афтона в одном офисе.",
+    "on": [],
+    "off": [
+     "tt-ucn-hell",
+     "ev-ucn"
+    ],
+    "src": [
+     "hole-ucn-afton-hell"
+    ]
+   },
+   {
+    "id": "michael",
+    "label": "чистилище Майкла",
+    "why": "По версии MikePurg: UCN это чистилище Майкла Афтона, которого наказывает Crying Child за Укус 83. Пытается объяснить Springtrap и Scraptrap в списке нападающих и мужской пол «The One You Should Not Have Killed».",
+    "on": [
+     "michael-afton"
+    ],
+    "off": [
+     "tt-ucn-hell"
+    ],
+    "src": [
+     "hole-ucn-afton-hell"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "box",
+  "title": "что в коробке fnaf4",
+  "kind": "tag",
+  "hole": "hole-fnaf4-box",
+  "options": [
+   {
+    "id": "abandoned",
+    "label": "брошенный крючок",
+    "why": "В коде кадра lockbox нет события открытия и ассетов содержимого, а Скотт в 2015, 2018 и 2024 годах говорил, что содержимое менялось, и признал, что линию не довёл.",
+    "on": [
+     "hole-fnaf4-box"
+    ],
+    "off": [
+     "fnaf4-box-spare-parts"
+    ],
+    "src": [
+     "hole-fnaf4-box"
+    ]
+   },
+   {
+    "id": "metaphor",
+    "label": "метафора всей истории",
+    "why": "В 2015 году Скотт назвал содержимое «сложенными воедино кусками истории»; в 2018 сказал, что содержимое менялось с годами, что согласуется с переосмыслением под ловушку FFPS.",
+    "on": [
+     "ffps-trap"
+    ],
+    "off": [],
+    "src": [
+     "hole-fnaf4-box"
+    ]
+   },
+   {
+    "id": "object",
+    "label": "физический предмет",
+    "why": "В The Fourth Closet Генри хранил в сундуке тело-робота Чарли, а в FNAF4 ребёнка запирают среди запчастей и безголового жёлтого костюма.",
+    "on": [
+     "fnaf4-box-spare-parts",
+     "ce-fnaf4-day1-parts-and-service"
+    ],
+    "off": [],
+    "src": [
+     "hole-fnaf4-box",
+     "fnaf4-box-spare-parts"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "putback",
+  "title": "чей голос в финале fnaf4",
+  "kind": "tag",
+  "hole": "hole-put-back-together",
+  "options": [
+   {
+    "id": "afton",
+    "label": "Уильям Афтон",
+    "why": "Говорит Афтон через плюшевого Фредбера с рацией: Sister Location связывает плюш с Афтоном (Private Room, obs1 и obs2), а в The Real Jake отец так же говорит с умирающим сыном через радиомонитор.",
+    "on": [
+     "fredbear-afton-voice",
+     "ce-sl-private-room-1983"
+    ],
+    "off": [],
+    "src": [
+     "hole-put-back-together",
+     "fredbear-afton-voice"
+    ]
+   },
+   {
+    "id": "entity",
+    "label": "Марионетка или Cassidy",
+    "why": "Говорит сверхъестественная сущность, обращаясь к душе ребёнка. Объясняет отличие цвета (255, 255, 160 против 255, 255, 87 у плюша), фразу «We are still your friends» и квест часов в FNAF World.",
+    "on": [
+     "puppet-charlie",
+     "fnaf-world-story-clock"
+    ],
+    "off": [
+     "fredbear-afton-voice"
+    ],
+    "src": [
+     "hole-put-back-together"
+    ]
+   },
+   {
+    "id": "girl",
+    "label": "девочка с косичками",
+    "why": "Говорит девочка с косичками из Ночи 3 (сестра Элизабет или будущая жертва). Единственное побайтовое совпадение RGB 255, 255, 160 в коде FNAF4.",
+    "on": [
+     "ce-fnaf4-day2-street-pigtails"
+    ],
+    "off": [
+     "fredbear-afton-voice"
+    ],
+    "src": [
+     "hole-put-back-together"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "retcon",
+  "title": "какой реткон признал скотт в 2017",
+  "kind": "tag",
+  "hole": "hole-one-actual-retcon",
+  "options": [
+   {
+    "id": "conviction",
+    "label": "отмена приговора убийце",
+    "why": "Пост написан 4 сентября 2017, когда вышли только FNAF 1-SL; реткон это отмена осуждения убийцы из газеты FNAF1 («suspect convicted»), а смена пола ребёнка случилась позже, в FFPS в декабре 2017.",
+    "on": [
+     "myth-retcons"
+    ],
+    "off": [],
+    "src": [
+     "hole-one-actual-retcon"
+    ]
+   },
+   {
+    "id": "gender",
+    "label": "пол жертвы Take Cake",
+    "why": "Реткон это смена пола жертвы: «S-A-V-E-H-I-M» в FNAF2 против «my daughter» в FFPS, вышедшем через три месяца после поста.",
+    "on": [
+     "ev-charlie-death",
+     "puppet-charlie"
+    ],
+    "off": [],
+    "src": [
+     "hole-one-actual-retcon"
+    ]
+   },
+   {
+    "id": "year",
+    "label": "перенос укуса 87 на 83",
+    "why": "Реткон это перенос укуса FNAF4 с 1987 на 1983: в ранних тизерах мелькали числа 87, а в игре появился телевизор 1983 и код 1983 в Sister Location.",
+    "on": [
+     "ev-bite83",
+     "bite-83-vs-87"
+    ],
+    "off": [],
+    "src": [
+     "hole-one-actual-retcon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bite87",
+  "title": "кто совершил укус 87",
+  "kind": "tag",
+  "hole": "hole-bite-of-87-culprit",
+  "options": [
+   {
+    "id": "mangle",
+    "label": "Mangle, жертва Джереми",
+    "why": "Mangle входит в линейку Toy (её списали после инцидента), имеет открытую острую челюсть и атакует сверху в лобную область; жертва Джереми Фицджеральд на дневной смене 14 ноября 1987.",
+    "on": [
+     "ev-bite87",
+     "ce-jeremy-night-shifts-fnaf2"
+    ],
+    "off": [
+     "foxy-bite-87"
+    ],
+    "src": [
+     "hole-bite-of-87-culprit"
+    ]
+   },
+   {
+    "id": "foxy",
+    "label": "Withered Foxy или Toy Chica",
+    "why": "У Фокси в FNAF1 табличка Out of Order и отвисшая челюсть, в FNAF2 маска Фредди на него не действует; у Toy Chica в UCN звучит реплика про клюв во лбу. Против: списали именно Toy-аниматроников.",
+    "on": [
+     "foxy-bite-87"
+    ],
+    "off": [],
+    "src": [
+     "hole-bite-of-87-culprit",
+     "foxy-bite-87"
+    ]
+   },
+   {
+    "id": "open",
+    "label": "не раскрыто",
+    "why": "Укус 87 был атмосферной деталью FNAF1; с 2014 по 2026 год ни одна игра не показала сцену, а The Ultimate Guide держит вопрос открытым.",
+    "on": [
+     "bite-83-vs-87"
+    ],
+    "off": [],
+    "src": [
+     "hole-bite-of-87-culprit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gf1",
+  "title": "почему golden freddy в fnaf1",
+  "kind": "tag",
+  "hole": "hole-golden-freddy-in-fnaf1",
+  "options": [
+   {
+    "id": "recolor",
+    "label": "перекрашенная пасхалка 2014",
+    "why": "В 2014 году Golden Freddy был перекрашенным Фредди («yellow bear»); в FNAF 3-4 и UCN Скотт задним числом сблизил его с Fredbear, не перерисовывая старые рендеры, отсюда 4 пальца и чёрные аксессуары.",
+    "on": [
+     "hole-golden-freddy-in-fnaf1"
+    ],
+    "off": [],
+    "src": [
+     "hole-golden-freddy-in-fnaf1"
+    ]
+   },
+   {
+    "id": "projection",
+    "label": "призрачная проекция Fredbear",
+    "why": "Golden Freddy в FNAF1 и FNAF2 это проекция духа, привязанного к старому костюму Fredbear: меняет форму под актуального Фредди, телепортируется и не обязан иметь 5 пальцев.",
+    "on": [
+     "golden-freddy-fredbear",
+     "golden-freddy"
+    ],
+    "off": [],
+    "src": [
+     "hole-golden-freddy-in-fnaf1",
+     "golden-freddy-fredbear"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sixth",
+  "title": "кто шестой ребёнок и cassidy",
+  "kind": "tag",
+  "hole": "hole-sixth-child-cassidy",
+  "options": [
+   {
+    "id": "five",
+    "label": "5 детей MCI плюс Чарли",
+    "why": "В MCI 1985 ровно 5 детей (пятая, скрытая травой могила это Cassidy в Golden Freddy), 6-я могила на холме принадлежит Чарли; Logbook и Stitchwraith допускают сожительство душ Cassidy и Crying Child (GoldenDuo).",
+    "on": [
+     "five-six-seven-children",
+     "golden-freddy-two-spirits",
+     "golden-freddy-cassidy"
+    ],
+    "off": [
+     "crying-child-cassidy-name"
+    ],
+    "src": [
+     "hole-sixth-child-cassidy"
+    ]
+   },
+   {
+    "id": "andrew",
+    "label": "шестой это Эндрю",
+    "why": "Шестая жертва отдельный мстительный мальчик (Эндрю из Fazbear Frights), присутствующий в Into the Pit (6 тел) и в UCN как «The One You Should Not Have Killed»; снимает противоречие с мужскими местоимениями духа.",
+    "on": [
+     "five-six-seven-children",
+     "into-the-pit-oswald"
+    ],
+    "off": [
+     "crying-child-cassidy-name"
+    ],
+    "src": [
+     "hole-sixth-child-cassidy"
+    ]
+   },
+   {
+    "id": "cassidy",
+    "label": "Cassidy это Crying Child",
+    "why": "Cassidy это имя Crying Child (CassidyVictim), а в Golden Freddy только одна душа; объясняет мужские местоимения в UCN.",
+    "on": [
+     "crying-child-cassidy-name"
+    ],
+    "off": [
+     "golden-freddy-two-spirits"
+    ],
+    "src": [
+     "hole-sixth-child-cassidy",
+     "crying-child-cassidy-name"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scooping",
+  "title": "почему майкл не умер после scooping",
+  "kind": "tag",
+  "hole": "hole-michael-survives-scooping",
+  "options": [
+   {
+    "id": "remnant",
+    "label": "Remnant от Scooper",
+    "why": "Scooper по чертежу S.C.U.P. в FFPS впрыснул Remnant, что удержало душу в гниющем теле после выхода Ennard; объясняет уверенное «You won't die» Circus Baby.",
+    "on": [
+     "remnant",
+     "michael-purple-sl",
+     "ce-michael-rots-ejects-ennard"
+    ],
+    "off": [],
+    "src": [
+     "hole-michael-survives-scooping"
+    ]
+   },
+   {
+    "id": "endo",
+    "label": "частицы эндоскелета",
+    "why": "В теле Майкла после выхода Ennard остались частицы эндоскелета, удерживающие его на ногах и несущие его душу; закрывает механический вопрос, на чём держится тело.",
+    "on": [
+     "ennard-in-michael"
+    ],
+    "off": [],
+    "src": [
+     "hole-michael-survives-scooping"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shadow",
+  "title": "кто такие shadow freddy и shadow bonnie",
+  "kind": "tag",
+  "hole": "hole-shadow-animatronics",
+  "options": [
+   {
+    "id": "easter",
+    "label": "заброшенные пасхалки",
+    "why": "Мистические пасхалки эпохи FNAF 2-3 без прописанной биографии, которым позже придали роль «теней агонии». Объясняет имя RWQFSFASXC и молчание Скотта.",
+    "on": [
+     "hole-shadow-animatronics"
+    ],
+    "off": [],
+    "src": [
+     "hole-shadow-animatronics"
+    ]
+   },
+   {
+    "id": "agony",
+    "label": "тени агонии Афтона",
+    "why": "Сущности из агонии (тёмного Remnant): Nightmare в UCN говорит «I am your wickedness, made of flesh», Shadow Bonnie в FNAF AR охраняет тёмный Remnant; в FFPS у них нет имён и могил.",
+    "on": [
+     "remnant",
+     "remnant-agony-books",
+     "nightmare-fredbear-afton"
+    ],
+    "off": [],
+    "src": [
+     "hole-shadow-animatronics"
+    ]
+   },
+   {
+    "id": "ghosts",
+    "label": "призраки сотрудников",
+    "why": "Призраки безымянных сотрудников, погибших при множественных одновременных отказах пружинных замков с кассет Phone Guy в FNAF3; объясняет, почему их ровно двое и они повторяют силуэты двух пружинных маскотов.",
+    "on": [
+     "ce-springlock-failures-sealed-saferoom"
+    ],
+    "off": [],
+    "src": [
+     "hole-shadow-animatronics"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gregory",
+  "title": "кто такой грегори",
+  "kind": "tag",
+  "hole": "hole-gregory-identity",
+  "options": [
+   {
+    "id": "boy",
+    "label": "живой мальчик, Patient 46",
+    "why": "Грегори обычный живой мальчик из благополучной семьи (Tape 16-4679), ранее под контролем Glitchtrap или Mimic как Patient 46 (GGY). Объясняет все 16 терапевтических CD в SB и рассказ GGY.",
+    "on": [
+     "ce-patient-46-hacks-pizzaplex",
+     "gregory"
+    ],
+    "off": [
+     "gregory-crying-child-evan"
+    ],
+    "src": [
+     "hole-gregory-identity",
+     "gregory-crying-child-evan"
+    ]
+   },
+   {
+    "id": "gregbot",
+    "label": "GregBot, копия Crying Child",
+    "why": "Грегори робот-копия Crying Child по технологии The Fourth Closet; опора на полосатую футболку, отсутствие записей в базе и помехи экрана рядом с Vanny. Против: кассета 16-4679 говорит о хороших родителях.",
+    "on": [
+     "gregory-crying-child-evan"
+    ],
+    "off": [
+     "ce-patient-46-hacks-pizzaplex"
+    ],
+    "src": [
+     "hole-gregory-identity",
+     "gregory-crying-child-evan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "henry-gap",
+  "title": "где был генри между 1983 и ffps",
+  "kind": "tag",
+  "hole": "hole-henry-disappearance",
+  "options": [
+   {
+    "id": "meta",
+    "label": "введён лишь в FFPS",
+    "why": "Имя Henry не встречается в FNAF 1-4 и SL, в титрах FFPS он Cassette Man; персонаж заимствован из The Silver Eyes (2015), поэтому участие в играх до FFPS не прописано.",
+    "on": [
+     "henry-cassette-man"
+    ],
+    "off": [],
+    "src": [
+     "hole-henry-disappearance"
+    ]
+   },
+   {
+    "id": "shadow",
+    "label": "ушёл в тень и вернулся",
+    "why": "После убийства Чарли и закрытия Fredbear's Генри ушёл из Fazbear Entertainment и десятилетиями оставался в тени (в 1987 компания его ищет), пока не понял масштаб преступлений Уильяма и не вернулся организовать ловушку FFPS.",
+    "on": [
+     "ce-henry-learns-truth-builds-lefty",
+     "ce-henry-opens-trap-pizzeria",
+     "ffps-trap"
+    ],
+    "off": [],
+    "src": [
+     "hole-henry-disappearance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fritz",
+  "title": "кто такой fritz smith",
+  "kind": "tag",
+  "hole": "hole-fritz-jeremy-identities",
+  "options": [
+   {
+    "id": "coincide",
+    "label": "отдельный сотрудник",
+    "why": "Fritz Smith и Jeremy обычные несвязанные сотрудники; совпадение имён с могилами FFPS это дань памяти или повтор имён Скоттом. Не требует натяжек с датировкой Sister Location.",
+    "on": [
+     "ce-fritz-smith-night7",
+     "jeremy-fritz-fates"
+    ],
+    "off": [],
+    "src": [
+     "hole-fritz-jeremy-identities"
+    ]
+   },
+   {
+    "id": "alias",
+    "label": "ранний псевдоним Майкла",
+    "why": "Одинаковый текст pink slip FNAF1 и FNAF2 («Tampering with animatronics, Odor») допускает псевдоним Майкла, взятый с могил жертв. Против: тогда SL должна была произойти до ноября 1987, что ломает возраст Майкла и MoltenMCI.",
+    "on": [
+     "ce-fritz-smith-night7",
+     "ce-mike-schmidt-fired"
+    ],
+    "off": [],
+    "src": [
+     "hole-fritz-jeremy-identities"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "motorist",
+  "title": "кто в midnight motorist",
+  "kind": "tag",
+  "hole": "hole-midnight-motorist",
+  "options": [
+   {
+    "id": "sons",
+    "label": "водитель Афтон, в кресле Майкл",
+    "why": "Водитель Уильям Афтон сразу после убийства Чарли; в кресле Майкл, сбежал Crying Child к «that place». Опора: заголовок «Later that night», дождь rain2 и rain3, фиолетовая машина, жёлтый текст Уильяма.",
+    "on": [
+     "midnight-motorist",
+     "ce-midnight-motorist-drive",
+     "ce-midnight-motorist-runaway"
+    ],
+    "off": [],
+    "src": [
+     "hole-midnight-motorist",
+     "midnight-motorist"
+    ]
+   },
+   {
+    "id": "mother",
+    "label": "после Укуса 83, в кресле мать",
+    "why": "Сцена идёт после Укуса 83: в кресле миссис Афтон, сбежал Майкл, насыпь в лесу это могила Crying Child. Против: миссис Афтон ни разу не появляется в играх.",
+    "on": [
+     "midnight-motorist",
+     "crying-child-died"
+    ],
+    "off": [],
+    "src": [
+     "hole-midnight-motorist"
+    ]
+   },
+   {
+    "id": "father",
+    "label": "водитель отец жертвы MCI",
+    "why": "Водитель не Уильям, а отец одной из жертв MCI; к окну подходил Уильям в костюме. Объясняет оранжевый цвет водителя и трёхпалые следы, но разрушает связь с фиолетовой машиной и дождём Security Puppet.",
+    "on": [
+     "midnight-motorist",
+     "ev-mci"
+    ],
+    "off": [
+     "ce-midnight-motorist-drive"
+    ],
+    "src": [
+     "hole-midnight-motorist",
+     "midnight-motorist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "itp",
+  "title": "входит ли into the pit в канон",
+  "kind": "tag",
+  "hole": "into-the-pit-oswald",
+  "options": [
+   {
+    "id": "canon",
+    "label": "июнь 1985 в основной линии",
+    "why": "Рассказ Fazbear Frights #1 и игра Mega Cat 2024 фиксируют июнь 1985 года и насыщены отсылками к основному канону (GGY, реплика Чики «Susie?», Укус 83).",
+    "on": [
+     "ev-itp-1985",
+     "into-the-pit-oswald",
+     "ev-mci"
+    ],
+    "off": [],
+    "src": [
+     "into-the-pit-oswald"
+    ]
+   },
+   {
+    "id": "out",
+    "label": "вне основного канона",
+    "why": "Каноничность игры для основной линии официально не подтверждена; шесть погибших детей в рассказе против пяти в FNAF1 и мета-пасхалки вроде Exotic Butters в 1985 году.",
+    "on": [],
+    "off": [
+     "ev-itp-1985"
+    ],
+    "src": [
+     "into-the-pit-oswald",
+     "ev-itp-1985"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "world",
+  "title": "входит ли fnaf world в сюжет",
+  "kind": "tag",
+  "hole": "fnaf-world-story-clock",
+  "options": [
+   {
+    "id": "hybrid",
+    "label": "Clock Ending связан с играми",
+    "why": "Код Clock Ending воспроизводит ключи мини-игр FNAF 3 (включая код 395248) и выдаёт трофей Crying Child, а сцена OMC в UCN записывает флаг beatgame4 = 1 в общий файл сохранений.",
+    "on": [
+     "fnaf-world-story-clock",
+     "old-man-consequences"
+    ],
+    "off": [],
+    "src": [
+     "fnaf-world-story-clock",
+     "old-man-consequences"
+    ]
+   },
+   {
+    "id": "out",
+    "label": "вне канона",
+    "why": "Скотт в 2015 году заявлял, что игра не дополняет основной сюжет, позже назвал привязку ошибкой, а Ultimate Guide выводит её за пределы канона.",
+    "on": [],
+    "off": [
+     "fnaf-world-story-clock"
+    ],
+    "src": [
+     "fnaf-world-story-clock"
+    ]
+   }
+  ]
+ }
+]
