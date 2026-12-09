@@ -738,7 +738,16 @@ document.addEventListener('keydown', e => {
   else if (e.key === '-') animateTo(zoomed(1 / 1.5), 200);
 });
 function zoomed(k) { const s = clampS(view.s * k), W = vp.clientWidth / 2, H = vp.clientHeight / 2; return {s, x: W - (W - view.x) * s / view.s, y: H - (H - view.y) * s / view.s}; }
-$('#btn-home').onclick = () => home();
+// logo: full reset, every filter, selection, versions and search, then the whole map
+function resetAll() {
+  closeOverlays(); select(null);
+  q.value = ''; res.hidden = true;
+  if (hiddenThreads.size) { hiddenThreads.clear(); localStorage.setItem('atlas.hiddenThreads', '[]'); renderThreads(); applyEdgeVis(); }
+  if (versions.size) setVersions(new Map());
+  setHash('');
+  home();
+}
+$('#btn-home').onclick = resetAll;
 $('#btn-threads').onclick = () => toggleDrop('threads');
 $('#btn-versions').onclick = () => toggleDrop('versions');
 $('#btn-library').onclick = () => openLibrary();
